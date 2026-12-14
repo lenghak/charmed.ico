@@ -410,6 +410,9 @@ export const fileIcons: FileIcons = {
 		languages: ["gdscript"],
 		extensions: ["gd"],
 	},
+	"gradle": {
+		names: ["build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts", "init.gradle", "init.gradle.kts", "gradlew", "gradlew.bat"],
+	},
 	"graphql": {
 		languages: ["graphql"],
 		extensions: ["graphql", "gql", "graphqls"],
@@ -901,7 +904,6 @@ export const fileIcons: FileIcons = {
 			"post-rewrite",
 			"pre-push",
 			"mvnw",
-			"gradlew",
 		],
 	},
 	"storybook": {
