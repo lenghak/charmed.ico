@@ -626,6 +626,9 @@ export const fileIcons: FileIcons = {
 	"markdownx": {
 		extensions: ["mdx"],
 	},
+	"maven": {
+		names: ["pom.xml", "mvnw", "mvnw.cmd"],
+	},
 	"nest-const": {
 		extensions: ["const.ts", "constants.ts"],
 	},
@@ -903,7 +906,6 @@ export const fileIcons: FileIcons = {
 			"pre-auto-gc",
 			"post-rewrite",
 			"pre-push",
-			"mvnw",
 		],
 	},
 	"storybook": {
