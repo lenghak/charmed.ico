@@ -927,6 +927,10 @@ export const fileIcons: FileIcons = {
 	"shadcn": {
 		names: ["components.json"],
 	},
+	"shader": {
+		languages: ["glsl", "hlsl", "wgsl"],
+		extensions: ["glsl", "vert", "frag", "geom", "tesc", "tese", "comp", "hlsl", "hlsli", "wgsl", "metal", "slang", "cginc", "spvasm"],
+	},
 	"shell": {
 		languages: ["shellscript", "awk"],
 		extensions: ["sh", "ksh", "csh", "tcsh", "zsh", "bash", "awk", "fish"],
