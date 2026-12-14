@@ -175,6 +175,7 @@ export const folderIcons: FolderIcons = {
 		"common",
 		"commons",
 	],
+	moonwave: [".moonwave"],
 	node: [],
 	nuxt: ["nuxt", ".nuxt"],
 	package: ["package", "packages", ".cargo", "pkg", "pkgs", "crate", "crates"],

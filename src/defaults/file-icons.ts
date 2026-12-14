@@ -647,6 +647,9 @@ export const fileIcons: FileIcons = {
 	"maven": {
 		names: ["pom.xml", "mvnw", "mvnw.cmd"],
 	},
+	"moonwave": {
+		names: ["moonwave.toml"],
+	},
 	"nest-const": {
 		extensions: ["const.ts", "constants.ts"],
 	},
