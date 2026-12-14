@@ -53,6 +53,10 @@ export const fileIcons: FileIcons = {
 			"changes.txt",
 		],
 	},
+	"clojure": {
+		languages: ["clojure"],
+		extensions: ["clj", "cljs", "cljc", "edn"],
+	},
 	"cmake": {
 		names: ["CMakeLists.txt", "CMakeCache.txt"],
 		extensions: ["cmake"],
