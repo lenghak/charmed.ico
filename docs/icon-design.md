@@ -1,0 +1,132 @@
+# Charmed icon design system
+
+Source of truth for designing, reviewing, and validating icons in this fork.
+Technical rules are enforced by `scripts/check-icons.ts`; this document covers
+the design rules, measured baseline, and exceptions that a script cannot judge.
+
+## 1. Measured baseline
+
+Audited over all SVGs in `icons/` (251 files at time of writing):
+
+| Fact | Evidence |
+|---|---|
+| Canvas | 251/251 are `viewBox="0 0 16 16"` with `width`/`height` 16 |
+| Palette | 34 tokens in `scripts/palettes.ts` `basePalette` (33 unique hex values; `white` shares `#BEBED1` with `grayFolderAlt`) |
+| Colour economy | 80 files use 1 colour, 147 use 2, 21 use 3. More is a review flag, not a hard limit |
+| Path economy | Most files use 1–2 paths. More than 3 is a review flag, not a hard limit (legitimate brand marks may exceed it) |
+| Strokes | Every explicit stroke in the set is **1.5px** except `nuxt.svg` (2) and `gleam.svg` (0.75 micro-detail). Filled icons carry equivalent weight in geometry (e.g. `json.svg` brace arms are 1.5px filled shapes) |
+| Non-palette hex | Only `wally.svg` / `wally-lock.svg` (4 hexes each — see exceptions) |
+| Literal colours | `black` / `white` details exist (mascot faces, cutouts). They are **not** remapped across variants — use only deliberately |
+
+## 2. Icon families
+
+### 2.1 Letter badges (squircle + knocked-out letters)
+
+Solid rounded square (x2–14, y2–14, radius ≈2) with letterforms knocked out
+as negative space in a single path (`typescript.svg`, `javascript.svg`).
+Use **only** when the product mark is itself letter-based. This mirrors
+VS Code's own Modern Icons theme, which keeps full-canvas tiles with
+transparent lettering for JS/TS.
+
+### 2.2 Bare glyphs / mascots
+
+No container; the copied or drawn glyph fills a ~13–14px optical box centred
+on the 16px canvas (`luau.svg`, `biome.svg`, `git.svg`). Most product marks
+belong here.
+
+### 2.3 Duotone data glyphs
+
+Primary token + secondary token at reduced opacity (`json.svg` dots at 0.8).
+
+### 2.4 Folders
+
+Charmed folder body (`*<Colour>Folder`, opacity 0.8) + glyph on the front
+face, lower-right, deliberately **bleeding past the right/bottom edge**.
+Closed/open pairs share the identical glyph path — only the body changes.
+Never redraw a glyph for the open state.
+
+### 2.5 Variant grammar
+
+`-config`, `-lock`, `-def`, `test-*` are the same base glyph plus a small
+satellite mark. Prefer new associations over new base glyphs for variants.
+
+## 3. Brand fidelity decision order
+
+For any real product/technology mark, apply in order:
+
+1. **Copy the authoritative mark** (official asset, or Simple Icons' CC0 drawing
+   derived from it), uniform scale/translate into the optical box, recolour
+   every fill/stroke to the nearest `basePalette` token. (Recolouring is the
+   theme adaptation: exact brand hex would break Light/Soft/Warm remapping
+   in `scripts/generate.ts`.)
+2. **Test at actual 16px** on light and dark backgrounds, beside neighbours
+   (see §5). A faithful mark that survives is kept even if small details drop —
+   readability and recognizability are different things.
+3. **Optical correction only** if verbatim fails: enlarge the fit, or thicken
+   strokes to the house 1.5px standard, without distorting proportions.
+4. **Simplified redraw** only if verbatim still fails legibility at 16px.
+   Record it as a documented exception (§6). Precedent: Material Design's
+   pixel-perfect guidance and Catppuccin Icons' hand-simplified 16px marks.
+5. **Letter badge** only if the official mark is letter-based (§2.1), or as a
+   documented exception when no pictorial mark survives at 16px.
+
+Recognizability in use always includes the adjacent filename label
+(`biome.json`, `query.graphql`); judge the glyph in that context, not alone.
+
+## 4. Production rules
+
+1. Canvas `16×16`, root `fill="none"`, file named `<kebab>.svg`
+   (`folder_<name>.svg` + `folder_<name>_open.svg` for folders).
+2. Colours: palette tokens only. Need a new hue? Add the token to
+   `scripts/palettes.ts` first — all 4 variants then update automatically.
+   Every fill/stroke must be a `basePalette` hex or generation will not
+   recolour it for Light/Soft/Warm.
+3. Strokes: **1.5px**, round caps/joins (`stroke-linecap`/`stroke-linejoin="round"`).
+   Deviations must be justified in review (existing: `nuxt` 2px, `gleam` 0.75px).
+4. Geometry: snap key edges/subpaths to whole or half pixels where the design
+   allows (blurry half-pixel edges are the main 16px defect). Keep counters
+   and gaps ≥ ~1px.
+5. Register in `src/defaults/file-icons.ts` / `folder-icons.ts`
+   (`/// keep-sorted`), run `pnpm check-duplicates`, `pnpm check-icons`,
+   `pnpm generate`, and `pnpm typecheck`.
+6. The association engine supports exact filenames, extensions, and
+   languageIds only — no globs, paths, or project context. Do not promise
+   path-aware icons (e.g. `pages/**/*.vue`) without engine work first, and
+   treat generic suffixes (`*.service.ts`) as false-positive risks outside
+   their framework.
+
+## 5. Visual review (mandatory gate)
+
+No icon is accepted on numbers alone. Before registering:
+
+1. Render the candidate at **actual 16px** on light **and** dark backgrounds.
+2. Compare beside its real neighbours (same family/row it will sit in).
+3. Check in usage context (file tree with real filenames) — see the local,
+   gitignored `preview/` workflow (`preview/index.html` +
+   `preview/generate-usage-preview.py`, contact sheets via
+   `preview/upscale-contact-sheet.py`). Pick a winner visually first;
+   only then implement and commit.
+
+## 6. Exceptions registry
+
+| Icon | Exception | Reason |
+|---|---|---|
+| `wally.svg`, `wally-lock.svg` | 4 non-palette hexes (`#F2C57E #AE3B3B #372118 #B46138`); render identically in all variants | Mascot colours predate palette discipline |
+| `gleam.svg` | Stroke 0.75px | Micro-detail (smile) below house stroke |
+| `nuxt.svg` | Stroke 2px | Weight outlier, retained |
+| `graphql.svg` | Simplified redraw, not verbatim official hexagraph | Verbatim hexagraph fails 16px: inner triangle lines are sub-pixel and wash out; thickened to house 1.5px stroke with r1.3 nodes (Catppuccin-style 16px simplification). Colour mapped Rhodamine `#E10098` → `magenta` token |
+| `biome.svg` | (No exception — verbatim-fit official mark) | Procedure note: a custom B-badge prototype was rejected after usage review in favour of the official swoosh (fidelity default, §3) |
+
+Literal `black`/`white` details (e.g. `bun`, `gleam`, folder glyphs) are
+accepted debt, flagged by the checker; new icons should prefer palette
+tokens (`white` token is `#BEBED1`) so variants remap correctly.
+
+## 7. Validation split
+
+| Layer | Tool | Catches |
+|---|---|---|
+| Design review | This document + `preview/` (local, gitignored) | Legibility, weight, fidelity, family fit — **human/visual gate** |
+| SVG structure & palette | `pnpm check-icons` (`scripts/check-icons.ts`) | Errors: bad viewBox, forbidden elements/external refs, non-palette hex, duplicate ids. Warnings: stroke ≠1.5, literal colours, >3 paths/colours, ids present |
+| Associations | `pnpm check-duplicates` (`scripts/duplicates.ts`) | Duplicate language/extension/filename/folder associations |
+| Theme generation | `pnpm generate` (`scripts/generate.ts`) | Builds `dist/themes/*`, remaps palette tokens per variant |
+| Types | `pnpm typecheck` | Defaults/registry type safety |

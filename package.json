@@ -115,6 +115,7 @@
 		"generate": "tsx scripts/generate",
 		"preview": "tsx scripts/generate && tsx scripts/preview",
 		"check-duplicates": "tsx scripts/duplicates",
+		"check-icons": "tsx scripts/check-icons.ts",
 		"typecheck": "tsc"
 	},
 	"devDependencies": {
