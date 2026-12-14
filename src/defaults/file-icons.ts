@@ -967,6 +967,9 @@ export const fileIcons: FileIcons = {
 			"tailwind.config.mts",
 		],
 	},
+	"tanstack": {
+		names: ["routeTree.gen.ts"],
+	},
 	"terraform": {
 		languages: ["tf"],
 		extensions: ["tf", "tf.json", "tfvars", "tfstate", "tfbackend", "tofu", "tofuvars"],
