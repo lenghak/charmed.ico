@@ -23,7 +23,7 @@ export const fileIcons: FileIcons = {
 	},
 	"binary": {
 		languages: ["code-text-binary"],
-		extensions: ["bin", "exe", "msi", "dll", "lib", "so", "dylib", "o", "obj", "a"],
+		extensions: ["bin", "exe", "msi", "dll", "lib", "so", "dylib", "o", "obj", "a", "jfr"],
 	},
 	"biome": {
 		names: ["biome.json", "biome.jsonc", ".biome.json", ".biome.jsonc"],
@@ -154,6 +154,8 @@ export const fileIcons: FileIcons = {
 			"gatsby-config.js",
 			"gatsby-config.mjs",
 			"gatsby-config.ts",
+			"jvm.options",
+			".jvmopts",
 			".huskyrc",
 			".huskyrc.json",
 			".huskyrc.js",
@@ -473,7 +475,7 @@ export const fileIcons: FileIcons = {
 	},
 	"java": {
 		languages: ["java"],
-		extensions: ["jar", "java", "class", "jsp"],
+		extensions: ["jar", "java", "class", "jsp", "war", "ear"],
 	},
 	"javascript-config": {
 		names: ["jsconfig.json"],
@@ -501,6 +503,7 @@ export const fileIcons: FileIcons = {
 		names: [".htpasswd"],
 	},
 	"kotlin": {
+		languages: ["kotlin"],
 		extensions: ["kt", "kts"],
 	},
 	"latex": {
@@ -742,7 +745,7 @@ export const fileIcons: FileIcons = {
 	},
 	"scala": {
 		languages: ["scala"],
-		extensions: ["scala", "sc"],
+		extensions: ["scala", "sc", "sbt"],
 	},
 	"scss": {
 		languages: ["scss", "sass"],
@@ -772,6 +775,8 @@ export const fileIcons: FileIcons = {
 			"pre-auto-gc",
 			"post-rewrite",
 			"pre-push",
+			"mvnw",
+			"gradlew",
 		],
 	},
 	"storybook": {
