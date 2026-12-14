@@ -175,16 +175,6 @@ export const fileIcons: FileIcons = {
 			".huskyrc.js",
 			".huskyrc.yaml",
 			".huskyrc.yml",
-			".prettierrc",
-			".prettierrc.js",
-			".prettierrc.cjs",
-			".prettierrc.json",
-			".prettierrc.json5",
-			".prettierrc.yaml",
-			".prettierrc.yml",
-			".prettierrc.toml",
-			".prettierrc.mjs",
-			".prettierignore",
 			"lest.toml",
 		],
 	},
@@ -862,6 +852,9 @@ export const fileIcons: FileIcons = {
 	"powershell": {
 		languages: ["bat", "powershell"],
 		extensions: ["bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"],
+	},
+	"prettier": {
+		names: [".prettierrc", ".prettierrc.js", ".prettierrc.cjs", ".prettierrc.json", ".prettierrc.json5", ".prettierrc.yaml", ".prettierrc.yml", ".prettierrc.toml", ".prettierrc.mjs", ".prettierrc.ts", ".prettierrc.mts", ".prettierrc.cts", "prettier.config.js", "prettier.config.cjs", "prettier.config.mjs", "prettier.config.ts", "prettier.config.cts", "prettier.config.mts", ".prettierignore"],
 	},
 	"prisma": {
 		languages: ["prisma"],
