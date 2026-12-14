@@ -198,7 +198,7 @@ export const fileIcons: FileIcons = {
 	},
 	"database": {
 		languages: ["sql"],
-		extensions: ["pdb", "sql", "pks", "pkb", "accdb", "mdb", "sqlite", "sqlite3", "pgsql", "postgres", "plpgsql", "psql", "db", "db3", "dat"],
+		extensions: ["pdb", "sql", "pks", "pkb", "accdb", "mdb", "sqlite", "sqlite3", "pgsql", "postgres", "plpgsql", "psql", "db", "db3", "dat", "cql", "cypher", "aql", "bson", "rdb", "duckdb", "tsql", "pls", "ldif"],
 	},
 	"docker": {
 		languages: ["dockerfile", "dockercompose"],
@@ -312,10 +312,14 @@ export const fileIcons: FileIcons = {
 			"compose.ci.yml",
 			"compose.web.yml",
 			"compose.worker.yml",
+
+			"podman-compose.yaml",
+			"podman-compose.yml",
+			"devcontainer.json",
 		],
 	},
 	"drizzle-orm": {
-		names: ["drizzle.config.ts", "drizzle.config.js"],
+		names: ["drizzle.config.ts", "drizzle.config.js", "drizzle.config.mts", "drizzle.config.cts", "drizzle.config.mjs", "drizzle.config.cjs"],
 	},
 	"eslint": {
 		names: [
@@ -846,7 +850,7 @@ export const fileIcons: FileIcons = {
 	},
 	"terraform": {
 		languages: ["tf"],
-		extensions: ["tf", "tf.json", "tfvars", "tfstate", "tfbackend"],
+		extensions: ["tf", "tf.json", "tfvars", "tfstate", "tfbackend", "tofu", "tofuvars"],
 	},
 	"test-blue": {
 		extensions: [
@@ -1052,6 +1056,7 @@ export const fileIcons: FileIcons = {
 			"workflows/yml",
 			"workflows/yaml",
 		],
+		names: ["Jenkinsfile", "dependabot.yml"],
 	},
 	"xml": {
 		languages: ["xml"],
