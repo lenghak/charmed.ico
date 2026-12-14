@@ -2,7 +2,7 @@
   <p align="center">
 	<img src="assets/icon.png" alt="Logo" width="128" />
   </p>
-  <h1 align="center"><b>Charmed Icons</b></h1>
+  <h1 align="center"><b>charmed.ico</b></h1>
 </p>
 
 <div align="center">
@@ -15,9 +15,9 @@
 > **Fork notice:** This repository (`Lenghak/charmed.ico`) is an actively
 > maintained **fork** of
 > [`littensy/charmed-icons`](https://github.com/littensy/charmed-icons),
-> published under the `Lenghak` publisher as **`Lenghak.charmed-ico`**
-> (VS Code extension names cannot contain dots — the package name uses a
-> hyphen, while the repo and settings namespace keep the dot).
+> published under the `Lenghak` publisher as **`Lenghak.charmedico`**
+> (VS Code extension names cannot contain dots, so the slug drops the dot —
+> the repo, display name, and settings namespace keep it).
 > The Marketplace/Open VSX releases under `littensy` are upstream's — this
 > fork is not yet published there, so builds from this repo are the fork's.
 > Fork additions (new icons, associations, design docs) are AI-assisted and
@@ -49,7 +49,7 @@
 
 ### This fork
 
-This fork (`Lenghak.charmed-ico`) is not yet published on the Marketplace or
+This fork (`Lenghak.charmedico`) is not yet published on the Marketplace or
 Open VSX — once released it will appear here. Until then, install a fork build
 from this repo's [Releases](https://github.com/Lenghak/charmed.ico/releases)
 page, or build from source.
