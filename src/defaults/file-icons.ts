@@ -743,6 +743,9 @@ export const fileIcons: FileIcons = {
 	"odin": {
 		extensions: ["odin"],
 	},
+	"openapi": {
+		names: ["openapi.yaml", "openapi.json", "openapi.yml", "swagger.yaml", "swagger.json", "swagger.yml"],
+	},
 	"package-config": {
 		names: [
 			"aftman.toml",
