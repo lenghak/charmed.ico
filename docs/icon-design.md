@@ -116,6 +116,7 @@ No icon is accepted on numbers alone. Before registering:
 | `nuxt.svg` | Stroke 2px | Weight outlier, retained |
 | `graphql.svg` | Simplified redraw, not verbatim official hexagraph | Verbatim hexagraph fails 16px: inner triangle lines are sub-pixel and wash out. Node-focused rebalance (original anchors are the node balls; connectors are secondary): outer hexagon at house 1.5px, inner triangle lighter at 1.1px (optical correction for crowded joins), nodes r1.6. Colour mapped Rhodamine `#E10098` → `magenta` token |
 | `biome.svg` | (No exception — verbatim-fit official mark) | Procedure note: a custom B-badge prototype was rejected after usage review in favour of the official swoosh (fidelity default, §3) |
+| `nitro.svg` | Single-token adaptation of a gradient mark | Verbatim official swirl-N shape (clipped to fitted box); 3-stop gradient mapped to the single `magenta` token so variants remap. No Simple Icons path exists yet (upstream request #15196) |
 
 Literal `black`/`white` details (e.g. `bun`, `gleam`, folder glyphs) are
 accepted debt, flagged by the checker; new icons should prefer palette

@@ -606,6 +606,9 @@ export const fileIcons: FileIcons = {
 		languages: ["nim", "nimble"],
 		extensions: ["nim", "nims", "nimble", "paths"],
 	},
+	"nitro": {
+		names: ["nitro.config.ts", "nitro.config.js", "nitro.config.mjs", "nitro.config.cts", "nitro.config.cjs"],
+	},
 	"nix": {
 		languages: ["nix"],
 		extensions: ["nix"],
@@ -641,7 +644,6 @@ export const fileIcons: FileIcons = {
 			"nuxt.config.cts",
 			"app.vue",
 			"error.vue",
-			"nitro.config.ts",
 		],
 	},
 	"odin": {
