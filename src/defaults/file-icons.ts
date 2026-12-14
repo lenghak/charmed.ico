@@ -837,6 +837,9 @@ export const fileIcons: FileIcons = {
 		extensions: ["prisma"],
 		names: ["schema.prisma", "prisma.config.ts"],
 	},
+	"prometheus": {
+		names: ["prometheus.yml", "prometheus.yaml"],
+	},
 	"python": {
 		languages: ["python"],
 		extensions: ["py", "pyc", "pyo", "pyd"],
