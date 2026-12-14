@@ -41,6 +41,9 @@ export const fileIcons: FileIcons = {
 		languages: ["c"],
 		extensions: ["c", "i", "mi"],
 	},
+	"caddy": {
+		names: ["Caddyfile"],
+	},
 	"changelog": {
 		names: [
 			"changelog",
@@ -718,6 +721,9 @@ export const fileIcons: FileIcons = {
 	},
 	"next": {
 		names: ["next.config.js", "next.config.mjs", "next.config.ts", "next.config.mts"],
+	},
+	"nginx": {
+		names: ["nginx.conf"],
 	},
 	"nim": {
 		languages: ["nim", "nimble"],
