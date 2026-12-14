@@ -885,6 +885,9 @@ export const fileIcons: FileIcons = {
 	"security": {
 		names: ["security.md", "security.txt", "security"],
 	},
+	"shadcn": {
+		names: ["components.json"],
+	},
 	"shell": {
 		languages: ["shellscript", "awk"],
 		extensions: ["sh", "ksh", "csh", "tcsh", "zsh", "bash", "awk", "fish"],
