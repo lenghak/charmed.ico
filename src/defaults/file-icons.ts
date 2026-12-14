@@ -431,7 +431,6 @@ export const fileIcons: FileIcons = {
 	"groovy": {
 		languages: ["groovy"],
 		extensions: ["groovy", "gvy", "gy", "gsh"],
-		names: ["Jenkinsfile"],
 	},
 	"hcl": {
 		languages: ["hcl"],
@@ -511,6 +510,9 @@ export const fileIcons: FileIcons = {
 	"javascript": {
 		languages: ["javascript"],
 		extensions: ["esx", "js", "cjs", "mjs"],
+	},
+	"jenkins": {
+		names: ["Jenkinsfile"],
 	},
 	"json": {
 		languages: ["json", "jsonl", "jsonc", "hjson", "snippets"],
