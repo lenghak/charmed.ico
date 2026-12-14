@@ -782,6 +782,10 @@ export const fileIcons: FileIcons = {
 			"error.vue",
 		],
 	},
+	"objc": {
+		languages: ["objective-c", "objective-cpp"],
+		extensions: ["m", "mm"],
+	},
 	"odin": {
 		extensions: ["odin"],
 	},
