@@ -154,6 +154,167 @@ Worth consulting (not adopted wholesale; most assume `currentColor`):
   (simplify, consistent weight, optical alignment) — cited in
   `docs/icon-design.md` research trail.
 
+## References consulted and distilled knowledge
+
+Substantive links actually read/searched during this fork's icon work
+(not every outbound link on those pages). Keep this list current: when a
+future agent reads a new source for a decision, append it here in the
+same commit as the work it informed.
+
+### Origin links supplied for this fork
+
+- Fork repo: https://github.com/Lenghak/charmed.ico
+- Codrops Discover — *Icon Design*:
+  https://tympanus.net/codrops/discover/icon-design/
+  → skill repo https://github.com/Jaksenc/icon-design (used: `icon_tool.py`
+  audit/gallery; cloned/read in session)
+- Codrops Discover — *Logo Design Skill*:
+  https://tympanus.net/codrops/discover/logo-design-skill/
+  → skill repo https://github.com/kaankiziltug/logo-design-skill
+  (used: `render_png.py` Chrome renderer for previews only)
+- MCPMarket *Icon Designer* (`icon-designer-1`):
+  https://mcpmarket.com/tools/skills/icon-designer-1 — listing read via
+  search; upstream https://github.com/willsigmon/sigstack **404/dead**,
+  author https://github.com/willsigmon — evaluated and rejected
+
+### Platform icon-design guidance (distilled)
+
+- Apple HIG — Icons:
+  https://developer.apple.com/design/human-interface-guidelines/icons.md
+  — highly simplified recognizable designs; too much detail reads as
+  confusing/unreadable; keep size/detail/weight/perspective consistent;
+  adjust dimensions for visual weight; optical alignment corrections are
+  small but high-impact.
+- Apple HIG — SF Symbols:
+  https://developer.apple.com/design/human-interface-guidelines/sf-symbols.md
+  — enclosing a symbol in a shape can improve small-size legibility;
+  weights/scales are optically adjusted per size, not linearly scaled.
+- Material Design 3 — Icons:
+  https://m3.material.io/styles/icons/designing-icons — simplify for
+  clarity, bold graphic shapes, one consistent style; live area
+  (content ≈20dp in 24dp ≈ 13.3px at our 16px canvas); position
+  “on pixel” (integer coordinates); complex shapes get optical
+  corrections using the system's geometric forms without distortion
+  (paperclip uses 1.5 of the available 2dp stroke).
+- Material Design 2 — System icons (historical grid/keyline detail):
+  https://m2.material.io/design/iconography/system-icons.html
+- NN/g — Icon Usability: https://www.nngroup.com/articles/icon-usability/
+  — most icons are ambiguous without familiar metaphors; always pair
+  with visible text labels; keep designs simple/schematic; intricate
+  detail fails at small sizes; test recognizability + memorability.
+- NN/g — Usability Testing of Icons:
+  https://www.nngroup.com/articles/icon-testing/ — recognizability is
+  best tested out-of-context (shape identification without label).
+- NN/g — Icon Usability: When/How to Evaluate:
+  https://www.nngroup.com/articles/how-to-test-digital-icons/ —
+  **recognizability** (identify the depicted shape) ≠ **interpretation**
+  (infer the meaning); test both; familiarity interference is real
+  (hamburger-menu study:
+  https://www.nngroup.com/articles/hamburger-menu-icon-recognizability/).
+
+### VS Code / file-theme specifics
+
+- VS Code Modern Icons (Microsoft, in-tree reference theme):
+  https://github.com/microsoft/vscode/blob/main/extensions/theme-modern-icons/README.md
+  — 16×16 viewBox, transparent background, glyphs near a **14px footprint**,
+  JS/TS keep full-canvas rounded tiles with transparent lettering.
+- File Icon Theme guide:
+  https://code.visualstudio.com/api/extension-guides/file-icon-theme.md
+  — `iconDefinitions` + file/folder/language associations only.
+- Contribution points (command-icon spec: 16×16, 1px padding → 14×14):
+  https://code.visualstudio.com/api/references/contribution-points
+- Material Icon Theme CONTRIBUTING (pixel-perfect 16px practice):
+  https://github.com/material-extensions/vscode-material-icon-theme/blob/main/CONTRIBUTING.md
+  — design at displayed 16×16, snap edges to grid, avoid decimals
+  (“ghost pixels”), simplify detail that won't survive (elephant example);
+  repo: https://github.com/material-extensions/vscode-material-icon-theme
+  (Nest pack precedent: exact config names for brands, per-role colour
+  clones only inside an opt-in pack — `src/core/icons/fileIcons.ts`).
+- Catppuccin Icons CONTRIBUTING (Charmed's credited ancestor):
+  https://github.com/catppuccin/vscode-icons/blob/main/CONTRIBUTING.md
+  — 16×16 canvas, palette colours only, anchors on whole/half values;
+  repo https://github.com/catppuccin/vscode-icons (incl. the simplified
+  stroke `nest.svg` used as precedent for Nest C candidate).
+
+### Brand sources actually used per icon
+
+- Simple Icons raw paths fetched/read (CC0 drawings; trademarks remain
+  with owners — verify brand guidelines per mark):
+  `biome.svg`, `graphql.svg`, `nestjs.svg`, `storybook.svg` under
+  https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/
+  (`nitro.svg` there is 404 — open request:
+  https://github.com/simple-icons/simple-icons/issues/15196)
+- Biome: language support https://biomejs.dev/introduction/language-support/
+  · config discovery order (`biome.json`, `biome.jsonc`, `.biome.json`,
+  `.biome.jsonc`) https://biomejs.dev/configuration/configure-biome/
+  · logo meaning (triangle=mountains/soil, curl=wave/ocean)
+  https://biomejs.dev/blog/roadmap-2024/
+  · official emblem source
+  https://raw.githubusercontent.com/biomejs/resources/main/svg/icon-light-mono.svg
+  (Simple Icons Biome path derived from it:
+  https://github.com/simple-icons/simple-icons/pull/10203;
+  Devicon request/PR: https://github.com/devicons/devicon/issues/2107,
+  https://github.com/devicons/devicon/pull/2108)
+- GraphQL: official brand guidelines (hexagraph, Rhodamine `#E10098`,
+  single-colour / “don't redraw” rules) https://www.graphql.org/brand/
+- Nitro: official asset https://nitro.build/icon.svg (gradient swirl-N),
+  Iconify mirror https://api.iconify.design/unjs/nitro.svg,
+  UnJS design kit https://unjs.io/design-kit/
+- Storybook: brand repo + Coral `#FF4785`
+  https://github.com/storybookjs/brand/ ·
+  config at `.storybook/main.ts` https://storybook.js.org/docs/configure/index
+  and https://storybook.js.org/docs/api/main-config/main-config
+- Histoire (separate product, *not* Storybook): detected config files
+  `histoire.config.{ts,js}`, `.histoire.{ts,js}`
+  https://histoire.dev/guide/config ·
+  https://histoire.dev/reference/config
+- NestJS: Simple Icons `nestjs` path (above) = same drawing as
+  https://raw.githubusercontent.com/nestjs/nestjs.com/master/public/logo.svg
+  and Material Icon Theme `nest.svg`
+  (https://cdn.jsdelivr.net/npm/material-icon-theme@5.37.0/icons/nest.svg)
+- Upstream request that started this fork's brand work:
+  https://github.com/littensy/charmed-icons/issues/121
+  (“Add support for biome.json/jsonc files”, still open upstream)
+
+### Further research leads (supplied in-session, **not** independently
+verified here — verify licence/maintenance/currentColor assumptions
+before adopting any of these)
+
+- AI icon skills named in research paste: *Generate Icons* (top pick
+  there: analyse tokens → propose style → sample first), *Icon Craft*
+  (pixel alignment/optical weight), *Ink*, *SVG Generator*,
+  *Custom Icons Skill*, *SVG Skill* — no URLs were supplied for these;
+  plus https://github.com/Damond-Fung/icon-design-skill (style analysis
+  from screenshots). Common caveat: most target generic UI icons with
+  `currentColor`; Charmed's palette-variant pipeline prevails.
+- Logo/icon sources: Devicon https://github.com/devicons/devicon ·
+  Iconify aggregates · *Skill Icons* (reference only)
+- Themes to study: https://github.com/vscode-icons/vscode-icons ·
+  https://github.com/thang-nm/Catppuccin-Perfect-Icons ·
+  https://github.com/thang-nm/Flow-Icons
+- SVG QA/optimisation: SVGLint https://github.com/simple-icons/svglint
+  (concepts now encoded in `scripts/check-icons.ts`) ·
+  SVGO https://github.com/svg/svgo (visual-compare before accepting) ·
+  https://jakearchibald.github.io/svgomg/ ·
+  https://github.com/xmodar/svgo
+
+### Distilled knowledge (the short version)
+
+- Fidelity first, but a mark nobody can read at 16px has failed the job:
+  verbatim → fit/enlarge → minimal optical simplification (documented
+  exception, e.g. GraphQL) → recognizable alternative → letter badge last.
+- House stroke is **1.5px** (json's filled arms included); thinner strokes
+  only as a documented optical correction for crowded joins.
+- Half-pixel edges are the main 16px defect; whole/half-pixel snapping
+  (Catppuccin/Material VS Code guidance) beats extra detail.
+- File icons are always read next to their filename label — judge
+  recognizability of the *shape* separately from *interpretation* in
+  context (NN/g), and weight-match against the actual neighbouring rows.
+- The VS Code theme engine is exact-name/suffix/language/folder only:
+  most “smart” proposals (path globs, project detection, profile
+  patterns) are impossible — check `docs/backlog.md` §0 before promising
+  any pattern.
+
 ## 8. Current status and what's next
 
 Done (all pushed, each preview-gated): Biome swoosh · GraphQL V2 balanced ·
