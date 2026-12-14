@@ -832,6 +832,11 @@ export const fileIcons: FileIcons = {
 		languages: ["bat", "powershell"],
 		extensions: ["bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"],
 	},
+	"prisma": {
+		languages: ["prisma"],
+		extensions: ["prisma"],
+		names: ["schema.prisma", "prisma.config.ts"],
+	},
 	"python": {
 		languages: ["python"],
 		extensions: ["py", "pyc", "pyo", "pyd"],
