@@ -416,6 +416,9 @@ export const fileIcons: FileIcons = {
 	"gradle": {
 		names: ["build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts", "init.gradle", "init.gradle.kts", "gradlew", "gradlew.bat"],
 	},
+	"grafana": {
+		names: ["grafana.ini", "grafana.yaml", "grafana.yml"],
+	},
 	"graphql": {
 		languages: ["graphql"],
 		extensions: ["graphql", "gql", "graphqls"],
@@ -582,6 +585,9 @@ export const fileIcons: FileIcons = {
 	},
 	"lock": {
 		extensions: ["lock"],
+	},
+	"loki": {
+		names: ["loki.yaml", "loki.yml"],
 	},
 	"lua-config": {
 		names: [
@@ -989,6 +995,9 @@ export const fileIcons: FileIcons = {
 	},
 	"tanstack": {
 		names: ["routeTree.gen.ts"],
+	},
+	"tempo": {
+		names: ["tempo.yaml", "tempo.yml"],
 	},
 	"terraform": {
 		languages: ["tf"],
