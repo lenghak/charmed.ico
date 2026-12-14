@@ -1136,17 +1136,10 @@ export const fileIcons: FileIcons = {
 			"vite.config.ts",
 			"vite.config.cts",
 			"vite.config.mts",
-
-			"vitest.config.ts",
-			"vitest.config.mts",
-			"vitest.config.cts",
-			"vitest.config.js",
-			"vitest.config.mjs",
-			"vitest.config.cjs",
-			"vitest.workspace.js",
-			"vitest.workspace.ts",
-			"vitest.workspace.json",
 		],
+	},
+	"vitest": {
+		names: ["vitest.config.ts", "vitest.config.mts", "vitest.config.cts", "vitest.config.js", "vitest.config.mjs", "vitest.config.cjs", "vitest.workspace.js", "vitest.workspace.ts", "vitest.workspace.json"],
 	},
 	"vscode": {
 		names: [".vscodeignore"],
