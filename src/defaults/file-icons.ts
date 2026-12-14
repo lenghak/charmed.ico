@@ -767,6 +767,9 @@ export const fileIcons: FileIcons = {
 	"openapi": {
 		names: ["openapi.yaml", "openapi.json", "openapi.yml", "swagger.yaml", "swagger.json", "swagger.yml"],
 	},
+	"otel": {
+		names: ["otelcol.yaml", "otelcol.yml", "otel-collector.yaml", "otel-collector.yml"],
+	},
 	"package-config": {
 		names: [
 			"aftman.toml",
