@@ -1,4 +1,4 @@
-export const CONFIG_ROOT = "charmed-icons" as const;
+export const CONFIG_ROOT = "charmed.ico" as const;
 
 export enum ConfigKey {
 	HidesExplorerArrows = "hidesExplorerArrows",

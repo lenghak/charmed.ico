@@ -128,7 +128,10 @@ tokens (`white` token is `#BEBED1`) so variants remap correctly.
 
 - **Fork lineage:** this repository (`Lenghak/charmed.ico`) is a fork of
   [`littensy/charmed-icons`](https://github.com/littensy/charmed-icons), whose
-  Marketplace/Open VSX releases ship under the `littensy` publisher. Upstream
+  Marketplace/Open VSX releases ship under the `littensy` publisher. This fork
+  publishes (once released) under the `Lenghak` publisher as
+  `Lenghak.charmed-ico` (VS Code extension names cannot contain dots) — it
+  is not yet on Marketplace/Open VSX. Upstream
   Charmed Icons itself draws heavy inspiration from
   [Catppuccin Icons](https://github.com/catppuccin/vscode-icons) and the
   [Monospace Theme](https://github.com/keksiqc/monospace-theme) (see README

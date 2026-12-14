@@ -1,19 +1,19 @@
 {
-	"publisher": "littensy",
-	"name": "charmed-icons",
+	"publisher": "Lenghak",
+	"name": "charmed-ico",
 	"displayName": "Charmed Icons",
 	"type": "module",
 	"version": "0.10.0",
 	"packageManager": "pnpm@10.11.0",
 	"description": "💝 Charming icon set for Roblox codebases",
-	"author": "littensy",
+	"author": "Lenghak",
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/littensy/charmed-icons"
+		"url": "https://github.com/Lenghak/charmed.ico"
 	},
 	"bugs": {
-		"url": "https://github.com/littensy/charmed-icons/issues"
+		"url": "https://github.com/Lenghak/charmed.ico/issues"
 	},
 	"keywords": [
 		"charmed",
@@ -42,12 +42,12 @@
 		"configuration": {
 			"title": "Charmed Icons",
 			"properties": {
-				"charmed-icons.hidesExplorerArrows": {
+				"charmed.ico.hidesExplorerArrows": {
 					"type": "boolean",
 					"default": false,
 					"description": "Hides arrows next to folders in the explorer."
 				},
-				"charmed-icons.outlineFolders": {
+				"charmed.ico.outlineFolders": {
 					"type": "string",
 					"default": "when-expanded",
 					"enum": [
@@ -62,22 +62,22 @@
 					],
 					"description": "Control the outline style of folder icons."
 				},
-				"charmed-icons.associations.languages": {
+				"charmed.ico.associations.languages": {
 					"type": "object",
 					"default": {},
 					"description": "Custom languageId/icon associations."
 				},
-				"charmed-icons.associations.extensions": {
+				"charmed.ico.associations.extensions": {
 					"type": "object",
 					"default": {},
 					"description": "Custom fileExtension/icon associations."
 				},
-				"charmed-icons.associations.files": {
+				"charmed.ico.associations.files": {
 					"type": "object",
 					"default": {},
 					"description": "Custom fileName/icon associations."
 				},
-				"charmed-icons.associations.folders": {
+				"charmed.ico.associations.folders": {
 					"type": "object",
 					"default": {},
 					"description": "Custom folderName/icon associations."
@@ -86,22 +86,22 @@
 		},
 		"iconThemes": [
 			{
-				"id": "charmed-icons",
+				"id": "charmed-ico",
 				"label": "Charmed",
 				"path": "./dist/themes/base/theme.json"
 			},
 			{
-				"id": "charmed-light",
+				"id": "charmed-ico-light",
 				"label": "Charmed Light",
 				"path": "./dist/themes/light/theme.json"
 			},
 			{
-				"id": "charmed-soft",
+				"id": "charmed-ico-soft",
 				"label": "Charmed Soft",
 				"path": "./dist/themes/soft/theme.json"
 			},
 			{
-				"id": "charmed-warm",
+				"id": "charmed-ico-warm",
 				"label": "Charmed Warm",
 				"path": "./dist/themes/warm/theme.json"
 			}

@@ -7,17 +7,24 @@
 
 <div align="center">
 
-[![GitHub License](https://img.shields.io/github/license/littensy/charmed-icons?style=for-the-badge)](LICENSE.md)
-![GitHub Stars](https://img.shields.io/github/stars/littensy/charmed-icons?style=for-the-badge&logo=github)
+[![GitHub License](https://img.shields.io/github/license/Lenghak/charmed.ico?style=for-the-badge)](LICENSE.md)
+![GitHub Stars](https://img.shields.io/github/stars/Lenghak/charmed.ico?style=for-the-badge&logo=github)
 
 </div>
 
-> **Fork note:** this repository (`Lenghak/charmed.ico`) is a fork of
-> [`littensy/charmed-icons`](https://github.com/littensy/charmed-icons). The
-> Marketplace/Open VSX releases linked below are upstream's. Fork additions
-> (new icons, associations, design docs) are AI-assisted and human-reviewed —
-> see [`docs/icon-design.md`](docs/icon-design.md) (provenance, tools, and
-> design rules) and [`docs/backlog.md`](docs/backlog.md).
+> **Fork notice:** This repository (`Lenghak/charmed.ico`) is an actively
+> maintained **fork** of
+> [`littensy/charmed-icons`](https://github.com/littensy/charmed-icons),
+> published under the `Lenghak` publisher as **`Lenghak.charmed-ico`**
+> (VS Code extension names cannot contain dots — the package name uses a
+> hyphen, while the repo and settings namespace keep the dot).
+> The Marketplace/Open VSX releases under `littensy` are upstream's — this
+> fork is not yet published there, so builds from this repo are the fork's.
+> Fork additions (new icons, associations, design docs) are AI-assisted and
+> human-reviewed — see [`docs/icon-design.md`](docs/icon-design.md)
+> (provenance, tools, and design rules) and
+> [`docs/backlog.md`](docs/backlog.md). Upstream credit and the MIT license
+> are preserved below.
 
 ## 📷 Previews
 
@@ -40,13 +47,22 @@
 
 ## 🔧 Usage
 
-### Marketplace
+### This fork
 
-You can find my icons on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=littensy.charmed-icons) or on the [Open VSX Registry](https://open-vsx.org/extension/littensy/charmed-icons).
+This fork (`Lenghak.charmed-ico`) is not yet published on the Marketplace or
+Open VSX — once released it will appear here. Until then, install a fork build
+from this repo's [Releases](https://github.com/Lenghak/charmed.ico/releases)
+page, or build from source.
+
+### Upstream (original)
+
+The original Charmed Icons by littensy are on the
+[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=littensy.charmed-icons)
+and the [Open VSX Registry](https://open-vsx.org/extension/littensy/charmed-icons).
 
 ### Manual
 
-1. Download the `.vsix` file from the [Releases](https://github.com/littensy/charmed-icons/releases) page.
+1. Download the `.vsix` file from the [Releases](https://github.com/Lenghak/charmed.ico/releases) page (fork builds).
 2. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`) in VS Code.
 3. Run the `Extensions: Install from VSIX...` command.
 
@@ -59,12 +75,12 @@ You can customize the icon theme with the following settings:
 ```jsonc
 {
 	// Set to `true` to disable folding arrows next to folder icons.
-	"charmed-icons.hidesExplorerArrows": false,
+	"charmed.ico.hidesExplorerArrows": false,
 
 	// Set to `when-expanded` to use outlines when the folder is expanded.
 	// Set to `always` to always use outlined folder icons.
 	// Set to `never` to always use filled folder icons.
-	"charmed-icons.outlinedFolders": "when-expanded"
+	"charmed.ico.outlinedFolders": "when-expanded"
 }
 ```
 
@@ -75,22 +91,22 @@ Charmed Icons also supports custom icon associations (thanks to [Catppuccin Icon
 ```jsonc
 {
 	// Files with the language type `typescriptreact` will have the `react-typescript` icon.
-	"charmed-icons.associations.languages": {
+	"charmed.ico.associations.languages": {
 		"typescriptreact": "react-typescript"
 	},
 
 	// Files with the `spec.ts` extension will have the `test-blue` icon.
-	"charmed-icons.associations.extensions": {
+	"charmed.ico.associations.extensions": {
 		"spec.ts": "test-blue"
 	},
 
 	// Files with the name `vite.config.ts` will have the `vite` icon.
-	"charmed-icons.associations.files": {
+	"charmed.ico.associations.files": {
 		"vite.config.ts": "vite"
 	},
 
 	// Folders with the name `typings/` will have the `folder_types` icon.
-	"charmed-icons.associations.folders": {
+	"charmed.ico.associations.folders": {
 		"typings": "folder_types"
 	}
 }
@@ -101,14 +117,17 @@ Charmed Icons also supports custom icon associations (thanks to [Catppuccin Icon
 
 ## 🙌 Requests
 
-If you have any icon requests, please [open an issue](https://github.com/littensy/charmed-icons/issues/new).
+If you have any icon requests for this fork, please
+[open an issue](https://github.com/Lenghak/charmed.ico/issues/new) here.
 
-Ping me on Discord `@littensy` for a quicker response!!
+For the original upstream project, see
+[littensy/charmed-icons](https://github.com/littensy/charmed-icons/issues).
 
 ## ❤️ Gratitude
 
 Charmed Icons draws heavy inspiration from:
 
+- [littensy/charmed-icons](https://github.com/littensy/charmed-icons): The original Charmed Icons project, which this fork builds on.
 - [Catppuccin Icons](https://github.com/catppuccin/vscode-icons): Soothing pastel icons for VSCode.
 - [Monospace Theme](https://github.com/keksiqc/monospace-theme): The Monospace Theme from Google's IDX.
 
@@ -120,6 +139,6 @@ Charmed Icons is released under the <a href="LICENSE.md">MIT License</a>.
 
 <div align="center">
 
-[![MIT License](https://img.shields.io/github/license/littensy/charmed-icons?style=for-the-badge)](LICENSE.md)
+[![MIT License](https://img.shields.io/github/license/Lenghak/charmed.ico?style=for-the-badge)](LICENSE.md)
 
 </div>

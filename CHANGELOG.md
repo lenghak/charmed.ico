@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- Fork rebrand: this fork publishes as `Lenghak.charmed-ico` (publisher `Lenghak`; VS Code extension names cannot contain dots), icon themes renamed to `charmed-ico*`, settings namespace renamed to `charmed.ico.*`
+- Add file `cmake` (from upstream PR #95) for `CMakeLists.txt`, `CMakeCache.txt`, `.cmake`
+- Add associations for LPM (`lpm.toml`, `lpm.lock`, `.lpm/`) and Lest (`lest.toml`, `.lest/`); add `templ` language to `go`
 - Redesign files `toml`, `yaml`, `json`, `xml`, `csv`
 - Redesign folder `web`
 - Adjust files `config`, `changelog`, `storybook`
