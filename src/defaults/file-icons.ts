@@ -818,7 +818,6 @@ export const fileIcons: FileIcons = {
 			"storybook.lua",
 			"storybook.luau",
 		],
-		names: ["histoire.config.ts", "histoire.config.js"],
 	},
 	"svelte": {
 		languages: ["svelte"],
