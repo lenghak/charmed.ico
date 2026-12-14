@@ -25,6 +25,9 @@ export const fileIcons: FileIcons = {
 		languages: ["code-text-binary"],
 		extensions: ["bin", "exe", "msi", "dll", "lib", "so", "dylib", "o", "obj", "a"],
 	},
+	"biome": {
+		names: ["biome.json", "biome.jsonc", ".biome.json", ".biome.jsonc"],
+	},
 	"bun-lock": {
 		names: ["bun.lock", "bun.lockb"],
 	},
@@ -105,8 +108,6 @@ export const fileIcons: FileIcons = {
 			// TODO: design icons for these
 			"cspell.json",
 			".cspell.json",
-			"biome.json",
-			"biome.jsonc",
 			".commitlintrc",
 			".commitlintrc.js",
 			".commitlintrc.cjs",
