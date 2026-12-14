@@ -862,6 +862,9 @@ export const fileIcons: FileIcons = {
 	"readme": {
 		names: ["readme.md", "readme.rst", "readme.txt", "readme"],
 	},
+	"renovate": {
+		names: ["renovate.json", "renovate.json5", "renovate.config.ts", "renovate.config.js", "renovate.config.mjs", "renovate.config.cts", "renovate.config.mts", "renovate.config.cjs"],
+	},
 	"roblox-config": {
 		extensions: ["project.json", "meta.json", "rbxp"],
 		names: ["asphalt.toml", "tarmac.toml", "mantle.yml", "mantle.yaml"],
