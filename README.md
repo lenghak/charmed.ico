@@ -12,6 +12,13 @@
 
 </div>
 
+> **Fork note:** this repository (`Lenghak/charmed.ico`) is a fork of
+> [`littensy/charmed-icons`](https://github.com/littensy/charmed-icons). The
+> Marketplace/Open VSX releases linked below are upstream's. Fork additions
+> (new icons, associations, design docs) are AI-assisted and human-reviewed —
+> see [`docs/icon-design.md`](docs/icon-design.md) (provenance, tools, and
+> design rules) and [`docs/backlog.md`](docs/backlog.md).
+
 ## 📷 Previews
 
 <details>

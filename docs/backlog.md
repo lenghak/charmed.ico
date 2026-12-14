@@ -5,6 +5,14 @@ TanStack, shadcn, observability, databases, DevOps, enterprise) against the
 current repository: **251 icons** (121 file icons + 130 folder icons in 65
 closed/open pairs), including `biome.svg` and `graphql.svg`.
 
+Provenance: this repository is `Lenghak/charmed.ico`, a fork of
+`littensy/charmed-icons` (see `docs/icon-design.md` §Provenance for fork
+lineage, the agent skills used — *Icon Design* by Jaksen Charles and
+*Logo Design Skill* by Kaan Kızıltug — and the AI-assistance disclosure).
+This audit was produced by parallel AI subagents against the icon inventory
+and association engine; every tier below still requires the §5 visual
+preview gate in `docs/icon-design.md` before implementation.
+
 This replaces the raw ~297-candidate proposal with what is actually
 implementable. Most candidates collapse to association-only changes or are
 impossible in the current engine; only a short list needs new SVGs.

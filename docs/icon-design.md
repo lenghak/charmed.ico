@@ -123,6 +123,39 @@ Literal `black`/`white` details (e.g. `bun`, `gleam`, folder glyphs) are
 accepted debt, flagged by the checker; new icons should prefer palette
 tokens (`white` token is `#BEBED1`) so variants remap correctly.
 
+## Provenance, tools, and AI assistance
+
+- **Fork lineage:** this repository (`Lenghak/charmed.ico`) is a fork of
+  [`littensy/charmed-icons`](https://github.com/littensy/charmed-icons), whose
+  Marketplace/Open VSX releases ship under the `littensy` publisher. Upstream
+  Charmed Icons itself draws heavy inspiration from
+  [Catppuccin Icons](https://github.com/catppuccin/vscode-icons) and the
+  [Monospace Theme](https://github.com/keksiqc/monospace-theme) (see README
+  credits). Additions committed here are this fork's work on top of that base.
+- **Agent skills/tools used in this fork's workflow:**
+  - *Icon Design* skill by Jaksen Charles
+    ([Jaksenc/icon-design](https://github.com/Jaksenc/icon-design), via Codrops
+    Discover) — its `icon_tool.py` audit was used for corpus audits. Its host
+    assumptions (stroke/`currentColor`, 16/24px families) are **not** adopted
+    over this document; Charmed rules above prevail.
+  - *Logo Design Skill* by Kaan Kızıltug
+    ([kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill),
+    via Codrops Discover) — only its `render_png.py` renderer was used to
+    render candidates/contact sheets. The logo workflow itself (256px brand
+    marks) is out of scope for file icons.
+  - MCPMarket *Icon Designer* (`icon-designer-1`, `willsigmon/sigstack`) —
+    evaluated and **rejected**: upstream repository unavailable (404) and
+    Apple app-icon/SF-Symbols scope does not match a VS Code file-icon theme.
+- **AI generation disclosure:** icons added in this fork (`biome`, `graphql`,
+  `nitro`, the official `storybook` adaptation, and the association bundles)
+  were generated with AI agent assistance — candidate SVGs drafted from
+  official source artwork, recoloured to `basePalette` tokens, and iterated
+  against rendered 16px light/dark usage previews. No AI-generated icon is
+  committed before human visual approval through the §5 preview gate.
+  Backlog/association audits (`docs/backlog.md`) were likewise AI-assisted
+  (parallel subagent audits of the existing icon set) and human-reviewed
+  before adoption.
+
 ## 7. Validation split
 
 | Layer | Tool | Catches |
