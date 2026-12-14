@@ -437,6 +437,9 @@ export const fileIcons: FileIcons = {
 		languages: ["hcl"],
 		extensions: ["hcl"],
 	},
+	"helm": {
+		names: ["Chart.yaml"],
+	},
 	"html": {
 		languages: ["html"],
 		extensions: ["htm", "html", "xhtml", "html_vm", "asp"],
