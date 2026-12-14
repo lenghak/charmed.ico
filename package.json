@@ -5,7 +5,7 @@
 	"type": "module",
 	"version": "0.10.0",
 	"packageManager": "pnpm@10.11.0",
-	"description": "💝 Charming icon set for Roblox codebases",
+	"description": "Charming pastel file & folder icons for Roblox, TypeScript web apps, and DevOps — four palette variants.",
 	"author": "Lenghak",
 	"license": "MIT",
 	"repository": {
