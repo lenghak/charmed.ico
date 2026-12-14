@@ -425,6 +425,11 @@ export const fileIcons: FileIcons = {
 			".graphqlrc.yml",
 		],
 	},
+	"groovy": {
+		languages: ["groovy"],
+		extensions: ["groovy", "gvy", "gy", "gsh"],
+		names: ["Jenkinsfile"],
+	},
 	"hcl": {
 		languages: ["hcl"],
 		extensions: ["hcl"],
@@ -1172,7 +1177,7 @@ export const fileIcons: FileIcons = {
 			"workflows/yml",
 			"workflows/yaml",
 		],
-		names: ["Jenkinsfile", "dependabot.yml"],
+		names: ["dependabot.yml"],
 	},
 	"xml": {
 		languages: ["xml"],
