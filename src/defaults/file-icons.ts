@@ -339,7 +339,7 @@ export const fileIcons: FileIcons = {
 	"eslint": {
 		names: [
 			".eslintignore",
-			".eslintcache,",
+			".eslintcache",
 			".eslintrc.js",
 			".eslintrc.cjs",
 			".eslintrc.yaml",
@@ -414,7 +414,7 @@ export const fileIcons: FileIcons = {
 		extensions: ["gd"],
 	},
 	"gradle": {
-		names: ["build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts", "init.gradle", "init.gradle.kts", "gradlew", "gradlew.bat"],
+		names: ["build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts", "init.gradle", "init.gradle.kts", "gradlew", "gradlew.bat", "gradle.properties"],
 	},
 	"grafana": {
 		names: ["grafana.ini", "grafana.yaml", "grafana.yml"],

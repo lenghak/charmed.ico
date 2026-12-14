@@ -172,6 +172,8 @@ export const folderIcons: FolderIcons = {
 		"addon",
 		"addons",
 		"shared",
+		"common",
+		"commons",
 	],
 	node: [],
 	nuxt: ["nuxt", ".nuxt"],
