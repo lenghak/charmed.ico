@@ -605,8 +605,87 @@ export const fileIcons: FileIcons = {
 	"markdownx": {
 		extensions: ["mdx"],
 	},
+	"nest-const": {
+		extensions: ["const.ts", "constants.ts"],
+	},
+	"nest-controller": {
+		extensions: ["controller.ts"],
+	},
+	"nest-decorator": {
+		extensions: ["decorator.ts"],
+	},
+	"nest-dto": {
+		extensions: ["dto.ts"],
+	},
+	"nest-entity": {
+		extensions: ["entity.ts"],
+	},
+	"nest-enum": {
+		extensions: ["enum.ts"],
+	},
+	"nest-exception": {
+		extensions: ["exception.ts"],
+	},
+	"nest-factory": {
+		extensions: ["factory.ts"],
+	},
+	"nest-filter": {
+		extensions: ["filter.ts"],
+	},
+	"nest-gateway": {
+		extensions: ["gateway.ts"],
+	},
+	"nest-guard": {
+		extensions: ["guard.ts"],
+	},
+	"nest-interceptor": {
+		extensions: ["interceptor.ts"],
+	},
+	"nest-interface": {
+		extensions: ["interface.ts"],
+	},
+	"nest-listener": {
+		extensions: ["listener.ts"],
+	},
+	"nest-middleware": {
+		extensions: ["middleware.ts"],
+	},
+	"nest-model": {
+		extensions: ["model.ts"],
+	},
+	"nest-pipe": {
+		extensions: ["pipe.ts"],
+	},
+	"nest-processor": {
+		extensions: ["processor.ts"],
+	},
+	"nest-repository": {
+		extensions: ["repository.ts"],
+	},
+	"nest-resolver": {
+		extensions: ["resolver.ts"],
+	},
+	"nest-scheduler": {
+		extensions: ["scheduler.ts"],
+	},
+	"nest-serializer": {
+		extensions: ["serializer.ts"],
+	},
+	"nest-service": {
+		extensions: ["service.ts"],
+	},
+	"nest-strategy": {
+		extensions: ["strategy.ts"],
+	},
+	"nest-type": {
+		extensions: ["type.ts"],
+	},
+	"nest-validator": {
+		extensions: ["validator.ts"],
+	},
 	"nest": {
 		names: ["nest-cli.json", ".nest-cli.json", "nestconfig.json", ".nestconfig.json"],
+		extensions: ["module.ts"],
 	},
 	"next": {
 		names: ["next.config.js", "next.config.mjs", "next.config.ts", "next.config.mts"],
