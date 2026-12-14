@@ -605,6 +605,9 @@ export const fileIcons: FileIcons = {
 	"markdownx": {
 		extensions: ["mdx"],
 	},
+	"nest": {
+		names: ["nest-cli.json", ".nest-cli.json", "nestconfig.json", ".nestconfig.json"],
+	},
 	"next": {
 		names: ["next.config.js", "next.config.mjs", "next.config.ts", "next.config.mts"],
 	},

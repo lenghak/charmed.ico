@@ -118,6 +118,7 @@ No icon is accepted on numbers alone. Before registering:
 | `biome.svg` | (No exception — verbatim-fit official mark) | Procedure note: a custom B-badge prototype was rejected after usage review in favour of the official swoosh (fidelity default, §3) |
 | `nitro.svg` | Single-token adaptation of a gradient mark | Verbatim official swirl-N shape (clipped to fitted box); 3-stop gradient mapped to the single `magenta` token so variants remap. No Simple Icons path exists yet (upstream request #15196) |
 | `storybook.svg` | Coral mapped to `red` token | Verbatim official S-book (Simple Icons drawing of the Storybook brand icon), fitted to optical box; brand Coral `#FF4785` → `red` token. `histoire.config.*` intentionally **not** mapped here — Histoire is a separate product; it falls back to the generic config icon |
+| `nest.svg` | (No exception — verbatim-fit official mark) | Verbatim official cat (Simple Icons drawing), 14.5px fit; brand `#E0234E` → `red` token. Exact config names only (`nest-cli.json` etc.) — no Nest branding of generic `*.{role}.ts` suffixes |
 
 Literal `black`/`white` details (e.g. `bun`, `gleam`, folder glyphs) are
 accepted debt, flagged by the checker; new icons should prefer palette
