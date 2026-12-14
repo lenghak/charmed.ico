@@ -79,7 +79,7 @@ export const folderIcons: FolderIcons = {
 		"player-data",
 	],
 	dist: ["bin", "bins", "dist", "dist-newstyle", "out", "build", "release", ".output", "target"],
-	docs: ["docs", "_post", "_posts", "doc", "document", "documents", "documentation", "post", "posts", "article", "articles"],
+	docs: ["docs", "_post", "_posts", "doc", "document", "documents", "documentation", "post", "posts", "article", "articles", ".vitepress"],
 	effects: ["effects", "vfx", "particles"],
 	error: ["error", "errors", "exception", "exceptions", "issue", "issues"],
 	event: ["event", "events", "remote", "remotes"],
@@ -142,7 +142,7 @@ export const folderIcons: FolderIcons = {
 	lune: ["lune", ".lune"],
 	marketing: ["marketing", "product", "products", "passes", "gamepasses", "game-passes"],
 	middleware: ["middleware", "middlewares", "core", "system", "systems"],
-	model: ["model", "models", "redux", "rodux", "reflex"],
+	model: ["model", "models", "redux", "rodux", "reflex", "stores"],
 	module: [
 		"module",
 		"modules",

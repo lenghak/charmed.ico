@@ -630,7 +630,19 @@ export const fileIcons: FileIcons = {
 		names: [".npmignore", ".npmrc"],
 	},
 	"nuxt": {
-		names: [".nuxtignore", ".nuxtrc", "nuxt.config.js", "nuxt.config.ts"],
+		names: [
+			".nuxtignore",
+			".nuxtrc",
+			"nuxt.config.js",
+			"nuxt.config.ts",
+			"nuxt.config.mjs",
+			"nuxt.config.cjs",
+			"nuxt.config.mts",
+			"nuxt.config.cts",
+			"app.vue",
+			"error.vue",
+			"nitro.config.ts",
+		],
 	},
 	"odin": {
 		extensions: ["odin"],
@@ -804,6 +816,7 @@ export const fileIcons: FileIcons = {
 			"storybook.lua",
 			"storybook.luau",
 		],
+		names: ["histoire.config.ts", "histoire.config.js"],
 	},
 	"svelte": {
 		languages: ["svelte"],
