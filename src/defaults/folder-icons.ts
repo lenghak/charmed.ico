@@ -52,6 +52,8 @@ export const folderIcons: FolderIcons = {
 		".idea",
 		".kubernetes",
 		".k8s",
+		".lest",
+		".lpm",
 		".next",
 		".renovate",
 		".turbo",

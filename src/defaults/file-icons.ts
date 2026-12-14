@@ -53,6 +53,11 @@ export const fileIcons: FileIcons = {
 			"changes.txt",
 		],
 	},
+	"cmake": {
+		names: ["CMakeLists.txt", "CMakeCache.txt"],
+		extensions: ["cmake"],
+		languages: ["cmake", "cmake-cache"],
+	},
 	"code-of-conduct": {
 		names: [
 			"code_of_conduct",
@@ -173,6 +178,7 @@ export const fileIcons: FileIcons = {
 			".prettierrc.toml",
 			".prettierrc.mjs",
 			".prettierignore",
+			"lest.toml",
 		],
 	},
 	"cpp-header": {
@@ -389,7 +395,7 @@ export const fileIcons: FileIcons = {
 		names: ["go.mod", "go.sum", "go.work", "go.work.sum"],
 	},
 	"go": {
-		languages: ["go"],
+		languages: ["go", "templ"],
 		extensions: ["go", "tmpl", "templ", "gotmpl", "gohtml", "go.tmp", "go.html"],
 	},
 	"godot-assets": {
@@ -743,6 +749,7 @@ export const fileIcons: FileIcons = {
 			"cargo.toml",
 			"composer.json",
 			"foreman.toml",
+			"lpm.toml",
 			"pesde.toml",
 			"pixi.toml",
 			"rokit.toml",
@@ -758,6 +765,7 @@ export const fileIcons: FileIcons = {
 		names: [
 			"cargo.lock",
 			"composer.lock",
+			"lpm.lock",
 			"pesde.lock",
 			"pixi.lock",
 			"poetry.lock",
