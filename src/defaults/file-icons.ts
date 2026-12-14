@@ -871,6 +871,10 @@ export const fileIcons: FileIcons = {
 	"prometheus": {
 		names: ["prometheus.yml", "prometheus.yaml"],
 	},
+	"proto": {
+		languages: ["proto", "proto3", "protobuf"],
+		extensions: ["proto"],
+	},
 	"pug": {
 		languages: ["pug"],
 		extensions: ["pug"],
