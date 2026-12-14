@@ -583,6 +583,10 @@ export const fileIcons: FileIcons = {
 			"licence.txt",
 		],
 	},
+	"liquid": {
+		languages: ["liquid"],
+		extensions: ["liquid"],
+	},
 	"lock": {
 		extensions: ["lock"],
 	},
