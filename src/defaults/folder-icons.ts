@@ -85,6 +85,7 @@ export const folderIcons: FolderIcons = {
 	effects: ["effects", "vfx", "particles"],
 	error: ["error", "errors", "exception", "exceptions", "issue", "issues"],
 	event: ["event", "events", "remote", "remotes"],
+	examples: ["examples", "example"],
 	fonts: ["fonts", "font", "typeface", "typefaces"],
 	function: [
 		"function",
@@ -101,6 +102,7 @@ export const folderIcons: FolderIcons = {
 		"calculation",
 		"calculations",
 	],
+	game: ["game", "games"],
 	github: ["github", ".github", ".git", "patches", "githooks", ".githooks", "submodules", ".submodules"],
 	hooks: ["hooks", "hook", "composables", "composable"],
 	image: [
