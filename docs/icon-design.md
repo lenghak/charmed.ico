@@ -14,7 +14,7 @@ Audited over all SVGs in `icons/` (251 files at time of writing):
 | Palette | 34 tokens in `scripts/palettes.ts` `basePalette` (33 unique hex values; `white` shares `#BEBED1` with `grayFolderAlt`) |
 | Colour economy | 80 files use 1 colour, 147 use 2, 21 use 3. More is a review flag, not a hard limit |
 | Path economy | Most files use 1–2 paths. More than 3 is a review flag, not a hard limit (legitimate brand marks may exceed it) |
-| Strokes | Every explicit stroke in the set is **1.5px** except `nuxt.svg` (2) and `gleam.svg` (0.75 micro-detail). Filled icons carry equivalent weight in geometry (e.g. `json.svg` brace arms are 1.5px filled shapes) |
+| Strokes | Every explicit stroke in the set is **1.5px** except `nuxt.svg` (2) and `gleam.svg`/`kubb.svg` smiles (0.75 micro-detail). Filled icons carry equivalent weight in geometry (e.g. `json.svg` brace arms are 1.5px filled shapes) |
 | Non-palette hex | Only `wally.svg` / `wally-lock.svg` (4 hexes each — see exceptions) |
 | Literal colours | `black` / `white` details exist (mascot faces, cutouts). They are **not** remapped across variants — use only deliberately |
 
@@ -82,7 +82,7 @@ Recognizability in use always includes the adjacent filename label
    Every fill/stroke must be a `basePalette` hex or generation will not
    recolour it for Light/Soft/Warm.
 3. Strokes: **1.5px**, round caps/joins (`stroke-linecap`/`stroke-linejoin="round"`).
-   Deviations must be justified in review (existing: `nuxt` 2px, `gleam` 0.75px).
+   Deviations must be justified in review (existing: `nuxt` 2px, `gleam`/`kubb` smiles 0.75px).
 4. Geometry: snap key edges/subpaths to whole or half pixels where the design
    allows (blurry half-pixel edges are the main 16px defect). Keep counters
    and gaps ≥ ~1px.
@@ -113,6 +113,7 @@ No icon is accepted on numbers alone. Before registering:
 |---|---|---|
 | `wally.svg`, `wally-lock.svg` | 4 non-palette hexes (`#F2C57E #AE3B3B #372118 #B46138`); render identically in all variants | Mascot colours predate palette discipline |
 | `gleam.svg` | Stroke 0.75px | Micro-detail (smile) below house stroke |
+| `kubb.svg` | Simplified redraw (mascot head only); smile stroke 0.75px | Verbatim official mascot (41 traced paths) collapses to a speck at 16px. Hooded-head crop enlarged; body, legs, held tablet, brows and cheek dots dropped as sub-pixel; smile thinned as micro-detail (gleam precedent) |
 | `nuxt.svg` | Stroke 2px | Weight outlier, retained |
 | `graphql.svg` | Simplified redraw, not verbatim official hexagraph | Verbatim hexagraph fails 16px: inner triangle lines are sub-pixel and wash out. Node-focused rebalance (original anchors are the node balls; connectors are secondary): outer hexagon at house 1.5px, inner triangle lighter at 1.1px (optical correction for crowded joins), nodes r1.6. Colour mapped Rhodamine `#E10098` → `magenta` token |
 | `biome.svg` | (No exception — verbatim-fit official mark) | Procedure note: a custom B-badge prototype was rejected after usage review in favour of the official swoosh (fidelity default, §3) |

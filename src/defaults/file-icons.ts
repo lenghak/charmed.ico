@@ -522,6 +522,9 @@ export const fileIcons: FileIcons = {
 		languages: ["kotlin"],
 		extensions: ["kt", "kts"],
 	},
+	"kubb": {
+		names: ["kubb.config.ts", "kubb.config.js", "kubb.config.mjs", "kubb.config.cts", "kubb.config.mts", "kubb.config.cjs"],
+	},
 	"latex": {
 		languages: ["tex", "doctex", "latex", "latex-expl3"],
 		extensions: ["tex", "sty", "dtx", "ltx"],

@@ -65,8 +65,8 @@ for the temp clone tools.
   (checker warns; they don't remap). Sole non-palette exceptions:
   `wally*` (see registry in docs).
 - **Stroke:** house standard **1.5px**, round caps/joins. Documented
-  exceptions only: `nuxt` 2px, `gleam` 0.75px, `graphql` inner triangle
-  1.1px (optical correction for crowded joins).
+  exceptions only: `nuxt` 2px, `gleam`/`kubb` smiles 0.75px, `graphql`
+  inner triangle 1.1px (optical correction for crowded joins).
 - **Families:** letter badges (squircle + knocked-out letters, only when the
   official mark is letter-based) · bare glyphs (~13–14px optical box) ·
   duotone data glyphs · folders (body + front-right-bleeding glyph;
