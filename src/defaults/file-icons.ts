@@ -8,6 +8,9 @@ interface FileIcons {
 
 /// keep-sorted
 export const fileIcons: FileIcons = {
+	"access": {
+		extensions: ["accdb", "accde", "mdb"],
+	},
 	"assembly": {
 		extensions: ["asm", "a51", "inc", "nasm", "s", "ms", "agc", "ags", "aea", "argus", "mitigus", "binsource"],
 	},
@@ -195,7 +198,7 @@ export const fileIcons: FileIcons = {
 	},
 	"csv": {
 		languages: ["csv", "tsv", "psv"],
-		extensions: ["csv", "tsv", "psv", "xls", "xlsx", "xlsm"],
+		extensions: ["csv", "tsv", "psv"],
 	},
 	"dart": {
 		languages: ["dart"],
@@ -203,7 +206,7 @@ export const fileIcons: FileIcons = {
 	},
 	"database": {
 		languages: ["sql"],
-		extensions: ["pdb", "sql", "pks", "pkb", "accdb", "mdb", "sqlite", "sqlite3", "pgsql", "postgres", "plpgsql", "psql", "db", "db3", "dat", "cql", "cypher", "aql", "bson", "rdb", "duckdb", "tsql", "pls", "ldif"],
+		extensions: ["pdb", "sql", "pks", "pkb", "sqlite", "sqlite3", "pgsql", "postgres", "plpgsql", "psql", "db", "db3", "dat", "cql", "cypher", "aql", "bson", "rdb", "duckdb", "tsql", "pls", "ldif"],
 	},
 	"docker": {
 		languages: ["dockerfile", "dockercompose"],
@@ -348,6 +351,9 @@ export const fileIcons: FileIcons = {
 	},
 	"event": {
 		extensions: ["zap", "blink"],
+	},
+	"excel": {
+		extensions: ["xls", "xlsx", "xlsm", "xltx", "xltm", "xlsb", "ods"],
 	},
 	"font": {
 		extensions: ["woff", "woff2", "ttf", "eot", "suit", "otf", "bmap", "fnt", "odttf", "ttc", "font", "fonts", "sui", "ntf", "mrf"],
@@ -779,6 +785,9 @@ export const fileIcons: FileIcons = {
 	"odin": {
 		extensions: ["odin"],
 	},
+	"onenote": {
+		extensions: ["one", "onetoc2"],
+	},
 	"openapi": {
 		names: ["openapi.yaml", "openapi.json", "openapi.yml", "swagger.yaml", "swagger.json", "swagger.yml"],
 	},
@@ -849,6 +858,9 @@ export const fileIcons: FileIcons = {
 		languages: ["php"],
 		extensions: ["php", "phtml"],
 	},
+	"powerpoint": {
+		extensions: ["ppt", "pptx", "pptm", "potx", "potm", "ppsx", "ppsm", "odp"],
+	},
 	"powershell": {
 		languages: ["bat", "powershell"],
 		extensions: ["bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"],
@@ -860,6 +872,9 @@ export const fileIcons: FileIcons = {
 		languages: ["prisma"],
 		extensions: ["prisma"],
 		names: ["schema.prisma", "prisma.config.ts"],
+	},
+	"project": {
+		extensions: ["mpp", "mpt", "mpx"],
 	},
 	"prometheus": {
 		names: ["prometheus.yml", "prometheus.yaml"],
@@ -1112,7 +1127,7 @@ export const fileIcons: FileIcons = {
 	},
 	"text": {
 		languages: ["plaintext"],
-		extensions: ["txt", "rtf", "doc", "docx"],
+		extensions: ["txt"],
 	},
 	"todo": {
 		extensions: ["todo"],
@@ -1184,6 +1199,9 @@ export const fileIcons: FileIcons = {
 			"m2v",
 		],
 	},
+	"visio": {
+		extensions: ["vsd", "vsdm", "vsdx", "vssx", "vstx", "vss", "vst"],
+	},
 	"visual-studio": {
 		languages: ["testOutput", "vb"],
 		extensions: ["csproj", "ruleset", "sln", "slnx", "suo", "vb", "vbs", "vcxitems", "vcxitems.filters", "vcxproj", "vcxproj.filters"],
@@ -1227,6 +1245,9 @@ export const fileIcons: FileIcons = {
 	"web-assembly": {
 		languages: ["wasm"],
 		extensions: ["wasm", "wat"],
+	},
+	"word": {
+		extensions: ["doc", "docx", "docm", "dot", "dotx", "dotm", "rtf", "odt"],
 	},
 	"workflow": {
 		languages: ["github-actions-workflow"],
