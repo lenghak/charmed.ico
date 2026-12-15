@@ -133,5 +133,8 @@
     "tsup": "^9.0.0",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3"
-  }
+  },
+  "trustedDependencies": [
+    "@vscode/vsce-sign"
+  ]
 }
