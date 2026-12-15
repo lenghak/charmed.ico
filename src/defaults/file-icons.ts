@@ -516,6 +516,9 @@ export const fileIcons: FileIcons = {
 	"jenkins": {
 		names: ["Jenkinsfile"],
 	},
+	"jest": {
+		names: ["jest.config.ts", "jest.config.tsx", "jest.config.lua", "jest.setup.ts", "jest.setup.tsx", "jest.setup.lua", "jest.teardown.ts", "jest.teardown.tsx", "jest.teardown.lua", "jest.config.luau", "jest.setup.luau", "jest.teardown.luau", "jest.config.js", "jest.config.jsx", "jest.setup.js", "jest.setup.jsx", "jest.teardown.js", "jest.teardown.jsx", "jest.config.mjs", "jest.config.mts", "jest.config.cjs", "jest.config.cts", "jest.config.json", ".jestrc", ".jestrc.json", ".jestrc.js"],
+	},
 	"json": {
 		languages: ["json", "jsonl", "jsonc", "hjson", "snippets"],
 		extensions: ["json", "jsonc", "tsbuildinfo", "json5", "jsonl", "ndjson", "hjson", "webmanifest"],
@@ -1063,16 +1066,6 @@ export const fileIcons: FileIcons = {
 			"spec.lua",
 			"test.lua",
 
-			"jest.config.ts",
-			"jest.config.tsx",
-			"jest.config.lua",
-			"jest.setup.ts",
-			"jest.setup.tsx",
-			"jest.setup.lua",
-			"jest.teardown.ts",
-			"jest.teardown.tsx",
-			"jest.teardown.lua",
-
 			"mock.ts",
 			"mock.cts",
 			"mock.mts",
@@ -1086,9 +1079,6 @@ export const fileIcons: FileIcons = {
 		extensions: [
 			"spec.luau",
 			"test.luau",
-			"jest.config.luau",
-			"jest.setup.luau",
-			"jest.teardown.luau",
 		],
 		names: ["spec.luau", "test.luau", "tests.luau"],
 	},
@@ -1109,13 +1099,6 @@ export const fileIcons: FileIcons = {
 			"test.jsx",
 			"jsx.snap",
 			"cy.jsx",
-
-			"jest.config.js",
-			"jest.config.jsx",
-			"jest.setup.js",
-			"jest.setup.jsx",
-			"jest.teardown.js",
-			"jest.teardown.jsx",
 
 			"mock.js",
 			"mock.cjs",
