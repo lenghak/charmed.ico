@@ -146,6 +146,7 @@ No icon is accepted on numbers alone. Before registering:
 | `biome.svg` | (No exception — verbatim-fit official mark) | Procedure note: a custom B-badge prototype was rejected after usage review in favour of the official swoosh (fidelity default, §3) |
 | `nitro.svg` | Single-token adaptation of a gradient mark | Verbatim official swirl-N shape (clipped to fitted box); 3-stop gradient mapped to the single `magenta` token so variants remap. No Simple Icons path exists yet (upstream request #15196) |
 | `storybook.svg` | Original Charmed custom icon retained | Original magenta book+bookmark design restored after 16px comparison (official S-book evaluated and rejected by maintainer in favour of the original custom glyph). `histoire.config.*` intentionally **not** mapped here — Histoire is a separate product; it falls back to the generic config icon |
+| `kubb.svg` | Code-sign simplification (no vector source) | Official Kubb mascot is a raster PNG only (no Simple Icons entry, checked); orange rounded square with `</>` strokes at house 1.5px chosen over mascot-head simplifications for 16px legibility |
 | `nest*.svg` | Verbatim-fit official mark; per-role colour clones, suffix branding by maintainer decision | Base `nest.svg` verbatim official cat (Simple Icons drawing), 14.5px fit; brand `#E0234E` → `red` token. Each listed Nest role suffix maps to a `nest-<role>.svg` clone recoloured to a distinct palette token (Material Nest pack precedent: controller blue, service yellow, guard green, pipe seafoam, persistence roles blue, const gray, etc.) — accepting false positives in Angular/generic codebases. `*.config.ts` stays generic `config` and `*.spec.ts`/`*.e2e-spec.ts` stay test icons (pre-existing mappings) |
 
 **Pull revisions (2026-12-15):** icons added by the parallel session were
@@ -155,8 +156,9 @@ in orange), shadcn (shrunk); prettier retained as pulled (old multicolour
 stripes) and renovate retained as pulled (blue R). All other proposed
 revisions from that audit were discarded and the pulled versions restored.
 Deferred — no authoritative single-colour source found in Simple Icons:
-groovy, kubb, loki, proto, tempo (current icons retained pending
-official-source research).
+groovy, loki, proto, tempo (current icons retained pending
+official-source research). Kubb uses the code-sign badge (official
+mascot is raster-only, no vector source).
 
 Literal `black`/`white` details (e.g. `bun`, `gleam`, folder glyphs) are
 accepted debt, flagged by the checker; new icons should prefer palette
