@@ -1,0 +1,80 @@
+# Release runbook
+
+Releases are cut locally with [Cocogitto](https://cocogitto.io) (`cog`, latest 7.0.0) and published automatically by `.github/workflows/release.yml` when a `vX.Y.Z` tag is pushed.
+
+## Flow
+
+```text
+main (CI + Cog check green)
+  → cog bump --auto            (local: package.json version + CHANGELOG section + tag vX.Y.Z)
+  → git push origin main vX.Y.Z
+  → release.yml on tag push    (gates → VS Code Marketplace → GitHub Release with Cog notes + .vsix → Open VSX)
+```
+
+## Prerequisites (maintainer, one-time)
+
+- Cocogitto: `mise x cocogitto@latest -- cog --version` (7.0.0 at time of writing)
+- VS Code Marketplace publisher `Lenghak` exists at <https://marketplace.visualstudio.com/manage/publishers/Lenghak>, and a Personal Access Token (Azure DevOps, organization _all_, scopes: **Marketplace → Publish**) is stored as the repository secret **`VS_MARKETPLACE_TOKEN`**
+- Open VSX namespace `Lenghak` exists at <https://open-vsx.org/namespace/Lenghak>, with an access token stored as **`OPEN_VSX_TOKEN`**
+
+Set or rotate secrets with:
+
+```sh
+gh secret set VS_MARKETPLACE_TOKEN   # Settings → Secrets and variables → Actions works too
+gh secret set OPEN_VSX_TOKEN
+```
+
+The extension version in `package.json` is the single source of truth for the marketplace listing (`Lenghak.charmedico`). Never bump it by hand — `cog bump` does it via the `pnpm pkg set` hook in `cog.toml`.
+
+## Cut a release
+
+1. Make sure `main` is green in CI (lint, format check, typecheck, duplicates, Cog check) and the working tree is clean. Commit any work-in-progress first — `cog bump --skip-untracked` **commits every dirty file** caught in the bump commit, so only use that flag when you have deliberately excluded WIP.
+2. Optional first-fork-release summary: after the bump, add a short prose paragraph under the generated `## [vX.Y.Z]` heading in `CHANGELOG.md`, amend the bump commit (`git commit --amend --no-edit`), and re-create the tag (`git tag -d vX.Y.Z && git tag -a vX.Y.Z -m "charmed.ico vX.Y.Z"`).
+3. Run the bump:
+
+   ```sh
+   mise x cocogitto@latest -- cog check
+   mise x cocogitto@latest -- cog bump --auto   # --minor / --patch / --version X.Y.Z to override
+   ```
+
+   This updates `package.json`, inserts the generated changelog section (from the baseline `v0.10.0` tag at `4b004b2` onwards the file is Cog-owned — do not hand-format it; `.oxfmtrc.json` ignores it), commits both, and tags `vX.Y.Z`.
+
+4. Sanity-pack locally (optional but recommended):
+
+   ```sh
+   mise exec node@24.22.1 -- corepack pnpm run pack   # writes charmedico-X.Y.Z.vsix (gitignored)
+   ```
+
+5. Publish:
+
+   ```sh
+   git push origin main v0.10.0 vX.Y.Z   # replace X.Y.Z; push baseline only the first time
+   ```
+
+   Pushing the release tag triggers `release.yml`. Do not also create the GitHub Release by hand — the workflow creates it (a release created with `GITHUB_TOKEN` would not retrigger publish workflows, which is why publishing lives in the tag workflow).
+
+## What the workflow does
+
+1. Gates: lint, format check, typecheck, duplicate check, build, generate.
+2. Extracts this version’s section from `CHANGELOG.md` as the release notes.
+3. Packages and publishes the `.vsix` to the **VS Code Marketplace** (`VS_MARKETPLACE_TOKEN`).
+4. Creates the **GitHub Release** for the tag with those notes and uploads the `.vsix` as an asset.
+5. Publishes the same `.vsix` to **Open VSX** (`OPEN_VSX_TOKEN`, non-blocking if it fails).
+
+## Verify
+
+- Actions tab: `Release` run is green (check the Open VSX step separately — it is allowed to fail).
+- Marketplace listing shows the new version; Open VSX namespace page shows it too.
+- Download the `.vsix` asset from the GitHub Release and install it locally (`Extensions: Install from VSIX…`) to smoke-test the exact shipped artifact.
+
+## Rollback
+
+- Marketplace/Open VSX: unpublish or yank the bad version from each registry’s portal, then ship a patch release — **never reuse a version number**.
+- GitHub Release: delete the release (and the tag only if it was never published to a registry).
+- Bad tag pushed but workflow failed before publishing: fix, delete and recreate the tag at the new commit, push again. Never force-push a tag that already published.
+
+## Branch rules & repository settings
+
+- `main` is governed by the ruleset in `.github/rulesets/main.json` (importable at **Settings → Rules → Rulesets → Import**): PR required, 1 approval (repository admins bypass approval only via pull request, so solo maintenance still works), `CI` + `Cog check` must pass and be up to date, conversations resolved, force-push and deletion blocked.
+- Enable **Settings → Security → Private vulnerability reporting** so [SECURITY.md](../SECURITY.md) works as written.
+- Repository secrets for publishing: `VS_MARKETPLACE_TOKEN`, `OPEN_VSX_TOKEN` (see prerequisites above).
