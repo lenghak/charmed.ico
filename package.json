@@ -3,7 +3,7 @@
   "name": "charmedico",
   "displayName": "charmed.ico",
   "type": "module",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "packageManager": "pnpm@10.11.0",
   "description": "Charming pastel file & folder icons for Roblox, TypeScript web apps, and DevOps — four palette variants.",
   "author": "Lenghak",
