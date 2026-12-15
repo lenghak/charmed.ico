@@ -1,13 +1,14 @@
 import type { Palette } from "./palettes";
 import type { IconDefinitions } from "~/types";
-import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
-import { join, parse } from "node:path";
+import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { join } from "node:path";
 import { TinyColor } from "@ctrl/tinycolor";
 import { IconVariant } from "~/constants";
 import { createTheme } from "~/themes";
+import { listIconPaths } from "./list-icons";
 import { basePalette, lightPalette, softPalette } from "./palettes";
 
-const iconFilenames = await readdir("icons");
+const iconPaths = await listIconPaths();
 
 function replaceSvgColors(content: string, palette: Partial<Palette>): string {
   for (const [key, value] of Object.entries(basePalette)) {
@@ -20,11 +21,11 @@ function replaceSvgColors(content: string, palette: Partial<Palette>): string {
 
 async function applyPalette(variant: IconVariant, palette: Partial<Palette>) {
   return Promise.all(
-    iconFilenames.map(async (filename) => {
-      const content = await readFile(join("dist", "themes", variant, "icons", filename), "utf-8");
+    iconPaths.map(async (path) => {
+      const content = await readFile(join("dist", "themes", variant, "icons", path), "utf-8");
       const modified = replaceSvgColors(content, palette);
 
-      await writeFile(join("dist", "themes", variant, "icons", filename), modified, "utf-8");
+      await writeFile(join("dist", "themes", variant, "icons", path), modified, "utf-8");
     }),
   );
 }
@@ -38,8 +39,8 @@ async function generateIconVariant(variant: IconVariant, palette: Partial<Palett
 }
 
 async function createThemeFiles() {
-  const iconDefinitions = iconFilenames.reduce<IconDefinitions>((acc, filename) => {
-    acc[parse(filename).name] = { iconPath: `./icons/${filename}` };
+  const iconDefinitions = iconPaths.reduce<IconDefinitions>((acc, path) => {
+    acc[path.slice(0, -4).split("/").join("-")] = { iconPath: `./icons/${path}` };
     return acc;
   }, {});
 

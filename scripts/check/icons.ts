@@ -1,15 +1,16 @@
-import { readdir, readFile } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import process from "node:process";
-import { basePalette } from "./palettes";
+import { listIconPaths } from "../list-icons";
+import { basePalette } from "../palettes";
 
-// Technical validation for icons/*.svg. Design rules live in docs/icon-design.md;
+// Technical validation for icons/**/*.svg (grouped by folder). Design rules live in docs/icon-design.md;
 // this script only enforces machine-checkable structure/colour rules.
 // Errors fail the check; warnings flag complexity for human review.
 
 const paletteHexes = new Set(Object.values(basePalette).map((value) => value.toLowerCase()));
 
 // Documented exceptions: non-palette hexes that render identically in all variants.
-const NON_PALETTE_EXCEPTIONS = new Set(["wally.svg", "wally-lock.svg"]);
+const NON_PALETTE_EXCEPTIONS = new Set(["wally.svg", "wally/lock.svg"]);
 
 const ALLOWED_ELEMENTS = new Set([
   "svg",
@@ -45,7 +46,7 @@ function normalizeHex(value: string): string {
   return hex;
 }
 
-const filenames = (await readdir("icons")).filter((name) => name.endsWith(".svg")).sort();
+const filenames = await listIconPaths();
 
 for (const filename of filenames) {
   const content = await readFile(`icons/${filename}`, "utf-8");

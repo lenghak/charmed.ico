@@ -1,9 +1,10 @@
-import { mkdtemp, readdir, rm, writeFile } from "node:fs/promises";
+import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve, sep } from "node:path";
 import { exit } from "node:process";
 import { launch } from "puppeteer";
 import { IconVariant } from "~/constants";
+import { listIconPaths } from "./list-icons";
 
 const colors = {
   base: { background: "#11151D", foreground: "#DFDFED" },
@@ -15,7 +16,7 @@ const colors = {
 try {
   console.info("Generating previews...");
 
-  const allIcons = await readdir("icons");
+  const allIcons = await listIconPaths();
   const fileIcons = allIcons.filter((i) => !i.startsWith("folder_") && !i.startsWith("_"));
   const folderIcons = allIcons.filter((i) => i.startsWith("folder_") && !i.endsWith("_open.svg"));
 
