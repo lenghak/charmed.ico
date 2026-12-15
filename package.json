@@ -1,5 +1,5 @@
 {
-  "publisher": "Lenghak",
+  "publisher": "lenghakhok",
   "name": "charmedico",
   "displayName": "charmed.ico",
   "type": "module",
@@ -115,6 +115,7 @@
     "build": "tsup src/main.ts --external vscode --shims",
     "clean": "rm -rf dist",
     "generate": "tsx scripts/generate",
+    "zed": "tsx scripts/zed.ts",
     "preview": "tsx scripts/generate && tsx scripts/preview",
     "check-duplicates": "tsx scripts/duplicates",
     "check-icons": "tsx scripts/check/icons.ts",

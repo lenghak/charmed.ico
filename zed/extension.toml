@@ -1,0 +1,7 @@
+id = "charmed-ico"
+name = "Charmed"
+version = "0.11.0"
+schema_version = 1
+authors = ["Lenghak"]
+description = "Charming pastel file & folder icons for Zed (Base, Light, Soft, Warm)"
+repository = "https://github.com/Lenghak/charmed.ico"
