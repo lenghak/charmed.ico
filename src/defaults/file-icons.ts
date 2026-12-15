@@ -24,6 +24,9 @@ export const fileIcons: FileIcons = {
 	"audio": {
 		extensions: ["aac", "aiff", "alac", "flac", "m4a", "m4p", "mogg", "mp3", "oga", "opus", "wav", "wma", "wv", "mid", "midi", "ogg"],
 	},
+	"bazel": {
+		names: ["BUILD", "BUILD.bazel", "MODULE.bazel", "WORKSPACE", "WORKSPACE.bazel", ".bazelrc"],
+	},
 	"binary": {
 		languages: ["code-text-binary"],
 		extensions: ["bin", "exe", "msi", "dll", "lib", "so", "dylib", "o", "obj", "a", "jfr"],
