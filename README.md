@@ -42,12 +42,12 @@
 
 Four palette variants — pick one in VS Code via **Preferences: File Icon Theme**:
 
-| Variant | Theme ID | File icon theme label |
-|---|---|---|
-| 🫐 Base | `charmed-ico` | Charmed |
-| 🥥 Light | `charmed-ico-light` | Charmed Light |
-| 🍇 Soft | `charmed-ico-soft` | Charmed Soft |
-| 🍓 Warm | `charmed-ico-warm` | Charmed Warm |
+| Variant  | Theme ID            | File icon theme label |
+| -------- | ------------------- | --------------------- |
+| 🫐 Base  | `charmed-ico`       | Charmed               |
+| 🥥 Light | `charmed-ico-light` | Charmed Light         |
+| 🍇 Soft  | `charmed-ico-soft`  | Charmed Soft          |
+| 🍓 Warm  | `charmed-ico-warm`  | Charmed Warm          |
 
 <details>
   <summary>🫐 Base</summary>
@@ -134,13 +134,13 @@ additions above.
 
 ```jsonc
 {
-	// Set to `true` to disable folding arrows next to folder icons.
-	"charmed.ico.hidesExplorerArrows": false,
+  // Set to `true` to disable folding arrows next to folder icons.
+  "charmed.ico.hidesExplorerArrows": false,
 
-	// Set to `when-expanded` to use outlines when the folder is expanded.
-	// Set to `always` to always use outlined folder icons.
-	// Set to `never` to always use filled folder icons.
-	"charmed.ico.outlineFolders": "when-expanded"
+  // Set to `when-expanded` to use outlines when the folder is expanded.
+  // Set to `always` to always use outlined folder icons.
+  // Set to `never` to always use filled folder icons.
+  "charmed.ico.outlineFolders": "when-expanded",
 }
 ```
 
@@ -151,25 +151,25 @@ Charmed Icons also supports custom icon associations (thanks to
 
 ```jsonc
 {
-	// Files with the language type `typescriptreact` will have the `react-typescript` icon.
-	"charmed.ico.associations.languages": {
-		"typescriptreact": "react-typescript"
-	},
+  // Files with the language type `typescriptreact` will have the `react-typescript` icon.
+  "charmed.ico.associations.languages": {
+    "typescriptreact": "react-typescript",
+  },
 
-	// Files with the `spec.ts` extension will have the `test-blue` icon.
-	"charmed.ico.associations.extensions": {
-		"spec.ts": "test-blue"
-	},
+  // Files with the `spec.ts` extension will have the `test-blue` icon.
+  "charmed.ico.associations.extensions": {
+    "spec.ts": "test-blue",
+  },
 
-	// Files with the name `vite.config.ts` will have the `vite` icon.
-	"charmed.ico.associations.files": {
-		"vite.config.ts": "vite"
-	},
+  // Files with the name `vite.config.ts` will have the `vite` icon.
+  "charmed.ico.associations.files": {
+    "vite.config.ts": "vite",
+  },
 
-	// Folders with the name `typings/` will have the `folder_types` icon.
-	"charmed.ico.associations.folders": {
-		"typings": "folder_types"
-	}
+  // Folders with the name `typings/` will have the `folder_types` icon.
+  "charmed.ico.associations.folders": {
+    "typings": "folder_types",
+  },
 }
 ```
 

@@ -19,7 +19,7 @@ the docs win — flag the drift instead of silently following either.
   (palette-token hexes are string-replaced per variant).
 - Verified baseline at time of writing: `main` @ `5f59faa`, **279 icons**,
   clean and synced with `origin/main`, single worktree, single branch.
-  *Always re-verify* (`git status -sb`, `git log --oneline -3`,
+  _Always re-verify_ (`git status -sb`, `git log --oneline -3`,
   icon count) before quoting numbers.
 
 ## 2. Read first
@@ -116,7 +116,7 @@ mise exec node@24.22.1 -- corepack pnpm exec eslint <changed .ts files>
 hexes with the `wally*` exemption, forbidden elements/external refs,
 duplicate in-file ids = errors; stroke ≠1.5, literal colours, >3 paths/
 colours, ids present = warnings for human review). The external
-*Icon Design* audit tool agrees with it; the in-repo checker is
+_Icon Design_ audit tool agrees with it; the in-repo checker is
 authoritative. Spot-check the generated `dist/themes/*/theme.json` for
 your new mappings (e.g. `"nest-cli.json":"nest"`).
 
@@ -124,13 +124,13 @@ your new mappings (e.g. `"nest-cli.json":"nest"`).
 
 Used in this fork's workflow (provenance also in `docs/icon-design.md`):
 
-- *Icon Design* skill — Jaksen Charles
+- _Icon Design_ skill — Jaksen Charles
   ([Jaksenc/icon-design](https://github.com/Jaksenc/icon-design), Codrops):
   `icon_tool.py audit/gallery` informed corpus audits. Its
   stroke/`currentColor` host assumptions are **not** adopted over Charmed
   rules. Cloned copies may live under `%TEMP%\opencode\charmed-check\`;
   re-clone if missing — never vendor them into this repo.
-- *Logo Design Skill* — Kaan Kızıltug
+- _Logo Design Skill_ — Kaan Kızıltug
   ([kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill),
   Codrops; Open Design listing:
   https://open-design.ai/skills/logo-design/): `render_png.py` (Chrome
@@ -138,7 +138,7 @@ Used in this fork's workflow (provenance also in `docs/icon-design.md`):
   16px-test / optical-centring principles were applied to the extension
   logo (`assets/icon.svg` → `assets/icon.png`) — file-icon work still
   follows Charmed's own 16px rules above.
-- MCPMarket *Icon Designer* (`willsigmon/sigstack`): evaluated and
+- MCPMarket _Icon Designer_ (`willsigmon/sigstack`): evaluated and
   **rejected** — upstream 404/dead, Apple-platform scope mismatch.
 
 Worth consulting (not adopted wholesale; most assume `currentColor`):
@@ -168,11 +168,11 @@ same commit as the work it informed.
 ### Origin links supplied for this fork
 
 - Fork repo: https://github.com/Lenghak/charmed.ico
-- Codrops Discover — *Icon Design*:
+- Codrops Discover — _Icon Design_:
   https://tympanus.net/codrops/discover/icon-design/
   → skill repo https://github.com/Jaksenc/icon-design (used: `icon_tool.py`
   audit/gallery; cloned/read in session)
-- Codrops Discover — *Logo Design Skill*:
+- Codrops Discover — _Logo Design Skill_:
   https://tympanus.net/codrops/discover/logo-design-skill/
   → skill repo https://github.com/kaankiziltug/logo-design-skill
   (used: `render_png.py` Chrome renderer for previews only; redesign equity
@@ -183,7 +183,7 @@ same commit as the work it informed.
   https://open-design.ai/skills/logo-design/
   (editorial summary of the upstream `SKILL.md` above; no separate tooling
   bundled — upstream repo remains the source)
-- MCPMarket *Icon Designer* (`icon-designer-1`):
+- MCPMarket _Icon Designer_ (`icon-designer-1`):
   https://mcpmarket.com/tools/skills/icon-designer-1 — listing read via
   search; upstream https://github.com/willsigmon/sigstack **404/dead**,
   author https://github.com/willsigmon — evaluated and rejected
@@ -275,7 +275,7 @@ same commit as the work it informed.
   https://github.com/storybookjs/brand/ ·
   config at `.storybook/main.ts` https://storybook.js.org/docs/configure/index
   and https://storybook.js.org/docs/api/main-config/main-config
-- Histoire (separate product, *not* Storybook): detected config files
+- Histoire (separate product, _not_ Storybook): detected config files
   `histoire.config.{ts,js}`, `.histoire.{ts,js}`
   https://histoire.dev/guide/config ·
   https://histoire.dev/reference/config
@@ -288,18 +288,19 @@ same commit as the work it informed.
   (“Add support for biome.json/jsonc files”, still open upstream)
 
 ### Further research leads (supplied in-session, **not** independently
+
 verified here — verify licence/maintenance/currentColor assumptions
 before adopting any of these)
 
-- AI icon skills named in research paste: *Generate Icons* (top pick
-  there: analyse tokens → propose style → sample first), *Icon Craft*
-  (pixel alignment/optical weight), *Ink*, *SVG Generator*,
-  *Custom Icons Skill*, *SVG Skill* — no URLs were supplied for these;
+- AI icon skills named in research paste: _Generate Icons_ (top pick
+  there: analyse tokens → propose style → sample first), _Icon Craft_
+  (pixel alignment/optical weight), _Ink_, _SVG Generator_,
+  _Custom Icons Skill_, _SVG Skill_ — no URLs were supplied for these;
   plus https://github.com/Damond-Fung/icon-design-skill (style analysis
   from screenshots). Common caveat: most target generic UI icons with
   `currentColor`; Charmed's palette-variant pipeline prevails.
 - Logo/icon sources: Devicon https://github.com/devicons/devicon ·
-  Iconify aggregates · *Skill Icons* (reference only)
+  Iconify aggregates · _Skill Icons_ (reference only)
 - Themes to study: https://github.com/vscode-icons/vscode-icons ·
   https://github.com/thang-nm/Catppuccin-Perfect-Icons ·
   https://github.com/thang-nm/Flow-Icons
@@ -319,7 +320,7 @@ before adopting any of these)
 - Half-pixel edges are the main 16px defect; whole/half-pixel snapping
   (Catppuccin/Material VS Code guidance) beats extra detail.
 - File icons are always read next to their filename label — judge
-  recognizability of the *shape* separately from *interpretation* in
+  recognizability of the _shape_ separately from _interpretation_ in
   context (NN/g), and weight-match against the actual neighbouring rows.
 - The VS Code theme engine is exact-name/suffix/language/folder only:
   most “smart” proposals (path globs, project detection, profile

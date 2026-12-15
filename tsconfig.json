@@ -1,19 +1,19 @@
 {
-	"compilerOptions": {
-		"target": "es2017",
-		"lib": ["esnext"],
-		"module": "esnext",
-		"moduleResolution": "bundler",
-		"paths": {
-			"~/*": ["./src/*"]
-		},
-		"resolveJsonModule": true,
-		"strict": true,
-		"strictNullChecks": true,
-		"noEmit": true,
-		"esModuleInterop": true,
-		"skipDefaultLibCheck": true,
-		"skipLibCheck": true
-	},
-	"exclude": ["node_modules", "dist", "preview"]
+  "compilerOptions": {
+    "target": "es2017",
+    "lib": ["esnext"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "paths": {
+      "~/*": ["./src/*"]
+    },
+    "resolveJsonModule": true,
+    "strict": true,
+    "strictNullChecks": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "skipDefaultLibCheck": true,
+    "skipLibCheck": true
+  },
+  "exclude": ["node_modules", "dist", "preview"]
 }

@@ -1,134 +1,137 @@
 {
-	"publisher": "Lenghak",
-	"name": "charmedico",
-	"displayName": "charmed.ico",
-	"type": "module",
-	"version": "0.10.0",
-	"packageManager": "pnpm@10.11.0",
-	"description": "Charming pastel file & folder icons for Roblox, TypeScript web apps, and DevOps — four palette variants.",
-	"author": "Lenghak",
-	"license": "MIT",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/Lenghak/charmed.ico"
-	},
-	"bugs": {
-		"url": "https://github.com/Lenghak/charmed.ico/issues"
-	},
-	"keywords": [
-		"charmed",
-		"theme",
-		"roblox",
-		"vscode-theme",
-		"vscode-icons"
-	],
-	"categories": [
-		"Themes"
-	],
-	"main": "dist/main.cjs",
-	"icon": "assets/icon.png",
-	"extensionKind": [
-		"ui",
-		"workspace"
-	],
-	"engines": {
-		"vscode": "^1.150.0",
-		"node": ">=20.0.0"
-	},
-	"activationEvents": [
-		"onStartupFinished"
-	],
-	"contributes": {
-		"configuration": {
-			"title": "Charmed Icons",
-			"properties": {
-				"charmed.ico.hidesExplorerArrows": {
-					"type": "boolean",
-					"default": false,
-					"description": "Hides arrows next to folders in the explorer."
-				},
-				"charmed.ico.outlineFolders": {
-					"type": "string",
-					"default": "when-expanded",
-					"enum": [
-						"always",
-						"when-expanded",
-						"never"
-					],
-					"enumDescriptions": [
-						"Always show outlined folder icons.",
-						"Show outlined folder icons when the folder is expanded.",
-						"Never show outlined folder icons."
-					],
-					"description": "Control the outline style of folder icons."
-				},
-				"charmed.ico.associations.languages": {
-					"type": "object",
-					"default": {},
-					"description": "Custom languageId/icon associations."
-				},
-				"charmed.ico.associations.extensions": {
-					"type": "object",
-					"default": {},
-					"description": "Custom fileExtension/icon associations."
-				},
-				"charmed.ico.associations.files": {
-					"type": "object",
-					"default": {},
-					"description": "Custom fileName/icon associations."
-				},
-				"charmed.ico.associations.folders": {
-					"type": "object",
-					"default": {},
-					"description": "Custom folderName/icon associations."
-				}
-			}
-		},
-		"iconThemes": [
-			{
-				"id": "charmed-ico",
-				"label": "Charmed",
-				"path": "./dist/themes/base/theme.json"
-			},
-			{
-				"id": "charmed-ico-light",
-				"label": "Charmed Light",
-				"path": "./dist/themes/light/theme.json"
-			},
-			{
-				"id": "charmed-ico-soft",
-				"label": "Charmed Soft",
-				"path": "./dist/themes/soft/theme.json"
-			},
-			{
-				"id": "charmed-ico-warm",
-				"label": "Charmed Warm",
-				"path": "./dist/themes/warm/theme.json"
-			}
-		]
-	},
-	"scripts": {
-		"lint": "eslint .",
-		"pack": "vsce pack --no-dependencies",
-		"build": "tsup src/main.ts --external vscode --shims",
-		"clean": "rm -rf dist",
-		"generate": "tsx scripts/generate",
-		"preview": "tsx scripts/generate && tsx scripts/preview",
-		"check-duplicates": "tsx scripts/duplicates",
-		"check-icons": "tsx scripts/check-icons.ts",
-		"typecheck": "tsc"
-	},
-	"devDependencies": {
-		"@antfu/eslint-config": "^10.0.0",
-		"@ctrl/tinycolor": "^4.3.2",
-		"@types/node": "^26.6.12",
-		"@types/vscode": "^1.150.0",
-		"@vscode/vsce": "^4.1.1",
-		"defu": "^6.1.7",
-		"eslint": "^10.17.0",
-		"puppeteer": "^26.1.0",
-		"tsup": "^9.0.0",
-		"tsx": "^4.23.16",
-		"typescript": "^6.0.3"
-	}
+  "publisher": "Lenghak",
+  "name": "charmedico",
+  "displayName": "charmed.ico",
+  "type": "module",
+  "version": "0.10.0",
+  "packageManager": "pnpm@10.11.0",
+  "description": "Charming pastel file & folder icons for Roblox, TypeScript web apps, and DevOps — four palette variants.",
+  "author": "Lenghak",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lenghak/charmed.ico"
+  },
+  "bugs": {
+    "url": "https://github.com/Lenghak/charmed.ico/issues"
+  },
+  "keywords": [
+    "charmed",
+    "theme",
+    "roblox",
+    "vscode-theme",
+    "vscode-icons"
+  ],
+  "categories": [
+    "Themes"
+  ],
+  "main": "dist/main.cjs",
+  "icon": "assets/icon.png",
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "engines": {
+    "vscode": "^1.150.0",
+    "node": ">=20.0.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "Charmed Icons",
+      "properties": {
+        "charmed.ico.hidesExplorerArrows": {
+          "type": "boolean",
+          "default": false,
+          "description": "Hides arrows next to folders in the explorer."
+        },
+        "charmed.ico.outlineFolders": {
+          "type": "string",
+          "default": "when-expanded",
+          "enum": [
+            "always",
+            "when-expanded",
+            "never"
+          ],
+          "enumDescriptions": [
+            "Always show outlined folder icons.",
+            "Show outlined folder icons when the folder is expanded.",
+            "Never show outlined folder icons."
+          ],
+          "description": "Control the outline style of folder icons."
+        },
+        "charmed.ico.associations.languages": {
+          "type": "object",
+          "default": {},
+          "description": "Custom languageId/icon associations."
+        },
+        "charmed.ico.associations.extensions": {
+          "type": "object",
+          "default": {},
+          "description": "Custom fileExtension/icon associations."
+        },
+        "charmed.ico.associations.files": {
+          "type": "object",
+          "default": {},
+          "description": "Custom fileName/icon associations."
+        },
+        "charmed.ico.associations.folders": {
+          "type": "object",
+          "default": {},
+          "description": "Custom folderName/icon associations."
+        }
+      }
+    },
+    "iconThemes": [
+      {
+        "id": "charmed-ico",
+        "label": "Charmed",
+        "path": "./dist/themes/base/theme.json"
+      },
+      {
+        "id": "charmed-ico-light",
+        "label": "Charmed Light",
+        "path": "./dist/themes/light/theme.json"
+      },
+      {
+        "id": "charmed-ico-soft",
+        "label": "Charmed Soft",
+        "path": "./dist/themes/soft/theme.json"
+      },
+      {
+        "id": "charmed-ico-warm",
+        "label": "Charmed Warm",
+        "path": "./dist/themes/warm/theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "pack": "vsce pack --no-dependencies",
+    "build": "tsup src/main.ts --external vscode --shims",
+    "clean": "rm -rf dist",
+    "generate": "tsx scripts/generate",
+    "preview": "tsx scripts/generate && tsx scripts/preview",
+    "check-duplicates": "tsx scripts/duplicates",
+    "check-icons": "tsx scripts/check-icons.ts",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^10.0.0",
+    "@ctrl/tinycolor": "^4.3.2",
+    "@types/node": "^26.6.12",
+    "@types/vscode": "^1.150.0",
+    "@vscode/vsce": "^4.1.1",
+    "defu": "^6.1.7",
+    "eslint": "^10.17.0",
+    "oxfmt": "^0.83.0",
+    "puppeteer": "^26.1.0",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3"
+  }
 }

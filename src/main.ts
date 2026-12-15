@@ -6,17 +6,17 @@ import { isDefaultConfig } from "./utils/config";
 import { isFreshInstall, promptReload } from "./utils/interactions";
 
 export async function activate(context: ExtensionContext) {
-	if (await isFreshInstall(context) && !isDefaultConfig()) {
-		await updateThemes(context);
-		await promptReload();
-	}
+  if ((await isFreshInstall(context)) && !isDefaultConfig()) {
+    await updateThemes(context);
+    await promptReload();
+  }
 
-	context.subscriptions.push(
-		workspace.onDidChangeConfiguration(async (event) => {
-			if (event.affectsConfiguration(CONFIG_ROOT)) {
-				await updateThemes(context);
-				await promptReload();
-			}
-		}),
-	);
+  context.subscriptions.push(
+    workspace.onDidChangeConfiguration(async (event) => {
+      if (event.affectsConfiguration(CONFIG_ROOT)) {
+        await updateThemes(context);
+        await promptReload();
+      }
+    }),
+  );
 }
