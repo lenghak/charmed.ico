@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>charmed.ico — sparkle inside a tilted pale square on a violet gradient tile</title>
+  <defs>
+    <linearGradient id="tile-gradient" gradientUnits="userSpaceOnUse" x1="512" y1="0" x2="0" y2="512">
+      <stop offset="0" stop-color="#9C55FF"/>
+      <stop offset="0.18" stop-color="#7C39EE"/>
+      <stop offset="0.42" stop-color="#5B27C2"/>
+      <stop offset="0.7" stop-color="#3D1A94"/>
+      <stop offset="1" stop-color="#2A0F77"/>
+    </linearGradient>
+    <linearGradient id="inner-gradient" gradientUnits="userSpaceOnUse" x1="140" y1="120" x2="380" y2="400">
+      <stop offset="0" stop-color="#F2E3FF"/>
+      <stop offset="0.45" stop-color="#E3CCFF"/>
+      <stop offset="1" stop-color="#CDAFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#tile-gradient)"/>
+  <g id="tilted-square-shadow">
+    <rect x="154" y="160" width="236" height="236" rx="34" fill="#1E0A52" opacity="0.1" transform="rotate(15 256 256)"/>
+    <rect x="148" y="153" width="236" height="236" rx="34" fill="#1E0A52" opacity="0.12" transform="rotate(15 256 256)"/>
+    <rect x="143" y="146" width="236" height="236" rx="34" fill="#1E0A52" opacity="0.14" transform="rotate(15 256 256)"/>
+  </g>
+  <g id="tilted-square-with-sparkle" transform="rotate(15 256 256)">
+    <path fill-rule="evenodd" fill="url(#inner-gradient)" d="M172 138H340A34 34 0 0 1 374 172V340A34 34 0 0 1 340 374H172A34 34 0 0 1 138 340V172A34 34 0 0 1 172 138Z M256 178C264 228 284 248 334 256C284 264 264 284 256 334C248 284 228 264 178 256C228 248 248 228 256 178Z"/>
+  </g>
+</svg>

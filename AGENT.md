@@ -132,8 +132,12 @@ Used in this fork's workflow (provenance also in `docs/icon-design.md`):
   re-clone if missing — never vendor them into this repo.
 - *Logo Design Skill* — Kaan Kızıltug
   ([kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill),
-  Codrops): only `render_png.py` (Chrome backend) is borrowed for preview
-  rendering; the 256px logo workflow itself is out of scope here.
+  Codrops; Open Design listing:
+  https://open-design.ai/skills/logo-design/): `render_png.py` (Chrome
+  backend) is borrowed for preview rendering, and its concept-sheet /
+  16px-test / optical-centring principles were applied to the extension
+  logo (`assets/icon.svg` → `assets/icon.png`) — file-icon work still
+  follows Charmed's own 16px rules above.
 - MCPMarket *Icon Designer* (`willsigmon/sigstack`): evaluated and
   **rejected** — upstream 404/dead, Apple-platform scope mismatch.
 
@@ -171,7 +175,14 @@ same commit as the work it informed.
 - Codrops Discover — *Logo Design Skill*:
   https://tympanus.net/codrops/discover/logo-design-skill/
   → skill repo https://github.com/kaankiziltug/logo-design-skill
-  (used: `render_png.py` Chrome renderer for previews only)
+  (used: `render_png.py` Chrome renderer for previews only; redesign equity
+  audit + concept-sheet / 16px-test principles applied to the `assets/icon`
+  logo refresh — original violet/pale gradients and +15° tilted square kept,
+  only the centre square hole changed to a sparkle cut-out)
+- Open Design listing of the same skill (reviewed 2026-12-15):
+  https://open-design.ai/skills/logo-design/
+  (editorial summary of the upstream `SKILL.md` above; no separate tooling
+  bundled — upstream repo remains the source)
 - MCPMarket *Icon Designer* (`icon-designer-1`):
   https://mcpmarket.com/tools/skills/icon-designer-1 — listing read via
   search; upstream https://github.com/willsigmon/sigstack **404/dead**,
