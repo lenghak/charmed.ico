@@ -150,11 +150,11 @@ managing infrastructure, Charmed helps familiar files stand out.
 | :-------------------------- | :------------------------------------------------------------------------------------ |
 | **TypeScript & JavaScript** | TypeScript, JavaScript, JSX, TSX, configuration files, and common development tooling |
 | **Backend & APIs**          | NestJS (including per-role icons), Kubb, GraphQL, OpenAPI, Swagger, Nitro             |
-| **Frontend**                | Vue, Nuxt, TanStack, shadcn, Storybook, Vitest                                        |
-| **JVM & build tools**       | Kotlin, Java, Gradle, Maven, Groovy, Clojure, CMake, Bazel, Ant, sbt                  |
+| **Frontend**                | Vue, Nuxt, shadcn, Storybook, Vitest                                                  |
+| **JVM & build tools**       | Kotlin, Java, Gradle, Maven, Groovy, Clojure, CMake, sbt                              |
 | **Databases**               | Prisma and database-related files                                                     |
-| **DevOps**                  | Docker, Helm, NGINX, Caddy, Jenkins, Renovate                                         |
-| **Observability**           | OpenTelemetry, Prometheus, Grafana, Loki, Tempo                                       |
+| **DevOps**                  | Docker, NGINX, Jenkins, Renovate                                                      |
+| **Observability**           | Prometheus, Grafana                                                                   |
 | **Roblox & Luau**           | Luau, Rojo, Lune, Wally, and the original Charmed collection                          |
 
 ### File-aware by design
@@ -172,10 +172,8 @@ Examples include:
 | `kubb.config.ts`   | Kubb              |
 | `schema.prisma`    | Prisma            |
 | `components.json`  | shadcn            |
-| `routeTree.gen.ts` | TanStack Router   |
 | `build.gradle.kts` | Gradle Kotlin DSL |
 | `pom.xml`          | Maven             |
-| `Chart.yaml`       | Helm              |
 | `Jenkinsfile`      | Jenkins           |
 | `renovate.json`    | Renovate          |
 
