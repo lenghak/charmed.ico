@@ -14,14 +14,14 @@ main (CI + Cog check green)
 ## Prerequisites (maintainer, one-time)
 
 - Cocogitto: `mise x cocogitto@latest -- cog --version` (7.0.0 at time of writing)
-- VS Code Marketplace publisher `Lenghak` exists (create it at <https://marketplace.visualstudio.com/manage/publishers/> — the ID is permanent and must match `publisher` in `package.json`). Publishing uses **Trusted Publishing (OIDC)**, not a stored PAT (global Azure DevOps PATs were retired 2026-12-01): on the publisher page, open **Trusted Publishing → Create** and add a policy with repository owner `Lenghak`, repository `charmed.ico`, workflow `release.yml`, and no environment. The workflow requests an OIDC token (`id-token: write`) and publishes with HaaLeo's `trustedPublishing` — no marketplace secret is stored in this repo.
-- Open VSX namespace `Lenghak` exists at <https://open-vsx.org/namespace/Lenghak> (sign in with GitHub and claim the namespace), with an access token stored as the repository secret **`OPEN_VSX_TOKEN`**:
+- VS Code Marketplace publisher `lenghakhok` exists (create it at <https://marketplace.visualstudio.com/manage/publishers/> — the ID is permanent and must match `publisher` in `package.json`). Publishing uses **Trusted Publishing (OIDC)**, not a stored PAT (global Azure DevOps PATs were retired 2026-12-01): on the publisher page, open **Trusted Publishing → Create** and add a policy with repository owner `Lenghak` (the GitHub login, not the registry namespace), repository `charmed.ico`, workflow `release.yml`, and no environment. The workflow requests an OIDC token (`id-token: write`) and publishes with HaaLeo's `trustedPublishing` — no marketplace secret is stored in this repo.
+- Open VSX namespace `lenghakhok` exists at <https://open-vsx.org/namespace/lenghakhok> (sign in with GitHub and claim the namespace), with an access token stored as the repository secret **`OPEN_VSX_TOKEN`**:
 
 ```sh
 gh secret set OPEN_VSX_TOKEN   # Settings → Secrets and variables → Actions works too
 ```
 
-The extension version in `package.json` is the single source of truth for the marketplace listing (`Lenghak.charmedico`). Never bump it by hand — `cog bump` does it via the `npm pkg set` hook in `cog.toml` (Bun has no `pkg` command; locally the hook runs through mise Node 24).
+The extension version in `package.json` is the single source of truth for the marketplace listing (`lenghakhok.charmedico`). Never bump it by hand — `cog bump` does it via the `npm pkg set` hook in `cog.toml` (Bun has no `pkg` command; locally the hook runs through mise Node 24).
 
 ## Cut a release
 
