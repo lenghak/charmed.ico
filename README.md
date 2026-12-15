@@ -111,13 +111,13 @@ Install a fork build manually:
 2. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) in VS Code.
 3. Run **Extensions: Install from VSIX...** and pick the file.
 
-Or build from source (Node ≥ 20):
+Or build from source (Bun 1.4.5, pinned in `packageManager`):
 
 ```sh
 git clone https://github.com/Lenghak/charmed.ico.git
 cd charmed.ico
-corepack pnpm install
-corepack pnpm pack   # writes a .vsix you can install as above
+bun install
+bun run pack   # writes a .vsix you can install as above
 ```
 
 ### Upstream (original)

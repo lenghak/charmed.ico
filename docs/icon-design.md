@@ -90,8 +90,8 @@ Recognizability in use always includes the adjacent filename label
    allows (blurry half-pixel edges are the main 16px defect). Keep counters
    and gaps ≥ ~1px.
 5. Register in `src/defaults/file/icons.ts` / `folder/icons.ts`
-   (`/// keep-sorted`), run `pnpm check-duplicates`, `pnpm check-icons`,
-   `pnpm generate`, and `pnpm typecheck`.
+   (`/// keep-sorted`), run `bun run check-duplicates`, `bun run check-icons`,
+   `bun run generate`, and `bun run typecheck`.
 6. The association engine supports exact filenames, extensions, and
    languageIds only — no globs, paths, or project context. Do not promise
    path-aware icons (e.g. `pages/**/*.vue`) without engine work first, and
@@ -207,10 +207,10 @@ tokens (`white` token is `#BEBED1`) so variants remap correctly.
 
 ## 7. Validation split
 
-| Layer                   | Tool                                              | Catches                                                                                                                                                      |
-| ----------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Design review           | This document + `preview/` (local, gitignored)    | Legibility, weight, fidelity, family fit — **human/visual gate**                                                                                             |
-| SVG structure & palette | `pnpm check-icons` (`scripts/check/icons.ts`)     | Errors: bad viewBox, forbidden elements/external refs, non-palette hex, duplicate ids. Warnings: stroke ≠1.5, literal colours, >3 paths/colours, ids present |
-| Associations            | `pnpm check-duplicates` (`scripts/duplicates.ts`) | Duplicate language/extension/filename/folder associations                                                                                                    |
-| Theme generation        | `pnpm generate` (`scripts/generate.ts`)           | Builds `dist/themes/*`, remaps palette tokens per variant                                                                                                    |
-| Types                   | `pnpm typecheck`                                  | Defaults/registry type safety                                                                                                                                |
+| Layer                   | Tool                                                 | Catches                                                                                                                                                      |
+| ----------------------- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Design review           | This document + `preview/` (local, gitignored)       | Legibility, weight, fidelity, family fit — **human/visual gate**                                                                                             |
+| SVG structure & palette | `bun run check-icons` (`scripts/check/icons.ts`)     | Errors: bad viewBox, forbidden elements/external refs, non-palette hex, duplicate ids. Warnings: stroke ≠1.5, literal colours, >3 paths/colours, ids present |
+| Associations            | `bun run check-duplicates` (`scripts/duplicates.ts`) | Duplicate language/extension/filename/folder associations                                                                                                    |
+| Theme generation        | `bun run generate` (`scripts/generate.ts`)           | Builds `dist/themes/*`, remaps palette tokens per variant                                                                                                    |
+| Types                   | `bun run typecheck`                                  | Defaults/registry type safety                                                                                                                                |
