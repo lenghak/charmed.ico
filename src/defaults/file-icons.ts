@@ -938,9 +938,13 @@ export const fileIcons: FileIcons = {
 		languages: ["rust"],
 		extensions: ["rs", "ron"],
 	},
+	"sbt": {
+		extensions: ["sbt"],
+		names: ["build.sbt", "plugins.sbt"],
+	},
 	"scala": {
 		languages: ["scala"],
-		extensions: ["scala", "sc", "sbt"],
+		extensions: ["scala", "sc"],
 	},
 	"scss": {
 		languages: ["scss", "sass"],
