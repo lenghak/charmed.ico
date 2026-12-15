@@ -148,6 +148,20 @@ No icon is accepted on numbers alone. Before registering:
 | `storybook.svg` | Coral mapped to `red` token | Verbatim official S-book (Simple Icons drawing of the Storybook brand icon), fitted to optical box; brand Coral `#FF4785` → `red` token. `histoire.config.*` intentionally **not** mapped here — Histoire is a separate product; it falls back to the generic config icon |
 | `nest*.svg` | Verbatim-fit official mark; per-role colour clones, suffix branding by maintainer decision | Base `nest.svg` verbatim official cat (Simple Icons drawing), 14.5px fit; brand `#E0234E` → `red` token. Each listed Nest role suffix maps to a `nest-<role>.svg` clone recoloured to a distinct palette token (Material Nest pack precedent: controller blue, service yellow, guard green, pipe seafoam, persistence roles blue, const gray, etc.) — accepting false positives in Angular/generic codebases. `*.config.ts` stays generic `config` and `*.spec.ts`/`*.e2e-spec.ts` stay test icons (pre-existing mappings) |
 
+**Pull revisions (2026-12-15):** icons added by the parallel session were
+audited at 16px. Exact-official swaps shipped for gradle/jenkins/jest/
+maven/nginx/otel/prettier/prisma; folder glyphs rebuilt (game =
+controller, examples = lightbulb, jest = J letter, moonwave = wave)
+reusing each folder's existing body path (open variants swap body only);
+objc reuses the C hexagon in orange; Office badges use filled letters on
+the squircle tile; access enlarged with stroke normalized to effective
+1.5px; onenote filled N; shader is a purple sparkle (no single official
+mark); shadcn shrunk. Deferred — no authoritative single-colour source
+found in Simple Icons: groovy, kubb, loki, proto, tempo (current icons
+retained pending official-source research). Kept after comparison:
+ant, caddy, renovate (candidate identity unverified), sbt, vitest,
+moonwave file icon.
+
 Literal `black`/`white` details (e.g. `bun`, `gleam`, folder glyphs) are
 accepted debt, flagged by the checker; new icons should prefer palette
 tokens (`white` token is `#BEBED1`) so variants remap correctly.
