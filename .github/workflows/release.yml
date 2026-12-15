@@ -1,20 +1,28 @@
-name: Publish
+name: Release
+
+# Tag-driven release: push a vX.Y.Z tag (see docs/release.md) and this
+# workflow gates, publishes to the VS Code Marketplace, creates the GitHub
+# Release with the Cog changelog section + .vsix asset, then publishes to
+# Open VSX. Replaces the former release-published publish.yml flow (a
+# release created with GITHUB_TOKEN would not retrigger workflows).
 
 on:
-  release:
-    types: [published]
+  push:
+    tags: ["v*.*.*"]
 
 permissions:
   contents: write
 
 jobs:
-  publish:
-    name: Publish
+  release:
+    name: Release
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Install pnpm
         uses: pnpm/action-setup@v4
@@ -25,14 +33,26 @@ jobs:
       - name: Lint files
         run: pnpm lint
 
+      - name: Check formatting
+        run: pnpm format:check
+
       - name: Typecheck
         run: pnpm typecheck
+
+      - name: Check duplicates
+        run: pnpm check-duplicates
 
       - name: Build extension
         run: pnpm build
 
       - name: Generate icon variants
         run: pnpm generate
+
+      - name: Extract release notes
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v ver="[v${version}]" 'index($0, "## " ver)==1 {flag=1; next} /^## / {flag=0} /^- - -$/ {if(flag) exit} flag' CHANGELOG.md > release-notes.md
+          test -s release-notes.md
 
       - name: Publish to Visual Studio Marketplace
         uses: HaaLeo/publish-vscode-extension@v2
@@ -42,10 +62,13 @@ jobs:
           registryUrl: https://marketplace.visualstudio.com
           dependencies: false
 
-      - uses: abutler/upload-release-assets@v3.0
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ github.ref_name }}
+          name: ${{ github.ref_name }}
+          body_path: release-notes.md
           files: ${{ steps.package.outputs.vsixPath }}
-          repo-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish to Open VSX Registry
         uses: HaaLeo/publish-vscode-extension@v2
