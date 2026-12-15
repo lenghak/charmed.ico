@@ -45,6 +45,51 @@ face, lower-right, deliberately **bleeding past the right/bottom edge**.
 Closed/open pairs share the identical glyph path — only the body changes.
 Never redraw a glyph for the open state.
 
+#### Technique: mask-cutting the folder around the glyph (`folder_game` specimen)
+
+Hand-drawing the body's swoop to follow a glyph's contour drifts (measured
+on early `folder_game` candidates: ~1px gap at the dome top widening to
+~3px at the right shoulder). The guaranteed construction used for
+`folder_game` instead derives the cut from the glyph path itself:
+
+1. **Silhouette first.** Take the folder's existing closed body path and
+   replace its swoop segment with the straight right edge (`V13H5`),
+   giving the full folder silhouette `F` (outer contour only).
+2. **Place the glyph** in the front-right glyph box with a uniform
+   transform (Phosphor `game-controller-fill`, MIT:
+   `translate(6.69 6.19) scale(0.0356)`, recoloured to the `*FolderAlt`
+   token). Glyph must bleed past the right/bottom edges per house grammar.
+3. **Cut mask.** `mask#game-cut` (`maskUnits="userSpaceOnUse"`, 16×16):
+   white rect, then the glyph path filled **and stroked black**
+   (`stroke-width: 73` in Phosphor's 256-grid = 2.6px at 16px, i.e. 1.3px
+   expansion per side, round joins). Applying this mask to the silhouette
+   body leaves a cut whose edge is the renderer's own stroke offset of
+   the glyph contour — parallel to the glyph everywhere it crosses the
+   body, with a constant gap. No hand-approximated cubic can drift.
+4. **Button holes included.** Draw the glyph's button/handle subpaths a
+   second time, filled+stroked black with the same width, on top of the
+   mask's glyph shape. Without this, body colour shows through the
+   glyph's holes (the v6 defect: purple d-pad centre). With it, holes
+   show the background, like the tag hole in `folder_types`.
+5. **Glyph on top, unmasked**, same transform/path in closed and open.
+6. **Open variant: do not mask-cut the frame.** Use the original open
+   body path unmasked with the identical glyph on top — the hollow then
+   follows the folder outline (template behaviour, cf. `folder_types_open`),
+   and the glyph overlaps the frame corner. Masking the frame inverts
+   this layering and detaches the glyph (the v6-open defect).
+   Closed/open glyph elements must stay byte-identical; only bodies differ.
+
+Notes: mask/defs internals are excluded from paint scans in
+`scripts/check-icons.ts` (construction, not colour); expect one `id`
+warning per masked file (`game-cut`, duplicated across the closed/open
+pair is fine — separate documents, like existing clip ids). Masks render
+in Chromium-based editors (VS Code and forks); for non-Chromium native
+renderers that may skip SVG masks, bake the resulting cut contour back
+into the body path instead. Generator: `preview/make-folder-game-v6.py`
+(silhouette + mask) and `preview/make-folder-game-v7.py` (button holes);
+shipped files are `rev7-folder_game.svg` (closed) and the original-body
+`rev-folder_game_open.svg` (open) from `preview/candidates/`.
+
 ### 2.5 Variant grammar
 
 `-config`, `-lock`, `-def`, `test-*` are the same base glyph plus a small
@@ -116,7 +161,6 @@ No icon is accepted on numbers alone. Before registering:
 | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `wally.svg`, `wally-lock.svg`                            | 4 non-palette hexes (`#F2C57E #AE3B3B #372118 #B46138`); render identically in all variants          | Mascot colours predate palette discipline                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | `gleam.svg`                                              | Stroke 0.75px                                                                                        | Micro-detail (smile) below house stroke                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| `kubb.svg`                                               | Simplified redraw (mascot head only); smile stroke 0.75px                                            | Verbatim official mascot (41 traced paths) collapses to a speck at 16px. Hooded-head crop enlarged; body, legs, held tablet, brows and cheek dots dropped as sub-pixel; smile thinned as micro-detail (gleam precedent)                                                                                                                                                                                                                                                                                                                                 |
 | `groovy.svg`                                             | Simplified redraw (star only, script wordmark dropped)                                               | Verbatim official mark (flattened star + script) collapses to a horizontal sliver at 16px. Star redrawn at rebalanced proportions with a darkTeal outline echoing the official black stroke. `Jenkinsfile` mapped here interim until a Jenkins brand lands                                                                                                                                                                                                                                                                                              |
 | `gradle.svg`                                             | Simplified redraw (elephant silhouette cleaned)                                                      | Verbatim official Gradlephant at 13.5px collapses to a scalloped blob. Enlarged geometry with sub-pixel eye/trunk micro-detail dropped; official gradient collapsed to the mono `seafoam` token (nitro precedent) so variants remap                                                                                                                                                                                                                                                                                                                     |
 | `maven.svg`                                              | Verbatim-fit official mark; brand red mapped to `red` token                                          | Crossed-feathers mark (Simple Icons drawing), 13.5px fit; brand `#C71A36` → `red` token. Feather pair retained over the 2025 oak-leaf wordmark (standalone-mark precedent in Simple Icons/Devicon)                                                                                                                                                                                                                                                                                                                                                      |
@@ -151,7 +195,7 @@ No icon is accepted on numbers alone. Before registering:
 | `storybook.svg`                                          | Original Charmed custom icon retained                                                                | Original magenta book+bookmark design restored after 16px comparison (official S-book evaluated and rejected by maintainer in favour of the original custom glyph). `histoire.config.*` intentionally **not** mapped here — Histoire is a separate product; it falls back to the generic config icon                                                                                                                                                                                                                                                    |
 | `kubb.svg`                                               | Code-sign simplification (no vector source)                                                          | Official Kubb mascot is a raster PNG only (no Simple Icons entry, checked); orange rounded square with `</>` strokes at house 1.5px chosen over mascot-head simplifications for 16px legibility                                                                                                                                                                                                                                                                                                                                                         |
 | `nest*.svg`                                              | Verbatim-fit official mark; per-role colour clones, suffix branding by maintainer decision           | Base `nest.svg` verbatim official cat (Simple Icons drawing), 14.5px fit; brand `#E0234E` → `red` token. Each listed Nest role suffix maps to a `nest/<role>.svg` clone (registry key `nest-<role>`) recoloured to a distinct palette token (Material Nest pack precedent: controller blue, service yellow, guard green, pipe seafoam, persistence roles blue, const gray, etc.) — accepting false positives in Angular/generic codebases. `*.config.ts` stays generic `config` and `*.spec.ts`/`*.e2e-spec.ts` stay test icons (pre-existing mappings) |
-| `folder_game*.svg`                                       | Controller glyph from Phosphor (MIT)                                                                 | Glyph is Phosphor `game-controller-fill` recoloured to `purpleFolderAlt` on the existing folder bodies; closed body cut redrawn following the controller's top contour, open body unchanged (glyph identical closed/open)                                                                                                                                                                                                                                                                                                                               |
+| `folder_game*.svg`                                       | Controller glyph from Phosphor (MIT)                                                                 | Glyph is Phosphor `game-controller-fill` recoloured to `purpleFolderAlt` on the existing folder bodies; closed uses a mask-cut silhouette (controller path stroked outward as mask, button holes included in mask, so the cut follows the glyph contour exactly), open keeps the original frame body unmasked with the identical glyph on top                                                                                                                                                                                                           |
 
 **Pull revisions (2026-12-15):** icons added by the parallel session were
 audited at 16px. Kept revisions (maintainer-approved): gradle and jest

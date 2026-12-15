@@ -86,8 +86,13 @@ for (const filename of filenames) {
     fail("external or script reference");
   }
 
+  // Mask/clip internals are construction, not painted colour/stroke/path counts.
+  const painted = content
+    .replace(/<defs>[\s\S]*?<\/defs>/g, "")
+    .replace(/<mask[\s\S]*?<\/mask>/g, "");
+
   const colors = new Set<string>();
-  for (const match of content.matchAll(/\b(?:fill|stroke)\s*=\s*"([^"]+)"/g)) {
+  for (const match of painted.matchAll(/\b(?:fill|stroke)\s*=\s*"([^"]+)"/g)) {
     const value = match[1];
     if (value === "none") {
       continue;
@@ -107,13 +112,13 @@ for (const filename of filenames) {
     warn(`${colors.size} distinct colours (complexity review)`);
   }
 
-  for (const match of content.matchAll(/\bstroke-width\s*=\s*"([^"]+)"/g)) {
+  for (const match of painted.matchAll(/\bstroke-width\s*=\s*"([^"]+)"/g)) {
     if (match[1] !== HOUSE_STROKE_WIDTH) {
       warn(`stroke-width ${match[1]} differs from house standard ${HOUSE_STROKE_WIDTH}`);
     }
   }
 
-  const pathCount = (content.match(/<path[\s>]/g) ?? []).length;
+  const pathCount = (painted.match(/<path[\s>]/g) ?? []).length;
   if (pathCount > 3) {
     warn(`${pathCount} paths (complexity review)`);
   }
