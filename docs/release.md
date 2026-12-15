@@ -14,14 +14,11 @@ main (CI + Cog check green)
 ## Prerequisites (maintainer, one-time)
 
 - Cocogitto: `mise x cocogitto@latest -- cog --version` (7.0.0 at time of writing)
-- VS Code Marketplace publisher `Lenghak` exists at <https://marketplace.visualstudio.com/manage/publishers/Lenghak>, and a Personal Access Token (Azure DevOps, organization _all_, scopes: **Marketplace → Publish**) is stored as the repository secret **`VS_MARKETPLACE_TOKEN`**
-- Open VSX namespace `Lenghak` exists at <https://open-vsx.org/namespace/Lenghak>, with an access token stored as **`OPEN_VSX_TOKEN`**
-
-Set or rotate secrets with:
+- VS Code Marketplace publisher `Lenghak` exists (create it at <https://marketplace.visualstudio.com/manage/publishers/> — the ID is permanent and must match `publisher` in `package.json`). Publishing uses **Trusted Publishing (OIDC)**, not a stored PAT (global Azure DevOps PATs were retired 2026-12-01): on the publisher page, open **Trusted Publishing → Create** and add a policy with repository owner `Lenghak`, repository `charmed.ico`, workflow `release.yml`, and no environment. The workflow requests an OIDC token (`id-token: write`) and publishes with HaaLeo's `trustedPublishing` — no marketplace secret is stored in this repo.
+- Open VSX namespace `Lenghak` exists at <https://open-vsx.org/namespace/Lenghak> (sign in with GitHub and claim the namespace), with an access token stored as the repository secret **`OPEN_VSX_TOKEN`**:
 
 ```sh
-gh secret set VS_MARKETPLACE_TOKEN   # Settings → Secrets and variables → Actions works too
-gh secret set OPEN_VSX_TOKEN
+gh secret set OPEN_VSX_TOKEN   # Settings → Secrets and variables → Actions works too
 ```
 
 The extension version in `package.json` is the single source of truth for the marketplace listing (`Lenghak.charmedico`). Never bump it by hand — `cog bump` does it via the `npm pkg set` hook in `cog.toml` (Bun has no `pkg` command; locally the hook runs through mise Node 24).
@@ -57,7 +54,7 @@ The extension version in `package.json` is the single source of truth for the ma
 
 1. Gates: lint, format check, typecheck, duplicate check, build, generate.
 2. Extracts this version’s section from `CHANGELOG.md` as the release notes.
-3. Packages and publishes the `.vsix` to the **VS Code Marketplace** (`VS_MARKETPLACE_TOKEN`).
+3. Packages and publishes the `.vsix` to the **VS Code Marketplace** via Trusted Publishing (OIDC, `trustedPublishing: true` — see prerequisites).
 4. Creates the **GitHub Release** for the tag with those notes and uploads the `.vsix` as an asset.
 5. Publishes the same `.vsix` to **Open VSX** (`OPEN_VSX_TOKEN`, non-blocking if it fails).
 
@@ -77,4 +74,4 @@ The extension version in `package.json` is the single source of truth for the ma
 
 - `main` is governed by the ruleset in `.github/rulesets/main.json` (importable at **Settings → Rules → Rulesets → Import**): PR required, 1 approval (repository admins bypass approval only via pull request, so solo maintenance still works), `CI` + `Cog check` must pass and be up to date, conversations resolved, force-push and deletion blocked.
 - Enable **Settings → Security → Private vulnerability reporting** so [SECURITY.md](../SECURITY.md) works as written.
-- Repository secrets for publishing: `VS_MARKETPLACE_TOKEN`, `OPEN_VSX_TOKEN` (see prerequisites above).
+- Repository secrets for publishing: only `OPEN_VSX_TOKEN` — Marketplace uses Trusted Publishing (OIDC) with no stored secret (see prerequisites above).
