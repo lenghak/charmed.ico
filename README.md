@@ -151,10 +151,10 @@ managing infrastructure, Charmed helps familiar files stand out.
 | **TypeScript & JavaScript** | TypeScript, JavaScript, JSX, TSX, configuration files, and common development tooling |
 | **Backend & APIs**          | NestJS (including per-role icons), Kubb, GraphQL, OpenAPI, Swagger, Nitro             |
 | **Frontend**                | Vue, Nuxt, shadcn, Storybook, Vitest                                                  |
-| **JVM & build tools**       | Kotlin, Java, Gradle, Maven, Groovy, Clojure, CMake, sbt                            |
-| **Databases**               | Prisma and database-related files                                                    |
-| **DevOps**                  | Docker, NGINX, Jenkins, Renovate                                                     |
-| **Observability**           | Prometheus, Grafana                                                                  |
+| **JVM & build tools**       | Kotlin, Java, Gradle, Maven, Groovy, Clojure, CMake, sbt                              |
+| **Databases**               | Prisma and database-related files                                                     |
+| **DevOps**                  | Docker, NGINX, Jenkins, Renovate                                                      |
+| **Observability**           | Prometheus, Grafana                                                                   |
 | **Roblox & Luau**           | Luau, Rojo, Lune, Wally, and the original Charmed collection                          |
 
 ### File-aware by design
