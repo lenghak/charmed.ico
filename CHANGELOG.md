@@ -7,16 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
-- Replace the extension logo (`assets/icon.png`, source `assets/icon.svg`): restore the original violet-gradient tile and tilted (+15°) pale-lilac gradient square (with stepped soft shadow), changing only the centre — the small square hole becomes a sparkle cut-out rotated with the square
-- Fork rebrand: this fork publishes as `Lenghak.charmedico` (publisher `Lenghak`, display name `charmed.ico`; VS Code extension names cannot contain dots), icon themes renamed to `charmed-ico*`, settings namespace renamed to `charmed.ico.*`
-- Add file `cmake` (from upstream PR #95) for `CMakeLists.txt`, `CMakeCache.txt`, `.cmake`
-- Add associations for LPM (`lpm.toml`, `lpm.lock`, `.lpm/`) and Lest (`lest.toml`, `.lest/`); add `templ` language to `go`
-- Redesign files `toml`, `yaml`, `json`, `xml`, `csv`
-- Redesign folder `web`
-- Adjust files `config`, `changelog`, `storybook`
-- Add mantle file associations
-- Fix asphalt and tarmac lockfile associations
-- Remove overly project-dependent darklua file associations
+- - -
 
 ## [0.10.0] - 2025-05-23
 

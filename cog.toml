@@ -1,0 +1,39 @@
+# :schema https://docs.cocogitto.io/cog-schema.json
+
+# charmed.ico releases via Cocogitto (cog 7.0.0, the latest release).
+# Baseline: v0.10.0 tag at 4b004b2 ("0.10.0", last upstream release commit).
+#   cog check / bump therefore only consider fork-era conventional commits.
+# Release flow:  mise x cocogitto@latest -- cog bump --auto
+#   -> bumps package.json version (pre_bump_hook), inserts a CHANGELOG.md
+#      section (remote template, after ## Unreleased), commits both,
+#      tags vX.Y.Z.
+#   Then push branch + tag and publish a GitHub Release from the tag;
+#   .github/workflows/publish.yml publishes the .vsix on release publish.
+
+tag_prefix = "v"
+ignore_merge_commits = true
+from_latest_tag = true
+branch_whitelist = ["main"]
+pre_bump_hooks = ["mise exec node@24.22.1 -- corepack pnpm pkg set version={{version}}"]
+
+[changelog]
+path = "CHANGELOG.md"
+template = "remote"
+remote = "github.com"
+owner = "Lenghak"
+repository = "charmed.ico"
+
+[[changelog.authors]]
+signature = "Lenghak Hok"
+username = "Lenghak"
+
+[[changelog.authors]]
+signature = "littensy"
+username = "littensy"
+
+[commit_types]
+# Keep generated sections readable; docs/chore noise stays out of release notes.
+docs = { omit_from_changelog = true }
+chore = { omit_from_changelog = true }
+style = { omit_from_changelog = true }
+refactor = { changelog_title = "Code refactoring" }
