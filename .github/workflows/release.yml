@@ -17,6 +17,9 @@ jobs:
   release:
     name: Release
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      id-token: write
 
     steps:
       - name: Checkout
@@ -59,11 +62,14 @@ jobs:
           awk -v ver="[v${version}]" 'index($0, "## " ver)==1 {flag=1; next} /^## / {flag=0} /^- - -$/ {if(flag) exit} flag' CHANGELOG.md > release-notes.md
           test -s release-notes.md
 
+      # Marketplace Trusted Publishing (OIDC): no stored PAT secret.
+      # Requires a Trusted Publishing policy on the publisher for this
+      # workflow file — see docs/release.md.
       - name: Publish to Visual Studio Marketplace
         uses: HaaLeo/publish-vscode-extension@v2.2.0
         id: package
         with:
-          pat: ${{ secrets.VS_MARKETPLACE_TOKEN }}
+          trustedPublishing: true
           registryUrl: https://marketplace.visualstudio.com
           dependencies: false
 

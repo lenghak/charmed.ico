@@ -13,7 +13,7 @@
 tag_prefix = "v"
 ignore_merge_commits = true
 from_latest_tag = true
-branch_whitelist = ["main"]
+branch_whitelist = ["main", "chore/release-*"]
 pre_bump_hooks = ["mise exec node@24.22.1 -- npm pkg set version={{version}}"]
 
 [changelog]
