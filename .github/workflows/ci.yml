@@ -14,10 +14,10 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Install dependencies
         run: pnpm install
@@ -41,7 +41,7 @@ jobs:
         run: pnpm generate
 
       - name: Package extension
-        uses: haaleo/publish-vscode-extension@v2
+        uses: haaleo/publish-vscode-extension@v2.2.0
         with:
           pat: _
           dryRun: true
@@ -53,7 +53,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 

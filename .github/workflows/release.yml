@@ -20,12 +20,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
 
       - name: Install dependencies
         run: pnpm install
@@ -55,7 +55,7 @@ jobs:
           test -s release-notes.md
 
       - name: Publish to Visual Studio Marketplace
-        uses: HaaLeo/publish-vscode-extension@v2
+        uses: HaaLeo/publish-vscode-extension@v2.2.0
         id: package
         with:
           pat: ${{ secrets.VS_MARKETPLACE_TOKEN }}
@@ -63,7 +63,7 @@ jobs:
           dependencies: false
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ github.ref_name }}
           name: ${{ github.ref_name }}
@@ -71,7 +71,7 @@ jobs:
           files: ${{ steps.package.outputs.vsixPath }}
 
       - name: Publish to Open VSX Registry
-        uses: HaaLeo/publish-vscode-extension@v2
+        uses: HaaLeo/publish-vscode-extension@v2.2.0
         continue-on-error: true
         timeout-minutes: 10
         with:
