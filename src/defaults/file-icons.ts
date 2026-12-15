@@ -11,9 +11,6 @@ export const fileIcons: FileIcons = {
 	"access": {
 		extensions: ["accdb", "accde", "mdb"],
 	},
-	"ant": {
-		names: ["build.xml"],
-	},
 	"assembly": {
 		extensions: ["asm", "a51", "inc", "nasm", "s", "ms", "agc", "ags", "aea", "argus", "mitigus", "binsource"],
 	},
@@ -26,9 +23,6 @@ export const fileIcons: FileIcons = {
 	},
 	"audio": {
 		extensions: ["aac", "aiff", "alac", "flac", "m4a", "m4p", "mogg", "mp3", "oga", "opus", "wav", "wma", "wv", "mid", "midi", "ogg"],
-	},
-	"bazel": {
-		names: ["BUILD", "BUILD.bazel", "MODULE.bazel", "WORKSPACE", "WORKSPACE.bazel", ".bazelrc"],
 	},
 	"binary": {
 		languages: ["code-text-binary"],
@@ -50,9 +44,6 @@ export const fileIcons: FileIcons = {
 		languages: ["c"],
 		extensions: ["c", "i", "mi"],
 	},
-	"caddy": {
-		names: ["Caddyfile"],
-	},
 	"changelog": {
 		names: [
 			"changelog",
@@ -64,10 +55,6 @@ export const fileIcons: FileIcons = {
 			"changes.rst",
 			"changes.txt",
 		],
-	},
-	"clojure": {
-		languages: ["clojure"],
-		extensions: ["clj", "cljs", "cljc", "edn"],
 	},
 	"cmake": {
 		names: ["CMakeLists.txt", "CMakeCache.txt"],
@@ -444,9 +431,6 @@ export const fileIcons: FileIcons = {
 		languages: ["hcl"],
 		extensions: ["hcl"],
 	},
-	"helm": {
-		names: ["Chart.yaml"],
-	},
 	"html": {
 		languages: ["html"],
 		extensions: ["htm", "html", "xhtml", "html_vm", "asp"],
@@ -594,9 +578,6 @@ export const fileIcons: FileIcons = {
 	},
 	"lock": {
 		extensions: ["lock"],
-	},
-	"loki": {
-		names: ["loki.yaml", "loki.yml"],
 	},
 	"lua-config": {
 		names: [
@@ -800,9 +781,6 @@ export const fileIcons: FileIcons = {
 	"openapi": {
 		names: ["openapi.yaml", "openapi.json", "openapi.yml", "swagger.yaml", "swagger.json", "swagger.yml"],
 	},
-	"otel": {
-		names: ["otelcol.yaml", "otelcol.yml", "otel-collector.yaml", "otel-collector.yml"],
-	},
 	"package-config": {
 		names: [
 			"aftman.toml",
@@ -959,10 +937,6 @@ export const fileIcons: FileIcons = {
 	"shadcn": {
 		names: ["components.json"],
 	},
-	"shader": {
-		languages: ["glsl", "hlsl", "wgsl"],
-		extensions: ["glsl", "vert", "frag", "geom", "tesc", "tese", "comp", "hlsl", "hlsli", "wgsl", "metal", "slang", "cginc", "spvasm"],
-	},
 	"shell": {
 		languages: ["shellscript", "awk"],
 		extensions: ["sh", "ksh", "csh", "tcsh", "zsh", "bash", "awk", "fish"],
@@ -1040,12 +1014,6 @@ export const fileIcons: FileIcons = {
 			"tailwind.config.cts",
 			"tailwind.config.mts",
 		],
-	},
-	"tanstack": {
-		names: ["routeTree.gen.ts"],
-	},
-	"tempo": {
-		names: ["tempo.yaml", "tempo.yml"],
 	},
 	"terraform": {
 		languages: ["tf"],
