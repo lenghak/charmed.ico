@@ -2,6 +2,7 @@ import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve, sep } from "node:path";
 import { exit } from "node:process";
+import { pathToFileURL } from "node:url";
 import { launch } from "puppeteer";
 import { IconVariant } from "~/constants";
 import { listIconPaths } from "./list-icons";
@@ -109,7 +110,7 @@ try {
         args: ["--no-sandbox"],
       });
       const page = await browser.newPage();
-      await page.goto(join("file:", htmlPath));
+      await page.goto(pathToFileURL(htmlPath).href);
       await page.screenshot({
         type: "webp",
         path: screenshotPath,
