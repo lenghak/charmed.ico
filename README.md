@@ -27,7 +27,7 @@
 > **Fork notice:** This repository (`Lenghak/charmed.ico`) is an actively
 > maintained **fork** of
 > [`littensy/charmed-icons`](https://github.com/littensy/charmed-icons),
-> published under the `Lenghak` publisher as **`Lenghak.charmedico`**
+> published under the `lenghakhok` publisher as **`lenghakhok.charmedico`**
 > (VS Code extension names cannot contain dots, so the slug drops the dot —
 > the repo, display name, and settings namespace keep it).
 > The Marketplace/Open VSX releases under `littensy` are upstream's — this
@@ -103,7 +103,7 @@ prioritised list of what exists and what's next lives in
 
 ### This fork (manual, from Releases)
 
-This fork (`Lenghak.charmedico`) is not yet on the Marketplace or Open VSX.
+This fork (`lenghakhok.charmedico`) is not yet on the Marketplace or Open VSX.
 Install a fork build manually:
 
 1. Download the `.vsix` file from this repo's

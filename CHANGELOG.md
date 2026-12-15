@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - - -
 ## [v0.11.0](https://github.com/Lenghak/charmed.ico/compare/b1a49b2c030474021bf962e175641029af2bf36f..v0.11.0) - 2026-12-15
 
-**First `Lenghak.charmedico` release.** Fork rebrand from upstream `littensy.charmed-icons` (publisher `Lenghak`, display name `charmed.ico`, themes `charmed-ico*`, settings namespace `charmed.ico.*`) plus all changes since v0.10.0 below, including the grouped-by-folder icon layout and a Zed icon theme (`zed/`). See README "Fork additions" for the curated summary.
+**First `lenghakhok.charmedico` release.** Fork rebrand from upstream `littensy.charmed-icons` (publisher `lenghakhok`, display name `charmed.ico`, themes `charmed-ico*`, settings namespace `charmed.ico.*`) plus all changes since v0.10.0 below, including the grouped-by-folder icon layout and a Zed icon theme (`zed/`). See README "Fork additions" for the curated summary.
 
 #### Features
 - add Zed icon theme extension - ([f35cc4d](https://github.com/Lenghak/charmed.ico/commit/f35cc4d072e38ecf2beda30fbfd19d798f1ff1ae)) - [@Lenghak](https://github.com/Lenghak)
