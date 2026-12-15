@@ -24,7 +24,7 @@ gh secret set VS_MARKETPLACE_TOKEN   # Settings → Secrets and variables → Ac
 gh secret set OPEN_VSX_TOKEN
 ```
 
-The extension version in `package.json` is the single source of truth for the marketplace listing (`Lenghak.charmedico`). Never bump it by hand — `cog bump` does it via the `pnpm pkg set` hook in `cog.toml`.
+The extension version in `package.json` is the single source of truth for the marketplace listing (`Lenghak.charmedico`). Never bump it by hand — `cog bump` does it via the `npm pkg set` hook in `cog.toml` (Bun has no `pkg` command; locally the hook runs through mise Node 24).
 
 ## Cut a release
 
@@ -42,7 +42,7 @@ The extension version in `package.json` is the single source of truth for the ma
 4. Sanity-pack locally (optional but recommended):
 
    ```sh
-   mise exec node@24.22.1 -- corepack pnpm run pack   # writes charmedico-X.Y.Z.vsix (gitignored)
+   bun run pack   # writes charmedico-X.Y.Z.vsix (gitignored)
    ```
 
 5. Publish:

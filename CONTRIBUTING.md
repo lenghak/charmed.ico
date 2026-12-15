@@ -4,8 +4,7 @@ Thanks for your interest in contributing. This repository is a maintained fork o
 
 ## Prerequisites
 
-- Node.js ≥ 20 (repo engines; local development uses Node 24 via mise: `mise exec node@24.22.1 -- corepack pnpm <script>`)
-- pnpm (pinned via `packageManager` in `package.json`, invoked through corepack)
+- Bun (pinned via `packageManager` in `package.json` — `mise x bun@latest -- bun <cmd>` works without a global install) and Node.js ≥ 20 for tool binaries that use a `node` shebang (CI sets up Node 24 explicitly)
 - Cocogitto (`cog`) only for releases — see [docs/release.md](docs/release.md)
 
 ## Setup
@@ -13,7 +12,7 @@ Thanks for your interest in contributing. This repository is a maintained fork o
 ```sh
 git clone https://github.com/Lenghak/charmed.ico.git
 cd charmed.ico
-mise exec node@24.22.1 -- corepack pnpm install
+bun install
 ```
 
 ## Project layout
@@ -37,7 +36,7 @@ House rules in brief: palette tokens only (new hue = new token in `scripts/palet
 
 ## Code contributions
 
-- Format with oxfmt (2 spaces): `pnpm format` — CI enforces `pnpm format:check`. Do not hand-maintain formatting; ESLint lints, oxfmt formats.
+- Format with oxfmt (2 spaces): `bun run format` — CI enforces `bun run format:check`. Do not hand-maintain formatting; ESLint lints, oxfmt formats.
 - Keep changes consistent with surrounding style, naming, and structure. One concern per commit.
 - Commits must follow [Conventional Commits](https://www.conventionalcommits.org/) — CI runs `cog check`. Small caps type (`feat:`, `fix:`, `docs:`, `chore:`, `style:`), imperative subject.
 
@@ -46,12 +45,12 @@ House rules in brief: palette tokens only (new hue = new token in `scripts/palet
 All must pass locally:
 
 ```sh
-mise exec node@24.22.1 -- corepack pnpm lint
-mise exec node@24.22.1 -- corepack pnpm format:check
-mise exec node@24.22.1 -- corepack pnpm check-duplicates
-mise exec node@24.22.1 -- corepack pnpm check-icons   # 0 errors
-mise exec node@24.22.1 -- corepack pnpm typecheck
-mise exec node@24.22.1 -- corepack pnpm generate
+bun run lint
+bun run format:check
+bun run check-duplicates
+bun run check-icons   # 0 errors
+bun run typecheck
+bun run generate
 ```
 
 ## Pull requests & branch rules
