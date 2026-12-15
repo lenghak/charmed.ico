@@ -18,10 +18,10 @@ mise exec node@24.22.1 -- corepack pnpm install
 
 ## Project layout
 
-- `icons/*.svg` — hand-maintained 16×16 source icons (design rules: [docs/icon-design.md](docs/icon-design.md))
-- `src/defaults/file-icons.ts` / `folder-icons.ts` — keep-sorted association registries (exact filenames/extensions/languageIds/folders only; the VS Code theme engine has no globs or paths)
+- `icons/**/*.svg` — hand-maintained 16×16 source icons, grouped by folder (hyphens in registry keys become folder levels; design rules: [docs/icon-design.md](docs/icon-design.md))
+- `src/defaults/file/icons.ts` / `folder/icons.ts` — keep-sorted association registries (exact filenames/extensions/languageIds/folders only; the VS Code theme engine has no globs or paths)
 - `scripts/generate.ts` — builds `dist/themes/*` for the four palette variants from `scripts/palettes.ts` tokens
-- `scripts/check-icons.ts` — structural + palette audit (0 errors required)
+- `scripts/check/icons.ts` — structural + palette audit (0 errors required)
 - `preview/` — gitignored visual-review artifacts (candidates, contact sheets, usage previews)
 
 ## Icon contributions (visual gate)

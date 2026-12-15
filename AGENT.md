@@ -15,7 +15,7 @@ the docs win — flag the drift instead of silently following either.
   fork's additions on top.
 - It is a VS Code file/folder icon theme (4 palette variants:
   Base/Light/Soft/Warm), generated from hand-maintained SVGs:
-  `icons/*.svg` → `scripts/generate.ts` → `dist/themes/*/theme.json`
+  `icons/**/*.svg` (grouped by folder) → `scripts/generate.ts` → `dist/themes/*/theme.json`
   (palette-token hexes are string-replaced per variant).
 - Verified baseline at time of writing: `main` @ `5f59faa`, **279 icons**,
   clean and synced with `origin/main`, single worktree, single branch.
@@ -87,13 +87,18 @@ for the temp clone tools.
 
 ## 5. Naming conventions
 
-- Repo icons: `icons/<kebab>.svg` matching the registry key exactly
-  (`biome.svg`, `graphql.svg`, `nitro.svg`, `storybook.svg`);
-  folders `folder_<name>.svg` + `folder_<name>_open.svg`;
-  per-role clones `nest-<role>.svg`; variants follow existing patterns
-  (`typescript-config.svg`, `test-blue.svg`).
-- Registry entries in `src/defaults/file-icons.ts` /
-  `folder-icons.ts` are keep-sorted (ESLint enforces) and duplicate-free
+- Repo icons: grouped by folder, no hyphens in filenames — every hyphen
+  of the registry key is a folder level (`icons/nest/controller.svg` for
+  key `nest-controller`, `icons/typescript/config.svg`,
+  `icons/code/of/conduct.svg`); single-word icons stay flat at
+  `icons/<name>.svg` (`biome.svg`, `graphql.svg`, `nitro.svg`,
+  `storybook.svg`); folders keep underscore names at the root:
+  `folder_<name>.svg` + `folder_<name>_open.svg`; per-role clones live
+  in `icons/nest/`; test variants follow the same grouping
+  (`icons/test/blue.svg`). Registry keys are unchanged — folder
+  segments joined with `-` (`scripts/list-icons.ts` derives them).
+- Registry entries in `src/defaults/file/icons.ts` /
+  `folder/icons.ts` are keep-sorted (ESLint enforces) and duplicate-free
   (`pnpm check-duplicates`).
 - Visual-review artifacts live **only** in the gitignored `/preview/`
   folder, generically named for all icons (never per-icon ignore lines):
@@ -112,7 +117,7 @@ mise exec node@24.22.1 -- corepack pnpm typecheck
 mise exec node@24.22.1 -- corepack pnpm exec eslint <changed .ts files>
 ```
 
-`scripts/check-icons.ts` encodes the machine rules (viewBox, palette-only
+`scripts/check/icons.ts` encodes the machine rules (viewBox, palette-only
 hexes with the `wally*` exemption, forbidden elements/external refs,
 duplicate in-file ids = errors; stroke ≠1.5, literal colours, >3 paths/
 colours, ids present = warnings for human review). The external
@@ -151,7 +156,7 @@ Worth consulting (not adopted wholesale; most assume `currentColor`):
   Nest pack), Catppuccin Icons (16 canvas, palette-only discipline —
   Charmed's ancestor), vscode-icons (broad coverage checklist).
 - **QA/optimisation:** SVGLint concepts (already encoded in
-  `scripts/check-icons.ts`); SVGO only with before/after 16px visual
+  `scripts/check/icons.ts`); SVGO only with before/after 16px visual
   comparison — aggressive optimisation destroys small-size detail.
 - **Pixel-accuracy references:** Material Design icon guidance (live area,
   on-pixel placement, optical corrections) and Apple HIG Icons/SF Symbols
@@ -305,7 +310,7 @@ before adopting any of these)
   https://github.com/thang-nm/Catppuccin-Perfect-Icons ·
   https://github.com/thang-nm/Flow-Icons
 - SVG QA/optimisation: SVGLint https://github.com/simple-icons/svglint
-  (concepts now encoded in `scripts/check-icons.ts`) ·
+  (concepts now encoded in `scripts/check/icons.ts`) ·
   SVGO https://github.com/svg/svgo (visual-compare before accepting) ·
   https://jakearchibald.github.io/svgomg/ ·
   https://github.com/xmodar/svgo
