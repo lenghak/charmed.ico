@@ -11,6 +11,9 @@ export const fileIcons: FileIcons = {
 	"access": {
 		extensions: ["accdb", "accde", "mdb"],
 	},
+	"ant": {
+		names: ["build.xml"],
+	},
 	"assembly": {
 		extensions: ["asm", "a51", "inc", "nasm", "s", "ms", "agc", "ags", "aea", "argus", "mitigus", "binsource"],
 	},
