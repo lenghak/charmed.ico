@@ -45,6 +45,51 @@ face, lower-right, deliberately **bleeding past the right/bottom edge**.
 Closed/open pairs share the identical glyph path — only the body changes.
 Never redraw a glyph for the open state.
 
+#### Technique: mask-cutting the folder around the glyph (`folder_game` specimen)
+
+Hand-drawing the body's swoop to follow a glyph's contour drifts (measured
+on early `folder_game` candidates: ~1px gap at the dome top widening to
+~3px at the right shoulder). The guaranteed construction used for
+`folder_game` instead derives the cut from the glyph path itself:
+
+1. **Silhouette first.** Take the folder's existing closed body path and
+   replace its swoop segment with the straight right edge (`V13H5`),
+   giving the full folder silhouette `F` (outer contour only).
+2. **Place the glyph** in the front-right glyph box with a uniform
+   transform (Phosphor `game-controller-fill`, MIT:
+   `translate(6.69 6.19) scale(0.0356)`, recoloured to the `*FolderAlt`
+   token). Glyph must bleed past the right/bottom edges per house grammar.
+3. **Cut mask.** `mask#game-cut` (`maskUnits="userSpaceOnUse"`, 16×16):
+   white rect, then the glyph path filled **and stroked black**
+   (`stroke-width: 73` in Phosphor's 256-grid = 2.6px at 16px, i.e. 1.3px
+   expansion per side, round joins). Applying this mask to the silhouette
+   body leaves a cut whose edge is the renderer's own stroke offset of
+   the glyph contour — parallel to the glyph everywhere it crosses the
+   body, with a constant gap. No hand-approximated cubic can drift.
+4. **Button holes included.** Draw the glyph's button/handle subpaths a
+   second time, filled+stroked black with the same width, on top of the
+   mask's glyph shape. Without this, body colour shows through the
+   glyph's holes (the v6 defect: purple d-pad centre). With it, holes
+   show the background, like the tag hole in `folder_types`.
+5. **Glyph on top, unmasked**, same transform/path in closed and open.
+6. **Open variant: do not mask-cut the frame.** Use the original open
+   body path unmasked with the identical glyph on top — the hollow then
+   follows the folder outline (template behaviour, cf. `folder_types_open`),
+   and the glyph overlaps the frame corner. Masking the frame inverts
+   this layering and detaches the glyph (the v6-open defect).
+   Closed/open glyph elements must stay byte-identical; only bodies differ.
+
+Notes: mask/defs internals are excluded from paint scans in
+`scripts/check-icons.ts` (construction, not colour); expect one `id`
+warning per masked file (`game-cut`, duplicated across the closed/open
+pair is fine — separate documents, like existing clip ids). Masks render
+in Chromium-based editors (VS Code and forks); for non-Chromium native
+renderers that may skip SVG masks, bake the resulting cut contour back
+into the body path instead. Generator: `preview/make-folder-game-v6.py`
+(silhouette + mask) and `preview/make-folder-game-v7.py` (button holes);
+shipped files are `rev7-folder_game.svg` (closed) and the original-body
+`rev-folder_game_open.svg` (open) from `preview/candidates/`.
+
 ### 2.5 Variant grammar
 
 `-config`, `-lock`, `-def`, `test-*` are the same base glyph plus a small
