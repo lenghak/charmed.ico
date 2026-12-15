@@ -80,17 +80,15 @@ the stacks it is actually used in:
 - **Roblox / Lua (upstream base, kept intact)** — Luau, Rojo, Lune, Wally and
   the original Charmed set.
 - **Web — TypeScript/JavaScript** — NestJS plus 26 per-role coloured clones,
-  TanStack (`routeTree.gen.ts`), Vitest configs (moved off the Vite icon),
+  Vitest configs (moved off the Vite icon),
   shadcn (`components.json`), Prisma (`.prisma`, `schema.prisma`),
   Kubb (`kubb.config.*`), shared OpenAPI/Swagger specs, Biome, GraphQL,
   Nitro, Storybook.
 - **JVM &amp; DevOps** — CMake, Gradle (`build.gradle(.kts)`, `gradlew`),
   Maven (`pom.xml`, `mvnw`), Groovy (`.groovy` family), Jenkins
-  (`Jenkinsfile`), Clojure (`.clj/.cljs/.cljc/.edn`), Helm
-  (`Chart.yaml`), NGINX (`nginx.conf`), Caddy (`Caddyfile`), Docker.
-- **Observability** — Prometheus (`prometheus.yml/yaml`), OpenTelemetry
-  (`otelcol.*`, `otel-collector.*`), Grafana (`grafana.ini/yaml/yml`),
-  Loki, Tempo, and Renovate (`renovate.json`, `renovate.config.*`).
+  (`Jenkinsfile`), NGINX (`nginx.conf`), Docker.
+- **Observability** — Prometheus (`prometheus.yml/yaml`), Grafana (`grafana.ini/yaml/yml`),
+  and Renovate (`renovate.json`, `renovate.config.*`).
 
 Every icon is designed at a true 16px in VS Code (light + dark, beside its
 real neighbours) and recoloured from the shared palette tokens in
