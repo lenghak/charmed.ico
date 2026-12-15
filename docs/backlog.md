@@ -36,7 +36,7 @@ four maps: `languageIds`, `fileExtensions`, `fileNames`, `folderNames`.
 - **Folder icons cost 2 SVGs** (closed + auto-generated open variant);
   file icons cost 1.
 - New SVGs are picked up by filename (`scripts/generate.ts`) and must pass
-  `pnpm check-icons` (16×16, `basePalette` hexes only — see
+  `bun run check-icons` (16×16, `basePalette` hexes only — see
   `docs/icon-design.md`).
 
 Classes used below: **A** already covered · **B** association-only via an

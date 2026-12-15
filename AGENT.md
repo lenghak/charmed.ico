@@ -49,9 +49,10 @@ association change:
 6. Association-only bundles follow the same gate (existing icons shown on
    their new filenames in the usage preview before committing).
 
-Environment notes (this machine): `pnpm` is not on the default Node 26
-shim PATH — use
-`mise exec node@24.22.1 -- corepack pnpm <script>`.
+Environment notes (this machine): Bun is the package manager — use
+`mise x bun@latest -- bun <cmd>` (or a globally installed bun) for
+installs and scripts; Node 24 via mise is only needed for the cog bump
+hook (`npm pkg set`).
 `python` on PATH is a broken WindowsApps stub — use the full
 Python 3.14 path (`%LOCALAPPDATA%\Programs\Python\Python314\python.exe`)
 for the temp clone tools.
@@ -99,7 +100,7 @@ for the temp clone tools.
   segments joined with `-` (`scripts/list-icons.ts` derives them).
 - Registry entries in `src/defaults/file/icons.ts` /
   `folder/icons.ts` are keep-sorted (ESLint enforces) and duplicate-free
-  (`pnpm check-duplicates`).
+  (`bun run check-duplicates`).
 - Visual-review artifacts live **only** in the gitignored `/preview/`
   folder, generically named for all icons (never per-icon ignore lines):
   `preview/<topic>.html`, `preview/contact-<topic>.png`,
@@ -110,11 +111,11 @@ for the temp clone tools.
 ## 6. Validation (all must pass before commit)
 
 ```sh
-mise exec node@24.22.1 -- corepack pnpm generate          # rebuild dist themes
-mise exec node@24.22.1 -- corepack pnpm check-duplicates  # association duplicates
-mise exec node@24.22.1 -- corepack pnpm check-icons       # SVG structure + palette (0 errors required)
-mise exec node@24.22.1 -- corepack pnpm typecheck
-mise exec node@24.22.1 -- corepack pnpm exec eslint <changed .ts files>
+bun run generate          # rebuild dist themes
+bun run check-duplicates  # association duplicates
+bun run check-icons       # SVG structure + palette (0 errors required)
+bun run typecheck
+bunx eslint <changed .ts files>
 ```
 
 `scripts/check/icons.ts` encodes the machine rules (viewBox, palette-only

@@ -16,29 +16,34 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Install pnpm
-        uses: pnpm/action-setup@v6
+      - name: Install Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Install Bun
+        uses: oven-sh/setup-bun@v2
 
       - name: Install dependencies
-        run: pnpm install
+        run: bun install --frozen-lockfile
 
       - name: Lint files
-        run: pnpm lint
+        run: bun run lint
 
       - name: Check formatting
-        run: pnpm format:check
+        run: bun run format:check
 
       - name: Typecheck
-        run: pnpm typecheck
+        run: bun run typecheck
 
       - name: Check duplicates
-        run: pnpm check-duplicates
+        run: bun run check-duplicates
 
       - name: Build extension
-        run: pnpm build
+        run: bun run build
 
       - name: Generate icon variants
-        run: pnpm generate
+        run: bun run generate
 
       - name: Package extension
         uses: haaleo/publish-vscode-extension@v2.2.0
