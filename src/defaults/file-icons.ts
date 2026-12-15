@@ -935,7 +935,7 @@ export const fileIcons: FileIcons = {
 		names: [".ruby-version"],
 	},
 	"rust-config": {
-		names: ["rustfmt.toml", ".rustfmt.toml", "rust-toolchain.toml", "clippy.toml"],
+		names: ["rustfmt.toml", ".rustfmt.toml", "rust-toolchain.toml", "clippy.toml", "rust-toolchain"],
 	},
 	"rust": {
 		languages: ["rust"],
