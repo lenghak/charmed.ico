@@ -2,6 +2,9 @@
 // Registry keys remain stable public API; folder layout is free to change.
 /// keep-sorted
 export const iconManifest: Record<string, string> = {
+  _file: "_file.svg",
+  _folder: "_folder.svg",
+  _folder_open: "_folder_open.svg",
   "astro-config": "frameworks/astro/config.svg",
   "bun-lock": "tools/bun/lock.svg",
   "c-header": "languages/c/header.svg",
@@ -58,9 +61,6 @@ export const iconManifest: Record<string, string> = {
   "wally-lock": "tools/wally/lock.svg",
   "web-assembly": "platforms/webassembly.svg",
   "yarn-lock": "tools/yarn/lock.svg",
-  _file: "_file.svg",
-  _folder: "_folder.svg",
-  _folder_open: "_folder_open.svg",
   assembly: "languages/assembly.svg",
   astro: "frameworks/astro/astro.svg",
   audio: "generic/audio.svg",
