@@ -3,6 +3,7 @@ export const CONFIG_ROOT = "charmed.ico" as const;
 export enum ConfigKey {
   HidesExplorerArrows = "hidesExplorerArrows",
   OutlineFolders = "outlineFolders",
+  CustomIcons = "customIcons",
   AssociationsLanguages = "associations.languages",
   AssociationsExtensions = "associations.extensions",
   AssociationsFiles = "associations.files",

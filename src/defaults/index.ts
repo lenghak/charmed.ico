@@ -8,6 +8,7 @@ export * from "./folder/icons";
 export const defaultConfig: Config = {
   hidesExplorerArrows: false,
   outlineFolders: "when-expanded",
+  customIcons: {},
   associations: {
     languageIds,
     fileExtensions,

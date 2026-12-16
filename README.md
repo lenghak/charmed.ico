@@ -158,6 +158,21 @@ In **Settings (JSON)**:
 
 Customize only the associations you need.
 
+Use your own icons by mapping names to local `.svg` or `.png` files
+(absolute or workspace-relative), then referencing those names in an
+association:
+
+```jsonc
+{
+  "charmed.ico.customIcons": {
+    "rbxms-model": "assets/rbxms-model.svg",
+  },
+  "charmed.ico.associations.extensions": {
+    "rbxms": "rbxms-model",
+  },
+}
+```
+
 ---
 
 ## Contribute

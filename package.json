@@ -62,6 +62,14 @@
           ],
           "description": "Control the outline style of folder icons."
         },
+        "charmed.ico.customIcons": {
+          "type": "object",
+          "default": {},
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Map of custom icon names to local SVG/PNG file paths (absolute or workspace-relative), referenced from charmed.ico.associations.*."
+        },
         "charmed.ico.associations.languages": {
           "type": "object",
           "default": {},

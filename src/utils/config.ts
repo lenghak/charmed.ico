@@ -10,6 +10,7 @@ export function getConfig(): Partial<Config> {
   return {
     hidesExplorerArrows: config.get(ConfigKey.HidesExplorerArrows),
     outlineFolders: config.get(ConfigKey.OutlineFolders),
+    customIcons: config.get(ConfigKey.CustomIcons, {}),
     associations: {
       languageIds: config.get(ConfigKey.AssociationsLanguages, {}),
       fileExtensions: config.get(ConfigKey.AssociationsExtensions, {}),

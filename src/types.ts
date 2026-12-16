@@ -1,6 +1,7 @@
 export interface Config {
   hidesExplorerArrows: boolean;
   outlineFolders: "when-expanded" | "always" | "never";
+  customIcons: Record<string, string>;
   associations: {
     languageIds: Record<string, string>;
     fileExtensions: Record<string, string>;
