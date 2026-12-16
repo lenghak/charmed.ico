@@ -190,8 +190,11 @@
     "generate": "bun scripts/generate.ts",
     "zed": "bun scripts/zed.ts",
     "preview": "bun scripts/generate.ts && bun scripts/preview.ts",
+    "check-architecture": "bun scripts/check/architecture.ts",
     "check-duplicates": "bun scripts/duplicates.ts",
     "check-icons": "bun scripts/check/icons.ts",
+    "check-packs": "bun scripts/check/packs.ts",
+    "test": "bun tests/packs.test.ts",
     "typecheck": "tsc"
   },
   "devDependencies": {
