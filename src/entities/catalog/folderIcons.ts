@@ -33,7 +33,7 @@ export const folderIcons: FolderIcons = {
     "thumbnail",
     "thumbnails",
   ],
-  changesets: [".changesets"],
+  changesets: [".changeset", ".changesets"],
   client: ["client", "clients", "frontend", "frontends", "pwa", "app", "apps"],
   commands: ["commands", "command", "cli", "clis", "cmd", "cmds"],
   component: ["component", "components", "widget", "widgets", "fragments"],

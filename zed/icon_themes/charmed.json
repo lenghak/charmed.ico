@@ -215,6 +215,10 @@
           "collapsed": "./icons/base/folders/camera.svg",
           "expanded": "./icons/base/folders/cameraOpen.svg"
         },
+        ".changeset": {
+          "collapsed": "./icons/base/folders/changesets.svg",
+          "expanded": "./icons/base/folders/changesetsOpen.svg"
+        },
         ".changesets": {
           "collapsed": "./icons/base/folders/changesets.svg",
           "expanded": "./icons/base/folders/changesetsOpen.svg"
@@ -2303,6 +2307,14 @@
         "readme.md": "readme",
         "readme.rst": "readme",
         "readme.txt": "readme",
+        "renovate.config.cjs": "config",
+        "renovate.config.cts": "config",
+        "renovate.config.js": "config",
+        "renovate.config.mjs": "config",
+        "renovate.config.mts": "config",
+        "renovate.config.ts": "config",
+        "renovate.json": "config",
+        "renovate.json5": "config",
         "requirements-dev.txt": "python",
         "requirements-test.txt": "python",
         "requirements.txt": "python",
@@ -2861,6 +2873,14 @@
         "readme.md": "readme",
         "readme.rst": "readme",
         "readme.txt": "readme",
+        "renovate.config.cjs": "config",
+        "renovate.config.cts": "config",
+        "renovate.config.js": "config",
+        "renovate.config.mjs": "config",
+        "renovate.config.mts": "config",
+        "renovate.config.ts": "config",
+        "renovate.json": "config",
+        "renovate.json5": "config",
         "requirements-dev.txt": "python",
         "requirements-test.txt": "python",
         "requirements.txt": "python",
@@ -4621,6 +4641,10 @@
         "thumbnails": {
           "collapsed": "./icons/light/folders/camera.svg",
           "expanded": "./icons/light/folders/cameraOpen.svg"
+        },
+        ".changeset": {
+          "collapsed": "./icons/light/folders/changesets.svg",
+          "expanded": "./icons/light/folders/changesetsOpen.svg"
         },
         ".changesets": {
           "collapsed": "./icons/light/folders/changesets.svg",
@@ -6710,6 +6734,14 @@
         "readme.md": "readme",
         "readme.rst": "readme",
         "readme.txt": "readme",
+        "renovate.config.cjs": "config",
+        "renovate.config.cts": "config",
+        "renovate.config.js": "config",
+        "renovate.config.mjs": "config",
+        "renovate.config.mts": "config",
+        "renovate.config.ts": "config",
+        "renovate.json": "config",
+        "renovate.json5": "config",
         "requirements-dev.txt": "python",
         "requirements-test.txt": "python",
         "requirements.txt": "python",
@@ -7268,6 +7300,14 @@
         "readme.md": "readme",
         "readme.rst": "readme",
         "readme.txt": "readme",
+        "renovate.config.cjs": "config",
+        "renovate.config.cts": "config",
+        "renovate.config.js": "config",
+        "renovate.config.mjs": "config",
+        "renovate.config.mts": "config",
+        "renovate.config.ts": "config",
+        "renovate.json": "config",
+        "renovate.json5": "config",
         "requirements-dev.txt": "python",
         "requirements-test.txt": "python",
         "requirements.txt": "python",
@@ -9028,6 +9068,10 @@
         "thumbnails": {
           "collapsed": "./icons/soft/folders/camera.svg",
           "expanded": "./icons/soft/folders/cameraOpen.svg"
+        },
+        ".changeset": {
+          "collapsed": "./icons/soft/folders/changesets.svg",
+          "expanded": "./icons/soft/folders/changesetsOpen.svg"
         },
         ".changesets": {
           "collapsed": "./icons/soft/folders/changesets.svg",
@@ -11117,6 +11161,14 @@
         "readme.md": "readme",
         "readme.rst": "readme",
         "readme.txt": "readme",
+        "renovate.config.cjs": "config",
+        "renovate.config.cts": "config",
+        "renovate.config.js": "config",
+        "renovate.config.mjs": "config",
+        "renovate.config.mts": "config",
+        "renovate.config.ts": "config",
+        "renovate.json": "config",
+        "renovate.json5": "config",
         "requirements-dev.txt": "python",
         "requirements-test.txt": "python",
         "requirements.txt": "python",
@@ -11675,6 +11727,14 @@
         "readme.md": "readme",
         "readme.rst": "readme",
         "readme.txt": "readme",
+        "renovate.config.cjs": "config",
+        "renovate.config.cts": "config",
+        "renovate.config.js": "config",
+        "renovate.config.mjs": "config",
+        "renovate.config.mts": "config",
+        "renovate.config.ts": "config",
+        "renovate.json": "config",
+        "renovate.json5": "config",
         "requirements-dev.txt": "python",
         "requirements-test.txt": "python",
         "requirements.txt": "python",
@@ -13435,6 +13495,10 @@
         "thumbnails": {
           "collapsed": "./icons/warm/folders/camera.svg",
           "expanded": "./icons/warm/folders/cameraOpen.svg"
+        },
+        ".changeset": {
+          "collapsed": "./icons/warm/folders/changesets.svg",
+          "expanded": "./icons/warm/folders/changesetsOpen.svg"
         },
         ".changesets": {
           "collapsed": "./icons/warm/folders/changesets.svg",
@@ -15524,6 +15588,14 @@
         "readme.md": "readme",
         "readme.rst": "readme",
         "readme.txt": "readme",
+        "renovate.config.cjs": "config",
+        "renovate.config.cts": "config",
+        "renovate.config.js": "config",
+        "renovate.config.mjs": "config",
+        "renovate.config.mts": "config",
+        "renovate.config.ts": "config",
+        "renovate.json": "config",
+        "renovate.json5": "config",
         "requirements-dev.txt": "python",
         "requirements-test.txt": "python",
         "requirements.txt": "python",
@@ -16082,6 +16154,14 @@
         "readme.md": "readme",
         "readme.rst": "readme",
         "readme.txt": "readme",
+        "renovate.config.cjs": "config",
+        "renovate.config.cts": "config",
+        "renovate.config.js": "config",
+        "renovate.config.mjs": "config",
+        "renovate.config.mts": "config",
+        "renovate.config.ts": "config",
+        "renovate.json": "config",
+        "renovate.json5": "config",
         "requirements-dev.txt": "python",
         "requirements-test.txt": "python",
         "requirements.txt": "python",
