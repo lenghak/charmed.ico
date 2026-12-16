@@ -1,11 +1,60 @@
+import { existsSync } from "node:fs";
 import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve, sep } from "node:path";
-import { exit } from "node:process";
+import process from "node:process";
 import { pathToFileURL } from "node:url";
-import { launch } from "puppeteer";
-import { IconVariant } from "~/constants";
-import { listIconPaths } from "./list-icons";
+import { launch } from "puppeteer-core";
+import { IconVariant } from "~/shared/constants";
+import { listIcons } from "./listIcons";
+
+function findBrowser(): string {
+  const fromEnv = process.env.CHROME_PATH ?? process.env.PUPPETEER_EXECUTABLE_PATH;
+  if (fromEnv) {
+    return fromEnv;
+  }
+
+  const candidates =
+    process.platform === "win32"
+      ? [
+          join(process.env.PROGRAMFILES ?? "", "Google", "Chrome", "Application", "chrome.exe"),
+          join(
+            process.env["PROGRAMFILES(X86)"] ?? "",
+            "Google",
+            "Chrome",
+            "Application",
+            "chrome.exe",
+          ),
+          join(process.env.LOCALAPPDATA ?? "", "Google", "Chrome", "Application", "chrome.exe"),
+          join(
+            process.env["PROGRAMFILES(X86)"] ?? "",
+            "Microsoft",
+            "Edge",
+            "Application",
+            "msedge.exe",
+          ),
+          join(process.env.PROGRAMFILES ?? "", "Microsoft", "Edge", "Application", "msedge.exe"),
+        ]
+      : process.platform === "darwin"
+        ? [
+            "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+            "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+            "/Applications/Chromium.app/Contents/MacOS/Chromium",
+          ]
+        : [
+            "/usr/bin/google-chrome",
+            "/usr/bin/google-chrome-stable",
+            "/usr/bin/chromium",
+            "/usr/bin/chromium-browser",
+            "/usr/bin/microsoft-edge",
+          ];
+
+  const browser = candidates.find((candidate) => existsSync(candidate));
+  if (!browser) {
+    throw new Error("No Chrome or Edge found. Set CHROME_PATH to a Chromium-based browser.");
+  }
+  return browser;
+}
 
 const colors = {
   base: { background: "#11151D", foreground: "#DFDFED" },
@@ -17,9 +66,11 @@ const colors = {
 try {
   console.info("Generating previews...");
 
-  const allIcons = await listIconPaths();
-  const fileIcons = allIcons.filter((i) => !i.startsWith("folder_") && !i.startsWith("_"));
-  const folderIcons = allIcons.filter((i) => i.startsWith("folder_") && !i.endsWith("_open.svg"));
+  const allIcons = listIcons();
+  const fileIcons = allIcons.filter((i) => !i.key.startsWith("folder_") && !i.key.startsWith("_"));
+  const folderIcons = allIcons.filter(
+    (i) => i.key.startsWith("folder_") && !i.key.endsWith("_open"),
+  );
 
   function iconPath(icon: string, variant: IconVariant) {
     return `${resolve(join("dist", "themes", variant, "icons", icon))}`;
@@ -74,8 +125,8 @@ try {
                 .map(
                   (i) => `
 								<div class="icon-block">
-									<img class="icon" src="${iconPath(i, variant)}">
-									${i.slice(0, -4)}
+									<img class="icon" src="${iconPath(i.path, variant)}">
+									${i.key}
 								</div>
 							`,
                 )
@@ -86,8 +137,8 @@ try {
                 .map(
                   (i) => `
 								<div class="icon-block">
-									<img class="icon" src="${iconPath(i, variant)}">
-									${i.slice(0, -4)}
+									<img class="icon" src="${iconPath(i.path, variant)}">
+									${i.key}
 								</div>
 							`,
                 )
@@ -100,31 +151,36 @@ try {
   }
 
   const tmp = await mkdtemp(join(tmpdir(), sep));
+  const browser = await launch({
+    executablePath: findBrowser(),
+    args: ["--no-sandbox"],
+  });
 
-  await Promise.all(
-    Object.values(IconVariant).map(async (variant) => {
-      const htmlPath = join(tmp, `${variant}.html`);
-      const screenshotPath = join("assets", `${variant}.webp`) as `${IconVariant}.webp`;
-      await writeFile(htmlPath, generateHtml(variant));
-      const browser = await launch({
-        args: ["--no-sandbox"],
-      });
-      const page = await browser.newPage();
-      await page.goto(pathToFileURL(htmlPath).href);
-      await page.screenshot({
-        type: "webp",
-        path: screenshotPath,
-        fullPage: true,
-        omitBackground: true,
-      });
-      await browser.close();
-    }),
-  );
-
-  await rm(tmp, { recursive: true });
+  try {
+    await Promise.all(
+      Object.values(IconVariant).map(async (variant) => {
+        const htmlPath = join(tmp, `${variant}.html`);
+        const screenshotPath = join("assets", `${variant}.webp`) as `${IconVariant}.webp`;
+        await writeFile(htmlPath, generateHtml(variant));
+        const page = await browser.newPage();
+        await page.goto(pathToFileURL(htmlPath).href);
+        await page.evaluate("document.fonts.ready");
+        await page.screenshot({
+          type: "webp",
+          path: screenshotPath,
+          fullPage: true,
+          omitBackground: true,
+        });
+        await page.close();
+      }),
+    );
+  } finally {
+    await browser.close();
+    await rm(tmp, { recursive: true, force: true });
+  }
 
   console.log("Previews generated.");
 } catch (error) {
   console.error("Preview generation failed: ", error);
-  exit(1);
+  process.exit(1);
 }

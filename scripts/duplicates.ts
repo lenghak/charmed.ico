@@ -1,5 +1,5 @@
 import process from "node:process";
-import { fileIcons, folderIcons } from "~/defaults";
+import { fileIcons, folderIcons } from "~/entities/catalog";
 
 const languageCounts: Record<string, number> = {};
 const fileExtensionCounts: Record<string, number> = {};

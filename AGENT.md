@@ -88,19 +88,20 @@ for the temp clone tools.
 
 ## 5. Naming conventions
 
-- Repo icons: grouped by folder, no hyphens in filenames — every hyphen
-  of the registry key is a folder level (`icons/nest/controller.svg` for
-  key `nest-controller`, `icons/typescript/config.svg`,
-  `icons/code/of/conduct.svg`); single-word icons stay flat at
-  `icons/<name>.svg` (`biome.svg`, `graphql.svg`, `nitro.svg`,
-  `storybook.svg`); folders keep underscore names at the root:
-  `folder_<name>.svg` + `folder_<name>_open.svg`; per-role clones live
-  in `icons/nest/`; test variants follow the same grouping
-  (`icons/test/blue.svg`). Registry keys are unchanged — folder
-  segments joined with `-` (`scripts/list-icons.ts` derives them).
-- Registry entries in `src/defaults/file/icons.ts` /
-  `folder/icons.ts` are keep-sorted (ESLint enforces) and duplicate-free
-  (`bun run check-duplicates`).
+- Repo icons: semantic slices under `icons/` (`folders`, `meta`,
+  `generic`, `languages`, `frameworks`, `tools`, `platforms`, `data`,
+  `test`), max 3 folder levels below `icons/`; folder names are
+  single-word/camelCase with no `-`/`_`. Asset paths are decoupled from
+  registry keys by `src/entities/catalog/manifest.ts`; keys remain
+  kebab-case (`nest-controller`, `code-of-conduct`) and never derive
+  from path punctuation. Folder pairs live in `icons/folders/`
+  (`game.svg` + `gameOpen.svg` for keys `folder_game` / `folder_game_open`).
+- Registry entries live in `src/entities/catalog/fileIcons.ts` /
+  `folderIcons.ts` (keep-sorted, duplicate-free via
+  `bun run check-duplicates`). Source is feature-sliced: `src/app`,
+  `src/entities/catalog`, `src/features/packs`, `src/features/custom`,
+  `src/shared`; scripts are camelCase (`scripts/listIcons.ts`,
+  `scripts/previewSplit.ts`).
 - Visual-review artifacts live **only** in the gitignored `/preview/`
   folder, generically named for all icons (never per-icon ignore lines):
   `preview/<topic>.html`, `preview/contact-<topic>.png`,
@@ -115,7 +116,7 @@ bun run generate          # rebuild dist themes
 bun run check-duplicates  # association duplicates
 bun run check-icons       # SVG structure + palette (0 errors required)
 bun run typecheck
-bunx eslint <changed .ts files>
+bunx oxlint <changed .ts files>
 ```
 
 `scripts/check/icons.ts` encodes the machine rules (viewBox, palette-only

@@ -120,11 +120,14 @@ Recognizability in use always includes the adjacent filename label
 
 ## 4. Production rules
 
-1. Canvas `16×16`, root `fill="none"`, file grouped by folder with no
-   hyphens in the filename — every hyphen of the registry key is a folder
-   level (`icons/nest/controller.svg` for key `nest-controller`); single-word
-   icons stay flat at `icons/<name>.svg`; `folder_<name>.svg` +
-   `folder_<name>_open.svg` stay at the root for folders.
+1. Canvas `16×16`, root `fill="none"`. Assets live in semantic slices
+   under `icons/` (`folders`, `meta`, `generic`, `languages`, `frameworks`,
+   `tools`, `platforms`, `data`, `test`), max three folder levels deep;
+   folder names are single-word or camelCase with no `-`/`_`. Registry keys
+   stay kebab-case and are mapped to asset paths in
+   `src/entities/catalog/manifest.ts` - never derive keys by splitting paths
+   on hyphens. Folder pairs live in `icons/folders/` (`game.svg` +
+   `gameOpen.svg` for keys `folder_game` / `folder_game_open`).
 2. Colours: palette tokens only. Need a new hue? Add the token to
    `scripts/palettes.ts` first — all 4 variants then update automatically.
    Every fill/stroke must be a `basePalette` hex or generation will not
@@ -134,9 +137,12 @@ Recognizability in use always includes the adjacent filename label
 4. Geometry: snap key edges/subpaths to whole or half pixels where the design
    allows (blurry half-pixel edges are the main 16px defect). Keep counters
    and gaps ≥ ~1px.
-5. Register in `src/defaults/file/icons.ts` / `folder/icons.ts`
-   (`/// keep-sorted`), run `bun run check-duplicates`, `bun run check-icons`,
-   `bun run generate`, and `bun run typecheck`.
+5. Register associations in `src/entities/catalog/fileIcons.ts` /
+   `folderIcons.ts` (`/// keep-sorted`) and asset paths in
+   `src/entities/catalog/manifest.ts`; run `bun run check-duplicates`,
+   `bun run check-icons`, `bun run check-architecture`, `bun run check-packs`,
+   `bun run generate`, and `bun run typecheck`. Packs and custom icons follow
+   `docs/packs.md`.
 6. The association engine supports exact filenames, extensions, and
    languageIds only — no globs, paths, or project context. Do not promise
    path-aware icons (e.g. `pages/**/*.vue`) without engine work first, and

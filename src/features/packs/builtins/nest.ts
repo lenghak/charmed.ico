@@ -1,0 +1,36 @@
+import type { IconPackDefinition } from "~/shared/types";
+
+export const nestPack: IconPackDefinition = {
+  associations: {
+    extensions: {
+      "const.ts": "nest-const",
+      "constants.ts": "nest-const",
+      "controller.ts": "nest-controller",
+      "decorator.ts": "nest-decorator",
+      "dto.ts": "nest-dto",
+      "entity.ts": "nest-entity",
+      "enum.ts": "nest-enum",
+      "exception.ts": "nest-exception",
+      "factory.ts": "nest-factory",
+      "filter.ts": "nest-filter",
+      "gateway.ts": "nest-gateway",
+      "guard.ts": "nest-guard",
+      "interceptor.ts": "nest-interceptor",
+      "interface.ts": "nest-interface",
+      "listener.ts": "nest-listener",
+      "middleware.ts": "nest-middleware",
+      "model.ts": "nest-model",
+      "module.ts": "nest",
+      "pipe.ts": "nest-pipe",
+      "processor.ts": "nest-processor",
+      "repository.ts": "nest-repository",
+      "resolver.ts": "nest-resolver",
+      "scheduler.ts": "nest-scheduler",
+      "serializer.ts": "nest-serializer",
+      "service.ts": "nest-service",
+      "strategy.ts": "nest-strategy",
+      "type.ts": "nest-type",
+      "validator.ts": "nest-validator",
+    },
+  },
+};

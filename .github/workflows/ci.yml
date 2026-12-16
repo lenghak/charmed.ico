@@ -45,6 +45,15 @@ jobs:
       - name: Generate icon variants
         run: bun run generate
 
+      - name: Check icon architecture
+        run: bun run check-architecture
+
+      - name: Check icon packs
+        run: bun run check-packs
+
+      - name: Test icon packs
+        run: bun run test
+
       - name: Package extension
         uses: haaleo/publish-vscode-extension@v2.2.0
         with:
