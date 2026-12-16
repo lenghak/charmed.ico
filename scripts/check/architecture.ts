@@ -5,10 +5,12 @@ import process from "node:process";
 import { listIcons } from "../listIcons";
 
 const FOLDER_NAME = /^[a-z][a-zA-Z0-9]*$/;
-const SCAN_ROOTS = ["src", "scripts", "icons"];
+const TS_FILE_NAME = /^[a-z][a-zA-Z0-9]*(?:\.test)?\.ts$/;
+const SCAN_ROOTS = ["src", "scripts", "tests", "icons"];
 const MAX_DEPTH: Record<string, number> = {
   src: 4,
   scripts: 4,
+  tests: 4,
   icons: 4,
 };
 
@@ -17,10 +19,13 @@ const errors: string[] = [];
 async function walk(dir: string, depth: number, root: string) {
   const entries = await readdir(dir, { withFileTypes: true });
   for (const entry of entries) {
+    const relative = join(dir, entry.name);
     if (!entry.isDirectory()) {
+      if (root !== "icons" && entry.name.endsWith(".ts") && !TS_FILE_NAME.test(entry.name)) {
+        errors.push(`${relative}: TypeScript file name must be camelCase`);
+      }
       continue;
     }
-    const relative = join(dir, entry.name);
     if (!FOLDER_NAME.test(entry.name)) {
       errors.push(`${relative}: folder name "${entry.name}" must match /^[a-z][a-zA-Z0-9]*$/`);
     }
@@ -77,5 +82,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `Architecture OK: ${icons.length} manifest icons, ${onDisk.size} files, folder names and depth rules pass.`,
+  `Architecture OK: ${icons.length} manifest icons, ${onDisk.size} files, folder/file names and depth rules pass.`,
 );
