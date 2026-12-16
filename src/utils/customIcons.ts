@@ -1,6 +1,6 @@
 import type { ExtensionContext } from "vscode";
-import type { IconDefinitions } from "~/types";
 import type { IconVariant } from "~/constants";
+import type { IconDefinitions } from "~/types";
 import { extname, isAbsolute } from "node:path";
 import { Uri, workspace } from "vscode";
 
