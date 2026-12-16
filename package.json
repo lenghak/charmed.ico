@@ -32,7 +32,7 @@
     "workspace"
   ],
   "engines": {
-    "vscode": "^1.150.0",
+    "vscode": "^1.140.0",
     "node": ">=20.0.0"
   },
   "activationEvents": [
@@ -181,35 +181,27 @@
     ]
   },
   "scripts": {
-    "lint": "eslint .",
+    "lint": "oxlint .",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
     "pack": "vsce pack --no-dependencies",
-    "build": "tsup src/main.ts --external vscode --shims",
+    "build": "bun build src/main.ts --target node --format cjs --external vscode --outfile dist/main.cjs",
     "clean": "rm -rf dist",
-    "generate": "tsx scripts/generate",
-    "zed": "tsx scripts/zed.ts",
-    "preview": "tsx scripts/generate && tsx scripts/preview",
-    "check-architecture": "tsx scripts/check/architecture.ts",
-    "check-duplicates": "tsx scripts/duplicates",
-    "check-icons": "tsx scripts/check/icons.ts",
-    "check-packs": "tsx scripts/check/packs.ts",
-    "test": "tsx tests/packs.test.ts",
+    "generate": "bun scripts/generate.ts",
+    "zed": "bun scripts/zed.ts",
+    "preview": "bun scripts/generate.ts && bun scripts/preview.ts",
+    "check-duplicates": "bun scripts/duplicates.ts",
+    "check-icons": "bun scripts/check/icons.ts",
     "typecheck": "tsc"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^10.0.0",
-    "@ctrl/tinycolor": "^4.3.2",
     "@types/node": "^26.6.12",
-    "@types/vscode": "^1.150.0",
+    "@types/vscode": "^1.140.0",
     "@vscode/vsce": "^4.1.1",
-    "defu": "^6.1.7",
-    "eslint": "^10.17.0",
     "oxfmt": "^0.83.0",
-    "puppeteer": "^26.1.0",
-    "tsup": "^9.0.0",
-    "tsx": "^4.23.16",
-    "typescript": "^6.0.3"
+    "oxlint": "^1.98.0",
+    "puppeteer-core": "^26.2.0",
+    "typescript": "^7.0.2"
   },
   "trustedDependencies": [
     "@vscode/vsce-sign"

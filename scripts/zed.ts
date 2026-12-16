@@ -2,11 +2,10 @@ import type { Palette } from "./palettes";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import process from "node:process";
-import { TinyColor } from "@ctrl/tinycolor";
 import { folderIcons } from "~/entities/catalog/folderIcons";
 import { resolveIconConfig } from "~/features/packs";
 import { listIcons } from "./listIcons";
-import { basePalette, lightPalette, softPalette } from "./palettes";
+import { basePalette, lightPalette, mixHex, softPalette } from "./palettes";
 
 // Generate the Zed icon theme extension under zed/ from the same sources
 // as the VS Code theme: icons/**/*.svg grouped by folder, the file/folder
@@ -40,9 +39,7 @@ const variants = [
     name: "Charmed Warm",
     appearance: "dark",
     dir: "warm",
-    palette: createPalette((color) => {
-      return new TinyColor(color).mix("#ff4400", 7).toHexString();
-    }),
+    palette: createPalette((color) => mixHex(color, "#ff4400", 7)),
   },
 ] as const;
 

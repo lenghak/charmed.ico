@@ -31,13 +31,13 @@ Icons are never merged on numbers alone. Follow [AGENT.md](AGENT.md) §3 and [do
 1. Research the authoritative source (official product asset first, then Simple Icons/Devicon/Iconify — verify licence/trademark).
 2. Put candidates in `preview/candidates/` only — nothing enters `icons/` yet.
 3. Render a 16px contact sheet on light + dark beside real neighbours, plus a usage preview with real filenames.
-4. A maintainer picks a variant visually; only then register it in `src/entities/catalog/`, run the checks below, and open the PR.
+4. A maintainer picks a variant visually; only then register it in `src/defaults/`, run the checks below, and open the PR.
 
 House rules in brief: palette tokens only (new hue = new token in `scripts/palettes.ts` first), 1.5px stroke unless a documented exception applies, whole/half-pixel snapping, and fidelity order official-mark → optical fit → documented simplification → letter badge last.
 
 ## Code contributions
 
-- Format with oxfmt (2 spaces): `bun run format` — CI enforces `bun run format:check`. Do not hand-maintain formatting; ESLint lints, oxfmt formats.
+- Format with oxfmt (2 spaces): `bun run format` — CI enforces `bun run format:check`. Do not hand-maintain formatting; oxlint lints, oxfmt formats.
 - Keep changes consistent with surrounding style, naming, and structure. One concern per commit.
 - Commits must follow [Conventional Commits](https://www.conventionalcommits.org/) — CI runs `cog check`. Small caps type (`feat:`, `fix:`, `docs:`, `chore:`, `style:`), imperative subject.
 
