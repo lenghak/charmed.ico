@@ -364,9 +364,6 @@ export const fileIcons: FileIcons = {
   "yarn-lock": {
     names: ["yarn.lock"],
   },
-  access: {
-    extensions: ["accdb", "accde", "mdb"],
-  },
   assembly: {
     extensions: [
       "asm",
@@ -731,9 +728,6 @@ export const fileIcons: FileIcons = {
   event: {
     extensions: ["zap", "blink"],
   },
-  excel: {
-    extensions: ["xls", "xlsx", "xlsm", "xltx", "xltm", "xlsb", "ods"],
-  },
   font: {
     extensions: [
       "woff",
@@ -825,10 +819,6 @@ export const fileIcons: FileIcons = {
       ".graphqlrc.yml",
     ],
   },
-  groovy: {
-    languages: ["groovy"],
-    extensions: ["groovy", "gvy", "gy", "gsh"],
-  },
   hcl: {
     languages: ["hcl"],
     extensions: ["hcl"],
@@ -900,39 +890,6 @@ export const fileIcons: FileIcons = {
   javascript: {
     languages: ["javascript"],
     extensions: ["esx", "js", "cjs", "mjs"],
-  },
-  jenkins: {
-    names: ["Jenkinsfile"],
-  },
-  jest: {
-    names: [
-      "jest.config.ts",
-      "jest.config.tsx",
-      "jest.config.lua",
-      "jest.setup.ts",
-      "jest.setup.tsx",
-      "jest.setup.lua",
-      "jest.teardown.ts",
-      "jest.teardown.tsx",
-      "jest.teardown.lua",
-      "jest.config.luau",
-      "jest.setup.luau",
-      "jest.teardown.luau",
-      "jest.config.js",
-      "jest.config.jsx",
-      "jest.setup.js",
-      "jest.setup.jsx",
-      "jest.teardown.js",
-      "jest.teardown.jsx",
-      "jest.config.mjs",
-      "jest.config.mts",
-      "jest.config.cjs",
-      "jest.config.cts",
-      "jest.config.json",
-      ".jestrc",
-      ".jestrc.json",
-      ".jestrc.js",
-    ],
   },
   json: {
     languages: ["json", "jsonl", "jsonc", "hjson", "snippets"],
@@ -1021,10 +978,6 @@ export const fileIcons: FileIcons = {
       "licence.txt",
     ],
   },
-  liquid: {
-    languages: ["liquid"],
-    extensions: ["liquid"],
-  },
   lock: {
     extensions: ["lock"],
   },
@@ -1060,9 +1013,6 @@ export const fileIcons: FileIcons = {
   },
   next: {
     names: ["next.config.js", "next.config.mjs", "next.config.ts", "next.config.mts"],
-  },
-  nginx: {
-    names: ["nginx.conf"],
   },
   nim: {
     languages: ["nim", "nimble"],
@@ -1117,9 +1067,6 @@ export const fileIcons: FileIcons = {
   },
   odin: {
     extensions: ["odin"],
-  },
-  onenote: {
-    extensions: ["one", "onetoc2"],
   },
   openapi: {
     names: [
@@ -1176,9 +1123,6 @@ export const fileIcons: FileIcons = {
     languages: ["php"],
     extensions: ["php", "phtml"],
   },
-  powerpoint: {
-    extensions: ["ppt", "pptx", "pptm", "potx", "potm", "ppsx", "ppsm", "odp"],
-  },
   powershell: {
     languages: ["bat", "powershell"],
     extensions: ["bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"],
@@ -1211,19 +1155,8 @@ export const fileIcons: FileIcons = {
     extensions: ["prisma"],
     names: ["schema.prisma", "prisma.config.ts"],
   },
-  project: {
-    extensions: ["mpp", "mpt", "mpx"],
-  },
   prometheus: {
     names: ["prometheus.yml", "prometheus.yaml"],
-  },
-  proto: {
-    languages: ["proto", "proto3", "protobuf"],
-    extensions: ["proto"],
-  },
-  pug: {
-    languages: ["pug"],
-    extensions: ["pug"],
   },
   python: {
     languages: ["python"],
@@ -1243,18 +1176,6 @@ export const fileIcons: FileIcons = {
   readme: {
     names: ["readme.md", "readme.rst", "readme.txt", "readme"],
   },
-  renovate: {
-    names: [
-      "renovate.json",
-      "renovate.json5",
-      "renovate.config.ts",
-      "renovate.config.js",
-      "renovate.config.mjs",
-      "renovate.config.cts",
-      "renovate.config.mts",
-      "renovate.config.cjs",
-    ],
-  },
   roblox: {
     extensions: ["rbxl", "rbxlx"],
   },
@@ -1266,10 +1187,6 @@ export const fileIcons: FileIcons = {
   rust: {
     languages: ["rust"],
     extensions: ["rs", "ron"],
-  },
-  sbt: {
-    extensions: ["sbt"],
-    names: ["build.sbt", "plugins.sbt"],
   },
   scala: {
     languages: ["scala"],
@@ -1333,10 +1250,6 @@ export const fileIcons: FileIcons = {
       "storybook.lua",
       "storybook.luau",
     ],
-  },
-  stylus: {
-    languages: ["stylus"],
-    extensions: ["styl"],
   },
   svelte: {
     languages: ["svelte"],
@@ -1408,9 +1321,6 @@ export const fileIcons: FileIcons = {
       "m2v",
     ],
   },
-  visio: {
-    extensions: ["vsd", "vsdm", "vsdx", "vssx", "vstx", "vss", "vst"],
-  },
   vite: {
     names: [
       "vite.config.js",
@@ -1461,9 +1371,6 @@ export const fileIcons: FileIcons = {
   },
   wally: {
     names: ["wally.toml"],
-  },
-  word: {
-    extensions: ["doc", "docx", "docm", "dot", "dotx", "dotm", "rtf", "odt"],
   },
   workflow: {
     languages: ["github-actions-workflow"],
