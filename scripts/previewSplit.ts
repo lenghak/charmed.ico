@@ -1,3 +1,4 @@
+import type { IconEntry } from "~/shared/types";
 import { execSync } from "node:child_process";
 import { existsSync, readdirSync } from "node:fs";
 import { mkdtemp, rm, writeFile } from "node:fs/promises";
@@ -6,7 +7,6 @@ import { join, resolve, sep } from "node:path";
 import process from "node:process";
 import { pathToFileURL } from "node:url";
 import { launch } from "puppeteer-core";
-import type { IconEntry } from "~/shared/types";
 import { IconVariant } from "~/shared/constants";
 import { listIcons } from "./listIcons";
 

@@ -1,7 +1,7 @@
-import { listIcons } from "../listIcons";
 import process from "node:process";
 import { builtInPacks } from "~/features/packs";
 import { DEFAULT_ACTIVE_PACKS } from "~/shared/constants";
+import { listIcons } from "../listIcons";
 
 const iconKeys = new Set(listIcons().map((icon) => icon.key));
 const errors: string[] = [];

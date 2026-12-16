@@ -1,8 +1,8 @@
 import type { ExtensionContext } from "vscode";
 import { workspace } from "vscode";
-import { isDefaultConfig, queueSyncThemes, requestThemeSync } from "./app/sync";
 import { CONFIG_ROOT } from "~/shared/constants";
 import { isFreshInstall, promptReload } from "~/shared/interactions";
+import { isDefaultConfig, queueSyncThemes, requestThemeSync } from "./app/sync";
 
 export async function activate(context: ExtensionContext) {
   if ((await isFreshInstall(context)) && !isDefaultConfig()) {

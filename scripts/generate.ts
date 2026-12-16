@@ -3,9 +3,9 @@ import type { IconDefinitions } from "~/shared/types";
 import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { TinyColor } from "@ctrl/tinycolor";
+import { resolveIconConfig } from "~/features/packs";
 import { IconVariant } from "~/shared/constants";
 import { createTheme } from "~/shared/theme";
-import { resolveIconConfig } from "~/features/packs";
 import { listIcons } from "./listIcons";
 import { basePalette, lightPalette, softPalette } from "./palettes";
 

@@ -103,4 +103,4 @@ const cyclic = resolveIconConfig(
 assert.ok(cyclic.diagnostics.some((diagnostic) => diagnostic.level === "error"));
 assert.ok(cyclic.diagnostics.some((diagnostic) => diagnostic.message.includes("circular")));
 
-console.log("packs tests passed");
+console.warn("packs tests passed");
