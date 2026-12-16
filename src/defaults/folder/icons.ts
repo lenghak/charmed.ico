@@ -130,7 +130,6 @@ export const folderIcons: FolderIcons = {
   effects: ["effects", "vfx", "particles"],
   error: ["error", "errors", "exception", "exceptions", "issue", "issues"],
   event: ["event", "events", "remote", "remotes"],
-  examples: ["examples", "example"],
   fonts: ["fonts", "font", "typeface", "typefaces"],
   function: [
     "function",
@@ -193,7 +192,6 @@ export const folderIcons: FolderIcons = {
   ],
   input: ["input", "inputs", "device", "devices", "sensor", "sensors"],
   javascript: ["javascript", "js", "cjs", "esm"],
-  jest: ["jest"],
   json: ["json", "schema", "schemas"],
   layout: ["layout", "layouts", "_layouts", "ui", "uis", "interface", "screen", "screens"],
   lib: ["lib", "libs", "library", "libraries"],
@@ -232,7 +230,6 @@ export const folderIcons: FolderIcons = {
     "common",
     "commons",
   ],
-  moonwave: [".moonwave"],
   node: [],
   nuxt: ["nuxt", ".nuxt"],
   package: ["package", "packages", ".cargo", "pkg", "pkgs", "crate", "crates"],

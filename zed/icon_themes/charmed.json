@@ -751,14 +751,6 @@
           "collapsed": "./icons/base/event.svg",
           "expanded": "./icons/base/folder_event_open.svg"
         },
-        "examples": {
-          "collapsed": "./icons/base/folder_examples.svg",
-          "expanded": "./icons/base/folder_examples_open.svg"
-        },
-        "example": {
-          "collapsed": "./icons/base/folder_examples.svg",
-          "expanded": "./icons/base/folder_examples_open.svg"
-        },
         "fonts": {
           "collapsed": "./icons/base/folder_fonts.svg",
           "expanded": "./icons/base/folder_fonts_open.svg"
@@ -1043,10 +1035,6 @@
           "collapsed": "./icons/base/javascript.svg",
           "expanded": "./icons/base/folder_javascript_open.svg"
         },
-        "jest": {
-          "collapsed": "./icons/base/jest.svg",
-          "expanded": "./icons/base/folder_jest_open.svg"
-        },
         "json": {
           "collapsed": "./icons/base/json.svg",
           "expanded": "./icons/base/folder_json_open.svg"
@@ -1310,10 +1298,6 @@
         "commons": {
           "collapsed": "./icons/base/folder_module.svg",
           "expanded": "./icons/base/folder_module_open.svg"
-        },
-        ".moonwave": {
-          "collapsed": "./icons/base/moonwave.svg",
-          "expanded": "./icons/base/folder_moonwave_open.svg"
         },
         "nuxt": {
           "collapsed": "./icons/base/nuxt.svg",
@@ -2130,33 +2114,6 @@
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
         "jsconfig.json": "javascript-config",
-        "Jenkinsfile": "jenkins",
-        "jest.config.ts": "jest",
-        "jest.config.tsx": "jest",
-        "jest.config.lua": "jest",
-        "jest.setup.ts": "jest",
-        "jest.setup.tsx": "jest",
-        "jest.setup.lua": "jest",
-        "jest.teardown.ts": "jest",
-        "jest.teardown.tsx": "jest",
-        "jest.teardown.lua": "jest",
-        "jest.config.luau": "jest",
-        "jest.setup.luau": "jest",
-        "jest.teardown.luau": "jest",
-        "jest.config.js": "jest",
-        "jest.config.jsx": "jest",
-        "jest.setup.js": "jest",
-        "jest.setup.jsx": "jest",
-        "jest.teardown.js": "jest",
-        "jest.teardown.jsx": "jest",
-        "jest.config.mjs": "jest",
-        "jest.config.mts": "jest",
-        "jest.config.cjs": "jest",
-        "jest.config.cts": "jest",
-        "jest.config.json": "jest",
-        ".jestrc": "jest",
-        ".jestrc.json": "jest",
-        ".jestrc.js": "jest",
         ".jscsrc": "json",
         ".jshintrc": "json",
         ".jsbeautifyrc": "json",
@@ -2238,7 +2195,6 @@
         "next.config.mjs": "next",
         "next.config.ts": "next",
         "next.config.mts": "next",
-        "nginx.conf": "nginx",
         "nitro.config.ts": "nitro",
         "nitro.config.js": "nitro",
         "nitro.config.mjs": "nitro",
@@ -2340,14 +2296,6 @@
         "readme.rst": "readme",
         "readme.txt": "readme",
         "readme": "readme",
-        "renovate.json": "renovate",
-        "renovate.json5": "renovate",
-        "renovate.config.ts": "renovate",
-        "renovate.config.js": "renovate",
-        "renovate.config.mjs": "renovate",
-        "renovate.config.cts": "renovate",
-        "renovate.config.mts": "renovate",
-        "renovate.config.cjs": "renovate",
         "asphalt.toml": "roblox-config",
         "tarmac.toml": "roblox-config",
         "mantle.yml": "roblox-config",
@@ -2360,8 +2308,6 @@
         "rust-toolchain.toml": "rust-config",
         "clippy.toml": "rust-config",
         "rust-toolchain": "rust-config",
-        "build.sbt": "sbt",
-        "plugins.sbt": "sbt",
         "security.md": "security",
         "security.txt": "security",
         "security": "security",
@@ -2469,9 +2415,6 @@
         "yarn.lock": "yarn-lock"
       },
       "file_suffixes": {
-        "accdb": "access",
-        "accde": "access",
-        "mdb": "access",
         "asm": "assembly",
         "a51": "assembly",
         "inc": "assembly",
@@ -2537,6 +2480,10 @@
         "changes.md": "changelog",
         "changes.rst": "changelog",
         "changes.txt": "changelog",
+        "clj": "clojure",
+        "cljs": "clojure",
+        "cljc": "clojure",
+        "edn": "clojure",
         "CMakeLists.txt": "cmake",
         "CMakeCache.txt": "cmake",
         "cmake": "cmake",
@@ -2804,13 +2751,6 @@
         "eslint.config.mts": "eslint",
         "zap": "event",
         "blink": "event",
-        "xls": "excel",
-        "xlsx": "excel",
-        "xlsm": "excel",
-        "xltx": "excel",
-        "xltm": "excel",
-        "xlsb": "excel",
-        "ods": "excel",
         "woff": "font",
         "woff2": "font",
         "ttf": "font",
@@ -2904,10 +2844,6 @@
         "graphql": "graphql",
         "gql": "graphql",
         "graphqls": "graphql",
-        "groovy": "groovy",
-        "gvy": "groovy",
-        "gy": "groovy",
-        "gsh": "groovy",
         "hcl": "hcl",
         "htm": "html",
         "html": "html",
@@ -2980,33 +2916,6 @@
         "js.map": "javascript-config",
         "mjs.map": "javascript-config",
         "cjs.map": "javascript-config",
-        "Jenkinsfile": "jenkins",
-        "jest.config.ts": "jest",
-        "jest.config.tsx": "jest",
-        "jest.config.lua": "jest",
-        "jest.setup.ts": "jest",
-        "jest.setup.tsx": "jest",
-        "jest.setup.lua": "jest",
-        "jest.teardown.ts": "jest",
-        "jest.teardown.tsx": "jest",
-        "jest.teardown.lua": "jest",
-        "jest.config.luau": "jest",
-        "jest.setup.luau": "jest",
-        "jest.teardown.luau": "jest",
-        "jest.config.js": "jest",
-        "jest.config.jsx": "jest",
-        "jest.setup.js": "jest",
-        "jest.setup.jsx": "jest",
-        "jest.teardown.js": "jest",
-        "jest.teardown.jsx": "jest",
-        "jest.config.mjs": "jest",
-        "jest.config.mts": "jest",
-        "jest.config.cjs": "jest",
-        "jest.config.cts": "jest",
-        "jest.config.json": "jest",
-        ".jestrc": "jest",
-        ".jestrc.json": "jest",
-        ".jestrc.js": "jest",
         ".jscsrc": "json",
         ".jshintrc": "json",
         ".jsbeautifyrc": "json",
@@ -3080,7 +2989,6 @@
         "cert": "license",
         "crt": "license",
         "pfx": "license",
-        "liquid": "liquid",
         "lock": "lock",
         "lua": "lua",
         ".luacheckrc": "lua-config",
@@ -3154,7 +3062,6 @@
         "next.config.mjs": "next",
         "next.config.ts": "next",
         "next.config.mts": "next",
-        "nginx.conf": "nginx",
         "nim": "nim",
         "nims": "nim",
         "nimble": "nim",
@@ -3189,8 +3096,6 @@
         "m": "objc",
         "mm": "objc",
         "odin": "odin",
-        "one": "onenote",
-        "onetoc2": "onenote",
         "openapi.yaml": "openapi",
         "openapi.json": "openapi",
         "openapi.yml": "openapi",
@@ -3252,14 +3157,6 @@
         "pm6": "perl",
         "php": "php",
         "phtml": "php",
-        "ppt": "powerpoint",
-        "pptx": "powerpoint",
-        "pptm": "powerpoint",
-        "potx": "powerpoint",
-        "potm": "powerpoint",
-        "ppsx": "powerpoint",
-        "ppsm": "powerpoint",
-        "odp": "powerpoint",
         "bat": "powershell",
         "cmd": "powershell",
         "ps1": "powershell",
@@ -3290,13 +3187,8 @@
         "schema.prisma": "prisma",
         "prisma.config.ts": "prisma",
         "prisma": "prisma",
-        "mpp": "project",
-        "mpt": "project",
-        "mpx": "project",
         "prometheus.yml": "prometheus",
         "prometheus.yaml": "prometheus",
-        "proto": "proto",
-        "pug": "pug",
         "pyproject.toml": "python",
         "requirements.txt": "python",
         "requirements-dev.txt": "python",
@@ -3312,14 +3204,6 @@
         "readme.rst": "readme",
         "readme.txt": "readme",
         "readme": "readme",
-        "renovate.json": "renovate",
-        "renovate.json5": "renovate",
-        "renovate.config.ts": "renovate",
-        "renovate.config.js": "renovate",
-        "renovate.config.mjs": "renovate",
-        "renovate.config.cts": "renovate",
-        "renovate.config.mts": "renovate",
-        "renovate.config.cjs": "renovate",
         "rbxl": "roblox",
         "rbxlx": "roblox",
         "asphalt.toml": "roblox-config",
@@ -3349,9 +3233,6 @@
         "rust-toolchain.toml": "rust-config",
         "clippy.toml": "rust-config",
         "rust-toolchain": "rust-config",
-        "build.sbt": "sbt",
-        "plugins.sbt": "sbt",
-        "sbt": "sbt",
         "scala": "scala",
         "sc": "scala",
         "scss": "scss",
@@ -3407,7 +3288,6 @@
         "story.luau": "storybook",
         "storybook.lua": "storybook",
         "storybook.luau": "storybook",
-        "styl": "stylus",
         "svelte.config.js": "svelte",
         "svelte.config.ts": "svelte",
         "svelte.config.cjs": "svelte",
@@ -3540,13 +3420,6 @@
         "mpe": "video",
         "mpv": "video",
         "m2v": "video",
-        "vsd": "visio",
-        "vsdm": "visio",
-        "vsdx": "visio",
-        "vssx": "visio",
-        "vstx": "visio",
-        "vss": "visio",
-        "vst": "visio",
         "csproj": "visual-studio",
         "ruleset": "visual-studio",
         "sln": "visual-studio",
@@ -3593,14 +3466,6 @@
         "wally.lock": "wally-lock",
         "wasm": "web-assembly",
         "wat": "web-assembly",
-        "doc": "word",
-        "docx": "word",
-        "docm": "word",
-        "dot": "word",
-        "dotx": "word",
-        "dotm": "word",
-        "rtf": "word",
-        "odt": "word",
         "dependabot.yml": "workflow",
         "workflows/yml": "workflow",
         "workflows/yaml": "workflow",
@@ -3664,9 +3529,6 @@
         "_folder_open": {
           "path": "./icons/base/_folder_open.svg"
         },
-        "access": {
-          "path": "./icons/base/access.svg"
-        },
         "assembly": {
           "path": "./icons/base/assembly.svg"
         },
@@ -3699,6 +3561,9 @@
         },
         "changelog": {
           "path": "./icons/base/changelog.svg"
+        },
+        "clojure": {
+          "path": "./icons/base/clojure.svg"
         },
         "cmake": {
           "path": "./icons/base/cmake.svg"
@@ -3747,9 +3612,6 @@
         },
         "event": {
           "path": "./icons/base/event.svg"
-        },
-        "excel": {
-          "path": "./icons/base/excel.svg"
         },
         "folder_admin": {
           "path": "./icons/base/folder_admin.svg"
@@ -3901,12 +3763,6 @@
         "folder_event_open": {
           "path": "./icons/base/folder_event_open.svg"
         },
-        "folder_examples": {
-          "path": "./icons/base/folder_examples.svg"
-        },
-        "folder_examples_open": {
-          "path": "./icons/base/folder_examples_open.svg"
-        },
         "folder_fonts": {
           "path": "./icons/base/folder_fonts.svg"
         },
@@ -3954,12 +3810,6 @@
         },
         "folder_javascript_open": {
           "path": "./icons/base/folder_javascript_open.svg"
-        },
-        "folder_jest": {
-          "path": "./icons/base/folder_jest.svg"
-        },
-        "folder_jest_open": {
-          "path": "./icons/base/folder_jest_open.svg"
         },
         "folder_json": {
           "path": "./icons/base/folder_json.svg"
@@ -4014,12 +3864,6 @@
         },
         "folder_module_open": {
           "path": "./icons/base/folder_module_open.svg"
-        },
-        "folder_moonwave": {
-          "path": "./icons/base/folder_moonwave.svg"
-        },
-        "folder_moonwave_open": {
-          "path": "./icons/base/folder_moonwave_open.svg"
         },
         "folder_node": {
           "path": "./icons/base/folder_node.svg"
@@ -4201,9 +4045,6 @@
         "graphql": {
           "path": "./icons/base/graphql.svg"
         },
-        "groovy": {
-          "path": "./icons/base/groovy.svg"
-        },
         "hcl": {
           "path": "./icons/base/hcl.svg"
         },
@@ -4221,12 +4062,6 @@
         },
         "javascript-config": {
           "path": "./icons/base/javascript/config.svg"
-        },
-        "jenkins": {
-          "path": "./icons/base/jenkins.svg"
-        },
-        "jest": {
-          "path": "./icons/base/jest.svg"
         },
         "json": {
           "path": "./icons/base/json.svg"
@@ -4251,9 +4086,6 @@
         },
         "license": {
           "path": "./icons/base/license.svg"
-        },
-        "liquid": {
-          "path": "./icons/base/liquid.svg"
         },
         "lock": {
           "path": "./icons/base/lock.svg"
@@ -4372,9 +4204,6 @@
         "next": {
           "path": "./icons/base/next.svg"
         },
-        "nginx": {
-          "path": "./icons/base/nginx.svg"
-        },
         "nim": {
           "path": "./icons/base/nim.svg"
         },
@@ -4402,9 +4231,6 @@
         "odin": {
           "path": "./icons/base/odin.svg"
         },
-        "onenote": {
-          "path": "./icons/base/onenote.svg"
-        },
         "openapi": {
           "path": "./icons/base/openapi.svg"
         },
@@ -4426,9 +4252,6 @@
         "php": {
           "path": "./icons/base/php.svg"
         },
-        "powerpoint": {
-          "path": "./icons/base/powerpoint.svg"
-        },
         "powershell": {
           "path": "./icons/base/powershell.svg"
         },
@@ -4438,17 +4261,8 @@
         "prisma": {
           "path": "./icons/base/prisma.svg"
         },
-        "project": {
-          "path": "./icons/base/project.svg"
-        },
         "prometheus": {
           "path": "./icons/base/prometheus.svg"
-        },
-        "proto": {
-          "path": "./icons/base/proto.svg"
-        },
-        "pug": {
-          "path": "./icons/base/pug.svg"
         },
         "python": {
           "path": "./icons/base/python.svg"
@@ -4461,9 +4275,6 @@
         },
         "readme": {
           "path": "./icons/base/readme.svg"
-        },
-        "renovate": {
-          "path": "./icons/base/renovate.svg"
         },
         "roblox": {
           "path": "./icons/base/roblox.svg"
@@ -4486,9 +4297,6 @@
         "rust-config": {
           "path": "./icons/base/rust/config.svg"
         },
-        "sbt": {
-          "path": "./icons/base/sbt.svg"
-        },
         "scala": {
           "path": "./icons/base/scala.svg"
         },
@@ -4506,9 +4314,6 @@
         },
         "storybook": {
           "path": "./icons/base/storybook.svg"
-        },
-        "stylus": {
-          "path": "./icons/base/stylus.svg"
         },
         "svelte": {
           "path": "./icons/base/svelte.svg"
@@ -4555,9 +4360,6 @@
         "video": {
           "path": "./icons/base/video.svg"
         },
-        "visio": {
-          "path": "./icons/base/visio.svg"
-        },
         "visual-studio": {
           "path": "./icons/base/visual/studio.svg"
         },
@@ -4581,9 +4383,6 @@
         },
         "web-assembly": {
           "path": "./icons/base/web/assembly.svg"
-        },
-        "word": {
-          "path": "./icons/base/word.svg"
         },
         "workflow": {
           "path": "./icons/base/workflow.svg"
@@ -5359,14 +5158,6 @@
           "collapsed": "./icons/light/event.svg",
           "expanded": "./icons/light/folder_event_open.svg"
         },
-        "examples": {
-          "collapsed": "./icons/light/folder_examples.svg",
-          "expanded": "./icons/light/folder_examples_open.svg"
-        },
-        "example": {
-          "collapsed": "./icons/light/folder_examples.svg",
-          "expanded": "./icons/light/folder_examples_open.svg"
-        },
         "fonts": {
           "collapsed": "./icons/light/folder_fonts.svg",
           "expanded": "./icons/light/folder_fonts_open.svg"
@@ -5651,10 +5442,6 @@
           "collapsed": "./icons/light/javascript.svg",
           "expanded": "./icons/light/folder_javascript_open.svg"
         },
-        "jest": {
-          "collapsed": "./icons/light/jest.svg",
-          "expanded": "./icons/light/folder_jest_open.svg"
-        },
         "json": {
           "collapsed": "./icons/light/json.svg",
           "expanded": "./icons/light/folder_json_open.svg"
@@ -5918,10 +5705,6 @@
         "commons": {
           "collapsed": "./icons/light/folder_module.svg",
           "expanded": "./icons/light/folder_module_open.svg"
-        },
-        ".moonwave": {
-          "collapsed": "./icons/light/moonwave.svg",
-          "expanded": "./icons/light/folder_moonwave_open.svg"
         },
         "nuxt": {
           "collapsed": "./icons/light/nuxt.svg",
@@ -6738,33 +6521,6 @@
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
         "jsconfig.json": "javascript-config",
-        "Jenkinsfile": "jenkins",
-        "jest.config.ts": "jest",
-        "jest.config.tsx": "jest",
-        "jest.config.lua": "jest",
-        "jest.setup.ts": "jest",
-        "jest.setup.tsx": "jest",
-        "jest.setup.lua": "jest",
-        "jest.teardown.ts": "jest",
-        "jest.teardown.tsx": "jest",
-        "jest.teardown.lua": "jest",
-        "jest.config.luau": "jest",
-        "jest.setup.luau": "jest",
-        "jest.teardown.luau": "jest",
-        "jest.config.js": "jest",
-        "jest.config.jsx": "jest",
-        "jest.setup.js": "jest",
-        "jest.setup.jsx": "jest",
-        "jest.teardown.js": "jest",
-        "jest.teardown.jsx": "jest",
-        "jest.config.mjs": "jest",
-        "jest.config.mts": "jest",
-        "jest.config.cjs": "jest",
-        "jest.config.cts": "jest",
-        "jest.config.json": "jest",
-        ".jestrc": "jest",
-        ".jestrc.json": "jest",
-        ".jestrc.js": "jest",
         ".jscsrc": "json",
         ".jshintrc": "json",
         ".jsbeautifyrc": "json",
@@ -6846,7 +6602,6 @@
         "next.config.mjs": "next",
         "next.config.ts": "next",
         "next.config.mts": "next",
-        "nginx.conf": "nginx",
         "nitro.config.ts": "nitro",
         "nitro.config.js": "nitro",
         "nitro.config.mjs": "nitro",
@@ -6948,14 +6703,6 @@
         "readme.rst": "readme",
         "readme.txt": "readme",
         "readme": "readme",
-        "renovate.json": "renovate",
-        "renovate.json5": "renovate",
-        "renovate.config.ts": "renovate",
-        "renovate.config.js": "renovate",
-        "renovate.config.mjs": "renovate",
-        "renovate.config.cts": "renovate",
-        "renovate.config.mts": "renovate",
-        "renovate.config.cjs": "renovate",
         "asphalt.toml": "roblox-config",
         "tarmac.toml": "roblox-config",
         "mantle.yml": "roblox-config",
@@ -6968,8 +6715,6 @@
         "rust-toolchain.toml": "rust-config",
         "clippy.toml": "rust-config",
         "rust-toolchain": "rust-config",
-        "build.sbt": "sbt",
-        "plugins.sbt": "sbt",
         "security.md": "security",
         "security.txt": "security",
         "security": "security",
@@ -7077,9 +6822,6 @@
         "yarn.lock": "yarn-lock"
       },
       "file_suffixes": {
-        "accdb": "access",
-        "accde": "access",
-        "mdb": "access",
         "asm": "assembly",
         "a51": "assembly",
         "inc": "assembly",
@@ -7145,6 +6887,10 @@
         "changes.md": "changelog",
         "changes.rst": "changelog",
         "changes.txt": "changelog",
+        "clj": "clojure",
+        "cljs": "clojure",
+        "cljc": "clojure",
+        "edn": "clojure",
         "CMakeLists.txt": "cmake",
         "CMakeCache.txt": "cmake",
         "cmake": "cmake",
@@ -7412,13 +7158,6 @@
         "eslint.config.mts": "eslint",
         "zap": "event",
         "blink": "event",
-        "xls": "excel",
-        "xlsx": "excel",
-        "xlsm": "excel",
-        "xltx": "excel",
-        "xltm": "excel",
-        "xlsb": "excel",
-        "ods": "excel",
         "woff": "font",
         "woff2": "font",
         "ttf": "font",
@@ -7512,10 +7251,6 @@
         "graphql": "graphql",
         "gql": "graphql",
         "graphqls": "graphql",
-        "groovy": "groovy",
-        "gvy": "groovy",
-        "gy": "groovy",
-        "gsh": "groovy",
         "hcl": "hcl",
         "htm": "html",
         "html": "html",
@@ -7588,33 +7323,6 @@
         "js.map": "javascript-config",
         "mjs.map": "javascript-config",
         "cjs.map": "javascript-config",
-        "Jenkinsfile": "jenkins",
-        "jest.config.ts": "jest",
-        "jest.config.tsx": "jest",
-        "jest.config.lua": "jest",
-        "jest.setup.ts": "jest",
-        "jest.setup.tsx": "jest",
-        "jest.setup.lua": "jest",
-        "jest.teardown.ts": "jest",
-        "jest.teardown.tsx": "jest",
-        "jest.teardown.lua": "jest",
-        "jest.config.luau": "jest",
-        "jest.setup.luau": "jest",
-        "jest.teardown.luau": "jest",
-        "jest.config.js": "jest",
-        "jest.config.jsx": "jest",
-        "jest.setup.js": "jest",
-        "jest.setup.jsx": "jest",
-        "jest.teardown.js": "jest",
-        "jest.teardown.jsx": "jest",
-        "jest.config.mjs": "jest",
-        "jest.config.mts": "jest",
-        "jest.config.cjs": "jest",
-        "jest.config.cts": "jest",
-        "jest.config.json": "jest",
-        ".jestrc": "jest",
-        ".jestrc.json": "jest",
-        ".jestrc.js": "jest",
         ".jscsrc": "json",
         ".jshintrc": "json",
         ".jsbeautifyrc": "json",
@@ -7688,7 +7396,6 @@
         "cert": "license",
         "crt": "license",
         "pfx": "license",
-        "liquid": "liquid",
         "lock": "lock",
         "lua": "lua",
         ".luacheckrc": "lua-config",
@@ -7762,7 +7469,6 @@
         "next.config.mjs": "next",
         "next.config.ts": "next",
         "next.config.mts": "next",
-        "nginx.conf": "nginx",
         "nim": "nim",
         "nims": "nim",
         "nimble": "nim",
@@ -7797,8 +7503,6 @@
         "m": "objc",
         "mm": "objc",
         "odin": "odin",
-        "one": "onenote",
-        "onetoc2": "onenote",
         "openapi.yaml": "openapi",
         "openapi.json": "openapi",
         "openapi.yml": "openapi",
@@ -7860,14 +7564,6 @@
         "pm6": "perl",
         "php": "php",
         "phtml": "php",
-        "ppt": "powerpoint",
-        "pptx": "powerpoint",
-        "pptm": "powerpoint",
-        "potx": "powerpoint",
-        "potm": "powerpoint",
-        "ppsx": "powerpoint",
-        "ppsm": "powerpoint",
-        "odp": "powerpoint",
         "bat": "powershell",
         "cmd": "powershell",
         "ps1": "powershell",
@@ -7898,13 +7594,8 @@
         "schema.prisma": "prisma",
         "prisma.config.ts": "prisma",
         "prisma": "prisma",
-        "mpp": "project",
-        "mpt": "project",
-        "mpx": "project",
         "prometheus.yml": "prometheus",
         "prometheus.yaml": "prometheus",
-        "proto": "proto",
-        "pug": "pug",
         "pyproject.toml": "python",
         "requirements.txt": "python",
         "requirements-dev.txt": "python",
@@ -7920,14 +7611,6 @@
         "readme.rst": "readme",
         "readme.txt": "readme",
         "readme": "readme",
-        "renovate.json": "renovate",
-        "renovate.json5": "renovate",
-        "renovate.config.ts": "renovate",
-        "renovate.config.js": "renovate",
-        "renovate.config.mjs": "renovate",
-        "renovate.config.cts": "renovate",
-        "renovate.config.mts": "renovate",
-        "renovate.config.cjs": "renovate",
         "rbxl": "roblox",
         "rbxlx": "roblox",
         "asphalt.toml": "roblox-config",
@@ -7957,9 +7640,6 @@
         "rust-toolchain.toml": "rust-config",
         "clippy.toml": "rust-config",
         "rust-toolchain": "rust-config",
-        "build.sbt": "sbt",
-        "plugins.sbt": "sbt",
-        "sbt": "sbt",
         "scala": "scala",
         "sc": "scala",
         "scss": "scss",
@@ -8015,7 +7695,6 @@
         "story.luau": "storybook",
         "storybook.lua": "storybook",
         "storybook.luau": "storybook",
-        "styl": "stylus",
         "svelte.config.js": "svelte",
         "svelte.config.ts": "svelte",
         "svelte.config.cjs": "svelte",
@@ -8148,13 +7827,6 @@
         "mpe": "video",
         "mpv": "video",
         "m2v": "video",
-        "vsd": "visio",
-        "vsdm": "visio",
-        "vsdx": "visio",
-        "vssx": "visio",
-        "vstx": "visio",
-        "vss": "visio",
-        "vst": "visio",
         "csproj": "visual-studio",
         "ruleset": "visual-studio",
         "sln": "visual-studio",
@@ -8201,14 +7873,6 @@
         "wally.lock": "wally-lock",
         "wasm": "web-assembly",
         "wat": "web-assembly",
-        "doc": "word",
-        "docx": "word",
-        "docm": "word",
-        "dot": "word",
-        "dotx": "word",
-        "dotm": "word",
-        "rtf": "word",
-        "odt": "word",
         "dependabot.yml": "workflow",
         "workflows/yml": "workflow",
         "workflows/yaml": "workflow",
@@ -8272,9 +7936,6 @@
         "_folder_open": {
           "path": "./icons/light/_folder_open.svg"
         },
-        "access": {
-          "path": "./icons/light/access.svg"
-        },
         "assembly": {
           "path": "./icons/light/assembly.svg"
         },
@@ -8307,6 +7968,9 @@
         },
         "changelog": {
           "path": "./icons/light/changelog.svg"
+        },
+        "clojure": {
+          "path": "./icons/light/clojure.svg"
         },
         "cmake": {
           "path": "./icons/light/cmake.svg"
@@ -8355,9 +8019,6 @@
         },
         "event": {
           "path": "./icons/light/event.svg"
-        },
-        "excel": {
-          "path": "./icons/light/excel.svg"
         },
         "folder_admin": {
           "path": "./icons/light/folder_admin.svg"
@@ -8509,12 +8170,6 @@
         "folder_event_open": {
           "path": "./icons/light/folder_event_open.svg"
         },
-        "folder_examples": {
-          "path": "./icons/light/folder_examples.svg"
-        },
-        "folder_examples_open": {
-          "path": "./icons/light/folder_examples_open.svg"
-        },
         "folder_fonts": {
           "path": "./icons/light/folder_fonts.svg"
         },
@@ -8562,12 +8217,6 @@
         },
         "folder_javascript_open": {
           "path": "./icons/light/folder_javascript_open.svg"
-        },
-        "folder_jest": {
-          "path": "./icons/light/folder_jest.svg"
-        },
-        "folder_jest_open": {
-          "path": "./icons/light/folder_jest_open.svg"
         },
         "folder_json": {
           "path": "./icons/light/folder_json.svg"
@@ -8622,12 +8271,6 @@
         },
         "folder_module_open": {
           "path": "./icons/light/folder_module_open.svg"
-        },
-        "folder_moonwave": {
-          "path": "./icons/light/folder_moonwave.svg"
-        },
-        "folder_moonwave_open": {
-          "path": "./icons/light/folder_moonwave_open.svg"
         },
         "folder_node": {
           "path": "./icons/light/folder_node.svg"
@@ -8809,9 +8452,6 @@
         "graphql": {
           "path": "./icons/light/graphql.svg"
         },
-        "groovy": {
-          "path": "./icons/light/groovy.svg"
-        },
         "hcl": {
           "path": "./icons/light/hcl.svg"
         },
@@ -8829,12 +8469,6 @@
         },
         "javascript-config": {
           "path": "./icons/light/javascript/config.svg"
-        },
-        "jenkins": {
-          "path": "./icons/light/jenkins.svg"
-        },
-        "jest": {
-          "path": "./icons/light/jest.svg"
         },
         "json": {
           "path": "./icons/light/json.svg"
@@ -8859,9 +8493,6 @@
         },
         "license": {
           "path": "./icons/light/license.svg"
-        },
-        "liquid": {
-          "path": "./icons/light/liquid.svg"
         },
         "lock": {
           "path": "./icons/light/lock.svg"
@@ -8980,9 +8611,6 @@
         "next": {
           "path": "./icons/light/next.svg"
         },
-        "nginx": {
-          "path": "./icons/light/nginx.svg"
-        },
         "nim": {
           "path": "./icons/light/nim.svg"
         },
@@ -9010,9 +8638,6 @@
         "odin": {
           "path": "./icons/light/odin.svg"
         },
-        "onenote": {
-          "path": "./icons/light/onenote.svg"
-        },
         "openapi": {
           "path": "./icons/light/openapi.svg"
         },
@@ -9034,9 +8659,6 @@
         "php": {
           "path": "./icons/light/php.svg"
         },
-        "powerpoint": {
-          "path": "./icons/light/powerpoint.svg"
-        },
         "powershell": {
           "path": "./icons/light/powershell.svg"
         },
@@ -9046,17 +8668,8 @@
         "prisma": {
           "path": "./icons/light/prisma.svg"
         },
-        "project": {
-          "path": "./icons/light/project.svg"
-        },
         "prometheus": {
           "path": "./icons/light/prometheus.svg"
-        },
-        "proto": {
-          "path": "./icons/light/proto.svg"
-        },
-        "pug": {
-          "path": "./icons/light/pug.svg"
         },
         "python": {
           "path": "./icons/light/python.svg"
@@ -9069,9 +8682,6 @@
         },
         "readme": {
           "path": "./icons/light/readme.svg"
-        },
-        "renovate": {
-          "path": "./icons/light/renovate.svg"
         },
         "roblox": {
           "path": "./icons/light/roblox.svg"
@@ -9094,9 +8704,6 @@
         "rust-config": {
           "path": "./icons/light/rust/config.svg"
         },
-        "sbt": {
-          "path": "./icons/light/sbt.svg"
-        },
         "scala": {
           "path": "./icons/light/scala.svg"
         },
@@ -9114,9 +8721,6 @@
         },
         "storybook": {
           "path": "./icons/light/storybook.svg"
-        },
-        "stylus": {
-          "path": "./icons/light/stylus.svg"
         },
         "svelte": {
           "path": "./icons/light/svelte.svg"
@@ -9163,9 +8767,6 @@
         "video": {
           "path": "./icons/light/video.svg"
         },
-        "visio": {
-          "path": "./icons/light/visio.svg"
-        },
         "visual-studio": {
           "path": "./icons/light/visual/studio.svg"
         },
@@ -9189,9 +8790,6 @@
         },
         "web-assembly": {
           "path": "./icons/light/web/assembly.svg"
-        },
-        "word": {
-          "path": "./icons/light/word.svg"
         },
         "workflow": {
           "path": "./icons/light/workflow.svg"
@@ -9967,14 +9565,6 @@
           "collapsed": "./icons/soft/event.svg",
           "expanded": "./icons/soft/folder_event_open.svg"
         },
-        "examples": {
-          "collapsed": "./icons/soft/folder_examples.svg",
-          "expanded": "./icons/soft/folder_examples_open.svg"
-        },
-        "example": {
-          "collapsed": "./icons/soft/folder_examples.svg",
-          "expanded": "./icons/soft/folder_examples_open.svg"
-        },
         "fonts": {
           "collapsed": "./icons/soft/folder_fonts.svg",
           "expanded": "./icons/soft/folder_fonts_open.svg"
@@ -10259,10 +9849,6 @@
           "collapsed": "./icons/soft/javascript.svg",
           "expanded": "./icons/soft/folder_javascript_open.svg"
         },
-        "jest": {
-          "collapsed": "./icons/soft/jest.svg",
-          "expanded": "./icons/soft/folder_jest_open.svg"
-        },
         "json": {
           "collapsed": "./icons/soft/json.svg",
           "expanded": "./icons/soft/folder_json_open.svg"
@@ -10526,10 +10112,6 @@
         "commons": {
           "collapsed": "./icons/soft/folder_module.svg",
           "expanded": "./icons/soft/folder_module_open.svg"
-        },
-        ".moonwave": {
-          "collapsed": "./icons/soft/moonwave.svg",
-          "expanded": "./icons/soft/folder_moonwave_open.svg"
         },
         "nuxt": {
           "collapsed": "./icons/soft/nuxt.svg",
@@ -11346,33 +10928,6 @@
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
         "jsconfig.json": "javascript-config",
-        "Jenkinsfile": "jenkins",
-        "jest.config.ts": "jest",
-        "jest.config.tsx": "jest",
-        "jest.config.lua": "jest",
-        "jest.setup.ts": "jest",
-        "jest.setup.tsx": "jest",
-        "jest.setup.lua": "jest",
-        "jest.teardown.ts": "jest",
-        "jest.teardown.tsx": "jest",
-        "jest.teardown.lua": "jest",
-        "jest.config.luau": "jest",
-        "jest.setup.luau": "jest",
-        "jest.teardown.luau": "jest",
-        "jest.config.js": "jest",
-        "jest.config.jsx": "jest",
-        "jest.setup.js": "jest",
-        "jest.setup.jsx": "jest",
-        "jest.teardown.js": "jest",
-        "jest.teardown.jsx": "jest",
-        "jest.config.mjs": "jest",
-        "jest.config.mts": "jest",
-        "jest.config.cjs": "jest",
-        "jest.config.cts": "jest",
-        "jest.config.json": "jest",
-        ".jestrc": "jest",
-        ".jestrc.json": "jest",
-        ".jestrc.js": "jest",
         ".jscsrc": "json",
         ".jshintrc": "json",
         ".jsbeautifyrc": "json",
@@ -11454,7 +11009,6 @@
         "next.config.mjs": "next",
         "next.config.ts": "next",
         "next.config.mts": "next",
-        "nginx.conf": "nginx",
         "nitro.config.ts": "nitro",
         "nitro.config.js": "nitro",
         "nitro.config.mjs": "nitro",
@@ -11556,14 +11110,6 @@
         "readme.rst": "readme",
         "readme.txt": "readme",
         "readme": "readme",
-        "renovate.json": "renovate",
-        "renovate.json5": "renovate",
-        "renovate.config.ts": "renovate",
-        "renovate.config.js": "renovate",
-        "renovate.config.mjs": "renovate",
-        "renovate.config.cts": "renovate",
-        "renovate.config.mts": "renovate",
-        "renovate.config.cjs": "renovate",
         "asphalt.toml": "roblox-config",
         "tarmac.toml": "roblox-config",
         "mantle.yml": "roblox-config",
@@ -11576,8 +11122,6 @@
         "rust-toolchain.toml": "rust-config",
         "clippy.toml": "rust-config",
         "rust-toolchain": "rust-config",
-        "build.sbt": "sbt",
-        "plugins.sbt": "sbt",
         "security.md": "security",
         "security.txt": "security",
         "security": "security",
@@ -11685,9 +11229,6 @@
         "yarn.lock": "yarn-lock"
       },
       "file_suffixes": {
-        "accdb": "access",
-        "accde": "access",
-        "mdb": "access",
         "asm": "assembly",
         "a51": "assembly",
         "inc": "assembly",
@@ -11753,6 +11294,10 @@
         "changes.md": "changelog",
         "changes.rst": "changelog",
         "changes.txt": "changelog",
+        "clj": "clojure",
+        "cljs": "clojure",
+        "cljc": "clojure",
+        "edn": "clojure",
         "CMakeLists.txt": "cmake",
         "CMakeCache.txt": "cmake",
         "cmake": "cmake",
@@ -12020,13 +11565,6 @@
         "eslint.config.mts": "eslint",
         "zap": "event",
         "blink": "event",
-        "xls": "excel",
-        "xlsx": "excel",
-        "xlsm": "excel",
-        "xltx": "excel",
-        "xltm": "excel",
-        "xlsb": "excel",
-        "ods": "excel",
         "woff": "font",
         "woff2": "font",
         "ttf": "font",
@@ -12120,10 +11658,6 @@
         "graphql": "graphql",
         "gql": "graphql",
         "graphqls": "graphql",
-        "groovy": "groovy",
-        "gvy": "groovy",
-        "gy": "groovy",
-        "gsh": "groovy",
         "hcl": "hcl",
         "htm": "html",
         "html": "html",
@@ -12196,33 +11730,6 @@
         "js.map": "javascript-config",
         "mjs.map": "javascript-config",
         "cjs.map": "javascript-config",
-        "Jenkinsfile": "jenkins",
-        "jest.config.ts": "jest",
-        "jest.config.tsx": "jest",
-        "jest.config.lua": "jest",
-        "jest.setup.ts": "jest",
-        "jest.setup.tsx": "jest",
-        "jest.setup.lua": "jest",
-        "jest.teardown.ts": "jest",
-        "jest.teardown.tsx": "jest",
-        "jest.teardown.lua": "jest",
-        "jest.config.luau": "jest",
-        "jest.setup.luau": "jest",
-        "jest.teardown.luau": "jest",
-        "jest.config.js": "jest",
-        "jest.config.jsx": "jest",
-        "jest.setup.js": "jest",
-        "jest.setup.jsx": "jest",
-        "jest.teardown.js": "jest",
-        "jest.teardown.jsx": "jest",
-        "jest.config.mjs": "jest",
-        "jest.config.mts": "jest",
-        "jest.config.cjs": "jest",
-        "jest.config.cts": "jest",
-        "jest.config.json": "jest",
-        ".jestrc": "jest",
-        ".jestrc.json": "jest",
-        ".jestrc.js": "jest",
         ".jscsrc": "json",
         ".jshintrc": "json",
         ".jsbeautifyrc": "json",
@@ -12296,7 +11803,6 @@
         "cert": "license",
         "crt": "license",
         "pfx": "license",
-        "liquid": "liquid",
         "lock": "lock",
         "lua": "lua",
         ".luacheckrc": "lua-config",
@@ -12370,7 +11876,6 @@
         "next.config.mjs": "next",
         "next.config.ts": "next",
         "next.config.mts": "next",
-        "nginx.conf": "nginx",
         "nim": "nim",
         "nims": "nim",
         "nimble": "nim",
@@ -12405,8 +11910,6 @@
         "m": "objc",
         "mm": "objc",
         "odin": "odin",
-        "one": "onenote",
-        "onetoc2": "onenote",
         "openapi.yaml": "openapi",
         "openapi.json": "openapi",
         "openapi.yml": "openapi",
@@ -12468,14 +11971,6 @@
         "pm6": "perl",
         "php": "php",
         "phtml": "php",
-        "ppt": "powerpoint",
-        "pptx": "powerpoint",
-        "pptm": "powerpoint",
-        "potx": "powerpoint",
-        "potm": "powerpoint",
-        "ppsx": "powerpoint",
-        "ppsm": "powerpoint",
-        "odp": "powerpoint",
         "bat": "powershell",
         "cmd": "powershell",
         "ps1": "powershell",
@@ -12506,13 +12001,8 @@
         "schema.prisma": "prisma",
         "prisma.config.ts": "prisma",
         "prisma": "prisma",
-        "mpp": "project",
-        "mpt": "project",
-        "mpx": "project",
         "prometheus.yml": "prometheus",
         "prometheus.yaml": "prometheus",
-        "proto": "proto",
-        "pug": "pug",
         "pyproject.toml": "python",
         "requirements.txt": "python",
         "requirements-dev.txt": "python",
@@ -12528,14 +12018,6 @@
         "readme.rst": "readme",
         "readme.txt": "readme",
         "readme": "readme",
-        "renovate.json": "renovate",
-        "renovate.json5": "renovate",
-        "renovate.config.ts": "renovate",
-        "renovate.config.js": "renovate",
-        "renovate.config.mjs": "renovate",
-        "renovate.config.cts": "renovate",
-        "renovate.config.mts": "renovate",
-        "renovate.config.cjs": "renovate",
         "rbxl": "roblox",
         "rbxlx": "roblox",
         "asphalt.toml": "roblox-config",
@@ -12565,9 +12047,6 @@
         "rust-toolchain.toml": "rust-config",
         "clippy.toml": "rust-config",
         "rust-toolchain": "rust-config",
-        "build.sbt": "sbt",
-        "plugins.sbt": "sbt",
-        "sbt": "sbt",
         "scala": "scala",
         "sc": "scala",
         "scss": "scss",
@@ -12623,7 +12102,6 @@
         "story.luau": "storybook",
         "storybook.lua": "storybook",
         "storybook.luau": "storybook",
-        "styl": "stylus",
         "svelte.config.js": "svelte",
         "svelte.config.ts": "svelte",
         "svelte.config.cjs": "svelte",
@@ -12756,13 +12234,6 @@
         "mpe": "video",
         "mpv": "video",
         "m2v": "video",
-        "vsd": "visio",
-        "vsdm": "visio",
-        "vsdx": "visio",
-        "vssx": "visio",
-        "vstx": "visio",
-        "vss": "visio",
-        "vst": "visio",
         "csproj": "visual-studio",
         "ruleset": "visual-studio",
         "sln": "visual-studio",
@@ -12809,14 +12280,6 @@
         "wally.lock": "wally-lock",
         "wasm": "web-assembly",
         "wat": "web-assembly",
-        "doc": "word",
-        "docx": "word",
-        "docm": "word",
-        "dot": "word",
-        "dotx": "word",
-        "dotm": "word",
-        "rtf": "word",
-        "odt": "word",
         "dependabot.yml": "workflow",
         "workflows/yml": "workflow",
         "workflows/yaml": "workflow",
@@ -12880,9 +12343,6 @@
         "_folder_open": {
           "path": "./icons/soft/_folder_open.svg"
         },
-        "access": {
-          "path": "./icons/soft/access.svg"
-        },
         "assembly": {
           "path": "./icons/soft/assembly.svg"
         },
@@ -12915,6 +12375,9 @@
         },
         "changelog": {
           "path": "./icons/soft/changelog.svg"
+        },
+        "clojure": {
+          "path": "./icons/soft/clojure.svg"
         },
         "cmake": {
           "path": "./icons/soft/cmake.svg"
@@ -12963,9 +12426,6 @@
         },
         "event": {
           "path": "./icons/soft/event.svg"
-        },
-        "excel": {
-          "path": "./icons/soft/excel.svg"
         },
         "folder_admin": {
           "path": "./icons/soft/folder_admin.svg"
@@ -13117,12 +12577,6 @@
         "folder_event_open": {
           "path": "./icons/soft/folder_event_open.svg"
         },
-        "folder_examples": {
-          "path": "./icons/soft/folder_examples.svg"
-        },
-        "folder_examples_open": {
-          "path": "./icons/soft/folder_examples_open.svg"
-        },
         "folder_fonts": {
           "path": "./icons/soft/folder_fonts.svg"
         },
@@ -13170,12 +12624,6 @@
         },
         "folder_javascript_open": {
           "path": "./icons/soft/folder_javascript_open.svg"
-        },
-        "folder_jest": {
-          "path": "./icons/soft/folder_jest.svg"
-        },
-        "folder_jest_open": {
-          "path": "./icons/soft/folder_jest_open.svg"
         },
         "folder_json": {
           "path": "./icons/soft/folder_json.svg"
@@ -13230,12 +12678,6 @@
         },
         "folder_module_open": {
           "path": "./icons/soft/folder_module_open.svg"
-        },
-        "folder_moonwave": {
-          "path": "./icons/soft/folder_moonwave.svg"
-        },
-        "folder_moonwave_open": {
-          "path": "./icons/soft/folder_moonwave_open.svg"
         },
         "folder_node": {
           "path": "./icons/soft/folder_node.svg"
@@ -13417,9 +12859,6 @@
         "graphql": {
           "path": "./icons/soft/graphql.svg"
         },
-        "groovy": {
-          "path": "./icons/soft/groovy.svg"
-        },
         "hcl": {
           "path": "./icons/soft/hcl.svg"
         },
@@ -13437,12 +12876,6 @@
         },
         "javascript-config": {
           "path": "./icons/soft/javascript/config.svg"
-        },
-        "jenkins": {
-          "path": "./icons/soft/jenkins.svg"
-        },
-        "jest": {
-          "path": "./icons/soft/jest.svg"
         },
         "json": {
           "path": "./icons/soft/json.svg"
@@ -13467,9 +12900,6 @@
         },
         "license": {
           "path": "./icons/soft/license.svg"
-        },
-        "liquid": {
-          "path": "./icons/soft/liquid.svg"
         },
         "lock": {
           "path": "./icons/soft/lock.svg"
@@ -13588,9 +13018,6 @@
         "next": {
           "path": "./icons/soft/next.svg"
         },
-        "nginx": {
-          "path": "./icons/soft/nginx.svg"
-        },
         "nim": {
           "path": "./icons/soft/nim.svg"
         },
@@ -13618,9 +13045,6 @@
         "odin": {
           "path": "./icons/soft/odin.svg"
         },
-        "onenote": {
-          "path": "./icons/soft/onenote.svg"
-        },
         "openapi": {
           "path": "./icons/soft/openapi.svg"
         },
@@ -13642,9 +13066,6 @@
         "php": {
           "path": "./icons/soft/php.svg"
         },
-        "powerpoint": {
-          "path": "./icons/soft/powerpoint.svg"
-        },
         "powershell": {
           "path": "./icons/soft/powershell.svg"
         },
@@ -13654,17 +13075,8 @@
         "prisma": {
           "path": "./icons/soft/prisma.svg"
         },
-        "project": {
-          "path": "./icons/soft/project.svg"
-        },
         "prometheus": {
           "path": "./icons/soft/prometheus.svg"
-        },
-        "proto": {
-          "path": "./icons/soft/proto.svg"
-        },
-        "pug": {
-          "path": "./icons/soft/pug.svg"
         },
         "python": {
           "path": "./icons/soft/python.svg"
@@ -13677,9 +13089,6 @@
         },
         "readme": {
           "path": "./icons/soft/readme.svg"
-        },
-        "renovate": {
-          "path": "./icons/soft/renovate.svg"
         },
         "roblox": {
           "path": "./icons/soft/roblox.svg"
@@ -13702,9 +13111,6 @@
         "rust-config": {
           "path": "./icons/soft/rust/config.svg"
         },
-        "sbt": {
-          "path": "./icons/soft/sbt.svg"
-        },
         "scala": {
           "path": "./icons/soft/scala.svg"
         },
@@ -13722,9 +13128,6 @@
         },
         "storybook": {
           "path": "./icons/soft/storybook.svg"
-        },
-        "stylus": {
-          "path": "./icons/soft/stylus.svg"
         },
         "svelte": {
           "path": "./icons/soft/svelte.svg"
@@ -13771,9 +13174,6 @@
         "video": {
           "path": "./icons/soft/video.svg"
         },
-        "visio": {
-          "path": "./icons/soft/visio.svg"
-        },
         "visual-studio": {
           "path": "./icons/soft/visual/studio.svg"
         },
@@ -13797,9 +13197,6 @@
         },
         "web-assembly": {
           "path": "./icons/soft/web/assembly.svg"
-        },
-        "word": {
-          "path": "./icons/soft/word.svg"
         },
         "workflow": {
           "path": "./icons/soft/workflow.svg"
@@ -14575,14 +13972,6 @@
           "collapsed": "./icons/warm/event.svg",
           "expanded": "./icons/warm/folder_event_open.svg"
         },
-        "examples": {
-          "collapsed": "./icons/warm/folder_examples.svg",
-          "expanded": "./icons/warm/folder_examples_open.svg"
-        },
-        "example": {
-          "collapsed": "./icons/warm/folder_examples.svg",
-          "expanded": "./icons/warm/folder_examples_open.svg"
-        },
         "fonts": {
           "collapsed": "./icons/warm/folder_fonts.svg",
           "expanded": "./icons/warm/folder_fonts_open.svg"
@@ -14867,10 +14256,6 @@
           "collapsed": "./icons/warm/javascript.svg",
           "expanded": "./icons/warm/folder_javascript_open.svg"
         },
-        "jest": {
-          "collapsed": "./icons/warm/jest.svg",
-          "expanded": "./icons/warm/folder_jest_open.svg"
-        },
         "json": {
           "collapsed": "./icons/warm/json.svg",
           "expanded": "./icons/warm/folder_json_open.svg"
@@ -15134,10 +14519,6 @@
         "commons": {
           "collapsed": "./icons/warm/folder_module.svg",
           "expanded": "./icons/warm/folder_module_open.svg"
-        },
-        ".moonwave": {
-          "collapsed": "./icons/warm/moonwave.svg",
-          "expanded": "./icons/warm/folder_moonwave_open.svg"
         },
         "nuxt": {
           "collapsed": "./icons/warm/nuxt.svg",
@@ -15954,33 +15335,6 @@
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
         "jsconfig.json": "javascript-config",
-        "Jenkinsfile": "jenkins",
-        "jest.config.ts": "jest",
-        "jest.config.tsx": "jest",
-        "jest.config.lua": "jest",
-        "jest.setup.ts": "jest",
-        "jest.setup.tsx": "jest",
-        "jest.setup.lua": "jest",
-        "jest.teardown.ts": "jest",
-        "jest.teardown.tsx": "jest",
-        "jest.teardown.lua": "jest",
-        "jest.config.luau": "jest",
-        "jest.setup.luau": "jest",
-        "jest.teardown.luau": "jest",
-        "jest.config.js": "jest",
-        "jest.config.jsx": "jest",
-        "jest.setup.js": "jest",
-        "jest.setup.jsx": "jest",
-        "jest.teardown.js": "jest",
-        "jest.teardown.jsx": "jest",
-        "jest.config.mjs": "jest",
-        "jest.config.mts": "jest",
-        "jest.config.cjs": "jest",
-        "jest.config.cts": "jest",
-        "jest.config.json": "jest",
-        ".jestrc": "jest",
-        ".jestrc.json": "jest",
-        ".jestrc.js": "jest",
         ".jscsrc": "json",
         ".jshintrc": "json",
         ".jsbeautifyrc": "json",
@@ -16062,7 +15416,6 @@
         "next.config.mjs": "next",
         "next.config.ts": "next",
         "next.config.mts": "next",
-        "nginx.conf": "nginx",
         "nitro.config.ts": "nitro",
         "nitro.config.js": "nitro",
         "nitro.config.mjs": "nitro",
@@ -16164,14 +15517,6 @@
         "readme.rst": "readme",
         "readme.txt": "readme",
         "readme": "readme",
-        "renovate.json": "renovate",
-        "renovate.json5": "renovate",
-        "renovate.config.ts": "renovate",
-        "renovate.config.js": "renovate",
-        "renovate.config.mjs": "renovate",
-        "renovate.config.cts": "renovate",
-        "renovate.config.mts": "renovate",
-        "renovate.config.cjs": "renovate",
         "asphalt.toml": "roblox-config",
         "tarmac.toml": "roblox-config",
         "mantle.yml": "roblox-config",
@@ -16184,8 +15529,6 @@
         "rust-toolchain.toml": "rust-config",
         "clippy.toml": "rust-config",
         "rust-toolchain": "rust-config",
-        "build.sbt": "sbt",
-        "plugins.sbt": "sbt",
         "security.md": "security",
         "security.txt": "security",
         "security": "security",
@@ -16293,9 +15636,6 @@
         "yarn.lock": "yarn-lock"
       },
       "file_suffixes": {
-        "accdb": "access",
-        "accde": "access",
-        "mdb": "access",
         "asm": "assembly",
         "a51": "assembly",
         "inc": "assembly",
@@ -16361,6 +15701,10 @@
         "changes.md": "changelog",
         "changes.rst": "changelog",
         "changes.txt": "changelog",
+        "clj": "clojure",
+        "cljs": "clojure",
+        "cljc": "clojure",
+        "edn": "clojure",
         "CMakeLists.txt": "cmake",
         "CMakeCache.txt": "cmake",
         "cmake": "cmake",
@@ -16628,13 +15972,6 @@
         "eslint.config.mts": "eslint",
         "zap": "event",
         "blink": "event",
-        "xls": "excel",
-        "xlsx": "excel",
-        "xlsm": "excel",
-        "xltx": "excel",
-        "xltm": "excel",
-        "xlsb": "excel",
-        "ods": "excel",
         "woff": "font",
         "woff2": "font",
         "ttf": "font",
@@ -16728,10 +16065,6 @@
         "graphql": "graphql",
         "gql": "graphql",
         "graphqls": "graphql",
-        "groovy": "groovy",
-        "gvy": "groovy",
-        "gy": "groovy",
-        "gsh": "groovy",
         "hcl": "hcl",
         "htm": "html",
         "html": "html",
@@ -16804,33 +16137,6 @@
         "js.map": "javascript-config",
         "mjs.map": "javascript-config",
         "cjs.map": "javascript-config",
-        "Jenkinsfile": "jenkins",
-        "jest.config.ts": "jest",
-        "jest.config.tsx": "jest",
-        "jest.config.lua": "jest",
-        "jest.setup.ts": "jest",
-        "jest.setup.tsx": "jest",
-        "jest.setup.lua": "jest",
-        "jest.teardown.ts": "jest",
-        "jest.teardown.tsx": "jest",
-        "jest.teardown.lua": "jest",
-        "jest.config.luau": "jest",
-        "jest.setup.luau": "jest",
-        "jest.teardown.luau": "jest",
-        "jest.config.js": "jest",
-        "jest.config.jsx": "jest",
-        "jest.setup.js": "jest",
-        "jest.setup.jsx": "jest",
-        "jest.teardown.js": "jest",
-        "jest.teardown.jsx": "jest",
-        "jest.config.mjs": "jest",
-        "jest.config.mts": "jest",
-        "jest.config.cjs": "jest",
-        "jest.config.cts": "jest",
-        "jest.config.json": "jest",
-        ".jestrc": "jest",
-        ".jestrc.json": "jest",
-        ".jestrc.js": "jest",
         ".jscsrc": "json",
         ".jshintrc": "json",
         ".jsbeautifyrc": "json",
@@ -16904,7 +16210,6 @@
         "cert": "license",
         "crt": "license",
         "pfx": "license",
-        "liquid": "liquid",
         "lock": "lock",
         "lua": "lua",
         ".luacheckrc": "lua-config",
@@ -16978,7 +16283,6 @@
         "next.config.mjs": "next",
         "next.config.ts": "next",
         "next.config.mts": "next",
-        "nginx.conf": "nginx",
         "nim": "nim",
         "nims": "nim",
         "nimble": "nim",
@@ -17013,8 +16317,6 @@
         "m": "objc",
         "mm": "objc",
         "odin": "odin",
-        "one": "onenote",
-        "onetoc2": "onenote",
         "openapi.yaml": "openapi",
         "openapi.json": "openapi",
         "openapi.yml": "openapi",
@@ -17076,14 +16378,6 @@
         "pm6": "perl",
         "php": "php",
         "phtml": "php",
-        "ppt": "powerpoint",
-        "pptx": "powerpoint",
-        "pptm": "powerpoint",
-        "potx": "powerpoint",
-        "potm": "powerpoint",
-        "ppsx": "powerpoint",
-        "ppsm": "powerpoint",
-        "odp": "powerpoint",
         "bat": "powershell",
         "cmd": "powershell",
         "ps1": "powershell",
@@ -17114,13 +16408,8 @@
         "schema.prisma": "prisma",
         "prisma.config.ts": "prisma",
         "prisma": "prisma",
-        "mpp": "project",
-        "mpt": "project",
-        "mpx": "project",
         "prometheus.yml": "prometheus",
         "prometheus.yaml": "prometheus",
-        "proto": "proto",
-        "pug": "pug",
         "pyproject.toml": "python",
         "requirements.txt": "python",
         "requirements-dev.txt": "python",
@@ -17136,14 +16425,6 @@
         "readme.rst": "readme",
         "readme.txt": "readme",
         "readme": "readme",
-        "renovate.json": "renovate",
-        "renovate.json5": "renovate",
-        "renovate.config.ts": "renovate",
-        "renovate.config.js": "renovate",
-        "renovate.config.mjs": "renovate",
-        "renovate.config.cts": "renovate",
-        "renovate.config.mts": "renovate",
-        "renovate.config.cjs": "renovate",
         "rbxl": "roblox",
         "rbxlx": "roblox",
         "asphalt.toml": "roblox-config",
@@ -17173,9 +16454,6 @@
         "rust-toolchain.toml": "rust-config",
         "clippy.toml": "rust-config",
         "rust-toolchain": "rust-config",
-        "build.sbt": "sbt",
-        "plugins.sbt": "sbt",
-        "sbt": "sbt",
         "scala": "scala",
         "sc": "scala",
         "scss": "scss",
@@ -17231,7 +16509,6 @@
         "story.luau": "storybook",
         "storybook.lua": "storybook",
         "storybook.luau": "storybook",
-        "styl": "stylus",
         "svelte.config.js": "svelte",
         "svelte.config.ts": "svelte",
         "svelte.config.cjs": "svelte",
@@ -17364,13 +16641,6 @@
         "mpe": "video",
         "mpv": "video",
         "m2v": "video",
-        "vsd": "visio",
-        "vsdm": "visio",
-        "vsdx": "visio",
-        "vssx": "visio",
-        "vstx": "visio",
-        "vss": "visio",
-        "vst": "visio",
         "csproj": "visual-studio",
         "ruleset": "visual-studio",
         "sln": "visual-studio",
@@ -17417,14 +16687,6 @@
         "wally.lock": "wally-lock",
         "wasm": "web-assembly",
         "wat": "web-assembly",
-        "doc": "word",
-        "docx": "word",
-        "docm": "word",
-        "dot": "word",
-        "dotx": "word",
-        "dotm": "word",
-        "rtf": "word",
-        "odt": "word",
         "dependabot.yml": "workflow",
         "workflows/yml": "workflow",
         "workflows/yaml": "workflow",
@@ -17488,9 +16750,6 @@
         "_folder_open": {
           "path": "./icons/warm/_folder_open.svg"
         },
-        "access": {
-          "path": "./icons/warm/access.svg"
-        },
         "assembly": {
           "path": "./icons/warm/assembly.svg"
         },
@@ -17523,6 +16782,9 @@
         },
         "changelog": {
           "path": "./icons/warm/changelog.svg"
+        },
+        "clojure": {
+          "path": "./icons/warm/clojure.svg"
         },
         "cmake": {
           "path": "./icons/warm/cmake.svg"
@@ -17571,9 +16833,6 @@
         },
         "event": {
           "path": "./icons/warm/event.svg"
-        },
-        "excel": {
-          "path": "./icons/warm/excel.svg"
         },
         "folder_admin": {
           "path": "./icons/warm/folder_admin.svg"
@@ -17725,12 +16984,6 @@
         "folder_event_open": {
           "path": "./icons/warm/folder_event_open.svg"
         },
-        "folder_examples": {
-          "path": "./icons/warm/folder_examples.svg"
-        },
-        "folder_examples_open": {
-          "path": "./icons/warm/folder_examples_open.svg"
-        },
         "folder_fonts": {
           "path": "./icons/warm/folder_fonts.svg"
         },
@@ -17778,12 +17031,6 @@
         },
         "folder_javascript_open": {
           "path": "./icons/warm/folder_javascript_open.svg"
-        },
-        "folder_jest": {
-          "path": "./icons/warm/folder_jest.svg"
-        },
-        "folder_jest_open": {
-          "path": "./icons/warm/folder_jest_open.svg"
         },
         "folder_json": {
           "path": "./icons/warm/folder_json.svg"
@@ -17838,12 +17085,6 @@
         },
         "folder_module_open": {
           "path": "./icons/warm/folder_module_open.svg"
-        },
-        "folder_moonwave": {
-          "path": "./icons/warm/folder_moonwave.svg"
-        },
-        "folder_moonwave_open": {
-          "path": "./icons/warm/folder_moonwave_open.svg"
         },
         "folder_node": {
           "path": "./icons/warm/folder_node.svg"
@@ -18025,9 +17266,6 @@
         "graphql": {
           "path": "./icons/warm/graphql.svg"
         },
-        "groovy": {
-          "path": "./icons/warm/groovy.svg"
-        },
         "hcl": {
           "path": "./icons/warm/hcl.svg"
         },
@@ -18045,12 +17283,6 @@
         },
         "javascript-config": {
           "path": "./icons/warm/javascript/config.svg"
-        },
-        "jenkins": {
-          "path": "./icons/warm/jenkins.svg"
-        },
-        "jest": {
-          "path": "./icons/warm/jest.svg"
         },
         "json": {
           "path": "./icons/warm/json.svg"
@@ -18075,9 +17307,6 @@
         },
         "license": {
           "path": "./icons/warm/license.svg"
-        },
-        "liquid": {
-          "path": "./icons/warm/liquid.svg"
         },
         "lock": {
           "path": "./icons/warm/lock.svg"
@@ -18196,9 +17425,6 @@
         "next": {
           "path": "./icons/warm/next.svg"
         },
-        "nginx": {
-          "path": "./icons/warm/nginx.svg"
-        },
         "nim": {
           "path": "./icons/warm/nim.svg"
         },
@@ -18226,9 +17452,6 @@
         "odin": {
           "path": "./icons/warm/odin.svg"
         },
-        "onenote": {
-          "path": "./icons/warm/onenote.svg"
-        },
         "openapi": {
           "path": "./icons/warm/openapi.svg"
         },
@@ -18250,9 +17473,6 @@
         "php": {
           "path": "./icons/warm/php.svg"
         },
-        "powerpoint": {
-          "path": "./icons/warm/powerpoint.svg"
-        },
         "powershell": {
           "path": "./icons/warm/powershell.svg"
         },
@@ -18262,17 +17482,8 @@
         "prisma": {
           "path": "./icons/warm/prisma.svg"
         },
-        "project": {
-          "path": "./icons/warm/project.svg"
-        },
         "prometheus": {
           "path": "./icons/warm/prometheus.svg"
-        },
-        "proto": {
-          "path": "./icons/warm/proto.svg"
-        },
-        "pug": {
-          "path": "./icons/warm/pug.svg"
         },
         "python": {
           "path": "./icons/warm/python.svg"
@@ -18285,9 +17496,6 @@
         },
         "readme": {
           "path": "./icons/warm/readme.svg"
-        },
-        "renovate": {
-          "path": "./icons/warm/renovate.svg"
         },
         "roblox": {
           "path": "./icons/warm/roblox.svg"
@@ -18310,9 +17518,6 @@
         "rust-config": {
           "path": "./icons/warm/rust/config.svg"
         },
-        "sbt": {
-          "path": "./icons/warm/sbt.svg"
-        },
         "scala": {
           "path": "./icons/warm/scala.svg"
         },
@@ -18330,9 +17535,6 @@
         },
         "storybook": {
           "path": "./icons/warm/storybook.svg"
-        },
-        "stylus": {
-          "path": "./icons/warm/stylus.svg"
         },
         "svelte": {
           "path": "./icons/warm/svelte.svg"
@@ -18379,9 +17581,6 @@
         "video": {
           "path": "./icons/warm/video.svg"
         },
-        "visio": {
-          "path": "./icons/warm/visio.svg"
-        },
         "visual-studio": {
           "path": "./icons/warm/visual/studio.svg"
         },
@@ -18405,9 +17604,6 @@
         },
         "web-assembly": {
           "path": "./icons/warm/web/assembly.svg"
-        },
-        "word": {
-          "path": "./icons/warm/word.svg"
         },
         "workflow": {
           "path": "./icons/warm/workflow.svg"
