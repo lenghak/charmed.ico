@@ -56,6 +56,18 @@ jobs:
       - name: Generate icon variants
         run: bun run generate
 
+      - name: Regenerate preview webps
+        run: |
+          bun run preview
+          bun scripts/preview-split.ts
+
+      - name: Verify preview webps are fresh
+        run: |
+          if ! git diff --exit-code -- assets/; then
+            echo "::error::Preview webps are stale relative to icons/. Run 'bun run preview && bun scripts/preview-split.ts' locally, commit the regenerated assets/*.webp in a PR, then re-tag."
+            exit 1
+          fi
+
       - name: Extract release notes
         run: |
           version="${GITHUB_REF_NAME#v}"
