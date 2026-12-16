@@ -66,9 +66,74 @@
           "type": "object",
           "default": {},
           "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "path"
+                ],
+                "properties": {
+                  "path": {
+                    "type": "string",
+                    "description": "SVG/PNG path (absolute or workspace-relative)."
+                  },
+                  "openPath": {
+                    "type": "string",
+                    "description": "Expanded-state SVG/PNG path for folder icons."
+                  }
+                }
+              }
+            ]
+          },
+          "markdownDescription": "Always-on custom icons: map icon names to local `.svg`/`.png` paths (absolute or workspace-relative), or `{ path, openPath }` for folder icons."
+        },
+        "charmed.ico.activeIconPacks": {
+          "type": "array",
+          "default": [
+            "nest"
+          ],
+          "items": {
             "type": "string"
           },
-          "description": "Map of custom icon names to local SVG/PNG file paths (absolute or workspace-relative), referenced from charmed.ico.associations.*."
+          "markdownDescription": "Enabled built-in and custom icon packs. Later entries override earlier ones on conflicts. Workspace settings replace user settings."
+        },
+        "charmed.ico.iconPacks": {
+          "type": "object",
+          "default": {},
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "extends": {
+                "type": "string",
+                "description": "Parent pack name to extend (applied before this pack)."
+              },
+              "icons": {
+                "type": "object",
+                "description": "Pack-scoped custom icons: name -> SVG/PNG path or { path, openPath }."
+              },
+              "associations": {
+                "type": "object",
+                "properties": {
+                  "languages": {
+                    "type": "object"
+                  },
+                  "extensions": {
+                    "type": "object"
+                  },
+                  "files": {
+                    "type": "object"
+                  },
+                  "folders": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          },
+          "markdownDescription": "Custom icon packs scoped to frameworks. Image icon paths are absolute or workspace-relative. Priority: workspace associations > workspace custom packs > user associations > user custom packs > activeIconPacks > defaults."
         },
         "charmed.ico.associations.languages": {
           "type": "object",
@@ -125,8 +190,11 @@
     "generate": "tsx scripts/generate",
     "zed": "tsx scripts/zed.ts",
     "preview": "tsx scripts/generate && tsx scripts/preview",
+    "check-architecture": "tsx scripts/check/architecture.ts",
     "check-duplicates": "tsx scripts/duplicates",
     "check-icons": "tsx scripts/check/icons.ts",
+    "check-packs": "tsx scripts/check/packs.ts",
+    "test": "tsx tests/packs.test.ts",
     "typecheck": "tsc"
   },
   "devDependencies": {

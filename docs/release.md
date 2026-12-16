@@ -25,7 +25,7 @@ The extension version in `package.json` is the single source of truth for the ma
 
 ## Cut a release
 
-1. Make sure `main` is green in CI (lint, format check, typecheck, duplicates, Cog check) and the working tree is clean. Commit any work-in-progress first — `cog bump --skip-untracked` **commits every dirty file** caught in the bump commit, so only use that flag when you have deliberately excluded WIP. Before bumping, regenerate the preview webps (`bun run preview && bun scripts/preview-split.ts`) and commit any changed `assets/*.webp` via PR — the release workflow regenerates them and fails the release before publishing if they differ from the committed sheets.
+1. Make sure `main` is green in CI (lint, format check, typecheck, duplicates, Cog check) and the working tree is clean. Commit any work-in-progress first — `cog bump --skip-untracked` **commits every dirty file** caught in the bump commit, so only use that flag when you have deliberately excluded WIP. Before bumping, regenerate the preview webps (`bun run preview && bun scripts/previewSplit.ts`) and commit any changed `assets/*.webp` via PR — the release workflow regenerates them and fails the release before publishing if they differ from the committed sheets.
 2. Optional first-fork-release summary: after the bump, add a short prose paragraph under the generated `## [vX.Y.Z]` heading in `CHANGELOG.md`, amend the bump commit (`git commit --amend --no-edit`), and re-create the tag (`git tag -d vX.Y.Z && git tag -a vX.Y.Z -m "charmed.ico vX.Y.Z"`).
 3. Run the bump:
 
@@ -53,7 +53,7 @@ The extension version in `package.json` is the single source of truth for the ma
 ## What the workflow does
 
 1. Gates: lint, format check, typecheck, duplicate check, build, generate.
-2. Regenerates all preview webps (`bun run preview` variant sheets plus `scripts/preview-split.ts` extended/original split) and fails before publishing if they differ from the committed `assets/*.webp` — regenerate and commit them first (see “Cut a release” step 1).
+2. Regenerates all preview webps (`bun run preview` variant sheets plus `scripts/previewSplit.ts` extended/original split) and fails before publishing if they differ from the committed `assets/*.webp` — regenerate and commit them first (see “Cut a release” step 1).
 3. Extracts this version’s section from `CHANGELOG.md` as the release notes.
 4. Packages and publishes the `.vsix` to the **VS Code Marketplace** via Trusted Publishing (OIDC, `trustedPublishing: true` — see prerequisites).
 5. Creates the **GitHub Release** for the tag with those notes and uploads the `.vsix` as an asset.

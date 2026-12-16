@@ -1,0 +1,106 @@
+import type { Associations, IconPackDefinition } from "~/shared/types";
+import assert from "node:assert/strict";
+import { resolveIconConfig } from "~/features/packs";
+
+function assoc(extensions: Record<string, string>): Associations {
+  return { languageIds: {}, fileExtensions: extensions, fileNames: {}, folderNames: {} };
+}
+
+const defaults = resolveIconConfig({ user: {}, workspace: {} });
+
+// Default built-in nest pack preserves existing role mappings.
+assert.equal(defaults.associations.fileExtensions["controller.ts"], "nest-controller");
+assert.equal(defaults.associations.fileExtensions["module.ts"], "nest");
+assert.deepEqual(defaults.activeIconPacks, ["nest"]);
+
+// Disabling packs removes pack-scoped suffix mappings.
+const noPacks = resolveIconConfig({ user: { activeIconPacks: [] }, workspace: {} });
+assert.equal(noPacks.associations.fileExtensions["controller.ts"], undefined);
+
+// activeIconPacks later entries win on collisions.
+const packA: IconPackDefinition = {
+  associations: { extensions: { "service.ts": "alpha-service" } },
+};
+const packB: IconPackDefinition = {
+  associations: { extensions: { "service.ts": "beta-service" } },
+};
+const ordered = resolveIconConfig(
+  {
+    user: { activeIconPacks: ["alpha", "beta"], iconPacks: { alpha: packA, beta: packB } },
+    workspace: {},
+  },
+  {},
+);
+assert.equal(ordered.associations.fileExtensions["service.ts"], "beta-service");
+
+// extends applies parent first, child overrides.
+const child: IconPackDefinition = {
+  extends: "alpha",
+  associations: { extensions: { "guard.ts": "child-guard" } },
+};
+const extended = resolveIconConfig(
+  { user: { activeIconPacks: ["child"], iconPacks: { alpha: packA, child } }, workspace: {} },
+  {},
+);
+assert.equal(extended.associations.fileExtensions["service.ts"], "alpha-service");
+assert.equal(extended.associations.fileExtensions["guard.ts"], "child-guard");
+
+// Workspace settings override user packs/associations; workspace active list replaces user list.
+const merged = resolveIconConfig(
+  {
+    user: {
+      activeIconPacks: ["alpha"],
+      iconPacks: { alpha: packA },
+      associations: assoc({ "a.ts": "user-a" }),
+      customIcons: { shared: "user.svg" },
+    },
+    workspace: {
+      activeIconPacks: ["beta"],
+      iconPacks: { beta: packB },
+      associations: assoc({ "a.ts": "workspace-a" }),
+      customIcons: { shared: "workspace.svg" },
+    },
+  },
+  {},
+);
+assert.equal(merged.associations.fileExtensions["service.ts"], "beta-service");
+assert.equal(merged.associations.fileExtensions["a.ts"], "workspace-a");
+assert.equal(merged.customIcons.shared, "workspace.svg");
+
+// Workspace pack of same name merges over user pack.
+const sameName = resolveIconConfig(
+  {
+    user: {
+      activeIconPacks: ["custom"],
+      iconPacks: { custom: { associations: { extensions: { "a.ts": "x" } } } },
+    },
+    workspace: { iconPacks: { custom: { associations: { extensions: { "b.ts": "y" } } } } },
+  },
+  {},
+);
+assert.equal(sameName.associations.fileExtensions["a.ts"], "x");
+assert.equal(sameName.associations.fileExtensions["b.ts"], "y");
+
+// Unknown pack and extends cycles report diagnostics without throwing.
+const unknown = resolveIconConfig({ user: { activeIconPacks: ["missing"] }, workspace: {} }, {});
+assert.ok(
+  unknown.diagnostics.some((diagnostic) => diagnostic.message.includes("unknown icon pack")),
+);
+
+const cyclic = resolveIconConfig(
+  {
+    user: {
+      activeIconPacks: ["a"],
+      iconPacks: {
+        a: { extends: "b" },
+        b: { extends: "a" },
+      },
+    },
+    workspace: {},
+  },
+  {},
+);
+assert.ok(cyclic.diagnostics.some((diagnostic) => diagnostic.level === "error"));
+assert.ok(cyclic.diagnostics.some((diagnostic) => diagnostic.message.includes("circular")));
+
+console.log("packs tests passed");

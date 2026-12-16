@@ -17,10 +17,11 @@ bun install
 
 ## Project layout
 
-- `icons/**/*.svg` — hand-maintained 16×16 source icons, grouped by folder (hyphens in registry keys become folder levels; design rules: [docs/icon-design.md](docs/icon-design.md))
-- `src/defaults/file/icons.ts` / `folder/icons.ts` — keep-sorted association registries (exact filenames/extensions/languageIds/folders only; the VS Code theme engine has no globs or paths)
+- `icons/**/*.svg` — hand-maintained 16×16 source icons in semantic slices (`folders`, `meta`, `generic`, `languages`, `frameworks`, `tools`, `platforms`, `data`, `test`); registry keys map to paths via `src/entities/catalog/manifest.ts`; folder names have no `-`/`_` (design rules: [docs/icon-design.md](docs/icon-design.md))
+- `src/entities/catalog/fileIcons.ts` / `folderIcons.ts` — keep-sorted association registries (exact filenames/extensions/languageIds/folders only; the VS Code theme engine has no globs or paths)
+- `src/features/packs` / `src/features/custom` — icon pack priority resolver and custom icon materialization (see [docs/packs.md](docs/packs.md))
 - `scripts/generate.ts` — builds `dist/themes/*` for the four palette variants from `scripts/palettes.ts` tokens
-- `scripts/check/icons.ts` — structural + palette audit (0 errors required)
+- `scripts/check/icons.ts` / `architecture.ts` / `packs.ts` — structural, palette, folder/manifest and pack audits (0 errors required)
 - `preview/` — gitignored visual-review artifacts (candidates, contact sheets, usage previews)
 
 ## Icon contributions (visual gate)
@@ -30,7 +31,7 @@ Icons are never merged on numbers alone. Follow [AGENT.md](AGENT.md) §3 and [do
 1. Research the authoritative source (official product asset first, then Simple Icons/Devicon/Iconify — verify licence/trademark).
 2. Put candidates in `preview/candidates/` only — nothing enters `icons/` yet.
 3. Render a 16px contact sheet on light + dark beside real neighbours, plus a usage preview with real filenames.
-4. A maintainer picks a variant visually; only then register it in `src/defaults/`, run the checks below, and open the PR.
+4. A maintainer picks a variant visually; only then register it in `src/entities/catalog/`, run the checks below, and open the PR.
 
 House rules in brief: palette tokens only (new hue = new token in `scripts/palettes.ts` first), 1.5px stroke unless a documented exception applies, whole/half-pixel snapping, and fidelity order official-mark → optical fit → documented simplification → letter badge last.
 

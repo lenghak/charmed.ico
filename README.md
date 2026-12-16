@@ -160,7 +160,9 @@ Customize only the associations you need.
 
 Use your own icons by mapping names to local `.svg` or `.png` files
 (absolute or workspace-relative), then referencing those names in an
-association:
+association. Packs can be scoped per framework, extended, and enabled with
+`charmed.ico.activeIconPacks` — see [`docs/packs.md`](docs/packs.md) for
+the priority rules and pack schema:
 
 ```jsonc
 {
@@ -169,6 +171,13 @@ association:
   },
   "charmed.ico.associations.extensions": {
     "rbxms": "rbxms-model",
+  },
+  "charmed.ico.activeIconPacks": ["nest"],
+  "charmed.ico.iconPacks": {
+    "preact": {
+      "extends": "react",
+      "associations": { "extensions": { "jsx": "react" } },
+    },
   },
 }
 ```

@@ -4,8 +4,8 @@ import { join, resolve, sep } from "node:path";
 import { exit } from "node:process";
 import { pathToFileURL } from "node:url";
 import { launch } from "puppeteer";
-import { IconVariant } from "~/constants";
-import { listIconPaths } from "./list-icons";
+import { IconVariant } from "~/shared/constants";
+import { listIcons } from "./listIcons";
 
 const colors = {
   base: { background: "#11151D", foreground: "#DFDFED" },
@@ -17,9 +17,11 @@ const colors = {
 try {
   console.info("Generating previews...");
 
-  const allIcons = await listIconPaths();
-  const fileIcons = allIcons.filter((i) => !i.startsWith("folder_") && !i.startsWith("_"));
-  const folderIcons = allIcons.filter((i) => i.startsWith("folder_") && !i.endsWith("_open.svg"));
+  const allIcons = listIcons();
+  const fileIcons = allIcons.filter((i) => !i.key.startsWith("folder_") && !i.key.startsWith("_"));
+  const folderIcons = allIcons.filter(
+    (i) => i.key.startsWith("folder_") && !i.key.endsWith("_open"),
+  );
 
   function iconPath(icon: string, variant: IconVariant) {
     return `${resolve(join("dist", "themes", variant, "icons", icon))}`;
@@ -74,8 +76,8 @@ try {
                 .map(
                   (i) => `
 								<div class="icon-block">
-									<img class="icon" src="${iconPath(i, variant)}">
-									${i.slice(0, -4)}
+									<img class="icon" src="${iconPath(i.path, variant)}">
+									${i.key}
 								</div>
 							`,
                 )
@@ -86,8 +88,8 @@ try {
                 .map(
                   (i) => `
 								<div class="icon-block">
-									<img class="icon" src="${iconPath(i, variant)}">
-									${i.slice(0, -4)}
+									<img class="icon" src="${iconPath(i.path, variant)}">
+									${i.key}
 								</div>
 							`,
                 )
@@ -111,6 +113,7 @@ try {
       });
       const page = await browser.newPage();
       await page.goto(pathToFileURL(htmlPath).href);
+      await page.evaluate("document.fonts.ready");
       await page.screenshot({
         type: "webp",
         path: screenshotPath,

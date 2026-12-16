@@ -1,14 +1,16 @@
 import type { Palette } from "./palettes";
-import type { IconDefinitions } from "~/types";
+import type { IconDefinitions } from "~/shared/types";
 import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { TinyColor } from "@ctrl/tinycolor";
-import { IconVariant } from "~/constants";
-import { createTheme } from "~/themes";
-import { listIconPaths } from "./list-icons";
+import { IconVariant } from "~/shared/constants";
+import { createTheme } from "~/shared/theme";
+import { resolveIconConfig } from "~/features/packs";
+import { listIcons } from "./listIcons";
 import { basePalette, lightPalette, softPalette } from "./palettes";
 
-const iconPaths = await listIconPaths();
+const icons = listIcons();
+const iconPaths = icons.map((icon) => icon.path);
 
 function replaceSvgColors(content: string, palette: Partial<Palette>): string {
   for (const [key, value] of Object.entries(basePalette)) {
@@ -39,13 +41,14 @@ async function generateIconVariant(variant: IconVariant, palette: Partial<Palett
 }
 
 async function createThemeFiles() {
-  const iconDefinitions = iconPaths.reduce<IconDefinitions>((acc, path) => {
-    acc[path.slice(0, -4).split("/").join("-")] = { iconPath: `./icons/${path}` };
+  const iconDefinitions = icons.reduce<IconDefinitions>((acc, icon) => {
+    acc[icon.key] = { iconPath: `./icons/${icon.path}` };
     return acc;
   }, {});
 
   const iconDefinitionsJson = JSON.stringify(iconDefinitions);
-  const baseThemeJson = JSON.stringify(createTheme({}, iconDefinitions));
+  const resolvedDefaults = resolveIconConfig({ user: {}, workspace: {} });
+  const baseThemeJson = JSON.stringify(createTheme(resolvedDefaults, iconDefinitions));
 
   for (const variant of Object.values(IconVariant)) {
     await writeFile(

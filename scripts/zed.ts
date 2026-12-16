@@ -3,9 +3,9 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import process from "node:process";
 import { TinyColor } from "@ctrl/tinycolor";
-import { fileIcons } from "~/defaults/file/icons";
-import { folderIcons } from "~/defaults/folder/icons";
-import { listIconPaths } from "./list-icons";
+import { folderIcons } from "~/entities/catalog/folderIcons";
+import { resolveIconConfig } from "~/features/packs";
+import { listIcons } from "./listIcons";
 import { basePalette, lightPalette, softPalette } from "./palettes";
 
 // Generate the Zed icon theme extension under zed/ from the same sources
@@ -46,8 +46,8 @@ const variants = [
   },
 ] as const;
 
-const iconPaths = await listIconPaths();
-const pathByKey = new Map(iconPaths.map((path) => [path.slice(0, -4).split("/").join("-"), path]));
+const icons = listIcons();
+const pathByKey = new Map(icons.map((icon) => [icon.key, icon.path]));
 
 const errors: string[] = [];
 function requirePath(key: string): string {
@@ -60,18 +60,19 @@ function requirePath(key: string): string {
 }
 
 // Associations (identical for every variant; only icon paths differ).
+const resolvedDefaults = resolveIconConfig({ user: {}, workspace: {} });
 const fileStems: Record<string, string> = {};
 const fileSuffixes: Record<string, string> = {};
-for (const key of Object.keys(fileIcons).sort()) {
+for (const name of Object.keys(resolvedDefaults.associations.fileNames).sort()) {
+  const key = resolvedDefaults.associations.fileNames[name]!;
   requirePath(key);
-  const def = fileIcons[key]!;
-  for (const name of def.names ?? []) {
-    fileStems[name] = key;
-    fileSuffixes[name] = key;
-  }
-  for (const extension of def.extensions ?? []) {
-    fileSuffixes[extension] = key;
-  }
+  fileStems[name] = key;
+  fileSuffixes[name] = key;
+}
+for (const extension of Object.keys(resolvedDefaults.associations.fileExtensions).sort()) {
+  const key = resolvedDefaults.associations.fileExtensions[extension]!;
+  requirePath(key);
+  fileSuffixes[extension] = key;
 }
 
 const namedDirectoryIcons = (
@@ -96,9 +97,9 @@ await rm(join("zed", "icons"), { recursive: true, force: true });
 await mkdir(join("zed", "icon_themes"), { recursive: true });
 
 for (const variant of variants) {
-  for (const path of iconPaths) {
-    const content = await readFile(join("icons", path), "utf-8");
-    const target = join("zed", "icons", variant.dir, path);
+  for (const icon of icons) {
+    const content = await readFile(join("icons", icon.path), "utf-8");
+    const target = join("zed", "icons", variant.dir, icon.path);
     await mkdir(dirname(target), { recursive: true });
     await writeFile(target, replaceSvgColors(content, variant.palette), "utf-8");
   }
@@ -106,9 +107,8 @@ for (const variant of variants) {
 
 const themes = variants.map((variant) => {
   const fileIconsForVariant: Record<string, { path: string }> = {};
-  for (const path of iconPaths) {
-    const key = path.slice(0, -4).split("/").join("-");
-    fileIconsForVariant[key] = { path: `./icons/${variant.dir}/${path}` };
+  for (const icon of icons) {
+    fileIconsForVariant[icon.key] = { path: `./icons/${variant.dir}/${icon.path}` };
   }
   fileIconsForVariant.default = { path: `./icons/${variant.dir}/${requirePath("_file")}` };
   return {
@@ -162,5 +162,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `Wrote zed/icon_themes/charmed.json and ${iconPaths.length * variants.length} icons (${variants.length} variants).`,
+  `Wrote zed/icon_themes/charmed.json and ${icons.length * variants.length} icons (${variants.length} variants).`,
 );

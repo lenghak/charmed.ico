@@ -19,8 +19,8 @@ impossible in the current engine; only a short list needs new SVGs.
 
 ## 0. Engine constraints (decide everything below)
 
-VS Code icon themes — and Charmed's defaults (`src/types.ts`,
-`src/themes.ts`, flattened in `src/defaults/file/icons.ts`) — support exactly
+VS Code icon themes — and Charmed's defaults (`src/shared/types.ts`,
+`src/shared/theme.ts`, flattened in `src/entities/catalog/fileIcons.ts`) — support exactly
 four maps: `languageIds`, `fileExtensions`, `fileNames`, `folderNames`.
 
 - **No globs, regex, prefixes, paths, or content sniffing.** `use*.ts`,
