@@ -177,6 +177,8 @@ export const iconManifest: Record<string, string> = {
   folder_package_open: "folders/packageOpen.svg",
   folder_page: "folders/page.svg",
   folder_page_open: "folders/pageOpen.svg",
+  folder_proto: "folders/proto.svg",
+  folder_proto_open: "folders/protoOpen.svg",
   folder_provider: "folders/provider.svg",
   folder_provider_open: "folders/providerOpen.svg",
   folder_roblox: "folders/roblox.svg",

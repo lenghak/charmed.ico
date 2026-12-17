@@ -60,31 +60,31 @@
           "expanded": "./icons/base/folders/animationOpen.svg"
         },
         "audio": {
-          "collapsed": "./icons/base/generic/audio.svg",
+          "collapsed": "./icons/base/folders/audio.svg",
           "expanded": "./icons/base/folders/audioOpen.svg"
         },
         "audios": {
-          "collapsed": "./icons/base/generic/audio.svg",
+          "collapsed": "./icons/base/folders/audio.svg",
           "expanded": "./icons/base/folders/audioOpen.svg"
         },
         "sound": {
-          "collapsed": "./icons/base/generic/audio.svg",
+          "collapsed": "./icons/base/folders/audio.svg",
           "expanded": "./icons/base/folders/audioOpen.svg"
         },
         "sounds": {
-          "collapsed": "./icons/base/generic/audio.svg",
+          "collapsed": "./icons/base/folders/audio.svg",
           "expanded": "./icons/base/folders/audioOpen.svg"
         },
         "music": {
-          "collapsed": "./icons/base/generic/audio.svg",
+          "collapsed": "./icons/base/folders/audio.svg",
           "expanded": "./icons/base/folders/audioOpen.svg"
         },
         "aud": {
-          "collapsed": "./icons/base/generic/audio.svg",
+          "collapsed": "./icons/base/folders/audio.svg",
           "expanded": "./icons/base/folders/audioOpen.svg"
         },
         "auds": {
-          "collapsed": "./icons/base/generic/audio.svg",
+          "collapsed": "./icons/base/folders/audio.svg",
           "expanded": "./icons/base/folders/audioOpen.svg"
         },
         "auth": {
@@ -296,171 +296,171 @@
           "expanded": "./icons/base/folders/componentOpen.svg"
         },
         "config": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "cfg": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "cfgs": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "conf": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "confs": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".config": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "configs": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "configuration": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "configurations": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "setting": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".setting": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "settings": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".settings": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "META-INF": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "option": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "options": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "cypress": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".cypress": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "debug": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "debugging": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".devcontainer": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".direnv": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".docker": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".fastlane": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".firebase": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".forgejo": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".gitlab": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".gradle": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".mvn": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "gradle": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".husky": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".idea": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".kubernetes": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".k8s": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".lest": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".lpm": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".next": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".renovate": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".turbo": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".vercel": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".now": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".wxt": {
-          "collapsed": "./icons/base/generic/config.svg",
+          "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         "connection": {
@@ -572,51 +572,51 @@
           "expanded": "./icons/base/folders/coverageOpen.svg"
         },
         "database": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "databases": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "db": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "sql": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "data": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "_data": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "datastore": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "datastores": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "save": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "saves": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "playerdata": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "player-data": {
-          "collapsed": "./icons/base/generic/database.svg",
+          "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
         "bin": {
@@ -740,19 +740,19 @@
           "expanded": "./icons/base/folders/errorOpen.svg"
         },
         "event": {
-          "collapsed": "./icons/base/generic/event.svg",
+          "collapsed": "./icons/base/folders/event.svg",
           "expanded": "./icons/base/folders/eventOpen.svg"
         },
         "events": {
-          "collapsed": "./icons/base/generic/event.svg",
+          "collapsed": "./icons/base/folders/event.svg",
           "expanded": "./icons/base/folders/eventOpen.svg"
         },
         "remote": {
-          "collapsed": "./icons/base/generic/event.svg",
+          "collapsed": "./icons/base/folders/event.svg",
           "expanded": "./icons/base/folders/eventOpen.svg"
         },
         "remotes": {
-          "collapsed": "./icons/base/generic/event.svg",
+          "collapsed": "./icons/base/folders/event.svg",
           "expanded": "./icons/base/folders/eventOpen.svg"
         },
         "fonts": {
@@ -880,123 +880,123 @@
           "expanded": "./icons/base/folders/hooksOpen.svg"
         },
         "asset": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "assets": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "image": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "_images": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "_image": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "_imgs": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "_img": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "images": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "imgs": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "img": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "icons": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "icon": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "icos": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "ico": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "figures": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "figure": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "figs": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "fig": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "screenshot": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "screenshots": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "screengrab": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "screengrabs": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "pic": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "pics": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "picture": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "pictures": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "photo": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "photos": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "photograph": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "photographs": {
-          "collapsed": "./icons/base/generic/image.svg",
+          "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "input": {
@@ -1024,35 +1024,35 @@
           "expanded": "./icons/base/folders/inputOpen.svg"
         },
         "javascript": {
-          "collapsed": "./icons/base/languages/javascript/javascript.svg",
+          "collapsed": "./icons/base/folders/javascript.svg",
           "expanded": "./icons/base/folders/javascriptOpen.svg"
         },
         "js": {
-          "collapsed": "./icons/base/languages/javascript/javascript.svg",
+          "collapsed": "./icons/base/folders/javascript.svg",
           "expanded": "./icons/base/folders/javascriptOpen.svg"
         },
         "cjs": {
-          "collapsed": "./icons/base/languages/javascript/javascript.svg",
+          "collapsed": "./icons/base/folders/javascript.svg",
           "expanded": "./icons/base/folders/javascriptOpen.svg"
         },
         "esm": {
-          "collapsed": "./icons/base/languages/javascript/javascript.svg",
+          "collapsed": "./icons/base/folders/javascript.svg",
           "expanded": "./icons/base/folders/javascriptOpen.svg"
         },
         "jest": {
-          "collapsed": "./icons/base/tools/jest.svg",
+          "collapsed": "./icons/base/folders/jest.svg",
           "expanded": "./icons/base/folders/jestOpen.svg"
         },
         "json": {
-          "collapsed": "./icons/base/data/json.svg",
+          "collapsed": "./icons/base/folders/json.svg",
           "expanded": "./icons/base/folders/jsonOpen.svg"
         },
         "schema": {
-          "collapsed": "./icons/base/data/json.svg",
+          "collapsed": "./icons/base/folders/json.svg",
           "expanded": "./icons/base/folders/jsonOpen.svg"
         },
         "schemas": {
-          "collapsed": "./icons/base/data/json.svg",
+          "collapsed": "./icons/base/folders/json.svg",
           "expanded": "./icons/base/folders/jsonOpen.svg"
         },
         "layout": {
@@ -1104,19 +1104,19 @@
           "expanded": "./icons/base/folders/libOpen.svg"
         },
         "luau": {
-          "collapsed": "./icons/base/languages/luau/luau.svg",
+          "collapsed": "./icons/base/folders/luau.svg",
           "expanded": "./icons/base/folders/luauOpen.svg"
         },
         "lute": {
-          "collapsed": "./icons/base/languages/luau/luau.svg",
+          "collapsed": "./icons/base/folders/luau.svg",
           "expanded": "./icons/base/folders/luauOpen.svg"
         },
         ".lute": {
-          "collapsed": "./icons/base/languages/luau/luau.svg",
+          "collapsed": "./icons/base/folders/luau.svg",
           "expanded": "./icons/base/folders/luauOpen.svg"
         },
         ".pesde": {
-          "collapsed": "./icons/base/languages/luau/luau.svg",
+          "collapsed": "./icons/base/folders/luau.svg",
           "expanded": "./icons/base/folders/luauOpen.svg"
         },
         "lune": {
@@ -1308,11 +1308,11 @@
           "expanded": "./icons/base/folders/moduleOpen.svg"
         },
         "nuxt": {
-          "collapsed": "./icons/base/frameworks/nuxt.svg",
+          "collapsed": "./icons/base/folders/nuxt.svg",
           "expanded": "./icons/base/folders/nuxtOpen.svg"
         },
         ".nuxt": {
-          "collapsed": "./icons/base/frameworks/nuxt.svg",
+          "collapsed": "./icons/base/folders/nuxt.svg",
           "expanded": "./icons/base/folders/nuxtOpen.svg"
         },
         "package": {
@@ -1367,6 +1367,18 @@
           "collapsed": "./icons/base/folders/page.svg",
           "expanded": "./icons/base/folders/pageOpen.svg"
         },
+        "proto": {
+          "collapsed": "./icons/base/folders/proto.svg",
+          "expanded": "./icons/base/folders/protoOpen.svg"
+        },
+        "protos": {
+          "collapsed": "./icons/base/folders/proto.svg",
+          "expanded": "./icons/base/folders/protoOpen.svg"
+        },
+        "protobuf": {
+          "collapsed": "./icons/base/folders/proto.svg",
+          "expanded": "./icons/base/folders/protoOpen.svg"
+        },
         "provider": {
           "collapsed": "./icons/base/folders/provider.svg",
           "expanded": "./icons/base/folders/providerOpen.svg"
@@ -1376,27 +1388,27 @@
           "expanded": "./icons/base/folders/providerOpen.svg"
         },
         "roblox": {
-          "collapsed": "./icons/base/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
         },
         "roblox_packages": {
-          "collapsed": "./icons/base/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
         },
         "place": {
-          "collapsed": "./icons/base/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
         },
         "places": {
-          "collapsed": "./icons/base/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
         },
         "universe": {
-          "collapsed": "./icons/base/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
         },
         "universes": {
-          "collapsed": "./icons/base/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
         },
         "routes": {
@@ -1508,19 +1520,19 @@
           "expanded": "./icons/base/folders/sourceOpen.svg"
         },
         "storybook": {
-          "collapsed": "./icons/base/frameworks/storybook.svg",
+          "collapsed": "./icons/base/folders/storybook.svg",
           "expanded": "./icons/base/folders/storybookOpen.svg"
         },
         ".storybook": {
-          "collapsed": "./icons/base/frameworks/storybook.svg",
+          "collapsed": "./icons/base/folders/storybook.svg",
           "expanded": "./icons/base/folders/storybookOpen.svg"
         },
         "stories": {
-          "collapsed": "./icons/base/frameworks/storybook.svg",
+          "collapsed": "./icons/base/folders/storybook.svg",
           "expanded": "./icons/base/folders/storybookOpen.svg"
         },
         "__stories__": {
-          "collapsed": "./icons/base/frameworks/storybook.svg",
+          "collapsed": "./icons/base/folders/storybook.svg",
           "expanded": "./icons/base/folders/storybookOpen.svg"
         },
         "styles": {
@@ -1576,11 +1588,11 @@
           "expanded": "./icons/base/folders/stylesOpen.svg"
         },
         "svg": {
-          "collapsed": "./icons/base/generic/svg.svg",
+          "collapsed": "./icons/base/folders/svg.svg",
           "expanded": "./icons/base/folders/svgOpen.svg"
         },
         "svgs": {
-          "collapsed": "./icons/base/generic/svg.svg",
+          "collapsed": "./icons/base/folders/svg.svg",
           "expanded": "./icons/base/folders/svgOpen.svg"
         },
         "temp": {
@@ -1696,15 +1708,15 @@
           "expanded": "./icons/base/folders/typesOpen.svg"
         },
         "typescript": {
-          "collapsed": "./icons/base/languages/typescript/typescript.svg",
+          "collapsed": "./icons/base/folders/typescript.svg",
           "expanded": "./icons/base/folders/typescriptOpen.svg"
         },
         "ts": {
-          "collapsed": "./icons/base/languages/typescript/typescript.svg",
+          "collapsed": "./icons/base/folders/typescript.svg",
           "expanded": "./icons/base/folders/typescriptOpen.svg"
         },
         "tsx": {
-          "collapsed": "./icons/base/languages/typescript/typescript.svg",
+          "collapsed": "./icons/base/folders/typescript.svg",
           "expanded": "./icons/base/folders/typescriptOpen.svg"
         },
         "util": {
@@ -1732,35 +1744,35 @@
           "expanded": "./icons/base/folders/utilOpen.svg"
         },
         "video": {
-          "collapsed": "./icons/base/generic/video.svg",
+          "collapsed": "./icons/base/folders/video.svg",
           "expanded": "./icons/base/folders/videoOpen.svg"
         },
         "videos": {
-          "collapsed": "./icons/base/generic/video.svg",
+          "collapsed": "./icons/base/folders/video.svg",
           "expanded": "./icons/base/folders/videoOpen.svg"
         },
         "vid": {
-          "collapsed": "./icons/base/generic/video.svg",
+          "collapsed": "./icons/base/folders/video.svg",
           "expanded": "./icons/base/folders/videoOpen.svg"
         },
         "vids": {
-          "collapsed": "./icons/base/generic/video.svg",
+          "collapsed": "./icons/base/folders/video.svg",
           "expanded": "./icons/base/folders/videoOpen.svg"
         },
         "movie": {
-          "collapsed": "./icons/base/generic/video.svg",
+          "collapsed": "./icons/base/folders/video.svg",
           "expanded": "./icons/base/folders/videoOpen.svg"
         },
         "movies": {
-          "collapsed": "./icons/base/generic/video.svg",
+          "collapsed": "./icons/base/folders/video.svg",
           "expanded": "./icons/base/folders/videoOpen.svg"
         },
         ".vscode": {
-          "collapsed": "./icons/base/platforms/vscode.svg",
+          "collapsed": "./icons/base/folders/vscode.svg",
           "expanded": "./icons/base/folders/vscodeOpen.svg"
         },
         ".vscode-test": {
-          "collapsed": "./icons/base/platforms/vscode.svg",
+          "collapsed": "./icons/base/folders/vscode.svg",
           "expanded": "./icons/base/folders/vscodeOpen.svg"
         },
         "web": {
@@ -1860,7 +1872,7 @@
           "expanded": "./icons/base/folders/webOpen.svg"
         },
         ".yarn": {
-          "collapsed": "./icons/base/tools/yarn/yarn.svg",
+          "collapsed": "./icons/base/folders/yarn.svg",
           "expanded": "./icons/base/folders/yarnOpen.svg"
         }
       },
@@ -3981,6 +3993,12 @@
         "folder_page_open": {
           "path": "./icons/base/folders/pageOpen.svg"
         },
+        "folder_proto": {
+          "path": "./icons/base/folders/proto.svg"
+        },
+        "folder_proto_open": {
+          "path": "./icons/base/folders/protoOpen.svg"
+        },
         "folder_provider": {
           "path": "./icons/base/folders/provider.svg"
         },
@@ -4565,31 +4583,31 @@
           "expanded": "./icons/light/folders/animationOpen.svg"
         },
         "audio": {
-          "collapsed": "./icons/light/generic/audio.svg",
+          "collapsed": "./icons/light/folders/audio.svg",
           "expanded": "./icons/light/folders/audioOpen.svg"
         },
         "audios": {
-          "collapsed": "./icons/light/generic/audio.svg",
+          "collapsed": "./icons/light/folders/audio.svg",
           "expanded": "./icons/light/folders/audioOpen.svg"
         },
         "sound": {
-          "collapsed": "./icons/light/generic/audio.svg",
+          "collapsed": "./icons/light/folders/audio.svg",
           "expanded": "./icons/light/folders/audioOpen.svg"
         },
         "sounds": {
-          "collapsed": "./icons/light/generic/audio.svg",
+          "collapsed": "./icons/light/folders/audio.svg",
           "expanded": "./icons/light/folders/audioOpen.svg"
         },
         "music": {
-          "collapsed": "./icons/light/generic/audio.svg",
+          "collapsed": "./icons/light/folders/audio.svg",
           "expanded": "./icons/light/folders/audioOpen.svg"
         },
         "aud": {
-          "collapsed": "./icons/light/generic/audio.svg",
+          "collapsed": "./icons/light/folders/audio.svg",
           "expanded": "./icons/light/folders/audioOpen.svg"
         },
         "auds": {
-          "collapsed": "./icons/light/generic/audio.svg",
+          "collapsed": "./icons/light/folders/audio.svg",
           "expanded": "./icons/light/folders/audioOpen.svg"
         },
         "auth": {
@@ -4801,171 +4819,171 @@
           "expanded": "./icons/light/folders/componentOpen.svg"
         },
         "config": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "cfg": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "cfgs": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "conf": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "confs": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".config": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "configs": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "configuration": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "configurations": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "setting": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".setting": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "settings": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".settings": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "META-INF": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "option": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "options": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "cypress": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".cypress": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "debug": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "debugging": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".devcontainer": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".direnv": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".docker": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".fastlane": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".firebase": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".forgejo": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".gitlab": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".gradle": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".mvn": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "gradle": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".husky": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".idea": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".kubernetes": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".k8s": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".lest": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".lpm": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".next": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".renovate": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".turbo": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".vercel": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".now": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".wxt": {
-          "collapsed": "./icons/light/generic/config.svg",
+          "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         "connection": {
@@ -5077,51 +5095,51 @@
           "expanded": "./icons/light/folders/coverageOpen.svg"
         },
         "database": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "databases": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "db": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "sql": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "data": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "_data": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "datastore": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "datastores": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "save": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "saves": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "playerdata": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "player-data": {
-          "collapsed": "./icons/light/generic/database.svg",
+          "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
         "bin": {
@@ -5245,19 +5263,19 @@
           "expanded": "./icons/light/folders/errorOpen.svg"
         },
         "event": {
-          "collapsed": "./icons/light/generic/event.svg",
+          "collapsed": "./icons/light/folders/event.svg",
           "expanded": "./icons/light/folders/eventOpen.svg"
         },
         "events": {
-          "collapsed": "./icons/light/generic/event.svg",
+          "collapsed": "./icons/light/folders/event.svg",
           "expanded": "./icons/light/folders/eventOpen.svg"
         },
         "remote": {
-          "collapsed": "./icons/light/generic/event.svg",
+          "collapsed": "./icons/light/folders/event.svg",
           "expanded": "./icons/light/folders/eventOpen.svg"
         },
         "remotes": {
-          "collapsed": "./icons/light/generic/event.svg",
+          "collapsed": "./icons/light/folders/event.svg",
           "expanded": "./icons/light/folders/eventOpen.svg"
         },
         "fonts": {
@@ -5385,123 +5403,123 @@
           "expanded": "./icons/light/folders/hooksOpen.svg"
         },
         "asset": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "assets": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "image": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "_images": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "_image": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "_imgs": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "_img": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "images": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "imgs": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "img": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "icons": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "icon": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "icos": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "ico": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "figures": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "figure": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "figs": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "fig": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "screenshot": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "screenshots": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "screengrab": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "screengrabs": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "pic": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "pics": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "picture": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "pictures": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "photo": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "photos": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "photograph": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "photographs": {
-          "collapsed": "./icons/light/generic/image.svg",
+          "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "input": {
@@ -5529,35 +5547,35 @@
           "expanded": "./icons/light/folders/inputOpen.svg"
         },
         "javascript": {
-          "collapsed": "./icons/light/languages/javascript/javascript.svg",
+          "collapsed": "./icons/light/folders/javascript.svg",
           "expanded": "./icons/light/folders/javascriptOpen.svg"
         },
         "js": {
-          "collapsed": "./icons/light/languages/javascript/javascript.svg",
+          "collapsed": "./icons/light/folders/javascript.svg",
           "expanded": "./icons/light/folders/javascriptOpen.svg"
         },
         "cjs": {
-          "collapsed": "./icons/light/languages/javascript/javascript.svg",
+          "collapsed": "./icons/light/folders/javascript.svg",
           "expanded": "./icons/light/folders/javascriptOpen.svg"
         },
         "esm": {
-          "collapsed": "./icons/light/languages/javascript/javascript.svg",
+          "collapsed": "./icons/light/folders/javascript.svg",
           "expanded": "./icons/light/folders/javascriptOpen.svg"
         },
         "jest": {
-          "collapsed": "./icons/light/tools/jest.svg",
+          "collapsed": "./icons/light/folders/jest.svg",
           "expanded": "./icons/light/folders/jestOpen.svg"
         },
         "json": {
-          "collapsed": "./icons/light/data/json.svg",
+          "collapsed": "./icons/light/folders/json.svg",
           "expanded": "./icons/light/folders/jsonOpen.svg"
         },
         "schema": {
-          "collapsed": "./icons/light/data/json.svg",
+          "collapsed": "./icons/light/folders/json.svg",
           "expanded": "./icons/light/folders/jsonOpen.svg"
         },
         "schemas": {
-          "collapsed": "./icons/light/data/json.svg",
+          "collapsed": "./icons/light/folders/json.svg",
           "expanded": "./icons/light/folders/jsonOpen.svg"
         },
         "layout": {
@@ -5609,19 +5627,19 @@
           "expanded": "./icons/light/folders/libOpen.svg"
         },
         "luau": {
-          "collapsed": "./icons/light/languages/luau/luau.svg",
+          "collapsed": "./icons/light/folders/luau.svg",
           "expanded": "./icons/light/folders/luauOpen.svg"
         },
         "lute": {
-          "collapsed": "./icons/light/languages/luau/luau.svg",
+          "collapsed": "./icons/light/folders/luau.svg",
           "expanded": "./icons/light/folders/luauOpen.svg"
         },
         ".lute": {
-          "collapsed": "./icons/light/languages/luau/luau.svg",
+          "collapsed": "./icons/light/folders/luau.svg",
           "expanded": "./icons/light/folders/luauOpen.svg"
         },
         ".pesde": {
-          "collapsed": "./icons/light/languages/luau/luau.svg",
+          "collapsed": "./icons/light/folders/luau.svg",
           "expanded": "./icons/light/folders/luauOpen.svg"
         },
         "lune": {
@@ -5813,11 +5831,11 @@
           "expanded": "./icons/light/folders/moduleOpen.svg"
         },
         "nuxt": {
-          "collapsed": "./icons/light/frameworks/nuxt.svg",
+          "collapsed": "./icons/light/folders/nuxt.svg",
           "expanded": "./icons/light/folders/nuxtOpen.svg"
         },
         ".nuxt": {
-          "collapsed": "./icons/light/frameworks/nuxt.svg",
+          "collapsed": "./icons/light/folders/nuxt.svg",
           "expanded": "./icons/light/folders/nuxtOpen.svg"
         },
         "package": {
@@ -5872,6 +5890,18 @@
           "collapsed": "./icons/light/folders/page.svg",
           "expanded": "./icons/light/folders/pageOpen.svg"
         },
+        "proto": {
+          "collapsed": "./icons/light/folders/proto.svg",
+          "expanded": "./icons/light/folders/protoOpen.svg"
+        },
+        "protos": {
+          "collapsed": "./icons/light/folders/proto.svg",
+          "expanded": "./icons/light/folders/protoOpen.svg"
+        },
+        "protobuf": {
+          "collapsed": "./icons/light/folders/proto.svg",
+          "expanded": "./icons/light/folders/protoOpen.svg"
+        },
         "provider": {
           "collapsed": "./icons/light/folders/provider.svg",
           "expanded": "./icons/light/folders/providerOpen.svg"
@@ -5881,27 +5911,27 @@
           "expanded": "./icons/light/folders/providerOpen.svg"
         },
         "roblox": {
-          "collapsed": "./icons/light/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
         },
         "roblox_packages": {
-          "collapsed": "./icons/light/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
         },
         "place": {
-          "collapsed": "./icons/light/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
         },
         "places": {
-          "collapsed": "./icons/light/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
         },
         "universe": {
-          "collapsed": "./icons/light/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
         },
         "universes": {
-          "collapsed": "./icons/light/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
         },
         "routes": {
@@ -6013,19 +6043,19 @@
           "expanded": "./icons/light/folders/sourceOpen.svg"
         },
         "storybook": {
-          "collapsed": "./icons/light/frameworks/storybook.svg",
+          "collapsed": "./icons/light/folders/storybook.svg",
           "expanded": "./icons/light/folders/storybookOpen.svg"
         },
         ".storybook": {
-          "collapsed": "./icons/light/frameworks/storybook.svg",
+          "collapsed": "./icons/light/folders/storybook.svg",
           "expanded": "./icons/light/folders/storybookOpen.svg"
         },
         "stories": {
-          "collapsed": "./icons/light/frameworks/storybook.svg",
+          "collapsed": "./icons/light/folders/storybook.svg",
           "expanded": "./icons/light/folders/storybookOpen.svg"
         },
         "__stories__": {
-          "collapsed": "./icons/light/frameworks/storybook.svg",
+          "collapsed": "./icons/light/folders/storybook.svg",
           "expanded": "./icons/light/folders/storybookOpen.svg"
         },
         "styles": {
@@ -6081,11 +6111,11 @@
           "expanded": "./icons/light/folders/stylesOpen.svg"
         },
         "svg": {
-          "collapsed": "./icons/light/generic/svg.svg",
+          "collapsed": "./icons/light/folders/svg.svg",
           "expanded": "./icons/light/folders/svgOpen.svg"
         },
         "svgs": {
-          "collapsed": "./icons/light/generic/svg.svg",
+          "collapsed": "./icons/light/folders/svg.svg",
           "expanded": "./icons/light/folders/svgOpen.svg"
         },
         "temp": {
@@ -6201,15 +6231,15 @@
           "expanded": "./icons/light/folders/typesOpen.svg"
         },
         "typescript": {
-          "collapsed": "./icons/light/languages/typescript/typescript.svg",
+          "collapsed": "./icons/light/folders/typescript.svg",
           "expanded": "./icons/light/folders/typescriptOpen.svg"
         },
         "ts": {
-          "collapsed": "./icons/light/languages/typescript/typescript.svg",
+          "collapsed": "./icons/light/folders/typescript.svg",
           "expanded": "./icons/light/folders/typescriptOpen.svg"
         },
         "tsx": {
-          "collapsed": "./icons/light/languages/typescript/typescript.svg",
+          "collapsed": "./icons/light/folders/typescript.svg",
           "expanded": "./icons/light/folders/typescriptOpen.svg"
         },
         "util": {
@@ -6237,35 +6267,35 @@
           "expanded": "./icons/light/folders/utilOpen.svg"
         },
         "video": {
-          "collapsed": "./icons/light/generic/video.svg",
+          "collapsed": "./icons/light/folders/video.svg",
           "expanded": "./icons/light/folders/videoOpen.svg"
         },
         "videos": {
-          "collapsed": "./icons/light/generic/video.svg",
+          "collapsed": "./icons/light/folders/video.svg",
           "expanded": "./icons/light/folders/videoOpen.svg"
         },
         "vid": {
-          "collapsed": "./icons/light/generic/video.svg",
+          "collapsed": "./icons/light/folders/video.svg",
           "expanded": "./icons/light/folders/videoOpen.svg"
         },
         "vids": {
-          "collapsed": "./icons/light/generic/video.svg",
+          "collapsed": "./icons/light/folders/video.svg",
           "expanded": "./icons/light/folders/videoOpen.svg"
         },
         "movie": {
-          "collapsed": "./icons/light/generic/video.svg",
+          "collapsed": "./icons/light/folders/video.svg",
           "expanded": "./icons/light/folders/videoOpen.svg"
         },
         "movies": {
-          "collapsed": "./icons/light/generic/video.svg",
+          "collapsed": "./icons/light/folders/video.svg",
           "expanded": "./icons/light/folders/videoOpen.svg"
         },
         ".vscode": {
-          "collapsed": "./icons/light/platforms/vscode.svg",
+          "collapsed": "./icons/light/folders/vscode.svg",
           "expanded": "./icons/light/folders/vscodeOpen.svg"
         },
         ".vscode-test": {
-          "collapsed": "./icons/light/platforms/vscode.svg",
+          "collapsed": "./icons/light/folders/vscode.svg",
           "expanded": "./icons/light/folders/vscodeOpen.svg"
         },
         "web": {
@@ -6365,7 +6395,7 @@
           "expanded": "./icons/light/folders/webOpen.svg"
         },
         ".yarn": {
-          "collapsed": "./icons/light/tools/yarn/yarn.svg",
+          "collapsed": "./icons/light/folders/yarn.svg",
           "expanded": "./icons/light/folders/yarnOpen.svg"
         }
       },
@@ -8486,6 +8516,12 @@
         "folder_page_open": {
           "path": "./icons/light/folders/pageOpen.svg"
         },
+        "folder_proto": {
+          "path": "./icons/light/folders/proto.svg"
+        },
+        "folder_proto_open": {
+          "path": "./icons/light/folders/protoOpen.svg"
+        },
         "folder_provider": {
           "path": "./icons/light/folders/provider.svg"
         },
@@ -9070,31 +9106,31 @@
           "expanded": "./icons/soft/folders/animationOpen.svg"
         },
         "audio": {
-          "collapsed": "./icons/soft/generic/audio.svg",
+          "collapsed": "./icons/soft/folders/audio.svg",
           "expanded": "./icons/soft/folders/audioOpen.svg"
         },
         "audios": {
-          "collapsed": "./icons/soft/generic/audio.svg",
+          "collapsed": "./icons/soft/folders/audio.svg",
           "expanded": "./icons/soft/folders/audioOpen.svg"
         },
         "sound": {
-          "collapsed": "./icons/soft/generic/audio.svg",
+          "collapsed": "./icons/soft/folders/audio.svg",
           "expanded": "./icons/soft/folders/audioOpen.svg"
         },
         "sounds": {
-          "collapsed": "./icons/soft/generic/audio.svg",
+          "collapsed": "./icons/soft/folders/audio.svg",
           "expanded": "./icons/soft/folders/audioOpen.svg"
         },
         "music": {
-          "collapsed": "./icons/soft/generic/audio.svg",
+          "collapsed": "./icons/soft/folders/audio.svg",
           "expanded": "./icons/soft/folders/audioOpen.svg"
         },
         "aud": {
-          "collapsed": "./icons/soft/generic/audio.svg",
+          "collapsed": "./icons/soft/folders/audio.svg",
           "expanded": "./icons/soft/folders/audioOpen.svg"
         },
         "auds": {
-          "collapsed": "./icons/soft/generic/audio.svg",
+          "collapsed": "./icons/soft/folders/audio.svg",
           "expanded": "./icons/soft/folders/audioOpen.svg"
         },
         "auth": {
@@ -9306,171 +9342,171 @@
           "expanded": "./icons/soft/folders/componentOpen.svg"
         },
         "config": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "cfg": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "cfgs": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "conf": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "confs": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".config": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "configs": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "configuration": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "configurations": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "setting": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".setting": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "settings": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".settings": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "META-INF": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "option": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "options": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "cypress": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".cypress": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "debug": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "debugging": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".devcontainer": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".direnv": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".docker": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".fastlane": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".firebase": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".forgejo": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".gitlab": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".gradle": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".mvn": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "gradle": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".husky": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".idea": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".kubernetes": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".k8s": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".lest": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".lpm": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".next": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".renovate": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".turbo": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".vercel": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".now": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".wxt": {
-          "collapsed": "./icons/soft/generic/config.svg",
+          "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         "connection": {
@@ -9582,51 +9618,51 @@
           "expanded": "./icons/soft/folders/coverageOpen.svg"
         },
         "database": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "databases": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "db": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "sql": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "data": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "_data": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "datastore": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "datastores": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "save": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "saves": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "playerdata": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "player-data": {
-          "collapsed": "./icons/soft/generic/database.svg",
+          "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
         "bin": {
@@ -9750,19 +9786,19 @@
           "expanded": "./icons/soft/folders/errorOpen.svg"
         },
         "event": {
-          "collapsed": "./icons/soft/generic/event.svg",
+          "collapsed": "./icons/soft/folders/event.svg",
           "expanded": "./icons/soft/folders/eventOpen.svg"
         },
         "events": {
-          "collapsed": "./icons/soft/generic/event.svg",
+          "collapsed": "./icons/soft/folders/event.svg",
           "expanded": "./icons/soft/folders/eventOpen.svg"
         },
         "remote": {
-          "collapsed": "./icons/soft/generic/event.svg",
+          "collapsed": "./icons/soft/folders/event.svg",
           "expanded": "./icons/soft/folders/eventOpen.svg"
         },
         "remotes": {
-          "collapsed": "./icons/soft/generic/event.svg",
+          "collapsed": "./icons/soft/folders/event.svg",
           "expanded": "./icons/soft/folders/eventOpen.svg"
         },
         "fonts": {
@@ -9890,123 +9926,123 @@
           "expanded": "./icons/soft/folders/hooksOpen.svg"
         },
         "asset": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "assets": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "image": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "_images": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "_image": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "_imgs": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "_img": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "images": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "imgs": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "img": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "icons": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "icon": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "icos": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "ico": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "figures": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "figure": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "figs": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "fig": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "screenshot": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "screenshots": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "screengrab": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "screengrabs": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "pic": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "pics": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "picture": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "pictures": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "photo": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "photos": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "photograph": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "photographs": {
-          "collapsed": "./icons/soft/generic/image.svg",
+          "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "input": {
@@ -10034,35 +10070,35 @@
           "expanded": "./icons/soft/folders/inputOpen.svg"
         },
         "javascript": {
-          "collapsed": "./icons/soft/languages/javascript/javascript.svg",
+          "collapsed": "./icons/soft/folders/javascript.svg",
           "expanded": "./icons/soft/folders/javascriptOpen.svg"
         },
         "js": {
-          "collapsed": "./icons/soft/languages/javascript/javascript.svg",
+          "collapsed": "./icons/soft/folders/javascript.svg",
           "expanded": "./icons/soft/folders/javascriptOpen.svg"
         },
         "cjs": {
-          "collapsed": "./icons/soft/languages/javascript/javascript.svg",
+          "collapsed": "./icons/soft/folders/javascript.svg",
           "expanded": "./icons/soft/folders/javascriptOpen.svg"
         },
         "esm": {
-          "collapsed": "./icons/soft/languages/javascript/javascript.svg",
+          "collapsed": "./icons/soft/folders/javascript.svg",
           "expanded": "./icons/soft/folders/javascriptOpen.svg"
         },
         "jest": {
-          "collapsed": "./icons/soft/tools/jest.svg",
+          "collapsed": "./icons/soft/folders/jest.svg",
           "expanded": "./icons/soft/folders/jestOpen.svg"
         },
         "json": {
-          "collapsed": "./icons/soft/data/json.svg",
+          "collapsed": "./icons/soft/folders/json.svg",
           "expanded": "./icons/soft/folders/jsonOpen.svg"
         },
         "schema": {
-          "collapsed": "./icons/soft/data/json.svg",
+          "collapsed": "./icons/soft/folders/json.svg",
           "expanded": "./icons/soft/folders/jsonOpen.svg"
         },
         "schemas": {
-          "collapsed": "./icons/soft/data/json.svg",
+          "collapsed": "./icons/soft/folders/json.svg",
           "expanded": "./icons/soft/folders/jsonOpen.svg"
         },
         "layout": {
@@ -10114,19 +10150,19 @@
           "expanded": "./icons/soft/folders/libOpen.svg"
         },
         "luau": {
-          "collapsed": "./icons/soft/languages/luau/luau.svg",
+          "collapsed": "./icons/soft/folders/luau.svg",
           "expanded": "./icons/soft/folders/luauOpen.svg"
         },
         "lute": {
-          "collapsed": "./icons/soft/languages/luau/luau.svg",
+          "collapsed": "./icons/soft/folders/luau.svg",
           "expanded": "./icons/soft/folders/luauOpen.svg"
         },
         ".lute": {
-          "collapsed": "./icons/soft/languages/luau/luau.svg",
+          "collapsed": "./icons/soft/folders/luau.svg",
           "expanded": "./icons/soft/folders/luauOpen.svg"
         },
         ".pesde": {
-          "collapsed": "./icons/soft/languages/luau/luau.svg",
+          "collapsed": "./icons/soft/folders/luau.svg",
           "expanded": "./icons/soft/folders/luauOpen.svg"
         },
         "lune": {
@@ -10318,11 +10354,11 @@
           "expanded": "./icons/soft/folders/moduleOpen.svg"
         },
         "nuxt": {
-          "collapsed": "./icons/soft/frameworks/nuxt.svg",
+          "collapsed": "./icons/soft/folders/nuxt.svg",
           "expanded": "./icons/soft/folders/nuxtOpen.svg"
         },
         ".nuxt": {
-          "collapsed": "./icons/soft/frameworks/nuxt.svg",
+          "collapsed": "./icons/soft/folders/nuxt.svg",
           "expanded": "./icons/soft/folders/nuxtOpen.svg"
         },
         "package": {
@@ -10377,6 +10413,18 @@
           "collapsed": "./icons/soft/folders/page.svg",
           "expanded": "./icons/soft/folders/pageOpen.svg"
         },
+        "proto": {
+          "collapsed": "./icons/soft/folders/proto.svg",
+          "expanded": "./icons/soft/folders/protoOpen.svg"
+        },
+        "protos": {
+          "collapsed": "./icons/soft/folders/proto.svg",
+          "expanded": "./icons/soft/folders/protoOpen.svg"
+        },
+        "protobuf": {
+          "collapsed": "./icons/soft/folders/proto.svg",
+          "expanded": "./icons/soft/folders/protoOpen.svg"
+        },
         "provider": {
           "collapsed": "./icons/soft/folders/provider.svg",
           "expanded": "./icons/soft/folders/providerOpen.svg"
@@ -10386,27 +10434,27 @@
           "expanded": "./icons/soft/folders/providerOpen.svg"
         },
         "roblox": {
-          "collapsed": "./icons/soft/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
         },
         "roblox_packages": {
-          "collapsed": "./icons/soft/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
         },
         "place": {
-          "collapsed": "./icons/soft/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
         },
         "places": {
-          "collapsed": "./icons/soft/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
         },
         "universe": {
-          "collapsed": "./icons/soft/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
         },
         "universes": {
-          "collapsed": "./icons/soft/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
         },
         "routes": {
@@ -10518,19 +10566,19 @@
           "expanded": "./icons/soft/folders/sourceOpen.svg"
         },
         "storybook": {
-          "collapsed": "./icons/soft/frameworks/storybook.svg",
+          "collapsed": "./icons/soft/folders/storybook.svg",
           "expanded": "./icons/soft/folders/storybookOpen.svg"
         },
         ".storybook": {
-          "collapsed": "./icons/soft/frameworks/storybook.svg",
+          "collapsed": "./icons/soft/folders/storybook.svg",
           "expanded": "./icons/soft/folders/storybookOpen.svg"
         },
         "stories": {
-          "collapsed": "./icons/soft/frameworks/storybook.svg",
+          "collapsed": "./icons/soft/folders/storybook.svg",
           "expanded": "./icons/soft/folders/storybookOpen.svg"
         },
         "__stories__": {
-          "collapsed": "./icons/soft/frameworks/storybook.svg",
+          "collapsed": "./icons/soft/folders/storybook.svg",
           "expanded": "./icons/soft/folders/storybookOpen.svg"
         },
         "styles": {
@@ -10586,11 +10634,11 @@
           "expanded": "./icons/soft/folders/stylesOpen.svg"
         },
         "svg": {
-          "collapsed": "./icons/soft/generic/svg.svg",
+          "collapsed": "./icons/soft/folders/svg.svg",
           "expanded": "./icons/soft/folders/svgOpen.svg"
         },
         "svgs": {
-          "collapsed": "./icons/soft/generic/svg.svg",
+          "collapsed": "./icons/soft/folders/svg.svg",
           "expanded": "./icons/soft/folders/svgOpen.svg"
         },
         "temp": {
@@ -10706,15 +10754,15 @@
           "expanded": "./icons/soft/folders/typesOpen.svg"
         },
         "typescript": {
-          "collapsed": "./icons/soft/languages/typescript/typescript.svg",
+          "collapsed": "./icons/soft/folders/typescript.svg",
           "expanded": "./icons/soft/folders/typescriptOpen.svg"
         },
         "ts": {
-          "collapsed": "./icons/soft/languages/typescript/typescript.svg",
+          "collapsed": "./icons/soft/folders/typescript.svg",
           "expanded": "./icons/soft/folders/typescriptOpen.svg"
         },
         "tsx": {
-          "collapsed": "./icons/soft/languages/typescript/typescript.svg",
+          "collapsed": "./icons/soft/folders/typescript.svg",
           "expanded": "./icons/soft/folders/typescriptOpen.svg"
         },
         "util": {
@@ -10742,35 +10790,35 @@
           "expanded": "./icons/soft/folders/utilOpen.svg"
         },
         "video": {
-          "collapsed": "./icons/soft/generic/video.svg",
+          "collapsed": "./icons/soft/folders/video.svg",
           "expanded": "./icons/soft/folders/videoOpen.svg"
         },
         "videos": {
-          "collapsed": "./icons/soft/generic/video.svg",
+          "collapsed": "./icons/soft/folders/video.svg",
           "expanded": "./icons/soft/folders/videoOpen.svg"
         },
         "vid": {
-          "collapsed": "./icons/soft/generic/video.svg",
+          "collapsed": "./icons/soft/folders/video.svg",
           "expanded": "./icons/soft/folders/videoOpen.svg"
         },
         "vids": {
-          "collapsed": "./icons/soft/generic/video.svg",
+          "collapsed": "./icons/soft/folders/video.svg",
           "expanded": "./icons/soft/folders/videoOpen.svg"
         },
         "movie": {
-          "collapsed": "./icons/soft/generic/video.svg",
+          "collapsed": "./icons/soft/folders/video.svg",
           "expanded": "./icons/soft/folders/videoOpen.svg"
         },
         "movies": {
-          "collapsed": "./icons/soft/generic/video.svg",
+          "collapsed": "./icons/soft/folders/video.svg",
           "expanded": "./icons/soft/folders/videoOpen.svg"
         },
         ".vscode": {
-          "collapsed": "./icons/soft/platforms/vscode.svg",
+          "collapsed": "./icons/soft/folders/vscode.svg",
           "expanded": "./icons/soft/folders/vscodeOpen.svg"
         },
         ".vscode-test": {
-          "collapsed": "./icons/soft/platforms/vscode.svg",
+          "collapsed": "./icons/soft/folders/vscode.svg",
           "expanded": "./icons/soft/folders/vscodeOpen.svg"
         },
         "web": {
@@ -10870,7 +10918,7 @@
           "expanded": "./icons/soft/folders/webOpen.svg"
         },
         ".yarn": {
-          "collapsed": "./icons/soft/tools/yarn/yarn.svg",
+          "collapsed": "./icons/soft/folders/yarn.svg",
           "expanded": "./icons/soft/folders/yarnOpen.svg"
         }
       },
@@ -12991,6 +13039,12 @@
         "folder_page_open": {
           "path": "./icons/soft/folders/pageOpen.svg"
         },
+        "folder_proto": {
+          "path": "./icons/soft/folders/proto.svg"
+        },
+        "folder_proto_open": {
+          "path": "./icons/soft/folders/protoOpen.svg"
+        },
         "folder_provider": {
           "path": "./icons/soft/folders/provider.svg"
         },
@@ -13575,31 +13629,31 @@
           "expanded": "./icons/warm/folders/animationOpen.svg"
         },
         "audio": {
-          "collapsed": "./icons/warm/generic/audio.svg",
+          "collapsed": "./icons/warm/folders/audio.svg",
           "expanded": "./icons/warm/folders/audioOpen.svg"
         },
         "audios": {
-          "collapsed": "./icons/warm/generic/audio.svg",
+          "collapsed": "./icons/warm/folders/audio.svg",
           "expanded": "./icons/warm/folders/audioOpen.svg"
         },
         "sound": {
-          "collapsed": "./icons/warm/generic/audio.svg",
+          "collapsed": "./icons/warm/folders/audio.svg",
           "expanded": "./icons/warm/folders/audioOpen.svg"
         },
         "sounds": {
-          "collapsed": "./icons/warm/generic/audio.svg",
+          "collapsed": "./icons/warm/folders/audio.svg",
           "expanded": "./icons/warm/folders/audioOpen.svg"
         },
         "music": {
-          "collapsed": "./icons/warm/generic/audio.svg",
+          "collapsed": "./icons/warm/folders/audio.svg",
           "expanded": "./icons/warm/folders/audioOpen.svg"
         },
         "aud": {
-          "collapsed": "./icons/warm/generic/audio.svg",
+          "collapsed": "./icons/warm/folders/audio.svg",
           "expanded": "./icons/warm/folders/audioOpen.svg"
         },
         "auds": {
-          "collapsed": "./icons/warm/generic/audio.svg",
+          "collapsed": "./icons/warm/folders/audio.svg",
           "expanded": "./icons/warm/folders/audioOpen.svg"
         },
         "auth": {
@@ -13811,171 +13865,171 @@
           "expanded": "./icons/warm/folders/componentOpen.svg"
         },
         "config": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "cfg": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "cfgs": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "conf": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "confs": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".config": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "configs": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "configuration": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "configurations": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "setting": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".setting": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "settings": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".settings": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "META-INF": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "option": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "options": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "cypress": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".cypress": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "debug": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "debugging": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".devcontainer": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".direnv": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".docker": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".fastlane": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".firebase": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".forgejo": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".gitlab": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".gradle": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".mvn": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "gradle": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".husky": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".idea": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".kubernetes": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".k8s": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".lest": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".lpm": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".next": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".renovate": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".turbo": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".vercel": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".now": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".wxt": {
-          "collapsed": "./icons/warm/generic/config.svg",
+          "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         "connection": {
@@ -14087,51 +14141,51 @@
           "expanded": "./icons/warm/folders/coverageOpen.svg"
         },
         "database": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "databases": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "db": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "sql": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "data": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "_data": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "datastore": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "datastores": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "save": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "saves": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "playerdata": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "player-data": {
-          "collapsed": "./icons/warm/generic/database.svg",
+          "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
         "bin": {
@@ -14255,19 +14309,19 @@
           "expanded": "./icons/warm/folders/errorOpen.svg"
         },
         "event": {
-          "collapsed": "./icons/warm/generic/event.svg",
+          "collapsed": "./icons/warm/folders/event.svg",
           "expanded": "./icons/warm/folders/eventOpen.svg"
         },
         "events": {
-          "collapsed": "./icons/warm/generic/event.svg",
+          "collapsed": "./icons/warm/folders/event.svg",
           "expanded": "./icons/warm/folders/eventOpen.svg"
         },
         "remote": {
-          "collapsed": "./icons/warm/generic/event.svg",
+          "collapsed": "./icons/warm/folders/event.svg",
           "expanded": "./icons/warm/folders/eventOpen.svg"
         },
         "remotes": {
-          "collapsed": "./icons/warm/generic/event.svg",
+          "collapsed": "./icons/warm/folders/event.svg",
           "expanded": "./icons/warm/folders/eventOpen.svg"
         },
         "fonts": {
@@ -14395,123 +14449,123 @@
           "expanded": "./icons/warm/folders/hooksOpen.svg"
         },
         "asset": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "assets": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "image": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "_images": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "_image": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "_imgs": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "_img": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "images": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "imgs": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "img": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "icons": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "icon": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "icos": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "ico": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "figures": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "figure": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "figs": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "fig": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "screenshot": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "screenshots": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "screengrab": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "screengrabs": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "pic": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "pics": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "picture": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "pictures": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "photo": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "photos": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "photograph": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "photographs": {
-          "collapsed": "./icons/warm/generic/image.svg",
+          "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "input": {
@@ -14539,35 +14593,35 @@
           "expanded": "./icons/warm/folders/inputOpen.svg"
         },
         "javascript": {
-          "collapsed": "./icons/warm/languages/javascript/javascript.svg",
+          "collapsed": "./icons/warm/folders/javascript.svg",
           "expanded": "./icons/warm/folders/javascriptOpen.svg"
         },
         "js": {
-          "collapsed": "./icons/warm/languages/javascript/javascript.svg",
+          "collapsed": "./icons/warm/folders/javascript.svg",
           "expanded": "./icons/warm/folders/javascriptOpen.svg"
         },
         "cjs": {
-          "collapsed": "./icons/warm/languages/javascript/javascript.svg",
+          "collapsed": "./icons/warm/folders/javascript.svg",
           "expanded": "./icons/warm/folders/javascriptOpen.svg"
         },
         "esm": {
-          "collapsed": "./icons/warm/languages/javascript/javascript.svg",
+          "collapsed": "./icons/warm/folders/javascript.svg",
           "expanded": "./icons/warm/folders/javascriptOpen.svg"
         },
         "jest": {
-          "collapsed": "./icons/warm/tools/jest.svg",
+          "collapsed": "./icons/warm/folders/jest.svg",
           "expanded": "./icons/warm/folders/jestOpen.svg"
         },
         "json": {
-          "collapsed": "./icons/warm/data/json.svg",
+          "collapsed": "./icons/warm/folders/json.svg",
           "expanded": "./icons/warm/folders/jsonOpen.svg"
         },
         "schema": {
-          "collapsed": "./icons/warm/data/json.svg",
+          "collapsed": "./icons/warm/folders/json.svg",
           "expanded": "./icons/warm/folders/jsonOpen.svg"
         },
         "schemas": {
-          "collapsed": "./icons/warm/data/json.svg",
+          "collapsed": "./icons/warm/folders/json.svg",
           "expanded": "./icons/warm/folders/jsonOpen.svg"
         },
         "layout": {
@@ -14619,19 +14673,19 @@
           "expanded": "./icons/warm/folders/libOpen.svg"
         },
         "luau": {
-          "collapsed": "./icons/warm/languages/luau/luau.svg",
+          "collapsed": "./icons/warm/folders/luau.svg",
           "expanded": "./icons/warm/folders/luauOpen.svg"
         },
         "lute": {
-          "collapsed": "./icons/warm/languages/luau/luau.svg",
+          "collapsed": "./icons/warm/folders/luau.svg",
           "expanded": "./icons/warm/folders/luauOpen.svg"
         },
         ".lute": {
-          "collapsed": "./icons/warm/languages/luau/luau.svg",
+          "collapsed": "./icons/warm/folders/luau.svg",
           "expanded": "./icons/warm/folders/luauOpen.svg"
         },
         ".pesde": {
-          "collapsed": "./icons/warm/languages/luau/luau.svg",
+          "collapsed": "./icons/warm/folders/luau.svg",
           "expanded": "./icons/warm/folders/luauOpen.svg"
         },
         "lune": {
@@ -14823,11 +14877,11 @@
           "expanded": "./icons/warm/folders/moduleOpen.svg"
         },
         "nuxt": {
-          "collapsed": "./icons/warm/frameworks/nuxt.svg",
+          "collapsed": "./icons/warm/folders/nuxt.svg",
           "expanded": "./icons/warm/folders/nuxtOpen.svg"
         },
         ".nuxt": {
-          "collapsed": "./icons/warm/frameworks/nuxt.svg",
+          "collapsed": "./icons/warm/folders/nuxt.svg",
           "expanded": "./icons/warm/folders/nuxtOpen.svg"
         },
         "package": {
@@ -14882,6 +14936,18 @@
           "collapsed": "./icons/warm/folders/page.svg",
           "expanded": "./icons/warm/folders/pageOpen.svg"
         },
+        "proto": {
+          "collapsed": "./icons/warm/folders/proto.svg",
+          "expanded": "./icons/warm/folders/protoOpen.svg"
+        },
+        "protos": {
+          "collapsed": "./icons/warm/folders/proto.svg",
+          "expanded": "./icons/warm/folders/protoOpen.svg"
+        },
+        "protobuf": {
+          "collapsed": "./icons/warm/folders/proto.svg",
+          "expanded": "./icons/warm/folders/protoOpen.svg"
+        },
         "provider": {
           "collapsed": "./icons/warm/folders/provider.svg",
           "expanded": "./icons/warm/folders/providerOpen.svg"
@@ -14891,27 +14957,27 @@
           "expanded": "./icons/warm/folders/providerOpen.svg"
         },
         "roblox": {
-          "collapsed": "./icons/warm/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
         },
         "roblox_packages": {
-          "collapsed": "./icons/warm/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
         },
         "place": {
-          "collapsed": "./icons/warm/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
         },
         "places": {
-          "collapsed": "./icons/warm/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
         },
         "universe": {
-          "collapsed": "./icons/warm/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
         },
         "universes": {
-          "collapsed": "./icons/warm/platforms/roblox/roblox.svg",
+          "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
         },
         "routes": {
@@ -15023,19 +15089,19 @@
           "expanded": "./icons/warm/folders/sourceOpen.svg"
         },
         "storybook": {
-          "collapsed": "./icons/warm/frameworks/storybook.svg",
+          "collapsed": "./icons/warm/folders/storybook.svg",
           "expanded": "./icons/warm/folders/storybookOpen.svg"
         },
         ".storybook": {
-          "collapsed": "./icons/warm/frameworks/storybook.svg",
+          "collapsed": "./icons/warm/folders/storybook.svg",
           "expanded": "./icons/warm/folders/storybookOpen.svg"
         },
         "stories": {
-          "collapsed": "./icons/warm/frameworks/storybook.svg",
+          "collapsed": "./icons/warm/folders/storybook.svg",
           "expanded": "./icons/warm/folders/storybookOpen.svg"
         },
         "__stories__": {
-          "collapsed": "./icons/warm/frameworks/storybook.svg",
+          "collapsed": "./icons/warm/folders/storybook.svg",
           "expanded": "./icons/warm/folders/storybookOpen.svg"
         },
         "styles": {
@@ -15091,11 +15157,11 @@
           "expanded": "./icons/warm/folders/stylesOpen.svg"
         },
         "svg": {
-          "collapsed": "./icons/warm/generic/svg.svg",
+          "collapsed": "./icons/warm/folders/svg.svg",
           "expanded": "./icons/warm/folders/svgOpen.svg"
         },
         "svgs": {
-          "collapsed": "./icons/warm/generic/svg.svg",
+          "collapsed": "./icons/warm/folders/svg.svg",
           "expanded": "./icons/warm/folders/svgOpen.svg"
         },
         "temp": {
@@ -15211,15 +15277,15 @@
           "expanded": "./icons/warm/folders/typesOpen.svg"
         },
         "typescript": {
-          "collapsed": "./icons/warm/languages/typescript/typescript.svg",
+          "collapsed": "./icons/warm/folders/typescript.svg",
           "expanded": "./icons/warm/folders/typescriptOpen.svg"
         },
         "ts": {
-          "collapsed": "./icons/warm/languages/typescript/typescript.svg",
+          "collapsed": "./icons/warm/folders/typescript.svg",
           "expanded": "./icons/warm/folders/typescriptOpen.svg"
         },
         "tsx": {
-          "collapsed": "./icons/warm/languages/typescript/typescript.svg",
+          "collapsed": "./icons/warm/folders/typescript.svg",
           "expanded": "./icons/warm/folders/typescriptOpen.svg"
         },
         "util": {
@@ -15247,35 +15313,35 @@
           "expanded": "./icons/warm/folders/utilOpen.svg"
         },
         "video": {
-          "collapsed": "./icons/warm/generic/video.svg",
+          "collapsed": "./icons/warm/folders/video.svg",
           "expanded": "./icons/warm/folders/videoOpen.svg"
         },
         "videos": {
-          "collapsed": "./icons/warm/generic/video.svg",
+          "collapsed": "./icons/warm/folders/video.svg",
           "expanded": "./icons/warm/folders/videoOpen.svg"
         },
         "vid": {
-          "collapsed": "./icons/warm/generic/video.svg",
+          "collapsed": "./icons/warm/folders/video.svg",
           "expanded": "./icons/warm/folders/videoOpen.svg"
         },
         "vids": {
-          "collapsed": "./icons/warm/generic/video.svg",
+          "collapsed": "./icons/warm/folders/video.svg",
           "expanded": "./icons/warm/folders/videoOpen.svg"
         },
         "movie": {
-          "collapsed": "./icons/warm/generic/video.svg",
+          "collapsed": "./icons/warm/folders/video.svg",
           "expanded": "./icons/warm/folders/videoOpen.svg"
         },
         "movies": {
-          "collapsed": "./icons/warm/generic/video.svg",
+          "collapsed": "./icons/warm/folders/video.svg",
           "expanded": "./icons/warm/folders/videoOpen.svg"
         },
         ".vscode": {
-          "collapsed": "./icons/warm/platforms/vscode.svg",
+          "collapsed": "./icons/warm/folders/vscode.svg",
           "expanded": "./icons/warm/folders/vscodeOpen.svg"
         },
         ".vscode-test": {
-          "collapsed": "./icons/warm/platforms/vscode.svg",
+          "collapsed": "./icons/warm/folders/vscode.svg",
           "expanded": "./icons/warm/folders/vscodeOpen.svg"
         },
         "web": {
@@ -15375,7 +15441,7 @@
           "expanded": "./icons/warm/folders/webOpen.svg"
         },
         ".yarn": {
-          "collapsed": "./icons/warm/tools/yarn/yarn.svg",
+          "collapsed": "./icons/warm/folders/yarn.svg",
           "expanded": "./icons/warm/folders/yarnOpen.svg"
         }
       },
@@ -17495,6 +17561,12 @@
         },
         "folder_page_open": {
           "path": "./icons/warm/folders/pageOpen.svg"
+        },
+        "folder_proto": {
+          "path": "./icons/warm/folders/proto.svg"
+        },
+        "folder_proto_open": {
+          "path": "./icons/warm/folders/protoOpen.svg"
         },
         "folder_provider": {
           "path": "./icons/warm/folders/provider.svg"

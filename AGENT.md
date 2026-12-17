@@ -25,10 +25,11 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **299 manifest icons** (134 folder
-  keys = 67 closed/open pairs + 165 other keys, including `_file`,
+- Verified baseline at time of writing: **301 manifest icons** (136 folder
+  keys = 68 closed/open pairs + 165 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.11.0.
-  This includes the re-approved Jest addition and Protobuf (2026-12-17).
+  This includes the re-approved Jest addition and Protobuf file + folder
+  pair (2026-12-17).
   _Always re-verify_ (`git status -sb`, `git log --oneline -3`,
   `bun run check-architecture`) before quoting numbers.
 
@@ -499,8 +500,9 @@ retained · Nest base + role clones/pack · folder_game mask-cut · Kubb ·
 OpenAPI/Swagger · Clojure · Maven · Gradle · shadcn · Vitest · Jest
 (re-approved from #20: `tools/jest.svg` + full-glyph `folder_jest` pair) ·
 Prisma · Prometheus · Grafana · Protobuf (re-approved from #123: JetBrains
-split-chevron original, palette-mapped, 14px fit) · Tier-0 association
-bundles (JVM, Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
+split-chevron original, palette-mapped, 14px fit + full-glyph
+`folder_proto` pair on `grayFolder`) · Tier-0 association bundles (JVM,
+Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
 
