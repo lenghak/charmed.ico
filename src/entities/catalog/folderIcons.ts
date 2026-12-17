@@ -192,6 +192,7 @@ export const folderIcons: FolderIcons = {
   ],
   input: ["input", "inputs", "device", "devices", "sensor", "sensors"],
   javascript: ["javascript", "js", "cjs", "esm"],
+  jest: ["jest"],
   json: ["json", "schema", "schemas"],
   layout: ["layout", "layouts", "_layouts", "ui", "uis", "interface", "screen", "screens"],
   lib: ["lib", "libs", "library", "libraries"],

@@ -1039,6 +1039,10 @@
           "collapsed": "./icons/base/languages/javascript/javascript.svg",
           "expanded": "./icons/base/folders/javascriptOpen.svg"
         },
+        "jest": {
+          "collapsed": "./icons/base/tools/jest.svg",
+          "expanded": "./icons/base/folders/jestOpen.svg"
+        },
         "json": {
           "collapsed": "./icons/base/data/json.svg",
           "expanded": "./icons/base/folders/jsonOpen.svg"
@@ -1949,6 +1953,9 @@
         ".huskyrc.json": "config",
         ".huskyrc.yaml": "config",
         ".huskyrc.yml": "config",
+        ".jestrc": "jest",
+        ".jestrc.js": "jest",
+        ".jestrc.json": "jest",
         ".jsbeautifyrc": "json",
         ".jscsrc": "json",
         ".jshintrc": "json",
@@ -2198,6 +2205,29 @@
         "grafana.yml": "grafana",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.jsx": "jest",
+        "jest.config.lua": "jest",
+        "jest.config.luau": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.config.tsx": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.jsx": "jest",
+        "jest.setup.lua": "jest",
+        "jest.setup.luau": "jest",
+        "jest.setup.ts": "jest",
+        "jest.setup.tsx": "jest",
+        "jest.teardown.js": "jest",
+        "jest.teardown.jsx": "jest",
+        "jest.teardown.lua": "jest",
+        "jest.teardown.luau": "jest",
+        "jest.teardown.ts": "jest",
+        "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
         "justfile": "just",
@@ -2515,6 +2545,9 @@
         ".huskyrc.json": "config",
         ".huskyrc.yaml": "config",
         ".huskyrc.yml": "config",
+        ".jestrc": "jest",
+        ".jestrc.js": "jest",
+        ".jestrc.json": "jest",
         ".jsbeautifyrc": "json",
         ".jscsrc": "json",
         ".jshintrc": "json",
@@ -2764,6 +2797,29 @@
         "grafana.yml": "grafana",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.jsx": "jest",
+        "jest.config.lua": "jest",
+        "jest.config.luau": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.config.tsx": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.jsx": "jest",
+        "jest.setup.lua": "jest",
+        "jest.setup.luau": "jest",
+        "jest.setup.ts": "jest",
+        "jest.setup.tsx": "jest",
+        "jest.teardown.js": "jest",
+        "jest.teardown.jsx": "jest",
+        "jest.teardown.lua": "jest",
+        "jest.teardown.luau": "jest",
+        "jest.teardown.ts": "jest",
+        "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
         "justfile": "just",
@@ -3831,6 +3887,12 @@
         "folder_javascript_open": {
           "path": "./icons/base/folders/javascriptOpen.svg"
         },
+        "folder_jest": {
+          "path": "./icons/base/folders/jest.svg"
+        },
+        "folder_jest_open": {
+          "path": "./icons/base/folders/jestOpen.svg"
+        },
         "folder_json": {
           "path": "./icons/base/folders/json.svg"
         },
@@ -4082,6 +4144,9 @@
         },
         "javascript-config": {
           "path": "./icons/base/languages/javascript/config.svg"
+        },
+        "jest": {
+          "path": "./icons/base/tools/jest.svg"
         },
         "json": {
           "path": "./icons/base/data/json.svg"
@@ -5466,6 +5531,10 @@
           "collapsed": "./icons/light/languages/javascript/javascript.svg",
           "expanded": "./icons/light/folders/javascriptOpen.svg"
         },
+        "jest": {
+          "collapsed": "./icons/light/tools/jest.svg",
+          "expanded": "./icons/light/folders/jestOpen.svg"
+        },
         "json": {
           "collapsed": "./icons/light/data/json.svg",
           "expanded": "./icons/light/folders/jsonOpen.svg"
@@ -6376,6 +6445,9 @@
         ".huskyrc.json": "config",
         ".huskyrc.yaml": "config",
         ".huskyrc.yml": "config",
+        ".jestrc": "jest",
+        ".jestrc.js": "jest",
+        ".jestrc.json": "jest",
         ".jsbeautifyrc": "json",
         ".jscsrc": "json",
         ".jshintrc": "json",
@@ -6625,6 +6697,29 @@
         "grafana.yml": "grafana",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.jsx": "jest",
+        "jest.config.lua": "jest",
+        "jest.config.luau": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.config.tsx": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.jsx": "jest",
+        "jest.setup.lua": "jest",
+        "jest.setup.luau": "jest",
+        "jest.setup.ts": "jest",
+        "jest.setup.tsx": "jest",
+        "jest.teardown.js": "jest",
+        "jest.teardown.jsx": "jest",
+        "jest.teardown.lua": "jest",
+        "jest.teardown.luau": "jest",
+        "jest.teardown.ts": "jest",
+        "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
         "justfile": "just",
@@ -6942,6 +7037,9 @@
         ".huskyrc.json": "config",
         ".huskyrc.yaml": "config",
         ".huskyrc.yml": "config",
+        ".jestrc": "jest",
+        ".jestrc.js": "jest",
+        ".jestrc.json": "jest",
         ".jsbeautifyrc": "json",
         ".jscsrc": "json",
         ".jshintrc": "json",
@@ -7191,6 +7289,29 @@
         "grafana.yml": "grafana",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.jsx": "jest",
+        "jest.config.lua": "jest",
+        "jest.config.luau": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.config.tsx": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.jsx": "jest",
+        "jest.setup.lua": "jest",
+        "jest.setup.luau": "jest",
+        "jest.setup.ts": "jest",
+        "jest.setup.tsx": "jest",
+        "jest.teardown.js": "jest",
+        "jest.teardown.jsx": "jest",
+        "jest.teardown.lua": "jest",
+        "jest.teardown.luau": "jest",
+        "jest.teardown.ts": "jest",
+        "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
         "justfile": "just",
@@ -8258,6 +8379,12 @@
         "folder_javascript_open": {
           "path": "./icons/light/folders/javascriptOpen.svg"
         },
+        "folder_jest": {
+          "path": "./icons/light/folders/jest.svg"
+        },
+        "folder_jest_open": {
+          "path": "./icons/light/folders/jestOpen.svg"
+        },
         "folder_json": {
           "path": "./icons/light/folders/json.svg"
         },
@@ -8509,6 +8636,9 @@
         },
         "javascript-config": {
           "path": "./icons/light/languages/javascript/config.svg"
+        },
+        "jest": {
+          "path": "./icons/light/tools/jest.svg"
         },
         "json": {
           "path": "./icons/light/data/json.svg"
@@ -9893,6 +10023,10 @@
           "collapsed": "./icons/soft/languages/javascript/javascript.svg",
           "expanded": "./icons/soft/folders/javascriptOpen.svg"
         },
+        "jest": {
+          "collapsed": "./icons/soft/tools/jest.svg",
+          "expanded": "./icons/soft/folders/jestOpen.svg"
+        },
         "json": {
           "collapsed": "./icons/soft/data/json.svg",
           "expanded": "./icons/soft/folders/jsonOpen.svg"
@@ -10803,6 +10937,9 @@
         ".huskyrc.json": "config",
         ".huskyrc.yaml": "config",
         ".huskyrc.yml": "config",
+        ".jestrc": "jest",
+        ".jestrc.js": "jest",
+        ".jestrc.json": "jest",
         ".jsbeautifyrc": "json",
         ".jscsrc": "json",
         ".jshintrc": "json",
@@ -11052,6 +11189,29 @@
         "grafana.yml": "grafana",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.jsx": "jest",
+        "jest.config.lua": "jest",
+        "jest.config.luau": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.config.tsx": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.jsx": "jest",
+        "jest.setup.lua": "jest",
+        "jest.setup.luau": "jest",
+        "jest.setup.ts": "jest",
+        "jest.setup.tsx": "jest",
+        "jest.teardown.js": "jest",
+        "jest.teardown.jsx": "jest",
+        "jest.teardown.lua": "jest",
+        "jest.teardown.luau": "jest",
+        "jest.teardown.ts": "jest",
+        "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
         "justfile": "just",
@@ -11369,6 +11529,9 @@
         ".huskyrc.json": "config",
         ".huskyrc.yaml": "config",
         ".huskyrc.yml": "config",
+        ".jestrc": "jest",
+        ".jestrc.js": "jest",
+        ".jestrc.json": "jest",
         ".jsbeautifyrc": "json",
         ".jscsrc": "json",
         ".jshintrc": "json",
@@ -11618,6 +11781,29 @@
         "grafana.yml": "grafana",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.jsx": "jest",
+        "jest.config.lua": "jest",
+        "jest.config.luau": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.config.tsx": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.jsx": "jest",
+        "jest.setup.lua": "jest",
+        "jest.setup.luau": "jest",
+        "jest.setup.ts": "jest",
+        "jest.setup.tsx": "jest",
+        "jest.teardown.js": "jest",
+        "jest.teardown.jsx": "jest",
+        "jest.teardown.lua": "jest",
+        "jest.teardown.luau": "jest",
+        "jest.teardown.ts": "jest",
+        "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
         "justfile": "just",
@@ -12685,6 +12871,12 @@
         "folder_javascript_open": {
           "path": "./icons/soft/folders/javascriptOpen.svg"
         },
+        "folder_jest": {
+          "path": "./icons/soft/folders/jest.svg"
+        },
+        "folder_jest_open": {
+          "path": "./icons/soft/folders/jestOpen.svg"
+        },
         "folder_json": {
           "path": "./icons/soft/folders/json.svg"
         },
@@ -12936,6 +13128,9 @@
         },
         "javascript-config": {
           "path": "./icons/soft/languages/javascript/config.svg"
+        },
+        "jest": {
+          "path": "./icons/soft/tools/jest.svg"
         },
         "json": {
           "path": "./icons/soft/data/json.svg"
@@ -14320,6 +14515,10 @@
           "collapsed": "./icons/warm/languages/javascript/javascript.svg",
           "expanded": "./icons/warm/folders/javascriptOpen.svg"
         },
+        "jest": {
+          "collapsed": "./icons/warm/tools/jest.svg",
+          "expanded": "./icons/warm/folders/jestOpen.svg"
+        },
         "json": {
           "collapsed": "./icons/warm/data/json.svg",
           "expanded": "./icons/warm/folders/jsonOpen.svg"
@@ -15230,6 +15429,9 @@
         ".huskyrc.json": "config",
         ".huskyrc.yaml": "config",
         ".huskyrc.yml": "config",
+        ".jestrc": "jest",
+        ".jestrc.js": "jest",
+        ".jestrc.json": "jest",
         ".jsbeautifyrc": "json",
         ".jscsrc": "json",
         ".jshintrc": "json",
@@ -15479,6 +15681,29 @@
         "grafana.yml": "grafana",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.jsx": "jest",
+        "jest.config.lua": "jest",
+        "jest.config.luau": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.config.tsx": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.jsx": "jest",
+        "jest.setup.lua": "jest",
+        "jest.setup.luau": "jest",
+        "jest.setup.ts": "jest",
+        "jest.setup.tsx": "jest",
+        "jest.teardown.js": "jest",
+        "jest.teardown.jsx": "jest",
+        "jest.teardown.lua": "jest",
+        "jest.teardown.luau": "jest",
+        "jest.teardown.ts": "jest",
+        "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
         "justfile": "just",
@@ -15796,6 +16021,9 @@
         ".huskyrc.json": "config",
         ".huskyrc.yaml": "config",
         ".huskyrc.yml": "config",
+        ".jestrc": "jest",
+        ".jestrc.js": "jest",
+        ".jestrc.json": "jest",
         ".jsbeautifyrc": "json",
         ".jscsrc": "json",
         ".jshintrc": "json",
@@ -16045,6 +16273,29 @@
         "grafana.yml": "grafana",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
+        "jest.config.cjs": "jest",
+        "jest.config.cts": "jest",
+        "jest.config.js": "jest",
+        "jest.config.json": "jest",
+        "jest.config.jsx": "jest",
+        "jest.config.lua": "jest",
+        "jest.config.luau": "jest",
+        "jest.config.mjs": "jest",
+        "jest.config.mts": "jest",
+        "jest.config.ts": "jest",
+        "jest.config.tsx": "jest",
+        "jest.setup.js": "jest",
+        "jest.setup.jsx": "jest",
+        "jest.setup.lua": "jest",
+        "jest.setup.luau": "jest",
+        "jest.setup.ts": "jest",
+        "jest.setup.tsx": "jest",
+        "jest.teardown.js": "jest",
+        "jest.teardown.jsx": "jest",
+        "jest.teardown.lua": "jest",
+        "jest.teardown.luau": "jest",
+        "jest.teardown.ts": "jest",
+        "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
         "justfile": "just",
@@ -17112,6 +17363,12 @@
         "folder_javascript_open": {
           "path": "./icons/warm/folders/javascriptOpen.svg"
         },
+        "folder_jest": {
+          "path": "./icons/warm/folders/jest.svg"
+        },
+        "folder_jest_open": {
+          "path": "./icons/warm/folders/jestOpen.svg"
+        },
         "folder_json": {
           "path": "./icons/warm/folders/json.svg"
         },
@@ -17363,6 +17620,9 @@
         },
         "javascript-config": {
           "path": "./icons/warm/languages/javascript/config.svg"
+        },
+        "jest": {
+          "path": "./icons/warm/tools/jest.svg"
         },
         "json": {
           "path": "./icons/warm/data/json.svg"
