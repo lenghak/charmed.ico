@@ -112,6 +112,7 @@ export const fileIcons: FileIcons = {
       "cargo.toml",
       "composer.json",
       "foreman.toml",
+      "libs.versions.toml",
       "lpm.toml",
       "pesde.toml",
       "pixi.toml",
@@ -460,6 +461,7 @@ export const fileIcons: FileIcons = {
       ".huskyrc.yaml",
       ".huskyrc.yml",
       "lest.toml",
+      "lombok.config",
       "renovate.json",
       "renovate.json5",
       "renovate.config.ts",
@@ -1149,7 +1151,8 @@ export const fileIcons: FileIcons = {
   },
   scala: {
     languages: ["scala"],
-    extensions: ["scala", "sc"],
+    extensions: ["scala", "sc", "sbt"],
+    names: ["build.sbt"],
   },
   scss: {
     languages: ["scss", "sass"],
@@ -1334,7 +1337,7 @@ export const fileIcons: FileIcons = {
   workflow: {
     languages: ["github-actions-workflow"],
     extensions: ["workflows/yml", "workflows/yaml"],
-    names: ["dependabot.yml"],
+    names: ["Jenkinsfile", "dependabot.yml"],
   },
   xml: {
     languages: ["xml"],

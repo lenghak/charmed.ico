@@ -67,7 +67,9 @@ Do not re-add; these are already implemented and pushed.
   `dependabot.yml` → `workflow`; database dialect extensions (`.cql`,
   `.cypher`, `.aql`, `.bson`, `.rdb`, `.duckdb`, `.tsql`, `.pls`, `.ldif`);
   `.tofu`/`.tofuvars` → `terraform`; drizzle config `.mts/.cts/.mjs/.cjs`;
-  config `.cts`/`.mts`; mock/fixture suffixes; tsconfig name enumerations.
+  config `.cts`/`.mts`; mock/fixture suffixes; tsconfig name enumerations;
+  `.sbt`/`build.sbt` → `scala`; `libs.versions.toml` → `package-config`;
+  `lombok.config` → `config`; `Jenkinsfile` → `workflow` (interim).
   `histoire.config.*` is intentionally **not** mapped (separate product —
   Storybook exception).
 - **Tier-1 brand SVGs:** NestJS (base + role clones in the default-enabled
@@ -125,18 +127,15 @@ Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.
 
-## 3. Tier 0 remaining — association-only (zero new SVGs)
+## 3. Tier 0 — complete
 
-- `.sbt` and `build.sbt` → `scala` (interim, only while SBT brand stays
-  removed)
-- `libs.versions.toml` → `package-config`; `lombok.config` → `config`
-- `Jenkinsfile` → `workflow` (interim, only while Jenkins brand stays
-  removed)
-- Optional: `application*.yml` stays unbranded (shared with
-  Quarkus/Micronaut/Jakarta — false-positive risk)
-
-Everything else from the original Tier 0 is shipped (§1); `renovate.*`
-already falls back to `config` via exact names.
+All original Tier-0 association-only items are shipped (§1). The final
+bundle added `.sbt`/`build.sbt` → `scala`, `libs.versions.toml` →
+`package-config`, `lombok.config` → `config`, and `Jenkinsfile` →
+`workflow` (interim while the removed Jenkins brand stays out).
+`application*.yml` stays unbranded (shared with Quarkus/Micronaut/Jakarta —
+false-positive risk). `renovate.*` already falls back to `config` via exact
+names.
 
 ## 4. Tier 1 remaining — new brand SVGs (only after approval)
 
@@ -214,9 +213,8 @@ highest false-positive risk (Angular `*.module/service/pipe.ts`…) — reject.
 ## 8. Implementation order (binding)
 
 1. Maintainer decides the §2 subset (if any).
-2. Ship the §3 Tier-0 association leftovers (bundled, same gate).
-3. Add approved §2/Tier-1 brands one at a time through the preview gate.
-4. Tier 2/3 only on explicit demand; engine features (glob/path matching)
+2. Add approved §2/Tier-1 brands one at a time through the preview gate.
+3. Tier 2/3 only on explicit demand; engine features (glob/path matching)
    are out of scope for VS Code icon themes.
 
 The goal is complete, accurate coverage with the fewest necessary new SVGs —
