@@ -25,7 +25,7 @@ The extension version in `package.json` is the single source of truth for the ma
 
 ## Cut a release
 
-1. Make sure `main` is green in CI (lint, format check, typecheck, duplicates, Cog check) and the working tree is clean. Commit any work-in-progress first — `cog bump --skip-untracked` **commits every dirty file** caught in the bump commit, so only use that flag when you have deliberately excluded WIP. Before bumping, regenerate the preview webps (`bun run preview && bun scripts/previewSplit.ts`) and commit any changed `assets/*.webp` via PR — the release workflow regenerates them and fails the release before publishing if they differ from the committed sheets.
+1. Make sure `main` is green in CI (lint, format check, typecheck, duplicates, build, generate, architecture, pack checks, tests, Cog check) and the working tree is clean. Commit any work-in-progress first — `cog bump --skip-untracked` **commits every dirty file** caught in the bump commit, so only use that flag when you have deliberately excluded WIP. Before bumping, regenerate the preview webps (`bun run preview && bun scripts/previewSplit.ts`) and commit any changed `assets/*.webp` via PR — the release workflow regenerates them and fails the release before publishing if they differ from the committed sheets.
 2. Optional first-fork-release summary: after the bump, add a short prose paragraph under the generated `## [vX.Y.Z]` heading in `CHANGELOG.md`, amend the bump commit (`git commit --amend --no-edit`), and re-create the tag (`git tag -d vX.Y.Z && git tag -a vX.Y.Z -m "charmed.ico vX.Y.Z"`).
 3. Run the bump:
 
