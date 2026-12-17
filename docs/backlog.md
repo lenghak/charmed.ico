@@ -2,15 +2,18 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **251 icons** (121 file icons + 130 folder icons in 65
-closed/open pairs), including `biome.svg` and `graphql.svg`.
+current repository: **298 manifest icons** (134 folder keys = 67 closed/open
+pairs + 164 other keys including `_file`, `_folder`, `_folder_open`),
+extension `lenghakhok.charmedico` v0.11.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
 `littensy/charmed-icons` (see `docs/icon-design.md` §Provenance for fork
-lineage, the agent skills used — _Icon Design_ by Jaksen Charles and
-_Logo Design Skill_ by Kaan Kızıltug — and the AI-assistance disclosure).
-This audit was produced by parallel AI subagents against the icon inventory
-and association engine; every tier below still requires the §5 visual
+lineage, the agent skills used, and the AI-assistance disclosure). This
+audit was originally produced by parallel AI subagents against the icon
+inventory and association engine, and was reconciled on 2026-12-17 with the
+semantic catalog slicing, scoped icon packs/custom icons, the removal of
+unapproved/withdrawn icons in `ab77cc5` (#20) and `5e1e667`, and the
+re-approved Jest addition. Every tier below still requires the §5 visual
 preview gate in `docs/icon-design.md` before implementation.
 
 This replaces the raw ~297-candidate proposal with what is actually
@@ -20,107 +23,155 @@ impossible in the current engine; only a short list needs new SVGs.
 ## 0. Engine constraints (decide everything below)
 
 VS Code icon themes — and Charmed's defaults (`src/shared/types.ts`,
-`src/shared/theme.ts`, flattened in `src/entities/catalog/fileIcons.ts`) — support exactly
-four maps: `languageIds`, `fileExtensions`, `fileNames`, `folderNames`.
+`src/shared/theme.ts`, flattened in `src/entities/catalog/fileIcons.ts` /
+`folderIcons.ts`, with registry keys mapped to assets in
+`src/entities/catalog/manifest.ts`) — support exactly four maps:
+`languageIds`, `fileExtensions`, `fileNames`, `folderNames`. Scoped packs
+and custom icons (`docs/packs.md`) add priority layers over the same four
+maps; they do not add path matching.
 
 - **No globs, regex, prefixes, paths, or content sniffing.** `use*.ts`,
   `components/**/*.vue`, `pages/**/*.vue`, `.github/workflows/*.yml` file
   coverage, Flyway `V1__*.sql`, and `tsconfig.*.json` are **impossible**
-  (the last is worked around by enumerating 24 exact names).
+  (the last is worked around by enumerating 25 exact names).
 - **Dotted extensions act as suffixes** (`spec.ts`, `d.ts`, `stories.ts`
   precedent), so `*.{role}.ts` is representable — but globally, unscoped to
   any project/framework.
 - **Exact filenames override suffixes** (`drizzle.config.ts` name beats the
   generic `config.ts` extension). Brands therefore get exact config names;
   generic roles get suffixes. Never apply a brand glyph to a generic suffix.
-- **Folder icons cost 2 SVGs** (closed + auto-generated open variant);
-  file icons cost 1.
-- New SVGs are picked up by filename (`scripts/generate.ts`) and must pass
-  `bun run check-icons` (16×16, `basePalette` hexes only — see
-  `docs/icon-design.md`).
+- **Folder icons cost 2 SVGs** (closed + open, e.g. `game.svg` +
+  `gameOpen.svg`); file icons cost 1. Folder pairs keep the identical glyph.
+- New SVGs need a semantic-slice asset path + a `manifest.ts` entry +
+  associations in `fileIcons.ts`/`folderIcons.ts` (keep-sorted) and must
+  pass `bun run check-icons` (16×16, `basePalette` hexes only — see
+  `docs/icon-design.md`), `check-architecture`, `check-duplicates`,
+  `check-packs`, and `typecheck`. Framework-scoped mappings go in a pack
+  (`src/features/packs/builtins`, `docs/packs.md`).
 
 Classes used below: **A** already covered · **B** association-only via an
 existing icon (0 new SVGs) · **C** new brand SVG · **D** new generic role
 glyph · **E** impossible/no reliable trigger · **F** false-positive risk.
 
-## 1. Tier 0 — association-only, zero new SVGs (ship first, bundled)
+## 1. Shipped since the original audit
 
-### JVM / build
+Do not re-add; these are already implemented and pushed.
 
-- Add `languages: ["kotlin"]` (`kotlin.svg` currently ext-only for `.kt/.kts`)
-- `.war`, `.ear` → `java`; `jvm.options`, `.jvmopts` → `config`
-- Exact names `mvnw`, `gradlew` → `shell` (interim until Maven/Gradle brands)
-- Folders: `.mvn` → `folder_config`, `target` → `folder_dist`, `gradle` → `folder_config`
-- Extension `sbt` → `scala` (interim); `.jfr` → `binary`
-- Optional: `libs.versions.toml` → `package-config`; `lombok.config` → `config`
+- **Tier-0 associations:** Kotlin `languageId`; `.war`/`.ear` → `java`;
+  `jvm.options`/`.jvmopts` → `config`; `mvnw`/`mvnw.cmd` → `maven`;
+  `gradlew`/`gradlew.bat`/`gradle.properties` → `gradle`; `.mvn`/`gradle` →
+  `folder_config`; `target` → `folder_dist`; `.jfr` → `binary`;
+  `.vitepress` → `folder_docs`; `stores` → `folder_model`;
+  `nuxt.config.{js,ts,mjs,cjs,mts,cts}`, `app.vue`, `error.vue`,
+  `nitro.config.ts`; `devcontainer.json`; podman compose names;
+  `dependabot.yml` → `workflow`; database dialect extensions (`.cql`,
+  `.cypher`, `.aql`, `.bson`, `.rdb`, `.duckdb`, `.tsql`, `.pls`, `.ldif`);
+  `.tofu`/`.tofuvars` → `terraform`; drizzle config `.mts/.cts/.mjs/.cjs`;
+  config `.cts`/`.mts`; mock/fixture suffixes; tsconfig name enumerations.
+  `histoire.config.*` is intentionally **not** mapped (separate product —
+  Storybook exception).
+- **Tier-1 brand SVGs:** NestJS (base + role clones in the default-enabled
+  `nest` pack), Kubb, OpenAPI/Swagger (one shared icon), Clojure, Maven,
+  Gradle, shadcn, Vitest (config names moved off vite), Prisma, Prometheus,
+  Grafana.
+- **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
+  jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
+  pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`
+  (ts/tsx/js/jsx/lua/luau/mjs/mts/cjs/cts/json) and `.jestrc` +
+  `.jestrc.json`/`.jestrc.js`, folder `jest`. `.lestrc` and folder `lest/`
+  remain separate (Lest, #129).
+- **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
+  mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
+  custom icons, architecture/pack checks and tests.
 
-### Vue / Nuxt / shadcn
+## 2. Removed by cleanup — maintainer decision required
 
-- `nuxt` names += `nuxt.config.{mjs,cjs,mts,cts}`, `app.vue`, `error.vue`, `nitro.config.ts`
-- `storybook` names += `histoire.config.ts` (+ `.js`)
-- Folders: `.vitepress` → `folder_docs`; `stores` → `folder_model`
+The following icons were removed as unapproved/withdrawn and currently have
+**no mappings** (triggers fall back to generic icons, except `renovate.*`
+which falls back to `config`). They stay out of the active queue unless the
+maintainer explicitly approves a re-attempt.
 
-### Observability / DB / DevOps
+### Removed in `ab77cc5` (#20) — 20 assets remain removed
 
-- `devcontainer.json` → `docker`; `.tofu`, `.tofuvars` → `terraform`
-- `podman-compose.yaml/yml` → `docker`; `Jenkinsfile`, `dependabot.yml` → `workflow`
-- Extensions → `database`: `.cql`, `.cypher`, `.aql`, `.bson`, `.rdb`, `.duckdb`, `.tsql`, `.pls`, `.ldif`
-- `drizzle.config.*`: add `.mts/.cts/.mjs/.cjs` name variants
+| Removed icon(s)                                                                                 | Triggers                                                                | Notes / recommendation                                                  |
+| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Groovy                                                                                          | `.groovy`, `.gvy`, `.gy`, `.gsh`; `Jenkinsfile`                         | Only major JVM language with zero coverage; strong re-attempt candidate |
+| Jenkins                                                                                         | `Jenkinsfile`                                                           | Exact trigger; strong re-attempt candidate                              |
+| Renovate                                                                                        | `renovate.json`, `renovate.json5`, `renovate.config.*`                  | Exact trigger; currently falls back to `config`                         |
+| NGINX, Caddy                                                                                    | `nginx.conf`, `Caddyfile`                                               | Strong exact enterprise triggers                                        |
+| Protobuf                                                                                        | `.proto`                                                                | Strong extension                                                        |
+| Pug, Stylus, Liquid                                                                             | `.pug`, `.styl`, `.liquid`                                              | Extension languages; lower priority                                     |
+| SBT                                                                                             | `build.sbt`, `.sbt`                                                     | `.sbt` → `scala` interim is possible without an SVG                     |
+| Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested                    |
+| Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains                       |
 
-### Nest / TypeScript
+### Removed in `5e1e667` — 9 assets remain removed
 
-- `config` extensions += `config.cts`, `config.mts` (currently fall back to TS)
-- Optional: suffixes `mock.ts`/`fixture.ts` (+ JS variants) → `test-blue`/`test-yellow`
-- `tsconfig.*.json` name list is enumerable at zero SVG cost (never complete)
+Ant (`build.xml`), Bazel (`BUILD`, `BUILD.bazel`, `MODULE.bazel`,
+`WORKSPACE*`, `.bazelrc`), Caddy (`Caddyfile`), Helm (`Chart.yaml` only),
+Loki (`loki.yaml/yml`), OpenTelemetry (`otelcol.yaml/yml`,
+`otel-collector.yaml/yml`), Shader (`glsl`, `hlsl`, `wgsl` and related
+extensions), TanStack (`routeTree.gen.ts` only), Tempo (`tempo.yaml/yml`).
+Clojure was also removed in that commit and restored at its new path in
+`4086418`.
 
-## 2. Tier 1 — new brand SVGs with exact, reliable triggers
+### Recommendation (pending maintainer decision)
 
-Draw from official assets / Simple Icons, recolour to palette, visual gate
-in `preview/` (see `docs/icon-design.md` §5) before registering.
+Rather than re-attempt the whole set, pick a small high-value subset with
+exact triggers. Suggested order if approved: **Groovy → Jenkins →
+Renovate → NGINX/Caddy → Bazel → Protobuf → OpenTelemetry → Helm →
+Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus/Liquid**. Keep Office,
+Shader, and the two remaining folder pairs removed unless explicitly
+requested. Each approved icon goes through the full §5 visual gate one at a
+time.
 
-| Order | Icon                         | Exact triggers                                                                      | Notes                                                               |
-| ----- | ---------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| 1     | NestJS                       | `nest-cli.json`                                                                     | Only Nest-branded surface; do **not** brand suffixes                |
-| 2     | Kubb                         | `kubb.config.ts/js/mjs/cts/mts/cjs`                                                 | Exact names only                                                    |
-| 3     | OpenAPI (single shared icon) | `openapi.yaml/json/yml`, `swagger.yaml/json/yml`                                    | One icon for all four; separate Swagger icon deferred               |
-| 4     | Groovy                       | `.groovy/.gvy/.gy/.gsh`, `Jenkinsfile`                                              | Only major JVM language with zero coverage                          |
-| 5     | Clojure                      | `.clj/.cljs/.cljc/.edn`                                                             | Use Clojure mark, not ClojureScript's                               |
-| 6     | Maven                        | `pom.xml`, `mvnw`, `mvnw.cmd`                                                       | Source: Simple Icons `apachemaven`                                  |
-| 7     | Gradle                       | `build.gradle[.kts]`, `settings.gradle[.kts]`, `init.gradle[.kts]`, `gradlew[.bat]` | Until then `.kts` build files show as Kotlin                        |
-| 8     | shadcn                       | `components.json`                                                                   | Serves shadcn/ui **and** shadcn-vue (indistinguishable by filename) |
-| 9     | Vitest                       | Move `vitest.config.*`/`vitest.workspace.*` names out of `vite`                     | Split from current piggyback                                        |
-| 10    | TanStack (umbrella)          | `routeTree.gen.ts` **only**                                                         | No other TanStack product has a trigger file                        |
-| 11    | Prisma                       | `.prisma`, `schema.prisma`, `prisma.config.ts`                                      | Strongest DB trigger in the audit                                   |
-| 12    | Prometheus                   | `prometheus.yml/yaml`                                                               |                                                                     |
-| 13    | OpenTelemetry                | `otelcol.yaml/yml`, `otel-collector.yaml/yml`                                       | One icon for OTel + Collector                                       |
-| 14    | Helm                         | `Chart.yaml` only                                                                   | `values.yaml` is generic — never trigger on it                      |
-| 15    | Jenkins                      | `Jenkinsfile` (replaces Tier-0 `workflow` interim)                                  |                                                                     |
-| 16    | Renovate                     | `renovate.json/json5`, `renovate.config.*`                                          |                                                                     |
-| 17    | Grafana / Loki / Tempo       | `grafana.ini/yaml`, `loki.yaml/yml`, `tempo.yaml/yml`                               | Exact names only                                                    |
-| 18    | NGINX / Caddy                | `nginx.conf`, `Caddyfile`                                                           | Strongest enterprise triggers                                       |
+## 3. Tier 0 remaining — association-only (zero new SVGs)
 
-## 3. Tier 2 — deferred brand wave (only with exact triggers)
+- `.sbt` and `build.sbt` → `scala` (interim, only while SBT brand stays
+  removed)
+- `libs.versions.toml` → `package-config`; `lombok.config` → `config`
+- `Jenkinsfile` → `workflow` (interim, only while Jenkins brand stays
+  removed)
+- Optional: `application*.yml` stays unbranded (shared with
+  Quarkus/Micronaut/Jakarta — false-positive risk)
 
-Bazel (`BUILD`, `BUILD.bazel`, `MODULE.bazel`, `WORKSPACE*`, `.bazelrc`) ·
-Protobuf (`.proto`) · SBT brand (after `scala` interim) · Ant (`build.xml`,
-or accept generic XML) · Kustomize (`kustomization.yaml`) · Pulumi
-(`Pulumi.yaml/yml`) · Alertmanager (`alertmanager.yml/yaml`) · Grafana Alloy
-(`.alloy`, `config.alloy`) · Elasticsearch/OpenSearch/Kibana (`*.yml` exact
-node configs) · Vagrant (`Vagrantfile`) · Skaffold/Tilt/Drone (exact names,
-low) · GitLab brand (reassign `.gitlab-ci.yml` off the `git` icon) ·
-PostgreSQL/SQLite brands (reassign dialect extensions only; `.sql` stays
-`database`) · Traefik/HAProxy/Kong/RabbitMQ/NATS/Temporal/Flink/Airflow/
-Superset/Vault (exact-name configs only) · Nitro split from `nuxt` ·
+Everything else from the original Tier 0 is shipped (§1); `renovate.*`
+already falls back to `config` via exact names.
+
+## 4. Tier 1 remaining — new brand SVGs (only after approval)
+
+All remaining original Tier-1 brands are in §2 (removed by cleanup):
+Groovy, Jenkins, Renovate, OpenTelemetry, Helm, Loki, Tempo, NGINX, Caddy,
+Bazel, Protobuf, TanStack. Do not draw or re-register any of them until the
+maintainer chooses the subset. Each needs a fresh brief (fidelity mode,
+authoritative source, exact triggers) and the §5 preview gate.
+
+## 5. Tier 2 — deferred brand wave (only with exact triggers)
+
+Not previously shipped; no removals apply except those listed in §2.
+
+Alertmanager (`alertmanager.yml/yaml`) · Grafana Alloy (`.alloy`,
+`config.alloy`) · Elasticsearch/OpenSearch/Kibana (exact node configs) ·
+Vagrant (`Vagrantfile`) · Skaffold/Tilt/Drone (exact names, low) · GitLab
+brand (reassign `.gitlab-ci.yml` off the `git` icon) · PostgreSQL/SQLite
+brands (reassign dialect extensions only; `.sql` stays `database`) ·
+Traefik/HAProxy/Kong/RabbitMQ/NATS/Temporal/Flink/Airflow/Superset/Vault
+(exact-name configs only) · Kustomize (`kustomization.yaml`) · Pulumi
+(`Pulumi.yaml/yml`) — both were preview candidates only, never committed ·
 Less split from `css` · VitePress/Pinia folder pairs (2 SVGs each, low).
+Nitro is already its own icon (`nitro.config.ts` → `nitro`).
 
-## 4. Tier 3 — generic role glyphs (only if pursued deliberately)
+## 6. Tier 3 — generic role glyphs (only if pursued deliberately)
 
-NestJS/TS/Kubb suffix roles (`*.module/controller/service/guard/pipe/dto/
-entity/repository/schema/interface/type/enum/const/model/generated/...`)
-are **all currently absent** and would each need a _generic_ role glyph
-(never the Nest/Kubb brand), in TS **and** JS variants. Folder coverage
-already cushions many roles (`controller(s)`, `hooks`, `middleware`,
-`mocks`, `types`, `exceptions` folders).
+Generic (non-brand) suffix role glyphs (`*.module/controller/service/guard/
+pipe/dto/entity/repository/schema/interface/type/enum/const/model/generated/...`)
+are **all currently absent**; the default-enabled `nest` pack maps NestJS
+role suffixes to Nest-branded colour clones (accepted false-positive risk,
+opt-out via `activeIconPacks: []`). Generic role glyphs for other frameworks
+would each need a _generic_ role glyph (never the Nest/Kubb brand), in TS
+**and** JS variants. Folder coverage already cushions many roles
+(`controller(s)`, `hooks`, `middleware`, `mocks`, `types`, `exceptions`
+folders).
 
 Recommendation: defer. If pursued, start with the most distinctive,
 cross-tool suffixes (`generated`, `schema`, `dto`, `entity`, `interface`)
@@ -128,7 +179,7 @@ and accept false positives outside any one framework. A single Nest brand
 glyph sprayed across all `*.{role}.ts` is the fewest-SVG option and the
 highest false-positive risk (Angular `*.module/service/pipe.ts`…) — reject.
 
-## 5. Reject / impossible in the current engine
+## 7. Reject / impossible in the current engine
 
 - **Path-aware Nuxt/Vue patterns** (`components/`, `layouts/`, `pages/`,
   `server/api/`, `composables/use*`, `.storybook/main.ts`) — folders already
@@ -141,7 +192,8 @@ highest false-positive risk (Angular `*.module/service/pipe.ts`…) — reject.
 - **TanStack per-product icons** (Query/Table/Form/Virtual/Store/Start/
   Pacer/Ranger/DB/DevTools) — no trigger files; suffixes `*.query.ts`,
   `*.columns.ts`, `*.form.ts`, `*.mutation.ts`, `*.route.ts` collide with
-  GraphQL/SQL/Next.js conventions (F-high).
+  GraphQL/SQL/Next.js conventions (F-high). The umbrella `routeTree.gen.ts`
+  icon was removed in `5e1e667` and is on hold (§2).
 - **Trigger-less brands:** Reka UI, Radix UI, Lucide, Iconify, CVA, Pinia
   (file), Vue DevTools, Volar, UnJS/H3/ofetch/Unplugin, OTLP/OpenTracing,
   VictoriaMetrics, OpenObserve, SigNoz, SkyWalking, Micrometer, Actuator,
@@ -156,12 +208,14 @@ highest false-positive risk (Angular `*.module/service/pipe.ts`…) — reject.
   Yugabyte/Db2/H2…) — indistinguishable by extension; `.sql` stays generic.
 - **Legacy `rome.json`** — Biome v2 removed support; optional legacy
   association only, low value. **GritQL** `.grit` — plugin language, skip.
+- **Office suite** — removed in #20 as unapproved; not developer-relevant.
+  Stay removed unless the maintainer explicitly requests it.
 
-## 6. Implementation order (binding)
+## 8. Implementation order (binding)
 
-1. Audit existing icons/associations (this document).
-2. Ship Tier 0 association bundles (0 new SVGs).
-3. Add Tier 1 brands one at a time through the `preview/` visual gate.
+1. Maintainer decides the §2 subset (if any).
+2. Ship the §3 Tier-0 association leftovers (bundled, same gate).
+3. Add approved §2/Tier-1 brands one at a time through the preview gate.
 4. Tier 2/3 only on explicit demand; engine features (glob/path matching)
    are out of scope for VS Code icon themes.
 
