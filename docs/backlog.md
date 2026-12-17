@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **302 manifest icons** (136 folder keys = 68 closed/open
-pairs + 165 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **303 manifest icons** (136 folder keys = 68 closed/open
+pairs + 167 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -95,6 +95,11 @@ Do not re-add; these are already implemented and pushed.
   exists in upstream or the major icon themes — Liquid projects already map
   conventional folders to existing pairs (`_layouts`/`layout`, `templates`,
   `theme`/`_sass` → styles, `_data` → database), so no new folder pair is added.
+- **Groovy (re-approved 2026-12-18 from #20):** `languages/groovy.svg`
+  (Material stylized-G path with same-colour outline for weight, `teal`);
+  `.groovy`/`.gvy`/`.gy`/`.gsh` extensions and `groovy` languageId. No
+  dedicated Groovy folder icon exists in upstream or the major icon themes
+  (vscode-icons, Material, Catppuccin), so no folder pair is added.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.
@@ -106,18 +111,17 @@ The following icons were removed as unapproved/withdrawn and currently have
 which falls back to `config`). They stay out of the active queue unless the
 maintainer explicitly approves a re-attempt.
 
-### Removed in `ab77cc5` (#20) — 19 assets remain removed
+### Removed in `ab77cc5` (#20) — 17 assets remain removed
 
-| Removed icon(s)                                                                                 | Triggers                                                                | Notes / recommendation                                                  |
-| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Groovy                                                                                          | `.groovy`, `.gvy`, `.gy`, `.gsh`; `Jenkinsfile`                         | Only major JVM language with zero coverage; strong re-attempt candidate |
-| Jenkins                                                                                         | `Jenkinsfile`                                                           | Exact trigger; strong re-attempt candidate                              |
-| Renovate                                                                                        | `renovate.json`, `renovate.json5`, `renovate.config.*`                  | Exact trigger; currently falls back to `config`                         |
-| NGINX, Caddy                                                                                    | `nginx.conf`, `Caddyfile`                                               | Strong exact enterprise triggers                                        |
-| Pug, Stylus                                                                                     | `.pug`, `.styl`                                                         | Extension languages; lower priority                                     |
-| SBT                                                                                             | `build.sbt`, `.sbt`                                                     | `.sbt` → `scala` interim is possible without an SVG                     |
-| Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested                    |
-| Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains                       |
+| Removed icon(s)                                                                                 | Triggers                                                                | Notes / recommendation                               |
+| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------- |
+| Jenkins                                                                                         | `Jenkinsfile`                                                           | Exact trigger; strong re-attempt candidate           |
+| Renovate                                                                                        | `renovate.json`, `renovate.json5`, `renovate.config.*`                  | Exact trigger; currently falls back to `config`      |
+| NGINX, Caddy                                                                                    | `nginx.conf`, `Caddyfile`                                               | Strong exact enterprise triggers                     |
+| Pug, Stylus                                                                                     | `.pug`, `.styl`                                                         | Extension languages; lower priority                  |
+| SBT                                                                                             | `build.sbt`, `.sbt`                                                     | `.sbt` → `scala` interim is possible without an SVG  |
+| Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested |
+| Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains    |
 
 ### Removed in `5e1e667` — 9 assets remain removed
 
@@ -132,9 +136,9 @@ Clojure was also removed in that commit and restored at its new path in
 ### Recommendation (pending maintainer decision)
 
 Rather than re-attempt the whole set, pick a small high-value subset with
-exact triggers. Suggested order if approved: **Groovy → Jenkins →
+exact triggers. Suggested order if approved: **Jenkins →
 Renovate → NGINX/Caddy → Bazel → OpenTelemetry → Helm →
-Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus**. Liquid shipped 2026-12-17; keep Office,
+Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus**. Groovy shipped 2026-12-18 and Liquid shipped 2026-12-17; keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.
@@ -152,7 +156,7 @@ names.
 ## 4. Tier 1 remaining — new brand SVGs (only after approval)
 
 All remaining original Tier-1 brands are in §2 (removed by cleanup):
-Groovy, Jenkins, Renovate, OpenTelemetry, Helm, Loki, Tempo, NGINX, Caddy,
+Jenkins, Renovate, OpenTelemetry, Helm, Loki, Tempo, NGINX, Caddy,
 Bazel, TanStack. Do not draw or re-register any of them until the
 maintainer chooses the subset. Each needs a fresh brief (fidelity mode,
 authoritative source, exact triggers) and the §5 preview gate.

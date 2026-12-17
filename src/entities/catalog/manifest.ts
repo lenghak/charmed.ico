@@ -228,6 +228,7 @@ export const iconManifest: Record<string, string> = {
   gradle: "tools/gradle.svg",
   grafana: "tools/grafana.svg",
   graphql: "languages/graphql.svg",
+  groovy: "languages/groovy.svg",
   hcl: "data/hcl.svg",
   html: "languages/html.svg",
   image: "generic/image.svg",

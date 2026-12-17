@@ -751,6 +751,10 @@ export const fileIcons: FileIcons = {
       ".graphqlrc.yml",
     ],
   },
+  groovy: {
+    languages: ["groovy"],
+    extensions: ["groovy", "gvy", "gy", "gsh"],
+  },
   hcl: {
     languages: ["hcl"],
     extensions: ["hcl"],
