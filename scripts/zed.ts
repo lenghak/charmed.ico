@@ -77,10 +77,10 @@ const namedDirectoryIcons = (
 ): Record<string, { collapsed: string; expanded: string }> => {
   const named: Record<string, { collapsed: string; expanded: string }> = {};
   for (const key of Object.keys(folderIcons).sort()) {
-    // Folder registry keys resolve to <key>.svg or folder_<key>.svg.
-    const collapsedRel = pathByKey.get(key) ?? pathByKey.get(`folder_${key}`) ?? requirePath(key);
+    // Folder registry keys resolve to folder_<key>.svg first, then <key>.svg.
+    const collapsedRel = pathByKey.get(`folder_${key}`) ?? pathByKey.get(key) ?? requirePath(key);
     const expandedRel =
-      pathByKey.get(`${key}_open`) ?? pathByKey.get(`folder_${key}_open`) ?? collapsedRel;
+      pathByKey.get(`folder_${key}_open`) ?? pathByKey.get(`${key}_open`) ?? collapsedRel;
     const collapsed = `./icons/${dir}/${collapsedRel}`;
     const expanded = `./icons/${dir}/${expandedRel}`;
     for (const folderName of folderIcons[key]!) {
