@@ -511,14 +511,14 @@ Caddy, Helm, Loki, OTel, Shader, TanStack, Tempo; Clojure was restored in
 the maintainer approves a subset. Kustomize/Pulumi were never committed
 (preview candidates only).
 
-Next, per `docs/backlog.md`: maintainer decides which removed brands (if
-any) to re-attempt. Then Tier-0 association leftovers (`build.sbt`/`.sbt` →
-scala interim, `libs.versions.toml` → package-config, `lombok.config` →
-config, `Jenkinsfile` → workflow interim if no Jenkins brand), then
-approved Tier-1 brands one at a time. Deferred/rejected items and engine
-impossibilities stay in the backlog; do not resurrect rejected suffix/path
-branding without an explicit maintainer decision recorded in
-`docs/icon-design.md`.
+Next, per `docs/backlog.md`: maintainer decides which remaining removed
+brands (if any) to re-attempt, then approved Tier-1 brands one at a time
+through the preview gate. Tier-0 association leftovers shipped 2026-12-17
+(`.sbt`/`build.sbt` → scala, `libs.versions.toml` → package-config,
+`lombok.config` → config, `Jenkinsfile` → workflow interim). Deferred/
+rejected items and engine impossibilities stay in the backlog; do not
+resurrect rejected suffix/path branding without an explicit maintainer
+decision recorded in `docs/icon-design.md`.
 
 ## 9. Git conventions
 
