@@ -87,7 +87,8 @@ Do not re-add; these are already implemented and pushed.
   `.proto` extension and `proto`/`proto3`/`protobuf` languageIds.
   `folder_proto` / `folder_proto_open` reuse the exact full 4-colour glyph
   on `grayFolder` bodies (closed mask-cut incl. central-hole cut, open
-  original body) and map folder names `proto`, `protos`, `protobuf`.
+  frame mask-carved with extended bottom bar) and map folder names
+  `proto`, `protos`, `protobuf`.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.

@@ -103,10 +103,11 @@ path. A Chromium-based browser is required for `bun run preview` (set
 - **Families:** letter badges (squircle + knocked-out letters, only when the
   official mark is letter-based) · bare glyphs (~13–14px optical box) ·
   duotone data glyphs · folders (body + front-right-bleeding glyph;
-  closed/open share the byte-identical glyph path, body-only swap; closed
-  mask-cut is derived from the glyph contour when the glyph needs a cut-out
-  — see `docs/icon-design.md` §2.4) · `-config`/`-lock`/`-def` satellites
-  reuse the base glyph.
+  closed/open share the byte-identical glyph path, body-only swap; both
+  bodies are mask-cut from the glyph contour when the glyph needs a cut-out
+  (open frame bottom bar extended so the same mask trims it to the same
+  carve) — see `docs/icon-design.md` §2.4) · `-config`/`-lock`/`-def`
+  satellites reuse the base glyph.
 - **Review discipline:** judge renders (16px + ladder), not path code; a
   fresh second pass is required; max 3 fix iterations per candidate; a mark
   that only reads enlarged has failed. The human maintainer decides the
