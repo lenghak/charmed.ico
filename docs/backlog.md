@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **301 manifest icons** (136 folder keys = 68 closed/open
+current repository: **302 manifest icons** (136 folder keys = 68 closed/open
 pairs + 165 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
@@ -89,6 +89,12 @@ Do not re-add; these are already implemented and pushed.
   on `grayFolder` bodies (closed mask-cut incl. central-hole cut; open
   uncut `_folder_open` stroke frame masked with the same glyph clearance)
   and map folder names `proto`, `protos`, `protobuf`.
+- **Liquid (re-approved 2026-12-17 from #116):** `languages/liquid.svg`
+  (Material liquid silhouette in `blue` with a mask-carved inner highlight);
+  `.liquid` extension and `liquid` languageId. No dedicated Liquid folder icon
+  exists in upstream or the major icon themes — Liquid projects already map
+  conventional folders to existing pairs (`_layouts`/`layout`, `templates`,
+  `theme`/`_sass` → styles, `_data` → database), so no new folder pair is added.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.
@@ -108,7 +114,7 @@ maintainer explicitly approves a re-attempt.
 | Jenkins                                                                                         | `Jenkinsfile`                                                           | Exact trigger; strong re-attempt candidate                              |
 | Renovate                                                                                        | `renovate.json`, `renovate.json5`, `renovate.config.*`                  | Exact trigger; currently falls back to `config`                         |
 | NGINX, Caddy                                                                                    | `nginx.conf`, `Caddyfile`                                               | Strong exact enterprise triggers                                        |
-| Pug, Stylus, Liquid                                                                             | `.pug`, `.styl`, `.liquid`                                              | Extension languages; lower priority                                     |
+| Pug, Stylus                                                                                     | `.pug`, `.styl`                                                         | Extension languages; lower priority                                     |
 | SBT                                                                                             | `build.sbt`, `.sbt`                                                     | `.sbt` → `scala` interim is possible without an SVG                     |
 | Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested                    |
 | Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains                       |
@@ -128,7 +134,7 @@ Clojure was also removed in that commit and restored at its new path in
 Rather than re-attempt the whole set, pick a small high-value subset with
 exact triggers. Suggested order if approved: **Groovy → Jenkins →
 Renovate → NGINX/Caddy → Bazel → OpenTelemetry → Helm →
-Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus/Liquid**. Keep Office,
+Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus**. Liquid shipped 2026-12-17; keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.

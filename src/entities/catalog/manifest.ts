@@ -242,6 +242,7 @@ export const iconManifest: Record<string, string> = {
   kubb: "frameworks/kubb.svg",
   latex: "languages/latex.svg",
   license: "meta/license.svg",
+  liquid: "languages/liquid.svg",
   lock: "generic/lock.svg",
   lua: "languages/lua/lua.svg",
   luau: "languages/luau/luau.svg",

@@ -3309,6 +3309,7 @@
         "ldif": "database",
         "less": "css",
         "lib": "binary",
+        "liquid": "liquid",
         "listener.ts": "nest-listener",
         "lock": "lock",
         "ltx": "latex",
@@ -4199,6 +4200,9 @@
         },
         "license": {
           "path": "./icons/base/meta/license.svg"
+        },
+        "liquid": {
+          "path": "./icons/base/languages/liquid.svg"
         },
         "lock": {
           "path": "./icons/base/generic/lock.svg"
@@ -7832,6 +7836,7 @@
         "ldif": "database",
         "less": "css",
         "lib": "binary",
+        "liquid": "liquid",
         "listener.ts": "nest-listener",
         "lock": "lock",
         "ltx": "latex",
@@ -8722,6 +8727,9 @@
         },
         "license": {
           "path": "./icons/light/meta/license.svg"
+        },
+        "liquid": {
+          "path": "./icons/light/languages/liquid.svg"
         },
         "lock": {
           "path": "./icons/light/generic/lock.svg"
@@ -12355,6 +12363,7 @@
         "ldif": "database",
         "less": "css",
         "lib": "binary",
+        "liquid": "liquid",
         "listener.ts": "nest-listener",
         "lock": "lock",
         "ltx": "latex",
@@ -13245,6 +13254,9 @@
         },
         "license": {
           "path": "./icons/soft/meta/license.svg"
+        },
+        "liquid": {
+          "path": "./icons/soft/languages/liquid.svg"
         },
         "lock": {
           "path": "./icons/soft/generic/lock.svg"
@@ -16878,6 +16890,7 @@
         "ldif": "database",
         "less": "css",
         "lib": "binary",
+        "liquid": "liquid",
         "listener.ts": "nest-listener",
         "lock": "lock",
         "ltx": "latex",
@@ -17768,6 +17781,9 @@
         },
         "license": {
           "path": "./icons/warm/meta/license.svg"
+        },
+        "liquid": {
+          "path": "./icons/warm/languages/liquid.svg"
         },
         "lock": {
           "path": "./icons/warm/generic/lock.svg"

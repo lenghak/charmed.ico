@@ -1,0 +1,11 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<mask id="liq-mat-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+<rect width="24" height="24" fill="white"/>
+<path d="M11.2 8.9C9.7 10.7 8.8 12.3 8.9 13.8C9 15.2 10 16.3 11.3 16.8" fill="none" stroke="black" stroke-width="2.1" stroke-linecap="round"/>
+</mask>
+</defs>
+<g transform="translate(-0.6868 -0.6868) scale(0.7239)">
+<path d="M12 21.669a6.927 6.927 0 0 1-6.927-6.927C5.073 10.124 12 2.33 12 2.33s6.927 7.793 6.927 12.41A6.927 6.927 0 0 1 12 21.67z" fill="#687ced" mask="url(#liq-mat-cut)"/>
+</g>
+</svg>
