@@ -25,11 +25,11 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **298 manifest icons** (134 folder
-  keys = 67 closed/open pairs + 164 other keys, including `_file`,
+- Verified baseline at time of writing: **299 manifest icons** (134 folder
+  keys = 67 closed/open pairs + 165 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.11.0.
-  This includes the re-approved Jest addition (2026-12-17). _Always
-  re-verify_ (`git status -sb`, `git log --oneline -3`,
+  This includes the re-approved Jest addition and Protobuf (2026-12-17).
+  _Always re-verify_ (`git status -sb`, `git log --oneline -3`,
   `bun run check-architecture`) before quoting numbers.
 
 ## 2. Read first
@@ -498,18 +498,20 @@ Done (all pushed, each preview-gated): Biome · GraphQL · Nitro · Storybook
 retained · Nest base + role clones/pack · folder_game mask-cut · Kubb ·
 OpenAPI/Swagger · Clojure · Maven · Gradle · shadcn · Vitest · Jest
 (re-approved from #20: `tools/jest.svg` + full-glyph `folder_jest` pair) ·
-Prisma · Prometheus · Grafana · Tier-0 association bundles (JVM, Vue/Nuxt,
-VitePress/stores, OTel/DB/DevOps, Nest/TS) · catalog slicing + manifest +
-scoped icon packs/custom icons · docs/checker refresh.
+Prisma · Prometheus · Grafana · Protobuf (re-approved from #123: JetBrains
+split-chevron original, palette-mapped, 14px fit) · Tier-0 association
+bundles (JVM, Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
+catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
+refresh.
 
-Removed as unapproved/withdrawn: 20 assets remain removed from `ab77cc5`
-(#20: Office suite, Groovy, Jenkins, Liquid, NGINX, Proto, Pug, Renovate,
-SBT, Stylus, example/moonwave folder pairs) and 9 in `5e1e667` (Ant, Bazel,
+Removed as unapproved/withdrawn: 19 assets remain removed from `ab77cc5`
+(#20: Office suite, Groovy, Jenkins, Liquid, NGINX, Pug, Renovate, SBT,
+Stylus, example/moonwave folder pairs) and 9 in `5e1e667` (Ant, Bazel,
 Caddy, Helm, Loki, OTel, Shader, TanStack, Tempo; Clojure was restored in
-`4086418`). Jest was re-attempted through the preview gate and shipped
-2026-12-17. Remaining removed icons are **not** in the active queue until
-the maintainer approves a subset. Kustomize/Pulumi were never committed
-(preview candidates only).
+`4086418`). Jest and Protobuf were re-attempted through the preview gate
+and shipped 2026-12-17. Remaining removed icons are **not** in the active
+queue until the maintainer approves a subset. Kustomize/Pulumi were never
+committed (preview candidates only).
 
 Next, per `docs/backlog.md`: maintainer decides which remaining removed
 brands (if any) to re-attempt, then approved Tier-1 brands one at a time
@@ -539,5 +541,6 @@ maintainer approves every variant visually (Zed + VS Code Dark/Light
 usage previews, 16px ladder) before it is registered or committed; rubric
 or linter scores are never treated as approval. Icons removed in #20 and
 `5e1e667` were unapproved/withdrawn work and are excluded from shipped
-claims, except Jest which was re-approved through the preview gate. When in
-doubt, stop and show the preview — never commit an unseen design.
+claims, except Jest and Protobuf which were re-approved through the
+preview gate. When in doubt, stop and show the preview — never commit an
+unseen design.

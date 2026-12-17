@@ -267,6 +267,7 @@ export const iconManifest: Record<string, string> = {
   prettier: "tools/prettier.svg",
   prisma: "tools/prisma.svg",
   prometheus: "tools/prometheus.svg",
+  proto: "languages/proto.svg",
   python: "languages/python.svg",
   react: "frameworks/react/react.svg",
   readme: "meta/readme.svg",

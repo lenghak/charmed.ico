@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **298 manifest icons** (134 folder keys = 67 closed/open
-pairs + 164 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **299 manifest icons** (134 folder keys = 67 closed/open
+pairs + 165 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -82,6 +82,11 @@ Do not re-add; these are already implemented and pushed.
   (ts/tsx/js/jsx/lua/luau/mjs/mts/cjs/cts/json) and `.jestrc` +
   `.jestrc.json`/`.jestrc.js`, folder `jest`. `.lestrc` and folder `lest/`
   remain separate (Lest, #129).
+- **Protobuf (re-approved 2026-12-17 from #123):** `languages/proto.svg`
+  (JetBrains 16×16 split-chevron original, palette-mapped, 14px fit);
+  `.proto` extension and `proto`/`proto3`/`protobuf` languageIds. No folder
+  pair yet (community themes map `proto`/`protos`/`protobuf` to a proto
+  folder — candidate follow-up).
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.
@@ -93,7 +98,7 @@ The following icons were removed as unapproved/withdrawn and currently have
 which falls back to `config`). They stay out of the active queue unless the
 maintainer explicitly approves a re-attempt.
 
-### Removed in `ab77cc5` (#20) — 20 assets remain removed
+### Removed in `ab77cc5` (#20) — 19 assets remain removed
 
 | Removed icon(s)                                                                                 | Triggers                                                                | Notes / recommendation                                                  |
 | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
@@ -101,7 +106,6 @@ maintainer explicitly approves a re-attempt.
 | Jenkins                                                                                         | `Jenkinsfile`                                                           | Exact trigger; strong re-attempt candidate                              |
 | Renovate                                                                                        | `renovate.json`, `renovate.json5`, `renovate.config.*`                  | Exact trigger; currently falls back to `config`                         |
 | NGINX, Caddy                                                                                    | `nginx.conf`, `Caddyfile`                                               | Strong exact enterprise triggers                                        |
-| Protobuf                                                                                        | `.proto`                                                                | Strong extension                                                        |
 | Pug, Stylus, Liquid                                                                             | `.pug`, `.styl`, `.liquid`                                              | Extension languages; lower priority                                     |
 | SBT                                                                                             | `build.sbt`, `.sbt`                                                     | `.sbt` → `scala` interim is possible without an SVG                     |
 | Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested                    |
@@ -121,7 +125,7 @@ Clojure was also removed in that commit and restored at its new path in
 
 Rather than re-attempt the whole set, pick a small high-value subset with
 exact triggers. Suggested order if approved: **Groovy → Jenkins →
-Renovate → NGINX/Caddy → Bazel → Protobuf → OpenTelemetry → Helm →
+Renovate → NGINX/Caddy → Bazel → OpenTelemetry → Helm →
 Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus/Liquid**. Keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
@@ -141,7 +145,7 @@ names.
 
 All remaining original Tier-1 brands are in §2 (removed by cleanup):
 Groovy, Jenkins, Renovate, OpenTelemetry, Helm, Loki, Tempo, NGINX, Caddy,
-Bazel, Protobuf, TanStack. Do not draw or re-register any of them until the
+Bazel, TanStack. Do not draw or re-register any of them until the
 maintainer chooses the subset. Each needs a fresh brief (fidelity mode,
 authoritative source, exact triggers) and the §5 preview gate.
 
