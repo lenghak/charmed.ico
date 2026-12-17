@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **299 manifest icons** (134 folder keys = 67 closed/open
+current repository: **301 manifest icons** (136 folder keys = 68 closed/open
 pairs + 165 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
@@ -84,9 +84,10 @@ Do not re-add; these are already implemented and pushed.
   remain separate (Lest, #129).
 - **Protobuf (re-approved 2026-12-17 from #123):** `languages/proto.svg`
   (JetBrains 16×16 split-chevron original, palette-mapped, 14px fit);
-  `.proto` extension and `proto`/`proto3`/`protobuf` languageIds. No folder
-  pair yet (community themes map `proto`/`protos`/`protobuf` to a proto
-  folder — candidate follow-up).
+  `.proto` extension and `proto`/`proto3`/`protobuf` languageIds.
+  `folder_proto` / `folder_proto_open` reuse the exact full 4-colour glyph
+  on `grayFolder` bodies (closed mask-cut incl. central-hole cut, open
+  original body) and map folder names `proto`, `protos`, `protobuf`.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.

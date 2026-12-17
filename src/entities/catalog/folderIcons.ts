@@ -235,6 +235,7 @@ export const folderIcons: FolderIcons = {
   nuxt: ["nuxt", ".nuxt"],
   package: ["package", "packages", ".cargo", "pkg", "pkgs", "crate", "crates"],
   page: ["page", "pages", "view", "views", "html", "public_html"],
+  proto: ["proto", "protos", "protobuf"],
   provider: ["provider", "providers"],
   roblox: ["roblox", "roblox_packages", "place", "places", "universe", "universes"],
   routes: ["routes", "route", "router", "routers", "routing"],
