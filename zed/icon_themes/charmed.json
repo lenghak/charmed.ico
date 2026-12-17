@@ -3250,7 +3250,11 @@
         "gql": "graphql",
         "graphql": "graphql",
         "graphqls": "graphql",
+        "groovy": "groovy",
+        "gsh": "groovy",
         "guard.ts": "nest-guard",
+        "gvy": "groovy",
+        "gy": "groovy",
         "gz": "zip",
         "h": "c-header",
         "h++": "cpp-header",
@@ -4155,6 +4159,9 @@
         },
         "graphql": {
           "path": "./icons/base/languages/graphql.svg"
+        },
+        "groovy": {
+          "path": "./icons/base/languages/groovy.svg"
         },
         "hcl": {
           "path": "./icons/base/data/hcl.svg"
@@ -7777,7 +7784,11 @@
         "gql": "graphql",
         "graphql": "graphql",
         "graphqls": "graphql",
+        "groovy": "groovy",
+        "gsh": "groovy",
         "guard.ts": "nest-guard",
+        "gvy": "groovy",
+        "gy": "groovy",
         "gz": "zip",
         "h": "c-header",
         "h++": "cpp-header",
@@ -8682,6 +8693,9 @@
         },
         "graphql": {
           "path": "./icons/light/languages/graphql.svg"
+        },
+        "groovy": {
+          "path": "./icons/light/languages/groovy.svg"
         },
         "hcl": {
           "path": "./icons/light/data/hcl.svg"
@@ -12304,7 +12318,11 @@
         "gql": "graphql",
         "graphql": "graphql",
         "graphqls": "graphql",
+        "groovy": "groovy",
+        "gsh": "groovy",
         "guard.ts": "nest-guard",
+        "gvy": "groovy",
+        "gy": "groovy",
         "gz": "zip",
         "h": "c-header",
         "h++": "cpp-header",
@@ -13209,6 +13227,9 @@
         },
         "graphql": {
           "path": "./icons/soft/languages/graphql.svg"
+        },
+        "groovy": {
+          "path": "./icons/soft/languages/groovy.svg"
         },
         "hcl": {
           "path": "./icons/soft/data/hcl.svg"
@@ -16831,7 +16852,11 @@
         "gql": "graphql",
         "graphql": "graphql",
         "graphqls": "graphql",
+        "groovy": "groovy",
+        "gsh": "groovy",
         "guard.ts": "nest-guard",
+        "gvy": "groovy",
+        "gy": "groovy",
         "gz": "zip",
         "h": "c-header",
         "h++": "cpp-header",
@@ -17736,6 +17761,9 @@
         },
         "graphql": {
           "path": "./icons/warm/languages/graphql.svg"
+        },
+        "groovy": {
+          "path": "./icons/warm/languages/groovy.svg"
         },
         "hcl": {
           "path": "./icons/warm/data/hcl.svg"
