@@ -234,6 +234,7 @@ export const iconManifest: Record<string, string> = {
   image: "generic/image.svg",
   java: "languages/java.svg",
   javascript: "languages/javascript/javascript.svg",
+  jenkins: "tools/jenkins.svg",
   jest: "tools/jest.svg",
   json: "data/json.svg",
   julia: "languages/julia.svg",

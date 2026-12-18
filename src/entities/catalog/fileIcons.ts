@@ -827,6 +827,9 @@ export const fileIcons: FileIcons = {
     languages: ["javascript"],
     extensions: ["esx", "js", "cjs", "mjs"],
   },
+  jenkins: {
+    names: ["Jenkinsfile"],
+  },
   jest: {
     names: [
       "jest.config.ts",
@@ -1349,7 +1352,7 @@ export const fileIcons: FileIcons = {
   workflow: {
     languages: ["github-actions-workflow"],
     extensions: ["workflows/yml", "workflows/yaml"],
-    names: ["Jenkinsfile", "dependabot.yml"],
+    names: ["dependabot.yml"],
   },
   xml: {
     languages: ["xml"],
