@@ -2322,7 +2322,8 @@
         "biome.jsonc": "biome",
         "build.gradle": "gradle",
         "build.gradle.kts": "gradle",
-        "build.sbt": "scala",
+        "build.sbt": "sbt",
+        "build.xml": "ant",
         "bun.lock": "bun-lock",
         "bun.lockb": "bun-lock",
         "bunfig.toml": "bun",
@@ -2714,6 +2715,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
         "rustfmt.toml": "rust-config",
@@ -2995,7 +2997,8 @@
         "biome.jsonc": "biome",
         "build.gradle": "gradle",
         "build.gradle.kts": "gradle",
-        "build.sbt": "scala",
+        "build.sbt": "sbt",
+        "build.xml": "ant",
         "bun.lock": "bun-lock",
         "bun.lockb": "bun-lock",
         "bunfig.toml": "bun",
@@ -3387,6 +3390,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
         "rustfmt.toml": "rust-config",
@@ -3900,7 +3904,7 @@
         "s": "assembly",
         "sai": "image",
         "sass": "scss",
-        "sbt": "scala",
+        "sbt": "sbt",
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
@@ -4057,6 +4061,9 @@
         },
         "_folder_open": {
           "path": "./icons/base/_folder_open.svg"
+        },
+        "ant": {
+          "path": "./icons/base/tools/ant.svg"
         },
         "assembly": {
           "path": "./icons/base/languages/assembly.svg"
@@ -5234,6 +5241,9 @@
         "rust-config": {
           "path": "./icons/base/languages/rust/config.svg"
         },
+        "sbt": {
+          "path": "./icons/base/tools/sbt.svg"
+        },
         "scala": {
           "path": "./icons/base/languages/scala.svg"
         },
@@ -5263,6 +5273,9 @@
         },
         "tailwind": {
           "path": "./icons/base/frameworks/tailwind.svg"
+        },
+        "tanstack": {
+          "path": "./icons/base/frameworks/tanstack.svg"
         },
         "tempo": {
           "path": "./icons/base/tools/tempo.svg"
@@ -7669,7 +7682,8 @@
         "biome.jsonc": "biome",
         "build.gradle": "gradle",
         "build.gradle.kts": "gradle",
-        "build.sbt": "scala",
+        "build.sbt": "sbt",
+        "build.xml": "ant",
         "bun.lock": "bun-lock",
         "bun.lockb": "bun-lock",
         "bunfig.toml": "bun",
@@ -8061,6 +8075,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
         "rustfmt.toml": "rust-config",
@@ -8342,7 +8357,8 @@
         "biome.jsonc": "biome",
         "build.gradle": "gradle",
         "build.gradle.kts": "gradle",
-        "build.sbt": "scala",
+        "build.sbt": "sbt",
+        "build.xml": "ant",
         "bun.lock": "bun-lock",
         "bun.lockb": "bun-lock",
         "bunfig.toml": "bun",
@@ -8734,6 +8750,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
         "rustfmt.toml": "rust-config",
@@ -9247,7 +9264,7 @@
         "s": "assembly",
         "sai": "image",
         "sass": "scss",
-        "sbt": "scala",
+        "sbt": "sbt",
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
@@ -9404,6 +9421,9 @@
         },
         "_folder_open": {
           "path": "./icons/light/_folder_open.svg"
+        },
+        "ant": {
+          "path": "./icons/light/tools/ant.svg"
         },
         "assembly": {
           "path": "./icons/light/languages/assembly.svg"
@@ -10581,6 +10601,9 @@
         "rust-config": {
           "path": "./icons/light/languages/rust/config.svg"
         },
+        "sbt": {
+          "path": "./icons/light/tools/sbt.svg"
+        },
         "scala": {
           "path": "./icons/light/languages/scala.svg"
         },
@@ -10610,6 +10633,9 @@
         },
         "tailwind": {
           "path": "./icons/light/frameworks/tailwind.svg"
+        },
+        "tanstack": {
+          "path": "./icons/light/frameworks/tanstack.svg"
         },
         "tempo": {
           "path": "./icons/light/tools/tempo.svg"
@@ -13016,7 +13042,8 @@
         "biome.jsonc": "biome",
         "build.gradle": "gradle",
         "build.gradle.kts": "gradle",
-        "build.sbt": "scala",
+        "build.sbt": "sbt",
+        "build.xml": "ant",
         "bun.lock": "bun-lock",
         "bun.lockb": "bun-lock",
         "bunfig.toml": "bun",
@@ -13408,6 +13435,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
         "rustfmt.toml": "rust-config",
@@ -13689,7 +13717,8 @@
         "biome.jsonc": "biome",
         "build.gradle": "gradle",
         "build.gradle.kts": "gradle",
-        "build.sbt": "scala",
+        "build.sbt": "sbt",
+        "build.xml": "ant",
         "bun.lock": "bun-lock",
         "bun.lockb": "bun-lock",
         "bunfig.toml": "bun",
@@ -14081,6 +14110,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
         "rustfmt.toml": "rust-config",
@@ -14594,7 +14624,7 @@
         "s": "assembly",
         "sai": "image",
         "sass": "scss",
-        "sbt": "scala",
+        "sbt": "sbt",
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
@@ -14751,6 +14781,9 @@
         },
         "_folder_open": {
           "path": "./icons/soft/_folder_open.svg"
+        },
+        "ant": {
+          "path": "./icons/soft/tools/ant.svg"
         },
         "assembly": {
           "path": "./icons/soft/languages/assembly.svg"
@@ -15928,6 +15961,9 @@
         "rust-config": {
           "path": "./icons/soft/languages/rust/config.svg"
         },
+        "sbt": {
+          "path": "./icons/soft/tools/sbt.svg"
+        },
         "scala": {
           "path": "./icons/soft/languages/scala.svg"
         },
@@ -15957,6 +15993,9 @@
         },
         "tailwind": {
           "path": "./icons/soft/frameworks/tailwind.svg"
+        },
+        "tanstack": {
+          "path": "./icons/soft/frameworks/tanstack.svg"
         },
         "tempo": {
           "path": "./icons/soft/tools/tempo.svg"
@@ -18363,7 +18402,8 @@
         "biome.jsonc": "biome",
         "build.gradle": "gradle",
         "build.gradle.kts": "gradle",
-        "build.sbt": "scala",
+        "build.sbt": "sbt",
+        "build.xml": "ant",
         "bun.lock": "bun-lock",
         "bun.lockb": "bun-lock",
         "bunfig.toml": "bun",
@@ -18755,6 +18795,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
         "rustfmt.toml": "rust-config",
@@ -19036,7 +19077,8 @@
         "biome.jsonc": "biome",
         "build.gradle": "gradle",
         "build.gradle.kts": "gradle",
-        "build.sbt": "scala",
+        "build.sbt": "sbt",
+        "build.xml": "ant",
         "bun.lock": "bun-lock",
         "bun.lockb": "bun-lock",
         "bunfig.toml": "bun",
@@ -19428,6 +19470,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
         "rustfmt.toml": "rust-config",
@@ -19941,7 +19984,7 @@
         "s": "assembly",
         "sai": "image",
         "sass": "scss",
-        "sbt": "scala",
+        "sbt": "sbt",
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
@@ -20098,6 +20141,9 @@
         },
         "_folder_open": {
           "path": "./icons/warm/_folder_open.svg"
+        },
+        "ant": {
+          "path": "./icons/warm/tools/ant.svg"
         },
         "assembly": {
           "path": "./icons/warm/languages/assembly.svg"
@@ -21275,6 +21321,9 @@
         "rust-config": {
           "path": "./icons/warm/languages/rust/config.svg"
         },
+        "sbt": {
+          "path": "./icons/warm/tools/sbt.svg"
+        },
         "scala": {
           "path": "./icons/warm/languages/scala.svg"
         },
@@ -21304,6 +21353,9 @@
         },
         "tailwind": {
           "path": "./icons/warm/frameworks/tailwind.svg"
+        },
+        "tanstack": {
+          "path": "./icons/warm/frameworks/tanstack.svg"
         },
         "tempo": {
           "path": "./icons/warm/tools/tempo.svg"

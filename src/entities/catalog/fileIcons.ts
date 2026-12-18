@@ -293,6 +293,9 @@ export const fileIcons: FileIcons = {
   "yarn-lock": {
     names: ["yarn.lock"],
   },
+  ant: {
+    names: ["build.xml"],
+  },
   assembly: {
     extensions: [
       "asm",
@@ -1250,10 +1253,13 @@ export const fileIcons: FileIcons = {
     languages: ["rust"],
     extensions: ["rs", "ron"],
   },
+  sbt: {
+    extensions: ["sbt"],
+    names: ["build.sbt"],
+  },
   scala: {
     languages: ["scala"],
-    extensions: ["scala", "sc", "sbt"],
-    names: ["build.sbt"],
+    extensions: ["scala", "sc"],
   },
   scss: {
     languages: ["scss", "sass"],
@@ -1338,6 +1344,9 @@ export const fileIcons: FileIcons = {
       "tailwind.config.cts",
       "tailwind.config.mts",
     ],
+  },
+  tanstack: {
+    names: ["routeTree.gen.ts"],
   },
   tempo: {
     names: ["tempo.yaml", "tempo.yml"],

@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **432 manifest icons** (256 folder keys = 128 closed/open
-pairs + 176 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **435 manifest icons** (256 folder keys = 128 closed/open
+pairs + 179 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.12.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -150,6 +150,17 @@ Do not re-add; these are already implemented and pushed.
   (fresh official Grafana Labs `grafana-tempo.svg` single path flattened to
   `orangeFolder`; 14.5×11.81px, ink 28.8%); exact names `tempo.yaml`,
   `tempo.yml`. Old removed Tempo asset not reused.
+- **TanStack (re-approved 2026-12-18 from 5e1e667):** `frameworks/tanstack.svg`
+  (fresh current Simple Icons TanStack palm/oval emblem, added 2025 with
+  permission; 14.5px tall, filled `red` token); exact name
+  `routeTree.gen.ts` only. Old removed TanStack asset not reused.
+- **SBT (re-approved 2026-12-18 from ab77cc5):** `tools/sbt.svg` (fresh
+  official `eed3si9n/sbt-logo` 2017 wordmark, CC BY-SA 4.0; dark red-brown
+  #380D09 mapped to `red` token, same-colour outline for 16px weight);
+  exact triggers `build.sbt`, `*.sbt` moved off `scala`.
+- **Ant (re-approved 2026-12-18 from 5e1e667):** custom original Charmed ant
+  mascot in `teal` matching the PHP/Gradle solid-mascot family (not the ASF
+  oak-leaf logo); exact trigger `build.xml` only.
 - **Language-named folder pairs (2026-12-18):** every language mark in
   `icons/languages/` without an exact-name folder now has a mask-cut Charmed
   folder pair and an exact folder-name mapping: assembly, c, clojure, cpp,
@@ -179,28 +190,27 @@ The following icons were removed as unapproved/withdrawn and currently have
 **no mappings** (triggers fall back to generic icons). They stay out of the active queue unless the
 maintainer explicitly approves a re-attempt.
 
-### Removed in `ab77cc5` (#20) — 14 assets remain removed
+### Removed in `ab77cc5` (#20) — 13 assets remain removed
 
 | Removed icon(s)                                                                                 | Triggers                                                                | Notes / recommendation                               |
 | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------- |
 | Pug, Stylus                                                                                     | `.pug`, `.styl`                                                         | Extension languages; lower priority                  |
-| SBT                                                                                             | `build.sbt`, `.sbt`                                                     | `.sbt` → `scala` interim is possible without an SVG  |
 | Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested |
 | Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains    |
 
-### Removed in `5e1e667` — 3 assets remain removed
+### Removed in `5e1e667` — 1 asset remains removed
 
-Ant (`build.xml`), Shader (`glsl`, `hlsl`, `wgsl` and related
-extensions), TanStack (`routeTree.gen.ts` only).
+Shader (`glsl`, `hlsl`, `wgsl` and related extensions).
 Clojure was also removed in that commit and restored at its new path in
-`4086418`; Loki and Tempo were re-approved and shipped 2026-12-18 (§1).
+`4086418`; Loki, Tempo, TanStack, and Ant were re-approved and shipped
+2026-12-18 (§1).
 
 ### Recommendation (pending maintainer decision)
 
 Rather than re-attempt the whole set, pick a small high-value subset with
-exact triggers. Suggested order if approved: **TanStack/SBT/Ant → Pug/Stylus**.
+exact triggers. Suggested order if approved: **Pug/Stylus**.
 Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, Loki,
-and Tempo shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
+Tempo, TanStack, SBT, and Ant shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.
@@ -208,8 +218,9 @@ time.
 ## 3. Tier 0 — complete
 
 All original Tier-0 association-only items are shipped (§1). The final
-bundle added `.sbt`/`build.sbt` → `scala`, `libs.versions.toml` →
-`package-config`, and `lombok.config` → `config`. `Jenkinsfile` now maps to
+bundle added `.sbt`/`build.sbt` → `scala` (reassigned to `sbt`, shipped
+2026-12-18), `libs.versions.toml` → `package-config`, and
+`lombok.config` → `config`. `Jenkinsfile` now maps to
 `jenkins` after the brand re-approval (2026-12-18).
 `application*.yml` stays unbranded (shared with Quarkus/Micronaut/Jakarta —
 false-positive risk). `renovate.*` now maps to `renovate` (shipped
@@ -217,10 +228,11 @@ false-positive risk). `renovate.*` now maps to `renovate` (shipped
 
 ## 4. Tier 1 remaining — new brand SVGs (only after approval)
 
-All remaining original Tier-1 brands are in §2 (removed by cleanup):
-TanStack. Do not draw or re-register any of them until the
-maintainer chooses the subset. Each needs a fresh brief (fidelity mode,
-authoritative source, exact triggers) and the §5 preview gate.
+No original Tier-1 brands remain; the removed assets left in §2 are Pug,
+Stylus, Shader, the Office suite, and the two folder pairs. Do not
+re-register any of them until the maintainer chooses a subset; each needs a
+fresh brief (fidelity mode, authoritative source, exact triggers) and the
+§5 preview gate.
 
 ## 5. Tier 2 — deferred brand wave (only with exact triggers)
 
