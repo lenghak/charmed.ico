@@ -15,6 +15,7 @@ const NON_PALETTE_EXCEPTIONS = new Set([
   "tools/wally/lock.svg",
   "tools/jenkins.svg",
   "tools/nginx.svg",
+  "tools/opentelemetry.svg",
 ]);
 
 const ALLOWED_ELEMENTS = new Set([

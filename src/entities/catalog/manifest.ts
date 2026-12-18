@@ -269,6 +269,7 @@ export const iconManifest: Record<string, string> = {
   objc: "languages/objc.svg",
   odin: "languages/odin.svg",
   openapi: "tools/openapi.svg",
+  otel: "tools/opentelemetry.svg",
   pcss: "languages/pcss.svg",
   pdf: "generic/pdf.svg",
   perl: "languages/perl.svg",

@@ -1051,6 +1051,9 @@ export const fileIcons: FileIcons = {
       "swagger.yml",
     ],
   },
+  otel: {
+    names: ["otelcol.yaml", "otelcol.yml", "otel-collector.yaml", "otel-collector.yml"],
+  },
   pcss: {
     languages: ["postcss"],
     extensions: ["pcss", "sss"],
