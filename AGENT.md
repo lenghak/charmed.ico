@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **305 manifest icons** (136 folder
-  keys = 68 closed/open pairs + 169 other keys, including `_file`,
+- Verified baseline at time of writing: **307 manifest icons** (138 folder
+  keys = 69 closed/open pairs + 169 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.11.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, and Renovate (2026-12-17/18).
@@ -508,7 +508,8 @@ Material drop silhouette in `blue` with mask-carved highlight) · Groovy
 same-colour outline; no folder) · Jenkins (re-approved from #20: exact
 Devicon full official butler + red circle, 12 literal brand hexes preserved
 Wally-style) · Renovate (re-approved from #20: Simple Icons bold
-paint-roller in `teal`; Catppuccin folder reference not shipped) · Tier-0 association bundles (JVM,
+paint-roller in `teal` + full-glyph `folder_renovate`/`folder_renovate_open`
+pair on `blueFolder`) · Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.

@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **305 manifest icons** (136 folder keys = 68 closed/open
+current repository: **307 manifest icons** (138 folder keys = 69 closed/open
 pairs + 169 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
@@ -108,10 +108,12 @@ Do not re-add; these are already implemented and pushed.
 - **Renovate (re-approved 2026-12-18 from #20):** `tools/renovate.svg`
   (exact Simple Icons paint-roller path in `teal`, filled with same-colour
   outline for weight, 14.5px tall); exact names `renovate.json`,
-  `renovate.json5`, `renovate.config.{ts,js,mjs,cts,mts,cjs}`. Catppuccin
-  has a `folder_renovate` / `folder_renovate_open` reference; folder pair
-  not shipped yet (`.renovate` folder remains `folder_config` pending
-  approval).
+  `renovate.json5`, `renovate.config.{ts,js,mjs,cts,mts,cjs}`.
+  `folder_renovate` / `folder_renovate_open` reuse the exact R5 paint-roller
+  glyph on `blueFolder` bodies (closed mask-cut silhouette; open uncut
+  `_folder_open` frame masked with the same glyph cut) and map folder names
+  `renovate`, `.renovate` (moved off `folder_config`). Inspired by
+  Catppuccin's folder pair.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.
