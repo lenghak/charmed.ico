@@ -170,6 +170,12 @@ export const fileIcons: FileIcons = {
       "rust-toolchain",
     ],
   },
+  "tanstack-create-tsrouter-app": {
+    names: [".cta.json"],
+  },
+  "tanstack-router": {
+    names: ["__root.tsx", "tsr.config.json"],
+  },
   "test-blue": {
     extensions: [
       "spec.ts",
@@ -1346,7 +1352,7 @@ export const fileIcons: FileIcons = {
     ],
   },
   tanstack: {
-    names: ["routeTree.gen.ts"],
+    names: ["routeTree.gen.ts", "routeTree.gen.js"],
   },
   tempo: {
     names: ["tempo.yaml", "tempo.yml"],

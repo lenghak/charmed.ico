@@ -2164,6 +2164,7 @@
         ".commitlintrc.yaml": "config",
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
+        ".cta.json": "tanstack-create-tsrouter-app",
         ".editorconfig": "config",
         ".env.alpha": "config",
         ".env.cat": "config",
@@ -2306,6 +2307,7 @@
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
+        "__root.tsx": "tanstack-router",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -2715,6 +2717,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.js": "tanstack",
         "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
@@ -2791,6 +2794,7 @@
         "tsconfig.web.json": "typescript-config",
         "tsconfig.webworker.json": "typescript-config",
         "tsconfig.worker.json": "typescript-config",
+        "tsr.config.json": "tanstack-router",
         "unlicence": "license",
         "unlicense": "license",
         "update": "shell",
@@ -2839,6 +2843,7 @@
         ".commitlintrc.yaml": "config",
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
+        ".cta.json": "tanstack-create-tsrouter-app",
         ".editorconfig": "config",
         ".env.alpha": "config",
         ".env.cat": "config",
@@ -2981,6 +2986,7 @@
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
+        "__root.tsx": "tanstack-router",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -3390,6 +3396,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.js": "tanstack",
         "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
@@ -3466,6 +3473,7 @@
         "tsconfig.web.json": "typescript-config",
         "tsconfig.webworker.json": "typescript-config",
         "tsconfig.worker.json": "typescript-config",
+        "tsr.config.json": "tanstack-router",
         "unlicence": "license",
         "unlicense": "license",
         "update": "shell",
@@ -5275,7 +5283,82 @@
           "path": "./icons/base/frameworks/tailwind.svg"
         },
         "tanstack": {
-          "path": "./icons/base/frameworks/tanstack.svg"
+          "path": "./icons/base/frameworks/tanstack/tanstack.svg"
+        },
+        "tanstack-ai": {
+          "path": "./icons/base/frameworks/tanstack/ai.svg"
+        },
+        "tanstack-charts": {
+          "path": "./icons/base/frameworks/tanstack/charts.svg"
+        },
+        "tanstack-cli": {
+          "path": "./icons/base/frameworks/tanstack/cli.svg"
+        },
+        "tanstack-config": {
+          "path": "./icons/base/frameworks/tanstack/config.svg"
+        },
+        "tanstack-create-tsrouter-app": {
+          "path": "./icons/base/frameworks/tanstack/createTsrouterApp.svg"
+        },
+        "tanstack-db": {
+          "path": "./icons/base/frameworks/tanstack/db.svg"
+        },
+        "tanstack-devtools": {
+          "path": "./icons/base/frameworks/tanstack/devtools.svg"
+        },
+        "tanstack-form": {
+          "path": "./icons/base/frameworks/tanstack/form.svg"
+        },
+        "tanstack-highlight": {
+          "path": "./icons/base/frameworks/tanstack/highlight.svg"
+        },
+        "tanstack-hotkeys": {
+          "path": "./icons/base/frameworks/tanstack/hotkeys.svg"
+        },
+        "tanstack-intent": {
+          "path": "./icons/base/frameworks/tanstack/intent.svg"
+        },
+        "tanstack-markdown": {
+          "path": "./icons/base/frameworks/tanstack/markdown.svg"
+        },
+        "tanstack-mcp": {
+          "path": "./icons/base/frameworks/tanstack/mcp.svg"
+        },
+        "tanstack-oracles": {
+          "path": "./icons/base/frameworks/tanstack/oracles.svg"
+        },
+        "tanstack-pacer": {
+          "path": "./icons/base/frameworks/tanstack/pacer.svg"
+        },
+        "tanstack-query": {
+          "path": "./icons/base/frameworks/tanstack/query.svg"
+        },
+        "tanstack-ranger": {
+          "path": "./icons/base/frameworks/tanstack/ranger.svg"
+        },
+        "tanstack-react-charts": {
+          "path": "./icons/base/frameworks/tanstack/reactCharts.svg"
+        },
+        "tanstack-redact": {
+          "path": "./icons/base/frameworks/tanstack/redact.svg"
+        },
+        "tanstack-router": {
+          "path": "./icons/base/frameworks/tanstack/router.svg"
+        },
+        "tanstack-start": {
+          "path": "./icons/base/frameworks/tanstack/start.svg"
+        },
+        "tanstack-store": {
+          "path": "./icons/base/frameworks/tanstack/store.svg"
+        },
+        "tanstack-table": {
+          "path": "./icons/base/frameworks/tanstack/table.svg"
+        },
+        "tanstack-virtual": {
+          "path": "./icons/base/frameworks/tanstack/virtual.svg"
+        },
+        "tanstack-workflow": {
+          "path": "./icons/base/frameworks/tanstack/workflow.svg"
         },
         "tempo": {
           "path": "./icons/base/tools/tempo.svg"
@@ -7524,6 +7607,7 @@
         ".commitlintrc.yaml": "config",
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
+        ".cta.json": "tanstack-create-tsrouter-app",
         ".editorconfig": "config",
         ".env.alpha": "config",
         ".env.cat": "config",
@@ -7666,6 +7750,7 @@
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
+        "__root.tsx": "tanstack-router",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -8075,6 +8160,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.js": "tanstack",
         "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
@@ -8151,6 +8237,7 @@
         "tsconfig.web.json": "typescript-config",
         "tsconfig.webworker.json": "typescript-config",
         "tsconfig.worker.json": "typescript-config",
+        "tsr.config.json": "tanstack-router",
         "unlicence": "license",
         "unlicense": "license",
         "update": "shell",
@@ -8199,6 +8286,7 @@
         ".commitlintrc.yaml": "config",
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
+        ".cta.json": "tanstack-create-tsrouter-app",
         ".editorconfig": "config",
         ".env.alpha": "config",
         ".env.cat": "config",
@@ -8341,6 +8429,7 @@
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
+        "__root.tsx": "tanstack-router",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -8750,6 +8839,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.js": "tanstack",
         "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
@@ -8826,6 +8916,7 @@
         "tsconfig.web.json": "typescript-config",
         "tsconfig.webworker.json": "typescript-config",
         "tsconfig.worker.json": "typescript-config",
+        "tsr.config.json": "tanstack-router",
         "unlicence": "license",
         "unlicense": "license",
         "update": "shell",
@@ -10635,7 +10726,82 @@
           "path": "./icons/light/frameworks/tailwind.svg"
         },
         "tanstack": {
-          "path": "./icons/light/frameworks/tanstack.svg"
+          "path": "./icons/light/frameworks/tanstack/tanstack.svg"
+        },
+        "tanstack-ai": {
+          "path": "./icons/light/frameworks/tanstack/ai.svg"
+        },
+        "tanstack-charts": {
+          "path": "./icons/light/frameworks/tanstack/charts.svg"
+        },
+        "tanstack-cli": {
+          "path": "./icons/light/frameworks/tanstack/cli.svg"
+        },
+        "tanstack-config": {
+          "path": "./icons/light/frameworks/tanstack/config.svg"
+        },
+        "tanstack-create-tsrouter-app": {
+          "path": "./icons/light/frameworks/tanstack/createTsrouterApp.svg"
+        },
+        "tanstack-db": {
+          "path": "./icons/light/frameworks/tanstack/db.svg"
+        },
+        "tanstack-devtools": {
+          "path": "./icons/light/frameworks/tanstack/devtools.svg"
+        },
+        "tanstack-form": {
+          "path": "./icons/light/frameworks/tanstack/form.svg"
+        },
+        "tanstack-highlight": {
+          "path": "./icons/light/frameworks/tanstack/highlight.svg"
+        },
+        "tanstack-hotkeys": {
+          "path": "./icons/light/frameworks/tanstack/hotkeys.svg"
+        },
+        "tanstack-intent": {
+          "path": "./icons/light/frameworks/tanstack/intent.svg"
+        },
+        "tanstack-markdown": {
+          "path": "./icons/light/frameworks/tanstack/markdown.svg"
+        },
+        "tanstack-mcp": {
+          "path": "./icons/light/frameworks/tanstack/mcp.svg"
+        },
+        "tanstack-oracles": {
+          "path": "./icons/light/frameworks/tanstack/oracles.svg"
+        },
+        "tanstack-pacer": {
+          "path": "./icons/light/frameworks/tanstack/pacer.svg"
+        },
+        "tanstack-query": {
+          "path": "./icons/light/frameworks/tanstack/query.svg"
+        },
+        "tanstack-ranger": {
+          "path": "./icons/light/frameworks/tanstack/ranger.svg"
+        },
+        "tanstack-react-charts": {
+          "path": "./icons/light/frameworks/tanstack/reactCharts.svg"
+        },
+        "tanstack-redact": {
+          "path": "./icons/light/frameworks/tanstack/redact.svg"
+        },
+        "tanstack-router": {
+          "path": "./icons/light/frameworks/tanstack/router.svg"
+        },
+        "tanstack-start": {
+          "path": "./icons/light/frameworks/tanstack/start.svg"
+        },
+        "tanstack-store": {
+          "path": "./icons/light/frameworks/tanstack/store.svg"
+        },
+        "tanstack-table": {
+          "path": "./icons/light/frameworks/tanstack/table.svg"
+        },
+        "tanstack-virtual": {
+          "path": "./icons/light/frameworks/tanstack/virtual.svg"
+        },
+        "tanstack-workflow": {
+          "path": "./icons/light/frameworks/tanstack/workflow.svg"
         },
         "tempo": {
           "path": "./icons/light/tools/tempo.svg"
@@ -12884,6 +13050,7 @@
         ".commitlintrc.yaml": "config",
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
+        ".cta.json": "tanstack-create-tsrouter-app",
         ".editorconfig": "config",
         ".env.alpha": "config",
         ".env.cat": "config",
@@ -13026,6 +13193,7 @@
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
+        "__root.tsx": "tanstack-router",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -13435,6 +13603,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.js": "tanstack",
         "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
@@ -13511,6 +13680,7 @@
         "tsconfig.web.json": "typescript-config",
         "tsconfig.webworker.json": "typescript-config",
         "tsconfig.worker.json": "typescript-config",
+        "tsr.config.json": "tanstack-router",
         "unlicence": "license",
         "unlicense": "license",
         "update": "shell",
@@ -13559,6 +13729,7 @@
         ".commitlintrc.yaml": "config",
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
+        ".cta.json": "tanstack-create-tsrouter-app",
         ".editorconfig": "config",
         ".env.alpha": "config",
         ".env.cat": "config",
@@ -13701,6 +13872,7 @@
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
+        "__root.tsx": "tanstack-router",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -14110,6 +14282,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.js": "tanstack",
         "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
@@ -14186,6 +14359,7 @@
         "tsconfig.web.json": "typescript-config",
         "tsconfig.webworker.json": "typescript-config",
         "tsconfig.worker.json": "typescript-config",
+        "tsr.config.json": "tanstack-router",
         "unlicence": "license",
         "unlicense": "license",
         "update": "shell",
@@ -15995,7 +16169,82 @@
           "path": "./icons/soft/frameworks/tailwind.svg"
         },
         "tanstack": {
-          "path": "./icons/soft/frameworks/tanstack.svg"
+          "path": "./icons/soft/frameworks/tanstack/tanstack.svg"
+        },
+        "tanstack-ai": {
+          "path": "./icons/soft/frameworks/tanstack/ai.svg"
+        },
+        "tanstack-charts": {
+          "path": "./icons/soft/frameworks/tanstack/charts.svg"
+        },
+        "tanstack-cli": {
+          "path": "./icons/soft/frameworks/tanstack/cli.svg"
+        },
+        "tanstack-config": {
+          "path": "./icons/soft/frameworks/tanstack/config.svg"
+        },
+        "tanstack-create-tsrouter-app": {
+          "path": "./icons/soft/frameworks/tanstack/createTsrouterApp.svg"
+        },
+        "tanstack-db": {
+          "path": "./icons/soft/frameworks/tanstack/db.svg"
+        },
+        "tanstack-devtools": {
+          "path": "./icons/soft/frameworks/tanstack/devtools.svg"
+        },
+        "tanstack-form": {
+          "path": "./icons/soft/frameworks/tanstack/form.svg"
+        },
+        "tanstack-highlight": {
+          "path": "./icons/soft/frameworks/tanstack/highlight.svg"
+        },
+        "tanstack-hotkeys": {
+          "path": "./icons/soft/frameworks/tanstack/hotkeys.svg"
+        },
+        "tanstack-intent": {
+          "path": "./icons/soft/frameworks/tanstack/intent.svg"
+        },
+        "tanstack-markdown": {
+          "path": "./icons/soft/frameworks/tanstack/markdown.svg"
+        },
+        "tanstack-mcp": {
+          "path": "./icons/soft/frameworks/tanstack/mcp.svg"
+        },
+        "tanstack-oracles": {
+          "path": "./icons/soft/frameworks/tanstack/oracles.svg"
+        },
+        "tanstack-pacer": {
+          "path": "./icons/soft/frameworks/tanstack/pacer.svg"
+        },
+        "tanstack-query": {
+          "path": "./icons/soft/frameworks/tanstack/query.svg"
+        },
+        "tanstack-ranger": {
+          "path": "./icons/soft/frameworks/tanstack/ranger.svg"
+        },
+        "tanstack-react-charts": {
+          "path": "./icons/soft/frameworks/tanstack/reactCharts.svg"
+        },
+        "tanstack-redact": {
+          "path": "./icons/soft/frameworks/tanstack/redact.svg"
+        },
+        "tanstack-router": {
+          "path": "./icons/soft/frameworks/tanstack/router.svg"
+        },
+        "tanstack-start": {
+          "path": "./icons/soft/frameworks/tanstack/start.svg"
+        },
+        "tanstack-store": {
+          "path": "./icons/soft/frameworks/tanstack/store.svg"
+        },
+        "tanstack-table": {
+          "path": "./icons/soft/frameworks/tanstack/table.svg"
+        },
+        "tanstack-virtual": {
+          "path": "./icons/soft/frameworks/tanstack/virtual.svg"
+        },
+        "tanstack-workflow": {
+          "path": "./icons/soft/frameworks/tanstack/workflow.svg"
         },
         "tempo": {
           "path": "./icons/soft/tools/tempo.svg"
@@ -18244,6 +18493,7 @@
         ".commitlintrc.yaml": "config",
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
+        ".cta.json": "tanstack-create-tsrouter-app",
         ".editorconfig": "config",
         ".env.alpha": "config",
         ".env.cat": "config",
@@ -18386,6 +18636,7 @@
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
+        "__root.tsx": "tanstack-router",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -18795,6 +19046,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.js": "tanstack",
         "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
@@ -18871,6 +19123,7 @@
         "tsconfig.web.json": "typescript-config",
         "tsconfig.webworker.json": "typescript-config",
         "tsconfig.worker.json": "typescript-config",
+        "tsr.config.json": "tanstack-router",
         "unlicence": "license",
         "unlicense": "license",
         "update": "shell",
@@ -18919,6 +19172,7 @@
         ".commitlintrc.yaml": "config",
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
+        ".cta.json": "tanstack-create-tsrouter-app",
         ".editorconfig": "config",
         ".env.alpha": "config",
         ".env.cat": "config",
@@ -19061,6 +19315,7 @@
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
+        "__root.tsx": "tanstack-router",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -19470,6 +19725,7 @@
         "rokit.toml": "package-config",
         "rotriever.lock": "package-lock",
         "rotriever.toml": "package-config",
+        "routeTree.gen.js": "tanstack",
         "routeTree.gen.ts": "tanstack",
         "rust-toolchain": "rust-config",
         "rust-toolchain.toml": "rust-config",
@@ -19546,6 +19802,7 @@
         "tsconfig.web.json": "typescript-config",
         "tsconfig.webworker.json": "typescript-config",
         "tsconfig.worker.json": "typescript-config",
+        "tsr.config.json": "tanstack-router",
         "unlicence": "license",
         "unlicense": "license",
         "update": "shell",
@@ -21355,7 +21612,82 @@
           "path": "./icons/warm/frameworks/tailwind.svg"
         },
         "tanstack": {
-          "path": "./icons/warm/frameworks/tanstack.svg"
+          "path": "./icons/warm/frameworks/tanstack/tanstack.svg"
+        },
+        "tanstack-ai": {
+          "path": "./icons/warm/frameworks/tanstack/ai.svg"
+        },
+        "tanstack-charts": {
+          "path": "./icons/warm/frameworks/tanstack/charts.svg"
+        },
+        "tanstack-cli": {
+          "path": "./icons/warm/frameworks/tanstack/cli.svg"
+        },
+        "tanstack-config": {
+          "path": "./icons/warm/frameworks/tanstack/config.svg"
+        },
+        "tanstack-create-tsrouter-app": {
+          "path": "./icons/warm/frameworks/tanstack/createTsrouterApp.svg"
+        },
+        "tanstack-db": {
+          "path": "./icons/warm/frameworks/tanstack/db.svg"
+        },
+        "tanstack-devtools": {
+          "path": "./icons/warm/frameworks/tanstack/devtools.svg"
+        },
+        "tanstack-form": {
+          "path": "./icons/warm/frameworks/tanstack/form.svg"
+        },
+        "tanstack-highlight": {
+          "path": "./icons/warm/frameworks/tanstack/highlight.svg"
+        },
+        "tanstack-hotkeys": {
+          "path": "./icons/warm/frameworks/tanstack/hotkeys.svg"
+        },
+        "tanstack-intent": {
+          "path": "./icons/warm/frameworks/tanstack/intent.svg"
+        },
+        "tanstack-markdown": {
+          "path": "./icons/warm/frameworks/tanstack/markdown.svg"
+        },
+        "tanstack-mcp": {
+          "path": "./icons/warm/frameworks/tanstack/mcp.svg"
+        },
+        "tanstack-oracles": {
+          "path": "./icons/warm/frameworks/tanstack/oracles.svg"
+        },
+        "tanstack-pacer": {
+          "path": "./icons/warm/frameworks/tanstack/pacer.svg"
+        },
+        "tanstack-query": {
+          "path": "./icons/warm/frameworks/tanstack/query.svg"
+        },
+        "tanstack-ranger": {
+          "path": "./icons/warm/frameworks/tanstack/ranger.svg"
+        },
+        "tanstack-react-charts": {
+          "path": "./icons/warm/frameworks/tanstack/reactCharts.svg"
+        },
+        "tanstack-redact": {
+          "path": "./icons/warm/frameworks/tanstack/redact.svg"
+        },
+        "tanstack-router": {
+          "path": "./icons/warm/frameworks/tanstack/router.svg"
+        },
+        "tanstack-start": {
+          "path": "./icons/warm/frameworks/tanstack/start.svg"
+        },
+        "tanstack-store": {
+          "path": "./icons/warm/frameworks/tanstack/store.svg"
+        },
+        "tanstack-table": {
+          "path": "./icons/warm/frameworks/tanstack/table.svg"
+        },
+        "tanstack-virtual": {
+          "path": "./icons/warm/frameworks/tanstack/virtual.svg"
+        },
+        "tanstack-workflow": {
+          "path": "./icons/warm/frameworks/tanstack/workflow.svg"
         },
         "tempo": {
           "path": "./icons/warm/tools/tempo.svg"
