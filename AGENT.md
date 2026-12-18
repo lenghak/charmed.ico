@@ -1,7 +1,7 @@
 # AGENT.md — working guide for AI agents in this repo
 
 Start here before touching icons. This file is the operating contract;
-`docs/icon-design.md` is the design source of truth and `docs/backlog.md`
+`docs/icondesign.md` is the design source of truth and `docs/backlog.md`
 is the prioritized work queue. If this file and those docs disagree,
 the docs win — flag the drift instead of silently following either.
 
@@ -35,7 +35,7 @@ the docs win — flag the drift instead of silently following either.
 
 ## 2. Read first
 
-1. `docs/icon-design.md` — measured baseline, icon families, brand-fidelity
+1. `docs/icondesign.md` — measured baseline, icon families, brand-fidelity
    decision order, production rules, exceptions registry, validation split.
 2. `docs/backlog.md` — what to build next, in what order, and what is
    rejected/impossible (with the engine reasons).
@@ -87,7 +87,7 @@ Windows `python` may be the Microsoft Store stub — use the full Python
 path. A Chromium-based browser is required for `bun run preview` (set
 `CHROME_PATH` if auto-detection misses it).
 
-## 4. Design rules (summary — docs/icon-design.md prevails)
+## 4. Design rules (summary — docs/icondesign.md prevails)
 
 - **Canvas:** `viewBox="0 0 16 16"`, `width`/`height` 16, root `fill="none"`.
 - **Palette:** every fill/stroke is a `basePalette` hex from
@@ -106,7 +106,7 @@ path. A Chromium-based browser is required for `bun run preview` (set
   closed/open share the byte-identical glyph path, body-only swap; both
   bodies use the glyph-contour mask carve (open uses the uncut
   `_folder_open` stroke frame masked like closed) — see
-  `docs/icon-design.md` §2.4) · `-config`/`-lock`/`-def` satellites reuse
+  `docs/icondesign.md` §2.4) · `-config`/`-lock`/`-def` satellites reuse
   the base glyph.
 - **Review discipline:** judge renders (16px + ladder), not path code; a
   fresh second pass is required; max 3 fix iterations per candidate; a mark
@@ -188,7 +188,7 @@ priority and custom-icon behavior. Spot-check the generated
 
 ## 7. Skills, tools, and references
 
-Used in this fork's workflow (provenance also in `docs/icon-design.md`):
+Used in this fork's workflow (provenance also in `docs/icondesign.md`):
 
 - _Icon Design_ skill — Jaksen Charles
   ([Jaksenc/icon-design](https://github.com/Jaksenc/icon-design), Codrops):
@@ -267,7 +267,7 @@ Worth consulting (not adopted wholesale; most assume `currentColor`):
 - **Pixel-accuracy references:** Material Design icon guidance (live area,
   on-pixel placement, optical corrections) and Apple HIG Icons/SF Symbols
   (simplify, consistent weight, optical alignment) — cited in
-  `docs/icon-design.md` research trail.
+  `docs/icondesign.md` research trail.
 
 ## References consulted and distilled knowledge
 
@@ -546,7 +546,7 @@ through the preview gate. Tier-0 association leftovers shipped 2026-12-17
 `lombok.config` → config). Deferred/
 rejected items and engine impossibilities stay in the backlog; do not
 resurrect rejected suffix/path branding without an explicit maintainer
-decision recorded in `docs/icon-design.md`.
+decision recorded in `docs/icondesign.md`.
 
 ## 9. Git conventions
 

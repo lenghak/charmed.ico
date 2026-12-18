@@ -17,7 +17,7 @@ bun install
 
 ## Project layout
 
-- `icons/**/*.svg` — hand-maintained 16×16 source icons in semantic slices (`folders`, `meta`, `generic`, `languages`, `frameworks`, `tools`, `platforms`, `data`, `test`); registry keys map to paths via `src/entities/catalog/manifest.ts`; folder names have no `-`/`_` (design rules: [docs/icon-design.md](docs/icon-design.md))
+- `icons/**/*.svg` — hand-maintained 16×16 source icons in semantic slices (`folders`, `meta`, `generic`, `languages`, `frameworks`, `tools`, `platforms`, `data`, `test`); registry keys map to paths via `src/entities/catalog/manifest.ts`; folder names have no `-`/`_` (design rules: [docs/icondesign.md](docs/icondesign.md))
 - `src/entities/catalog/fileIcons.ts` / `folderIcons.ts` — keep-sorted association registries (exact filenames/extensions/languageIds/folders only; the VS Code theme engine has no globs or paths)
 - `src/features/packs` / `src/features/custom` — icon pack priority resolver and custom icon materialization (see [docs/packs.md](docs/packs.md))
 - `scripts/generate.ts` — builds `dist/themes/*` for the four palette variants from `scripts/palettes.ts` tokens
@@ -26,7 +26,7 @@ bun install
 
 ## Icon contributions (visual gate)
 
-Icons are never merged on numbers alone. Follow [AGENT.md](AGENT.md) §3 and [docs/icon-design.md](docs/icon-design.md) §5:
+Icons are never merged on numbers alone. Follow [AGENT.md](AGENT.md) §3 and [docs/icondesign.md](docs/icondesign.md) §5:
 
 1. Research the authoritative source (official product asset first, then Simple Icons/Devicon/Iconify — verify licence/trademark).
 2. Put candidates in `preview/candidates/` only — nothing enters `icons/` yet.
