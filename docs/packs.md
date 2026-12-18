@@ -83,18 +83,18 @@ Built-in **framework packs** are **opt-in** and workspace-scoped. Enable
 one framework pack per workspace (later entries win on collisions) to map
 component files and folder basenames to framework icons:
 
-| Pack                      | File associations                                                                                                                 | Folder associations                            |
-| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| `react`                   | `jsx` → `react`; `tsx`, `tsrx` → `react-typescript`; both React languageIds                                                       | `components`, `react` → `folder_react`         |
-| `solid`, `qwik`, `preact` | `jsx`, `tsx`, `tsrx` → framework icon; both React languageIds                                                                     | `components`, framework name → `folder_<name>` |
-| `svelte`                  | `svelte` → `svelte` (existing)                                                                                                    | `components`, `svelte` → `folder_svelte`       |
-| `vue`                     | `vue` → `vue` (existing); `jsx`, `tsx`, `tsrx` → `vue`                                                                            | `components`, `vue` → `folder_vue`             |
-| `lit`                     | opt-in dotted suffixes `lit.ts`, `lit.tsx`, `lit.js`, `lit.jsx` → `lit`                                                           | `components`, `lit` → `folder_lit`             |
-| `alpine`                  | no official extension; folder scope only (add custom `files`/`extensions`)                                                        | `components`, `alpine` → `folder_alpine`       |
-| `angular`                 | `component.ts/js/html`, `directive.ts/js`, `pipe.ts/js` → `angular`; exact `angular.json`, `.angular-cli.json`, `ng-package.json` | `components`, `angular` → `folder_angular`     |
-| `ember`                   | `gjs`, `gts`, `hbs` → `ember`                                                                                                     | `components`, `ember` → `folder_ember`         |
-| `rxjs`                    | no official extension; folder scope only (add custom `files`/`extensions`)                                                        | `rxjs`, `operators` → `folder_rxjs`            |
-| `astro`                   | `astro` → `astro` (existing)                                                                                                      | `components`, `astro` → `folder_astro`         |
+| Pack                      | File associations                                                                                                                                                                     | Folder associations                                                                                        |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `react`                   | `jsx` → `react`; `tsx`, `tsrx` → `react-typescript`; both React languageIds                                                                                                           | `components`, `react` → `folder_react`                                                                     |
+| `solid`, `qwik`, `preact` | `jsx`, `tsx`, `tsrx` → framework icon; both React languageIds                                                                                                                         | `components`, framework name → `folder_<name>`                                                             |
+| `svelte`                  | `svelte` → `svelte` (existing)                                                                                                                                                        | `components`, `svelte` → `folder_svelte`                                                                   |
+| `vue`                     | `vue` → `vue` (existing); `jsx`, `tsx`, `tsrx` → `vue`                                                                                                                                | `components`, `vue` → `folder_vue`                                                                         |
+| `lit`                     | opt-in dotted suffixes `lit.ts`, `lit.tsx`, `lit.js`, `lit.jsx` → `lit`                                                                                                               | `components`, `lit` → `folder_lit`                                                                         |
+| `alpine`                  | no official extension; folder scope only (add custom `files`/`extensions`)                                                                                                            | `components`, `alpine` → `folder_alpine`                                                                   |
+| `angular`                 | `component.ts/js/html`, `directive.ts/js`, `pipe.ts/js` → `angular`; exact `angular.json`, `.angular-cli.json`, `ng-package.json`                                                     | `components`, `angular` → `folder_angular`                                                                 |
+| `ember`                   | `gjs`, `gts`, `hbs` → `ember`                                                                                                                                                         | `components`, `ember` → `folder_ember`                                                                     |
+| `rxjs`                    | `rxjs.*` → `rxjs`; `observable`/`observer`/`operator`/`scheduler`/`subject`/`subscription` `.*` → matching `rxjs-<concept>` variant (35 suffixes across `ts`/`tsx`/`js`/`jsx`/`tsrx`) | `rxjs`, `operators`, `observables`, `observers`, `schedulers`, `subjects`, `subscriptions` → `folder_rxjs` |
+| `astro`                   | `astro` → `astro` (existing)                                                                                                                                                          | `components`, `astro` → `folder_astro`                                                                     |
 
 Default active packs stays `["nest"]`; `nest`, `tanstack`, and framework
 packs are opt-in. Defaults include `.jsx` → `react`, `.tsx` →
@@ -104,6 +104,12 @@ overrides `.jsx`/`.tsx`/`.tsrx` for its workspace so Solid/Qwik/Preact/Vue
 projects do not show React icons. Folder mappings use exact basenames and
 automatically pair with `_open` variants; file rules stay workspace-wide
 (no path/glob scoping).
+
+RxJS ships a base icon plus six concept colour variants (`rxjs-observable`,
+`rxjs-observer`, `rxjs-operator`, `rxjs-scheduler`, `rxjs-subject`,
+`rxjs-subscription`); the `rxjs` pack maps `*.rxjs.{ts,tsx,js,jsx,tsrx}` to
+the base and `*.<concept>.{ts,tsx,js,jsx,tsrx}` to the matching variant, with
+concept folders mapped to `folder_rxjs`.
 
 ### `charmed.ico.iconPacks`
 

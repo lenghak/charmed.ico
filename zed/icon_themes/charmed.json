@@ -5349,7 +5349,25 @@
           "path": "./icons/base/languages/rust/config.svg"
         },
         "rxjs": {
-          "path": "./icons/base/frameworks/rxjs.svg"
+          "path": "./icons/base/frameworks/rxjs/rxjs.svg"
+        },
+        "rxjs-observable": {
+          "path": "./icons/base/frameworks/rxjs/observable.svg"
+        },
+        "rxjs-observer": {
+          "path": "./icons/base/frameworks/rxjs/observer.svg"
+        },
+        "rxjs-operator": {
+          "path": "./icons/base/frameworks/rxjs/operator.svg"
+        },
+        "rxjs-scheduler": {
+          "path": "./icons/base/frameworks/rxjs/scheduler.svg"
+        },
+        "rxjs-subject": {
+          "path": "./icons/base/frameworks/rxjs/subject.svg"
+        },
+        "rxjs-subscription": {
+          "path": "./icons/base/frameworks/rxjs/subscription.svg"
         },
         "sbt": {
           "path": "./icons/base/tools/sbt.svg"
@@ -10900,7 +10918,25 @@
           "path": "./icons/light/languages/rust/config.svg"
         },
         "rxjs": {
-          "path": "./icons/light/frameworks/rxjs.svg"
+          "path": "./icons/light/frameworks/rxjs/rxjs.svg"
+        },
+        "rxjs-observable": {
+          "path": "./icons/light/frameworks/rxjs/observable.svg"
+        },
+        "rxjs-observer": {
+          "path": "./icons/light/frameworks/rxjs/observer.svg"
+        },
+        "rxjs-operator": {
+          "path": "./icons/light/frameworks/rxjs/operator.svg"
+        },
+        "rxjs-scheduler": {
+          "path": "./icons/light/frameworks/rxjs/scheduler.svg"
+        },
+        "rxjs-subject": {
+          "path": "./icons/light/frameworks/rxjs/subject.svg"
+        },
+        "rxjs-subscription": {
+          "path": "./icons/light/frameworks/rxjs/subscription.svg"
         },
         "sbt": {
           "path": "./icons/light/tools/sbt.svg"
@@ -16451,7 +16487,25 @@
           "path": "./icons/soft/languages/rust/config.svg"
         },
         "rxjs": {
-          "path": "./icons/soft/frameworks/rxjs.svg"
+          "path": "./icons/soft/frameworks/rxjs/rxjs.svg"
+        },
+        "rxjs-observable": {
+          "path": "./icons/soft/frameworks/rxjs/observable.svg"
+        },
+        "rxjs-observer": {
+          "path": "./icons/soft/frameworks/rxjs/observer.svg"
+        },
+        "rxjs-operator": {
+          "path": "./icons/soft/frameworks/rxjs/operator.svg"
+        },
+        "rxjs-scheduler": {
+          "path": "./icons/soft/frameworks/rxjs/scheduler.svg"
+        },
+        "rxjs-subject": {
+          "path": "./icons/soft/frameworks/rxjs/subject.svg"
+        },
+        "rxjs-subscription": {
+          "path": "./icons/soft/frameworks/rxjs/subscription.svg"
         },
         "sbt": {
           "path": "./icons/soft/tools/sbt.svg"
@@ -22002,7 +22056,25 @@
           "path": "./icons/warm/languages/rust/config.svg"
         },
         "rxjs": {
-          "path": "./icons/warm/frameworks/rxjs.svg"
+          "path": "./icons/warm/frameworks/rxjs/rxjs.svg"
+        },
+        "rxjs-observable": {
+          "path": "./icons/warm/frameworks/rxjs/observable.svg"
+        },
+        "rxjs-observer": {
+          "path": "./icons/warm/frameworks/rxjs/observer.svg"
+        },
+        "rxjs-operator": {
+          "path": "./icons/warm/frameworks/rxjs/operator.svg"
+        },
+        "rxjs-scheduler": {
+          "path": "./icons/warm/frameworks/rxjs/scheduler.svg"
+        },
+        "rxjs-subject": {
+          "path": "./icons/warm/frameworks/rxjs/subject.svg"
+        },
+        "rxjs-subscription": {
+          "path": "./icons/warm/frameworks/rxjs/subscription.svg"
         },
         "sbt": {
           "path": "./icons/warm/tools/sbt.svg"

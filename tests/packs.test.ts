@@ -147,6 +147,21 @@ const rxjs = resolveIconConfig({
 });
 assert.equal(rxjs.associations.folderNames.rxjs, "folder_rxjs");
 assert.equal(rxjs.associations.folderNames.operators, "folder_rxjs");
+assert.equal(rxjs.associations.folderNames.observables, "folder_rxjs");
+assert.equal(rxjs.associations.folderNames.subjects, "folder_rxjs");
+assert.equal(rxjs.associations.fileExtensions["rxjs.ts"], "rxjs");
+assert.equal(rxjs.associations.fileExtensions["observable.ts"], "rxjs-observable");
+assert.equal(rxjs.associations.fileExtensions["observer.tsx"], "rxjs-observer");
+assert.equal(rxjs.associations.fileExtensions["subject.js"], "rxjs-subject");
+assert.equal(rxjs.associations.fileExtensions["scheduler.jsx"], "rxjs-scheduler");
+assert.equal(rxjs.associations.fileExtensions["subscription.tsrx"], "rxjs-subscription");
+assert.equal(rxjs.associations.fileExtensions["operator.ts"], "rxjs-operator");
+assert.equal(
+  Object.values(rxjs.associations.fileExtensions).filter(
+    (value) => value === "rxjs" || value.startsWith("rxjs-"),
+  ).length,
+  35,
+);
 
 // Lit opt-in suffixes and Ember extensions/folders.
 const lit = resolveIconConfig({
