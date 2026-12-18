@@ -7,24 +7,16 @@ import { IconVariant } from "~/shared/constants";
 import { createTheme } from "~/shared/theme";
 import { listIcons } from "./listIcons";
 import { basePalette, lightPalette, softPalette, warmPalette } from "./palettes";
+import { replaceSvgColors } from "./replaceSvgColors";
 
 const icons = listIcons();
 const iconPaths = icons.map((icon) => icon.path);
-
-function replaceSvgColors(content: string, palette: Partial<Palette>): string {
-  for (const [key, value] of Object.entries(basePalette)) {
-    if (content.includes(value) && key in palette) {
-      content = content.replaceAll(value, palette[key as keyof Palette]!);
-    }
-  }
-  return content;
-}
 
 async function applyPalette(variant: IconVariant, palette: Partial<Palette>) {
   return Promise.all(
     iconPaths.map(async (path) => {
       const content = await readFile(join("dist", "themes", variant, "icons", path), "utf-8");
-      const modified = replaceSvgColors(content, palette);
+      const modified = replaceSvgColors(content, palette, path);
 
       await writeFile(join("dist", "themes", variant, "icons", path), modified, "utf-8");
     }),
