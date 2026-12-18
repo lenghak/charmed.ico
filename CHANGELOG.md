@@ -8,6 +8,38 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.12.0](https://github.com/Lenghak/charmed.ico/compare/7f7990b5139bbb95a3f6a567149e54f3dafb754a..v0.12.0) - 2026-12-18
+#### Features
+- add remaining language-named folder pairs (#46) - ([4154a81](https://github.com/Lenghak/charmed.ico/commit/4154a8135187329b9c209f5e1b3cce479e0f7824)) - [@Lenghak](https://github.com/Lenghak)
+- add language-named folder pairs for all languages (#45) - ([2b3068b](https://github.com/Lenghak/charmed.ico/commit/2b3068b2c8306f520154c13dd01beab31801c1bd)) - [@Lenghak](https://github.com/Lenghak)
+- add caddy, nginx, and helm folder pairs (#44) - ([10be00a](https://github.com/Lenghak/charmed.ico/commit/10be00a5ba5e4f53c63c60afd2413c993dda510c)) - [@Lenghak](https://github.com/Lenghak)
+- add helm icon for Chart.yaml (#41) - ([4dd74c5](https://github.com/Lenghak/charmed.ico/commit/4dd74c563a8700dd6bea843f1872e45ba899c310)) - [@Lenghak](https://github.com/Lenghak)
+- add opentelemetry icon for collector config files (#40) - ([78dc917](https://github.com/Lenghak/charmed.ico/commit/78dc9174fbd67856c2d4f518ce5e5cb775d14508)) - [@Lenghak](https://github.com/Lenghak)
+- add bazel icon for Bazel build files (#39) - ([2703e60](https://github.com/Lenghak/charmed.ico/commit/2703e60380298c9e617e31cba58cc7f051957645)) - [@Lenghak](https://github.com/Lenghak)
+- add nginx icon for nginx.conf (#38) - ([a2a06d3](https://github.com/Lenghak/charmed.ico/commit/a2a06d3748f4f8ec96bd7567de8e9e74225e5ea7)) - [@Lenghak](https://github.com/Lenghak)
+- add caddy icon for Caddyfile (#37) - ([8724d2e](https://github.com/Lenghak/charmed.ico/commit/8724d2e89ce1fe9f9162369710d99c4568ef3d21)) - [@Lenghak](https://github.com/Lenghak)
+- add renovate folder pair for renovate folders (#35) - ([406ba17](https://github.com/Lenghak/charmed.ico/commit/406ba1771d57f7c9560e0d761ba139f400b8cdc2)) - [@Lenghak](https://github.com/Lenghak)
+- add renovate icon for renovate config files (#34) - ([ff76878](https://github.com/Lenghak/charmed.ico/commit/ff76878203f9c9030dafadcb133fc187a83a4c51)) - [@Lenghak](https://github.com/Lenghak)
+- add jenkins icon for Jenkinsfile (#33) - ([9b19c82](https://github.com/Lenghak/charmed.ico/commit/9b19c8235dd93d8f5458cb04e6a935f9e2bf0ece)) - [@Lenghak](https://github.com/Lenghak)
+- add groovy icon for .groovy files (#32) - ([a84e4e3](https://github.com/Lenghak/charmed.ico/commit/a84e4e32a43a6e1548ed909a1920920c5d06787c)) - [@Lenghak](https://github.com/Lenghak)
+- add liquid icon for .liquid files (#31) - ([1a011ce](https://github.com/Lenghak/charmed.ico/commit/1a011cee5900be5ddb687f2cc6a76b0aac2aa9a5)) - [@Lenghak](https://github.com/Lenghak)
+- add proto folder pair for proto folders (#28) - ([a5bf628](https://github.com/Lenghak/charmed.ico/commit/a5bf62883057c2e6b933085110717538f24a2ff9)) - [@Lenghak](https://github.com/Lenghak)
+- add protobuf icon for .proto files (#27) - ([006ad72](https://github.com/Lenghak/charmed.ico/commit/006ad7246c110dc612159519181aff488cffc964)) - [@Lenghak](https://github.com/Lenghak)
+- add jest icon and full-glyph folder pair (#25) - ([503283d](https://github.com/Lenghak/charmed.ico/commit/503283de7529d78f93daaa131e94997f2812ef51)) - [@Lenghak](https://github.com/Lenghak)
+- add changeset folder and renovate config associations (#24) - ([316b5a9](https://github.com/Lenghak/charmed.ico/commit/316b5a93ddb19b22d89b637ec32ed9da4d93914b)) - [@Lenghak](https://github.com/Lenghak)
+- slice icon catalog and add scoped icon packs (#21) - ([4086418](https://github.com/Lenghak/charmed.ico/commit/40864187d97a261da66677628c47b46ab9663d47)) - [@Lenghak](https://github.com/Lenghak)
+- gate releases on regenerated preview webps (#19) - ([15edf24](https://github.com/Lenghak/charmed.ico/commit/15edf24e0adddd90593834b8cbb794ecb9a0acdf)) - [@Lenghak](https://github.com/Lenghak)
+#### Bug Fixes
+- normalize recent icon visual sizing (#43) - ([15a78a6](https://github.com/Lenghak/charmed.ico/commit/15a78a61360b0a11c7822c3f393ed6635ba57216)) - [@Lenghak](https://github.com/Lenghak)
+- enlarge helm icon to match workflow visual box (#42) - ([0d14fd3](https://github.com/Lenghak/charmed.ico/commit/0d14fd3f6d3857407c454a8e4d8b4e961e1616a9)) - [@Lenghak](https://github.com/Lenghak)
+- lighten renovate paint squiggle outline (#36) - ([d900a25](https://github.com/Lenghak/charmed.ico/commit/d900a25f1282ff60e323a9c5242a8838cefdf52d)) - [@Lenghak](https://github.com/Lenghak)
+- use uncut open frame with glyph mask for folder opens (#30) - ([0066cdd](https://github.com/Lenghak/charmed.ico/commit/0066cdd64835a2456e6bf6c79fccbd13c711f6eb)) - [@Lenghak](https://github.com/Lenghak)
+- carve open folder bodies with the closed mask (#29) - ([d839520](https://github.com/Lenghak/charmed.ico/commit/d83952047338c32996a437071eb126068d151d70)) - [@Lenghak](https://github.com/Lenghak)
+- align logo tile and inner gradients with original - ([a0e38a3](https://github.com/Lenghak/charmed.ico/commit/a0e38a3e9ce58eec25e02c26d5ebf218e0f5a3c6)) - [@Lenghak](https://github.com/Lenghak)
+- restore original soft drop shadow on extension logo - ([475e09c](https://github.com/Lenghak/charmed.ico/commit/475e09c388d55a40196415fc16341279f9e9000e)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.11.0](https://github.com/Lenghak/charmed.ico/compare/b1a49b2c030474021bf962e175641029af2bf36f..v0.11.0) - 2026-12-15
 
 **First `lenghakhok.charmedico` release.** Fork rebrand from upstream `littensy.charmed-icons` (publisher `lenghakhok`, display name `charmed.ico`, themes `charmed-ico*`, settings namespace `charmed.ico.*`) plus all changes since v0.10.0 below, including the grouped-by-folder icon layout and a Zed icon theme (`zed/`). See README "Fork additions" for the curated summary.
