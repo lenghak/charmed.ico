@@ -6,6 +6,7 @@ import { folderIcons } from "~/entities/catalog/folderIcons";
 import { resolveIconConfig } from "~/features/packs";
 import { listIcons } from "./listIcons";
 import { basePalette, lightPalette, softPalette, warmPalette } from "./palettes";
+import { replaceSvgColors } from "./replaceSvgColors";
 
 // Generate the Zed icon theme extension under zed/ from the same sources
 // as the VS Code theme: icons/**/*.svg grouped by folder, the file/folder
@@ -14,15 +15,6 @@ import { basePalette, lightPalette, softPalette, warmPalette } from "./palettes"
 // filename (file_stems + full-name suffixes) and by extension suffix.
 // languageIds associations have no Zed equivalent and are dropped —
 // the same files are still reached via their names/extensions.
-
-function replaceSvgColors(content: string, palette: Partial<Palette>): string {
-  for (const [key, value] of Object.entries(basePalette)) {
-    if (content.includes(value) && key in palette) {
-      content = content.replaceAll(value, palette[key as keyof Palette]!);
-    }
-  }
-  return content;
-}
 
 const variants = [
   { name: "Charmed", appearance: "dark", dir: "base", palette: basePalette as Partial<Palette> },
@@ -86,7 +78,7 @@ for (const variant of variants) {
     const content = await readFile(join("icons", icon.path), "utf-8");
     const target = join("zed", "icons", variant.dir, icon.path);
     await mkdir(dirname(target), { recursive: true });
-    await writeFile(target, replaceSvgColors(content, variant.palette), "utf-8");
+    await writeFile(target, replaceSvgColors(content, variant.palette, icon.path), "utf-8");
   }
 }
 
