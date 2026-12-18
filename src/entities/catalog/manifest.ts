@@ -258,6 +258,7 @@ export const iconManifest: Record<string, string> = {
   moonwave: "tools/moonwave.svg",
   nest: "frameworks/nest/nest.svg",
   next: "frameworks/next.svg",
+  nginx: "tools/nginx.svg",
   nim: "languages/nim.svg",
   nitro: "frameworks/nitro.svg",
   nix: "languages/nix.svg",
