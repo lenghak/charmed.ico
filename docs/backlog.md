@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **310 manifest icons** (138 folder keys = 69 closed/open
-pairs + 172 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **311 manifest icons** (138 folder keys = 69 closed/open
+pairs + 173 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -128,6 +128,11 @@ Do not re-add; these are already implemented and pushed.
   `#0F6B4A`); exact names `BUILD`, `BUILD.bazel`, `MODULE.bazel`, `WORKSPACE`,
   `WORKSPACE.bazel`, `.bazelrc`. No dedicated Bazel folder icon exists in
   upstream/themes; folder pair not added.
+- **OpenTelemetry (re-approved 2026-12-18 from 5e1e667):** `tools/opentelemetry.svg`
+  (exact Devicon telescope vector, original `#425CC7` blue + `#F5A800` amber
+  preserved Wally-style); exact names `otelcol.yaml`, `otelcol.yml`,
+  `otel-collector.yaml`, `otel-collector.yml` under `otel`. Old removed
+  `otel.svg` not reused. No dedicated folder icon found.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.
@@ -147,11 +152,10 @@ maintainer explicitly approves a re-attempt.
 | Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested |
 | Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains    |
 
-### Removed in `5e1e667` — 7 assets remain removed
+### Removed in `5e1e667` — 6 assets remain removed
 
 Ant (`build.xml`), Helm (`Chart.yaml` only),
-Loki (`loki.yaml/yml`), OpenTelemetry (`otelcol.yaml/yml`,
-`otel-collector.yaml/yml`), Shader (`glsl`, `hlsl`, `wgsl` and related
+Loki (`loki.yaml/yml`), Shader (`glsl`, `hlsl`, `wgsl` and related
 extensions), TanStack (`routeTree.gen.ts` only), Tempo (`tempo.yaml/yml`).
 Clojure was also removed in that commit and restored at its new path in
 `4086418`.
@@ -159,9 +163,9 @@ Clojure was also removed in that commit and restored at its new path in
 ### Recommendation (pending maintainer decision)
 
 Rather than re-attempt the whole set, pick a small high-value subset with
-exact triggers. Suggested order if approved: **OpenTelemetry → Helm →
+exact triggers. Suggested order if approved: **Helm →
 Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus**. Jenkins, Groovy, Renovate,
-Caddy, NGINX, and Bazel shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
+Caddy, NGINX, Bazel, and OpenTelemetry shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.
@@ -179,7 +183,7 @@ false-positive risk). `renovate.*` now maps to `renovate` (shipped
 ## 4. Tier 1 remaining — new brand SVGs (only after approval)
 
 All remaining original Tier-1 brands are in §2 (removed by cleanup):
-OpenTelemetry, Helm, Loki, Tempo,
+Helm, Loki, Tempo,
 TanStack. Do not draw or re-register any of them until the
 maintainer chooses the subset. Each needs a fresh brief (fidelity mode,
 authoritative source, exact triggers) and the §5 preview gate.

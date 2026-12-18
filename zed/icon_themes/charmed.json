@@ -2318,6 +2318,10 @@
         "openapi.json": "openapi",
         "openapi.yaml": "openapi",
         "openapi.yml": "openapi",
+        "otel-collector.yaml": "otel",
+        "otel-collector.yml": "otel",
+        "otelcol.yaml": "otel",
+        "otelcol.yml": "otel",
         "owners": "codeowners",
         "package-lock.json": "npm-lock",
         "package.json": "node",
@@ -2922,6 +2926,10 @@
         "openapi.json": "openapi",
         "openapi.yaml": "openapi",
         "openapi.yml": "openapi",
+        "otel-collector.yaml": "otel",
+        "otel-collector.yml": "otel",
+        "otelcol.yaml": "otel",
+        "otelcol.yml": "otel",
         "owners": "codeowners",
         "package-lock.json": "npm-lock",
         "package.json": "node",
@@ -4395,6 +4403,9 @@
         },
         "openapi": {
           "path": "./icons/base/tools/openapi.svg"
+        },
+        "otel": {
+          "path": "./icons/base/tools/opentelemetry.svg"
         },
         "package-config": {
           "path": "./icons/base/tools/package/config.svg"
@@ -6893,6 +6904,10 @@
         "openapi.json": "openapi",
         "openapi.yaml": "openapi",
         "openapi.yml": "openapi",
+        "otel-collector.yaml": "otel",
+        "otel-collector.yml": "otel",
+        "otelcol.yaml": "otel",
+        "otelcol.yml": "otel",
         "owners": "codeowners",
         "package-lock.json": "npm-lock",
         "package.json": "node",
@@ -7497,6 +7512,10 @@
         "openapi.json": "openapi",
         "openapi.yaml": "openapi",
         "openapi.yml": "openapi",
+        "otel-collector.yaml": "otel",
+        "otel-collector.yml": "otel",
+        "otelcol.yaml": "otel",
+        "otelcol.yml": "otel",
         "owners": "codeowners",
         "package-lock.json": "npm-lock",
         "package.json": "node",
@@ -8970,6 +8989,9 @@
         },
         "openapi": {
           "path": "./icons/light/tools/openapi.svg"
+        },
+        "otel": {
+          "path": "./icons/light/tools/opentelemetry.svg"
         },
         "package-config": {
           "path": "./icons/light/tools/package/config.svg"
@@ -11468,6 +11490,10 @@
         "openapi.json": "openapi",
         "openapi.yaml": "openapi",
         "openapi.yml": "openapi",
+        "otel-collector.yaml": "otel",
+        "otel-collector.yml": "otel",
+        "otelcol.yaml": "otel",
+        "otelcol.yml": "otel",
         "owners": "codeowners",
         "package-lock.json": "npm-lock",
         "package.json": "node",
@@ -12072,6 +12098,10 @@
         "openapi.json": "openapi",
         "openapi.yaml": "openapi",
         "openapi.yml": "openapi",
+        "otel-collector.yaml": "otel",
+        "otel-collector.yml": "otel",
+        "otelcol.yaml": "otel",
+        "otelcol.yml": "otel",
         "owners": "codeowners",
         "package-lock.json": "npm-lock",
         "package.json": "node",
@@ -13545,6 +13575,9 @@
         },
         "openapi": {
           "path": "./icons/soft/tools/openapi.svg"
+        },
+        "otel": {
+          "path": "./icons/soft/tools/opentelemetry.svg"
         },
         "package-config": {
           "path": "./icons/soft/tools/package/config.svg"
@@ -16043,6 +16076,10 @@
         "openapi.json": "openapi",
         "openapi.yaml": "openapi",
         "openapi.yml": "openapi",
+        "otel-collector.yaml": "otel",
+        "otel-collector.yml": "otel",
+        "otelcol.yaml": "otel",
+        "otelcol.yml": "otel",
         "owners": "codeowners",
         "package-lock.json": "npm-lock",
         "package.json": "node",
@@ -16647,6 +16684,10 @@
         "openapi.json": "openapi",
         "openapi.yaml": "openapi",
         "openapi.yml": "openapi",
+        "otel-collector.yaml": "otel",
+        "otel-collector.yml": "otel",
+        "otelcol.yaml": "otel",
+        "otelcol.yml": "otel",
         "owners": "codeowners",
         "package-lock.json": "npm-lock",
         "package.json": "node",
@@ -18120,6 +18161,9 @@
         },
         "openapi": {
           "path": "./icons/warm/tools/openapi.svg"
+        },
+        "otel": {
+          "path": "./icons/warm/tools/opentelemetry.svg"
         },
         "package-config": {
           "path": "./icons/warm/tools/package/config.svg"
