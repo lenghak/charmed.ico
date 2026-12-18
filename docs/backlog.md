@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **318 manifest icons** (144 folder keys = 72 closed/open
+current repository: **386 manifest icons** (212 folder keys = 106 closed/open
 pairs + 174 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
@@ -117,7 +117,8 @@ Do not re-add; these are already implemented and pushed.
 - **Caddy (re-approved 2026-12-18):** `tools/caddy.svg` (simplified
   Charmed generic lock glyph filled `green`; official 2023 lock+link vector
   rejected for 16px); exact `Caddyfile` name mapping. Catppuccin has a
-  `folder_caddy`/`folder_caddy_open` reference; folder not shipped.
+  `folder_caddy`/`folder_caddy_open` reference; pair shipped: seafoamFolder
+  body + seafoamFolderAlt lock glyph, mask-cut; folder name `caddy`.
 - **NGINX (re-approved 2026-12-18):** `tools/nginx.svg` (our rounded
   C-family hexagon container + exact NGINX N glyph, original `#019639` green
   - `#FFFFFF` N preserved Wally-style); exact `nginx.conf` name mapping.
@@ -140,6 +141,16 @@ Do not re-add; these are already implemented and pushed.
   exact `Chart.yaml` name mapping. `folder_helm` / `folder_helm_open`
   shipped: tealFolder body + tealFolderAlt wheel glyph, mask-cut; folder
   name `helm`.
+- **Language-named folder pairs (2026-12-18):** every language mark in
+  `icons/languages/` without an exact-name folder now has a mask-cut Charmed
+  folder pair and an exact folder-name mapping: assembly, c, clojure, cpp,
+  cs, dart, fortran, gleam, go, graphql, groovy, java, julia, kotlin, latex,
+  liquid, lua, makefile, markdown, nim, nix, objc, odin, pcss, perl, php,
+  powershell, python, ruby, rust, scala, shell, swift, zig. Bodies use the
+  matching `*Folder` token; monochrome glyphs map to `*FolderAlt`;
+  multicolour marks stay original on `grayFolder` (gleam on `magentaFolder`,
+  shell on `seafoamFolder`). Folder names equal the language key
+  (`python/`, `rust/`, `go/`, …). Preview-gated 2026-12-18.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.

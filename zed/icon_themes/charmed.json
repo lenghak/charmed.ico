@@ -59,6 +59,10 @@
           "collapsed": "./icons/base/folders/animation.svg",
           "expanded": "./icons/base/folders/animationOpen.svg"
         },
+        "assembly": {
+          "collapsed": "./icons/base/folders/assembly.svg",
+          "expanded": "./icons/base/folders/assemblyOpen.svg"
+        },
         "audio": {
           "collapsed": "./icons/base/folders/audio.svg",
           "expanded": "./icons/base/folders/audioOpen.svg"
@@ -179,6 +183,10 @@
           "collapsed": "./icons/base/folders/builder.svg",
           "expanded": "./icons/base/folders/builderOpen.svg"
         },
+        "c": {
+          "collapsed": "./icons/base/folders/c.svg",
+          "expanded": "./icons/base/folders/cOpen.svg"
+        },
         "caddy": {
           "collapsed": "./icons/base/folders/caddy.svg",
           "expanded": "./icons/base/folders/caddyOpen.svg"
@@ -254,6 +262,10 @@
         "apps": {
           "collapsed": "./icons/base/folders/client.svg",
           "expanded": "./icons/base/folders/clientOpen.svg"
+        },
+        "clojure": {
+          "collapsed": "./icons/base/folders/clojure.svg",
+          "expanded": "./icons/base/folders/clojureOpen.svg"
         },
         "commands": {
           "collapsed": "./icons/base/folders/commands.svg",
@@ -571,6 +583,18 @@
           "collapsed": "./icons/base/folders/coverage.svg",
           "expanded": "./icons/base/folders/coverageOpen.svg"
         },
+        "cpp": {
+          "collapsed": "./icons/base/folders/cpp.svg",
+          "expanded": "./icons/base/folders/cppOpen.svg"
+        },
+        "cs": {
+          "collapsed": "./icons/base/folders/cs.svg",
+          "expanded": "./icons/base/folders/csOpen.svg"
+        },
+        "dart": {
+          "collapsed": "./icons/base/folders/dart.svg",
+          "expanded": "./icons/base/folders/dartOpen.svg"
+        },
         "database": {
           "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
@@ -771,6 +795,10 @@
           "collapsed": "./icons/base/folders/fonts.svg",
           "expanded": "./icons/base/folders/fontsOpen.svg"
         },
+        "fortran": {
+          "collapsed": "./icons/base/folders/fortran.svg",
+          "expanded": "./icons/base/folders/fortranOpen.svg"
+        },
         "function": {
           "collapsed": "./icons/base/folders/function.svg",
           "expanded": "./icons/base/folders/functionOpen.svg"
@@ -862,6 +890,22 @@
         ".submodules": {
           "collapsed": "./icons/base/folders/github.svg",
           "expanded": "./icons/base/folders/githubOpen.svg"
+        },
+        "gleam": {
+          "collapsed": "./icons/base/folders/gleam.svg",
+          "expanded": "./icons/base/folders/gleamOpen.svg"
+        },
+        "go": {
+          "collapsed": "./icons/base/folders/go.svg",
+          "expanded": "./icons/base/folders/goOpen.svg"
+        },
+        "graphql": {
+          "collapsed": "./icons/base/folders/graphql.svg",
+          "expanded": "./icons/base/folders/graphqlOpen.svg"
+        },
+        "groovy": {
+          "collapsed": "./icons/base/folders/groovy.svg",
+          "expanded": "./icons/base/folders/groovyOpen.svg"
         },
         "helm": {
           "collapsed": "./icons/base/folders/helm.svg",
@@ -1027,6 +1071,10 @@
           "collapsed": "./icons/base/folders/input.svg",
           "expanded": "./icons/base/folders/inputOpen.svg"
         },
+        "java": {
+          "collapsed": "./icons/base/folders/java.svg",
+          "expanded": "./icons/base/folders/javaOpen.svg"
+        },
         "javascript": {
           "collapsed": "./icons/base/folders/javascript.svg",
           "expanded": "./icons/base/folders/javascriptOpen.svg"
@@ -1058,6 +1106,18 @@
         "schemas": {
           "collapsed": "./icons/base/folders/json.svg",
           "expanded": "./icons/base/folders/jsonOpen.svg"
+        },
+        "julia": {
+          "collapsed": "./icons/base/folders/julia.svg",
+          "expanded": "./icons/base/folders/juliaOpen.svg"
+        },
+        "kotlin": {
+          "collapsed": "./icons/base/folders/kotlin.svg",
+          "expanded": "./icons/base/folders/kotlinOpen.svg"
+        },
+        "latex": {
+          "collapsed": "./icons/base/folders/latex.svg",
+          "expanded": "./icons/base/folders/latexOpen.svg"
         },
         "layout": {
           "collapsed": "./icons/base/folders/layout.svg",
@@ -1107,6 +1167,14 @@
           "collapsed": "./icons/base/folders/lib.svg",
           "expanded": "./icons/base/folders/libOpen.svg"
         },
+        "liquid": {
+          "collapsed": "./icons/base/folders/liquid.svg",
+          "expanded": "./icons/base/folders/liquidOpen.svg"
+        },
+        "lua": {
+          "collapsed": "./icons/base/folders/lua.svg",
+          "expanded": "./icons/base/folders/luaOpen.svg"
+        },
         "luau": {
           "collapsed": "./icons/base/folders/luau.svg",
           "expanded": "./icons/base/folders/luauOpen.svg"
@@ -1130,6 +1198,14 @@
         ".lune": {
           "collapsed": "./icons/base/folders/lune.svg",
           "expanded": "./icons/base/folders/luneOpen.svg"
+        },
+        "makefile": {
+          "collapsed": "./icons/base/folders/makefile.svg",
+          "expanded": "./icons/base/folders/makefileOpen.svg"
+        },
+        "markdown": {
+          "collapsed": "./icons/base/folders/markdown.svg",
+          "expanded": "./icons/base/folders/markdownOpen.svg"
         },
         "marketing": {
           "collapsed": "./icons/base/folders/marketing.svg",
@@ -1315,6 +1391,14 @@
           "collapsed": "./icons/base/folders/nginx.svg",
           "expanded": "./icons/base/folders/nginxOpen.svg"
         },
+        "nim": {
+          "collapsed": "./icons/base/folders/nim.svg",
+          "expanded": "./icons/base/folders/nimOpen.svg"
+        },
+        "nix": {
+          "collapsed": "./icons/base/folders/nix.svg",
+          "expanded": "./icons/base/folders/nixOpen.svg"
+        },
         "nuxt": {
           "collapsed": "./icons/base/folders/nuxt.svg",
           "expanded": "./icons/base/folders/nuxtOpen.svg"
@@ -1322,6 +1406,14 @@
         ".nuxt": {
           "collapsed": "./icons/base/folders/nuxt.svg",
           "expanded": "./icons/base/folders/nuxtOpen.svg"
+        },
+        "objc": {
+          "collapsed": "./icons/base/folders/objc.svg",
+          "expanded": "./icons/base/folders/objcOpen.svg"
+        },
+        "odin": {
+          "collapsed": "./icons/base/folders/odin.svg",
+          "expanded": "./icons/base/folders/odinOpen.svg"
         },
         "package": {
           "collapsed": "./icons/base/folders/package.svg",
@@ -1375,6 +1467,22 @@
           "collapsed": "./icons/base/folders/page.svg",
           "expanded": "./icons/base/folders/pageOpen.svg"
         },
+        "pcss": {
+          "collapsed": "./icons/base/folders/pcss.svg",
+          "expanded": "./icons/base/folders/pcssOpen.svg"
+        },
+        "perl": {
+          "collapsed": "./icons/base/folders/perl.svg",
+          "expanded": "./icons/base/folders/perlOpen.svg"
+        },
+        "php": {
+          "collapsed": "./icons/base/folders/php.svg",
+          "expanded": "./icons/base/folders/phpOpen.svg"
+        },
+        "powershell": {
+          "collapsed": "./icons/base/folders/powershell.svg",
+          "expanded": "./icons/base/folders/powershellOpen.svg"
+        },
         "proto": {
           "collapsed": "./icons/base/folders/proto.svg",
           "expanded": "./icons/base/folders/protoOpen.svg"
@@ -1394,6 +1502,10 @@
         "providers": {
           "collapsed": "./icons/base/folders/provider.svg",
           "expanded": "./icons/base/folders/providerOpen.svg"
+        },
+        "python": {
+          "collapsed": "./icons/base/folders/python.svg",
+          "expanded": "./icons/base/folders/pythonOpen.svg"
         },
         "renovate": {
           "collapsed": "./icons/base/folders/renovate.svg",
@@ -1446,6 +1558,18 @@
         "routing": {
           "collapsed": "./icons/base/folders/routes.svg",
           "expanded": "./icons/base/folders/routesOpen.svg"
+        },
+        "ruby": {
+          "collapsed": "./icons/base/folders/ruby.svg",
+          "expanded": "./icons/base/folders/rubyOpen.svg"
+        },
+        "rust": {
+          "collapsed": "./icons/base/folders/rust.svg",
+          "expanded": "./icons/base/folders/rustOpen.svg"
+        },
+        "scala": {
+          "collapsed": "./icons/base/folders/scala.svg",
+          "expanded": "./icons/base/folders/scalaOpen.svg"
         },
         "script": {
           "collapsed": "./icons/base/folders/script.svg",
@@ -1510,6 +1634,10 @@
         "workflows": {
           "collapsed": "./icons/base/folders/service.svg",
           "expanded": "./icons/base/folders/serviceOpen.svg"
+        },
+        "shell": {
+          "collapsed": "./icons/base/folders/shell.svg",
+          "expanded": "./icons/base/folders/shellOpen.svg"
         },
         "source": {
           "collapsed": "./icons/base/folders/source.svg",
@@ -1610,6 +1738,10 @@
         "svgs": {
           "collapsed": "./icons/base/folders/svg.svg",
           "expanded": "./icons/base/folders/svgOpen.svg"
+        },
+        "swift": {
+          "collapsed": "./icons/base/folders/swift.svg",
+          "expanded": "./icons/base/folders/swiftOpen.svg"
         },
         "temp": {
           "collapsed": "./icons/base/folders/temp.svg",
@@ -1890,6 +2022,10 @@
         ".yarn": {
           "collapsed": "./icons/base/folders/yarn.svg",
           "expanded": "./icons/base/folders/yarnOpen.svg"
+        },
+        "zig": {
+          "collapsed": "./icons/base/folders/zig.svg",
+          "expanded": "./icons/base/folders/zigOpen.svg"
         }
       },
       "file_stems": {
@@ -3776,6 +3912,12 @@
         "folder_animation_open": {
           "path": "./icons/base/folders/animationOpen.svg"
         },
+        "folder_assembly": {
+          "path": "./icons/base/folders/assembly.svg"
+        },
+        "folder_assembly_open": {
+          "path": "./icons/base/folders/assemblyOpen.svg"
+        },
         "folder_assets": {
           "path": "./icons/base/folders/assets.svg"
         },
@@ -3812,6 +3954,12 @@
         "folder_builder_open": {
           "path": "./icons/base/folders/builderOpen.svg"
         },
+        "folder_c": {
+          "path": "./icons/base/folders/c.svg"
+        },
+        "folder_c_open": {
+          "path": "./icons/base/folders/cOpen.svg"
+        },
         "folder_caddy": {
           "path": "./icons/base/folders/caddy.svg"
         },
@@ -3835,6 +3983,12 @@
         },
         "folder_client_open": {
           "path": "./icons/base/folders/clientOpen.svg"
+        },
+        "folder_clojure": {
+          "path": "./icons/base/folders/clojure.svg"
+        },
+        "folder_clojure_open": {
+          "path": "./icons/base/folders/clojureOpen.svg"
         },
         "folder_commands": {
           "path": "./icons/base/folders/commands.svg"
@@ -3884,6 +4038,24 @@
         "folder_coverage_open": {
           "path": "./icons/base/folders/coverageOpen.svg"
         },
+        "folder_cpp": {
+          "path": "./icons/base/folders/cpp.svg"
+        },
+        "folder_cpp_open": {
+          "path": "./icons/base/folders/cppOpen.svg"
+        },
+        "folder_cs": {
+          "path": "./icons/base/folders/cs.svg"
+        },
+        "folder_cs_open": {
+          "path": "./icons/base/folders/csOpen.svg"
+        },
+        "folder_dart": {
+          "path": "./icons/base/folders/dart.svg"
+        },
+        "folder_dart_open": {
+          "path": "./icons/base/folders/dartOpen.svg"
+        },
         "folder_database": {
           "path": "./icons/base/folders/database.svg"
         },
@@ -3926,6 +4098,12 @@
         "folder_fonts_open": {
           "path": "./icons/base/folders/fontsOpen.svg"
         },
+        "folder_fortran": {
+          "path": "./icons/base/folders/fortran.svg"
+        },
+        "folder_fortran_open": {
+          "path": "./icons/base/folders/fortranOpen.svg"
+        },
         "folder_function": {
           "path": "./icons/base/folders/function.svg"
         },
@@ -3943,6 +4121,30 @@
         },
         "folder_github_open": {
           "path": "./icons/base/folders/githubOpen.svg"
+        },
+        "folder_gleam": {
+          "path": "./icons/base/folders/gleam.svg"
+        },
+        "folder_gleam_open": {
+          "path": "./icons/base/folders/gleamOpen.svg"
+        },
+        "folder_go": {
+          "path": "./icons/base/folders/go.svg"
+        },
+        "folder_go_open": {
+          "path": "./icons/base/folders/goOpen.svg"
+        },
+        "folder_graphql": {
+          "path": "./icons/base/folders/graphql.svg"
+        },
+        "folder_graphql_open": {
+          "path": "./icons/base/folders/graphqlOpen.svg"
+        },
+        "folder_groovy": {
+          "path": "./icons/base/folders/groovy.svg"
+        },
+        "folder_groovy_open": {
+          "path": "./icons/base/folders/groovyOpen.svg"
         },
         "folder_helm": {
           "path": "./icons/base/folders/helm.svg"
@@ -3968,6 +4170,12 @@
         "folder_input_open": {
           "path": "./icons/base/folders/inputOpen.svg"
         },
+        "folder_java": {
+          "path": "./icons/base/folders/java.svg"
+        },
+        "folder_java_open": {
+          "path": "./icons/base/folders/javaOpen.svg"
+        },
         "folder_javascript": {
           "path": "./icons/base/folders/javascript.svg"
         },
@@ -3986,6 +4194,24 @@
         "folder_json_open": {
           "path": "./icons/base/folders/jsonOpen.svg"
         },
+        "folder_julia": {
+          "path": "./icons/base/folders/julia.svg"
+        },
+        "folder_julia_open": {
+          "path": "./icons/base/folders/juliaOpen.svg"
+        },
+        "folder_kotlin": {
+          "path": "./icons/base/folders/kotlin.svg"
+        },
+        "folder_kotlin_open": {
+          "path": "./icons/base/folders/kotlinOpen.svg"
+        },
+        "folder_latex": {
+          "path": "./icons/base/folders/latex.svg"
+        },
+        "folder_latex_open": {
+          "path": "./icons/base/folders/latexOpen.svg"
+        },
         "folder_layout": {
           "path": "./icons/base/folders/layout.svg"
         },
@@ -3998,6 +4224,18 @@
         "folder_lib_open": {
           "path": "./icons/base/folders/libOpen.svg"
         },
+        "folder_liquid": {
+          "path": "./icons/base/folders/liquid.svg"
+        },
+        "folder_liquid_open": {
+          "path": "./icons/base/folders/liquidOpen.svg"
+        },
+        "folder_lua": {
+          "path": "./icons/base/folders/lua.svg"
+        },
+        "folder_lua_open": {
+          "path": "./icons/base/folders/luaOpen.svg"
+        },
         "folder_luau": {
           "path": "./icons/base/folders/luau.svg"
         },
@@ -4009,6 +4247,18 @@
         },
         "folder_lune_open": {
           "path": "./icons/base/folders/luneOpen.svg"
+        },
+        "folder_makefile": {
+          "path": "./icons/base/folders/makefile.svg"
+        },
+        "folder_makefile_open": {
+          "path": "./icons/base/folders/makefileOpen.svg"
+        },
+        "folder_markdown": {
+          "path": "./icons/base/folders/markdown.svg"
+        },
+        "folder_markdown_open": {
+          "path": "./icons/base/folders/markdownOpen.svg"
         },
         "folder_marketing": {
           "path": "./icons/base/folders/marketing.svg"
@@ -4040,6 +4290,18 @@
         "folder_nginx_open": {
           "path": "./icons/base/folders/nginxOpen.svg"
         },
+        "folder_nim": {
+          "path": "./icons/base/folders/nim.svg"
+        },
+        "folder_nim_open": {
+          "path": "./icons/base/folders/nimOpen.svg"
+        },
+        "folder_nix": {
+          "path": "./icons/base/folders/nix.svg"
+        },
+        "folder_nix_open": {
+          "path": "./icons/base/folders/nixOpen.svg"
+        },
         "folder_node": {
           "path": "./icons/base/folders/node.svg"
         },
@@ -4051,6 +4313,18 @@
         },
         "folder_nuxt_open": {
           "path": "./icons/base/folders/nuxtOpen.svg"
+        },
+        "folder_objc": {
+          "path": "./icons/base/folders/objc.svg"
+        },
+        "folder_objc_open": {
+          "path": "./icons/base/folders/objcOpen.svg"
+        },
+        "folder_odin": {
+          "path": "./icons/base/folders/odin.svg"
+        },
+        "folder_odin_open": {
+          "path": "./icons/base/folders/odinOpen.svg"
         },
         "folder_package": {
           "path": "./icons/base/folders/package.svg"
@@ -4064,6 +4338,30 @@
         "folder_page_open": {
           "path": "./icons/base/folders/pageOpen.svg"
         },
+        "folder_pcss": {
+          "path": "./icons/base/folders/pcss.svg"
+        },
+        "folder_pcss_open": {
+          "path": "./icons/base/folders/pcssOpen.svg"
+        },
+        "folder_perl": {
+          "path": "./icons/base/folders/perl.svg"
+        },
+        "folder_perl_open": {
+          "path": "./icons/base/folders/perlOpen.svg"
+        },
+        "folder_php": {
+          "path": "./icons/base/folders/php.svg"
+        },
+        "folder_php_open": {
+          "path": "./icons/base/folders/phpOpen.svg"
+        },
+        "folder_powershell": {
+          "path": "./icons/base/folders/powershell.svg"
+        },
+        "folder_powershell_open": {
+          "path": "./icons/base/folders/powershellOpen.svg"
+        },
         "folder_proto": {
           "path": "./icons/base/folders/proto.svg"
         },
@@ -4075,6 +4373,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/base/folders/providerOpen.svg"
+        },
+        "folder_python": {
+          "path": "./icons/base/folders/python.svg"
+        },
+        "folder_python_open": {
+          "path": "./icons/base/folders/pythonOpen.svg"
         },
         "folder_renovate": {
           "path": "./icons/base/folders/renovate.svg"
@@ -4094,6 +4398,24 @@
         "folder_routes_open": {
           "path": "./icons/base/folders/routesOpen.svg"
         },
+        "folder_ruby": {
+          "path": "./icons/base/folders/ruby.svg"
+        },
+        "folder_ruby_open": {
+          "path": "./icons/base/folders/rubyOpen.svg"
+        },
+        "folder_rust": {
+          "path": "./icons/base/folders/rust.svg"
+        },
+        "folder_rust_open": {
+          "path": "./icons/base/folders/rustOpen.svg"
+        },
+        "folder_scala": {
+          "path": "./icons/base/folders/scala.svg"
+        },
+        "folder_scala_open": {
+          "path": "./icons/base/folders/scalaOpen.svg"
+        },
         "folder_script": {
           "path": "./icons/base/folders/script.svg"
         },
@@ -4111,6 +4433,12 @@
         },
         "folder_service_open": {
           "path": "./icons/base/folders/serviceOpen.svg"
+        },
+        "folder_shell": {
+          "path": "./icons/base/folders/shell.svg"
+        },
+        "folder_shell_open": {
+          "path": "./icons/base/folders/shellOpen.svg"
         },
         "folder_source": {
           "path": "./icons/base/folders/source.svg"
@@ -4135,6 +4463,12 @@
         },
         "folder_svg_open": {
           "path": "./icons/base/folders/svgOpen.svg"
+        },
+        "folder_swift": {
+          "path": "./icons/base/folders/swift.svg"
+        },
+        "folder_swift_open": {
+          "path": "./icons/base/folders/swiftOpen.svg"
         },
         "folder_temp": {
           "path": "./icons/base/folders/temp.svg"
@@ -4195,6 +4529,12 @@
         },
         "folder_yarn_open": {
           "path": "./icons/base/folders/yarnOpen.svg"
+        },
+        "folder_zig": {
+          "path": "./icons/base/folders/zig.svg"
+        },
+        "folder_zig_open": {
+          "path": "./icons/base/folders/zigOpen.svg"
         },
         "font": {
           "path": "./icons/base/generic/font.svg"
@@ -4680,6 +5020,10 @@
           "collapsed": "./icons/light/folders/animation.svg",
           "expanded": "./icons/light/folders/animationOpen.svg"
         },
+        "assembly": {
+          "collapsed": "./icons/light/folders/assembly.svg",
+          "expanded": "./icons/light/folders/assemblyOpen.svg"
+        },
         "audio": {
           "collapsed": "./icons/light/folders/audio.svg",
           "expanded": "./icons/light/folders/audioOpen.svg"
@@ -4800,6 +5144,10 @@
           "collapsed": "./icons/light/folders/builder.svg",
           "expanded": "./icons/light/folders/builderOpen.svg"
         },
+        "c": {
+          "collapsed": "./icons/light/folders/c.svg",
+          "expanded": "./icons/light/folders/cOpen.svg"
+        },
         "caddy": {
           "collapsed": "./icons/light/folders/caddy.svg",
           "expanded": "./icons/light/folders/caddyOpen.svg"
@@ -4875,6 +5223,10 @@
         "apps": {
           "collapsed": "./icons/light/folders/client.svg",
           "expanded": "./icons/light/folders/clientOpen.svg"
+        },
+        "clojure": {
+          "collapsed": "./icons/light/folders/clojure.svg",
+          "expanded": "./icons/light/folders/clojureOpen.svg"
         },
         "commands": {
           "collapsed": "./icons/light/folders/commands.svg",
@@ -5192,6 +5544,18 @@
           "collapsed": "./icons/light/folders/coverage.svg",
           "expanded": "./icons/light/folders/coverageOpen.svg"
         },
+        "cpp": {
+          "collapsed": "./icons/light/folders/cpp.svg",
+          "expanded": "./icons/light/folders/cppOpen.svg"
+        },
+        "cs": {
+          "collapsed": "./icons/light/folders/cs.svg",
+          "expanded": "./icons/light/folders/csOpen.svg"
+        },
+        "dart": {
+          "collapsed": "./icons/light/folders/dart.svg",
+          "expanded": "./icons/light/folders/dartOpen.svg"
+        },
         "database": {
           "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
@@ -5392,6 +5756,10 @@
           "collapsed": "./icons/light/folders/fonts.svg",
           "expanded": "./icons/light/folders/fontsOpen.svg"
         },
+        "fortran": {
+          "collapsed": "./icons/light/folders/fortran.svg",
+          "expanded": "./icons/light/folders/fortranOpen.svg"
+        },
         "function": {
           "collapsed": "./icons/light/folders/function.svg",
           "expanded": "./icons/light/folders/functionOpen.svg"
@@ -5483,6 +5851,22 @@
         ".submodules": {
           "collapsed": "./icons/light/folders/github.svg",
           "expanded": "./icons/light/folders/githubOpen.svg"
+        },
+        "gleam": {
+          "collapsed": "./icons/light/folders/gleam.svg",
+          "expanded": "./icons/light/folders/gleamOpen.svg"
+        },
+        "go": {
+          "collapsed": "./icons/light/folders/go.svg",
+          "expanded": "./icons/light/folders/goOpen.svg"
+        },
+        "graphql": {
+          "collapsed": "./icons/light/folders/graphql.svg",
+          "expanded": "./icons/light/folders/graphqlOpen.svg"
+        },
+        "groovy": {
+          "collapsed": "./icons/light/folders/groovy.svg",
+          "expanded": "./icons/light/folders/groovyOpen.svg"
         },
         "helm": {
           "collapsed": "./icons/light/folders/helm.svg",
@@ -5648,6 +6032,10 @@
           "collapsed": "./icons/light/folders/input.svg",
           "expanded": "./icons/light/folders/inputOpen.svg"
         },
+        "java": {
+          "collapsed": "./icons/light/folders/java.svg",
+          "expanded": "./icons/light/folders/javaOpen.svg"
+        },
         "javascript": {
           "collapsed": "./icons/light/folders/javascript.svg",
           "expanded": "./icons/light/folders/javascriptOpen.svg"
@@ -5679,6 +6067,18 @@
         "schemas": {
           "collapsed": "./icons/light/folders/json.svg",
           "expanded": "./icons/light/folders/jsonOpen.svg"
+        },
+        "julia": {
+          "collapsed": "./icons/light/folders/julia.svg",
+          "expanded": "./icons/light/folders/juliaOpen.svg"
+        },
+        "kotlin": {
+          "collapsed": "./icons/light/folders/kotlin.svg",
+          "expanded": "./icons/light/folders/kotlinOpen.svg"
+        },
+        "latex": {
+          "collapsed": "./icons/light/folders/latex.svg",
+          "expanded": "./icons/light/folders/latexOpen.svg"
         },
         "layout": {
           "collapsed": "./icons/light/folders/layout.svg",
@@ -5728,6 +6128,14 @@
           "collapsed": "./icons/light/folders/lib.svg",
           "expanded": "./icons/light/folders/libOpen.svg"
         },
+        "liquid": {
+          "collapsed": "./icons/light/folders/liquid.svg",
+          "expanded": "./icons/light/folders/liquidOpen.svg"
+        },
+        "lua": {
+          "collapsed": "./icons/light/folders/lua.svg",
+          "expanded": "./icons/light/folders/luaOpen.svg"
+        },
         "luau": {
           "collapsed": "./icons/light/folders/luau.svg",
           "expanded": "./icons/light/folders/luauOpen.svg"
@@ -5751,6 +6159,14 @@
         ".lune": {
           "collapsed": "./icons/light/folders/lune.svg",
           "expanded": "./icons/light/folders/luneOpen.svg"
+        },
+        "makefile": {
+          "collapsed": "./icons/light/folders/makefile.svg",
+          "expanded": "./icons/light/folders/makefileOpen.svg"
+        },
+        "markdown": {
+          "collapsed": "./icons/light/folders/markdown.svg",
+          "expanded": "./icons/light/folders/markdownOpen.svg"
         },
         "marketing": {
           "collapsed": "./icons/light/folders/marketing.svg",
@@ -5936,6 +6352,14 @@
           "collapsed": "./icons/light/folders/nginx.svg",
           "expanded": "./icons/light/folders/nginxOpen.svg"
         },
+        "nim": {
+          "collapsed": "./icons/light/folders/nim.svg",
+          "expanded": "./icons/light/folders/nimOpen.svg"
+        },
+        "nix": {
+          "collapsed": "./icons/light/folders/nix.svg",
+          "expanded": "./icons/light/folders/nixOpen.svg"
+        },
         "nuxt": {
           "collapsed": "./icons/light/folders/nuxt.svg",
           "expanded": "./icons/light/folders/nuxtOpen.svg"
@@ -5943,6 +6367,14 @@
         ".nuxt": {
           "collapsed": "./icons/light/folders/nuxt.svg",
           "expanded": "./icons/light/folders/nuxtOpen.svg"
+        },
+        "objc": {
+          "collapsed": "./icons/light/folders/objc.svg",
+          "expanded": "./icons/light/folders/objcOpen.svg"
+        },
+        "odin": {
+          "collapsed": "./icons/light/folders/odin.svg",
+          "expanded": "./icons/light/folders/odinOpen.svg"
         },
         "package": {
           "collapsed": "./icons/light/folders/package.svg",
@@ -5996,6 +6428,22 @@
           "collapsed": "./icons/light/folders/page.svg",
           "expanded": "./icons/light/folders/pageOpen.svg"
         },
+        "pcss": {
+          "collapsed": "./icons/light/folders/pcss.svg",
+          "expanded": "./icons/light/folders/pcssOpen.svg"
+        },
+        "perl": {
+          "collapsed": "./icons/light/folders/perl.svg",
+          "expanded": "./icons/light/folders/perlOpen.svg"
+        },
+        "php": {
+          "collapsed": "./icons/light/folders/php.svg",
+          "expanded": "./icons/light/folders/phpOpen.svg"
+        },
+        "powershell": {
+          "collapsed": "./icons/light/folders/powershell.svg",
+          "expanded": "./icons/light/folders/powershellOpen.svg"
+        },
         "proto": {
           "collapsed": "./icons/light/folders/proto.svg",
           "expanded": "./icons/light/folders/protoOpen.svg"
@@ -6015,6 +6463,10 @@
         "providers": {
           "collapsed": "./icons/light/folders/provider.svg",
           "expanded": "./icons/light/folders/providerOpen.svg"
+        },
+        "python": {
+          "collapsed": "./icons/light/folders/python.svg",
+          "expanded": "./icons/light/folders/pythonOpen.svg"
         },
         "renovate": {
           "collapsed": "./icons/light/folders/renovate.svg",
@@ -6067,6 +6519,18 @@
         "routing": {
           "collapsed": "./icons/light/folders/routes.svg",
           "expanded": "./icons/light/folders/routesOpen.svg"
+        },
+        "ruby": {
+          "collapsed": "./icons/light/folders/ruby.svg",
+          "expanded": "./icons/light/folders/rubyOpen.svg"
+        },
+        "rust": {
+          "collapsed": "./icons/light/folders/rust.svg",
+          "expanded": "./icons/light/folders/rustOpen.svg"
+        },
+        "scala": {
+          "collapsed": "./icons/light/folders/scala.svg",
+          "expanded": "./icons/light/folders/scalaOpen.svg"
         },
         "script": {
           "collapsed": "./icons/light/folders/script.svg",
@@ -6131,6 +6595,10 @@
         "workflows": {
           "collapsed": "./icons/light/folders/service.svg",
           "expanded": "./icons/light/folders/serviceOpen.svg"
+        },
+        "shell": {
+          "collapsed": "./icons/light/folders/shell.svg",
+          "expanded": "./icons/light/folders/shellOpen.svg"
         },
         "source": {
           "collapsed": "./icons/light/folders/source.svg",
@@ -6231,6 +6699,10 @@
         "svgs": {
           "collapsed": "./icons/light/folders/svg.svg",
           "expanded": "./icons/light/folders/svgOpen.svg"
+        },
+        "swift": {
+          "collapsed": "./icons/light/folders/swift.svg",
+          "expanded": "./icons/light/folders/swiftOpen.svg"
         },
         "temp": {
           "collapsed": "./icons/light/folders/temp.svg",
@@ -6511,6 +6983,10 @@
         ".yarn": {
           "collapsed": "./icons/light/folders/yarn.svg",
           "expanded": "./icons/light/folders/yarnOpen.svg"
+        },
+        "zig": {
+          "collapsed": "./icons/light/folders/zig.svg",
+          "expanded": "./icons/light/folders/zigOpen.svg"
         }
       },
       "file_stems": {
@@ -8397,6 +8873,12 @@
         "folder_animation_open": {
           "path": "./icons/light/folders/animationOpen.svg"
         },
+        "folder_assembly": {
+          "path": "./icons/light/folders/assembly.svg"
+        },
+        "folder_assembly_open": {
+          "path": "./icons/light/folders/assemblyOpen.svg"
+        },
         "folder_assets": {
           "path": "./icons/light/folders/assets.svg"
         },
@@ -8433,6 +8915,12 @@
         "folder_builder_open": {
           "path": "./icons/light/folders/builderOpen.svg"
         },
+        "folder_c": {
+          "path": "./icons/light/folders/c.svg"
+        },
+        "folder_c_open": {
+          "path": "./icons/light/folders/cOpen.svg"
+        },
         "folder_caddy": {
           "path": "./icons/light/folders/caddy.svg"
         },
@@ -8456,6 +8944,12 @@
         },
         "folder_client_open": {
           "path": "./icons/light/folders/clientOpen.svg"
+        },
+        "folder_clojure": {
+          "path": "./icons/light/folders/clojure.svg"
+        },
+        "folder_clojure_open": {
+          "path": "./icons/light/folders/clojureOpen.svg"
         },
         "folder_commands": {
           "path": "./icons/light/folders/commands.svg"
@@ -8505,6 +8999,24 @@
         "folder_coverage_open": {
           "path": "./icons/light/folders/coverageOpen.svg"
         },
+        "folder_cpp": {
+          "path": "./icons/light/folders/cpp.svg"
+        },
+        "folder_cpp_open": {
+          "path": "./icons/light/folders/cppOpen.svg"
+        },
+        "folder_cs": {
+          "path": "./icons/light/folders/cs.svg"
+        },
+        "folder_cs_open": {
+          "path": "./icons/light/folders/csOpen.svg"
+        },
+        "folder_dart": {
+          "path": "./icons/light/folders/dart.svg"
+        },
+        "folder_dart_open": {
+          "path": "./icons/light/folders/dartOpen.svg"
+        },
         "folder_database": {
           "path": "./icons/light/folders/database.svg"
         },
@@ -8547,6 +9059,12 @@
         "folder_fonts_open": {
           "path": "./icons/light/folders/fontsOpen.svg"
         },
+        "folder_fortran": {
+          "path": "./icons/light/folders/fortran.svg"
+        },
+        "folder_fortran_open": {
+          "path": "./icons/light/folders/fortranOpen.svg"
+        },
         "folder_function": {
           "path": "./icons/light/folders/function.svg"
         },
@@ -8564,6 +9082,30 @@
         },
         "folder_github_open": {
           "path": "./icons/light/folders/githubOpen.svg"
+        },
+        "folder_gleam": {
+          "path": "./icons/light/folders/gleam.svg"
+        },
+        "folder_gleam_open": {
+          "path": "./icons/light/folders/gleamOpen.svg"
+        },
+        "folder_go": {
+          "path": "./icons/light/folders/go.svg"
+        },
+        "folder_go_open": {
+          "path": "./icons/light/folders/goOpen.svg"
+        },
+        "folder_graphql": {
+          "path": "./icons/light/folders/graphql.svg"
+        },
+        "folder_graphql_open": {
+          "path": "./icons/light/folders/graphqlOpen.svg"
+        },
+        "folder_groovy": {
+          "path": "./icons/light/folders/groovy.svg"
+        },
+        "folder_groovy_open": {
+          "path": "./icons/light/folders/groovyOpen.svg"
         },
         "folder_helm": {
           "path": "./icons/light/folders/helm.svg"
@@ -8589,6 +9131,12 @@
         "folder_input_open": {
           "path": "./icons/light/folders/inputOpen.svg"
         },
+        "folder_java": {
+          "path": "./icons/light/folders/java.svg"
+        },
+        "folder_java_open": {
+          "path": "./icons/light/folders/javaOpen.svg"
+        },
         "folder_javascript": {
           "path": "./icons/light/folders/javascript.svg"
         },
@@ -8607,6 +9155,24 @@
         "folder_json_open": {
           "path": "./icons/light/folders/jsonOpen.svg"
         },
+        "folder_julia": {
+          "path": "./icons/light/folders/julia.svg"
+        },
+        "folder_julia_open": {
+          "path": "./icons/light/folders/juliaOpen.svg"
+        },
+        "folder_kotlin": {
+          "path": "./icons/light/folders/kotlin.svg"
+        },
+        "folder_kotlin_open": {
+          "path": "./icons/light/folders/kotlinOpen.svg"
+        },
+        "folder_latex": {
+          "path": "./icons/light/folders/latex.svg"
+        },
+        "folder_latex_open": {
+          "path": "./icons/light/folders/latexOpen.svg"
+        },
         "folder_layout": {
           "path": "./icons/light/folders/layout.svg"
         },
@@ -8619,6 +9185,18 @@
         "folder_lib_open": {
           "path": "./icons/light/folders/libOpen.svg"
         },
+        "folder_liquid": {
+          "path": "./icons/light/folders/liquid.svg"
+        },
+        "folder_liquid_open": {
+          "path": "./icons/light/folders/liquidOpen.svg"
+        },
+        "folder_lua": {
+          "path": "./icons/light/folders/lua.svg"
+        },
+        "folder_lua_open": {
+          "path": "./icons/light/folders/luaOpen.svg"
+        },
         "folder_luau": {
           "path": "./icons/light/folders/luau.svg"
         },
@@ -8630,6 +9208,18 @@
         },
         "folder_lune_open": {
           "path": "./icons/light/folders/luneOpen.svg"
+        },
+        "folder_makefile": {
+          "path": "./icons/light/folders/makefile.svg"
+        },
+        "folder_makefile_open": {
+          "path": "./icons/light/folders/makefileOpen.svg"
+        },
+        "folder_markdown": {
+          "path": "./icons/light/folders/markdown.svg"
+        },
+        "folder_markdown_open": {
+          "path": "./icons/light/folders/markdownOpen.svg"
         },
         "folder_marketing": {
           "path": "./icons/light/folders/marketing.svg"
@@ -8661,6 +9251,18 @@
         "folder_nginx_open": {
           "path": "./icons/light/folders/nginxOpen.svg"
         },
+        "folder_nim": {
+          "path": "./icons/light/folders/nim.svg"
+        },
+        "folder_nim_open": {
+          "path": "./icons/light/folders/nimOpen.svg"
+        },
+        "folder_nix": {
+          "path": "./icons/light/folders/nix.svg"
+        },
+        "folder_nix_open": {
+          "path": "./icons/light/folders/nixOpen.svg"
+        },
         "folder_node": {
           "path": "./icons/light/folders/node.svg"
         },
@@ -8672,6 +9274,18 @@
         },
         "folder_nuxt_open": {
           "path": "./icons/light/folders/nuxtOpen.svg"
+        },
+        "folder_objc": {
+          "path": "./icons/light/folders/objc.svg"
+        },
+        "folder_objc_open": {
+          "path": "./icons/light/folders/objcOpen.svg"
+        },
+        "folder_odin": {
+          "path": "./icons/light/folders/odin.svg"
+        },
+        "folder_odin_open": {
+          "path": "./icons/light/folders/odinOpen.svg"
         },
         "folder_package": {
           "path": "./icons/light/folders/package.svg"
@@ -8685,6 +9299,30 @@
         "folder_page_open": {
           "path": "./icons/light/folders/pageOpen.svg"
         },
+        "folder_pcss": {
+          "path": "./icons/light/folders/pcss.svg"
+        },
+        "folder_pcss_open": {
+          "path": "./icons/light/folders/pcssOpen.svg"
+        },
+        "folder_perl": {
+          "path": "./icons/light/folders/perl.svg"
+        },
+        "folder_perl_open": {
+          "path": "./icons/light/folders/perlOpen.svg"
+        },
+        "folder_php": {
+          "path": "./icons/light/folders/php.svg"
+        },
+        "folder_php_open": {
+          "path": "./icons/light/folders/phpOpen.svg"
+        },
+        "folder_powershell": {
+          "path": "./icons/light/folders/powershell.svg"
+        },
+        "folder_powershell_open": {
+          "path": "./icons/light/folders/powershellOpen.svg"
+        },
         "folder_proto": {
           "path": "./icons/light/folders/proto.svg"
         },
@@ -8696,6 +9334,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/light/folders/providerOpen.svg"
+        },
+        "folder_python": {
+          "path": "./icons/light/folders/python.svg"
+        },
+        "folder_python_open": {
+          "path": "./icons/light/folders/pythonOpen.svg"
         },
         "folder_renovate": {
           "path": "./icons/light/folders/renovate.svg"
@@ -8715,6 +9359,24 @@
         "folder_routes_open": {
           "path": "./icons/light/folders/routesOpen.svg"
         },
+        "folder_ruby": {
+          "path": "./icons/light/folders/ruby.svg"
+        },
+        "folder_ruby_open": {
+          "path": "./icons/light/folders/rubyOpen.svg"
+        },
+        "folder_rust": {
+          "path": "./icons/light/folders/rust.svg"
+        },
+        "folder_rust_open": {
+          "path": "./icons/light/folders/rustOpen.svg"
+        },
+        "folder_scala": {
+          "path": "./icons/light/folders/scala.svg"
+        },
+        "folder_scala_open": {
+          "path": "./icons/light/folders/scalaOpen.svg"
+        },
         "folder_script": {
           "path": "./icons/light/folders/script.svg"
         },
@@ -8732,6 +9394,12 @@
         },
         "folder_service_open": {
           "path": "./icons/light/folders/serviceOpen.svg"
+        },
+        "folder_shell": {
+          "path": "./icons/light/folders/shell.svg"
+        },
+        "folder_shell_open": {
+          "path": "./icons/light/folders/shellOpen.svg"
         },
         "folder_source": {
           "path": "./icons/light/folders/source.svg"
@@ -8756,6 +9424,12 @@
         },
         "folder_svg_open": {
           "path": "./icons/light/folders/svgOpen.svg"
+        },
+        "folder_swift": {
+          "path": "./icons/light/folders/swift.svg"
+        },
+        "folder_swift_open": {
+          "path": "./icons/light/folders/swiftOpen.svg"
         },
         "folder_temp": {
           "path": "./icons/light/folders/temp.svg"
@@ -8816,6 +9490,12 @@
         },
         "folder_yarn_open": {
           "path": "./icons/light/folders/yarnOpen.svg"
+        },
+        "folder_zig": {
+          "path": "./icons/light/folders/zig.svg"
+        },
+        "folder_zig_open": {
+          "path": "./icons/light/folders/zigOpen.svg"
         },
         "font": {
           "path": "./icons/light/generic/font.svg"
@@ -9301,6 +9981,10 @@
           "collapsed": "./icons/soft/folders/animation.svg",
           "expanded": "./icons/soft/folders/animationOpen.svg"
         },
+        "assembly": {
+          "collapsed": "./icons/soft/folders/assembly.svg",
+          "expanded": "./icons/soft/folders/assemblyOpen.svg"
+        },
         "audio": {
           "collapsed": "./icons/soft/folders/audio.svg",
           "expanded": "./icons/soft/folders/audioOpen.svg"
@@ -9421,6 +10105,10 @@
           "collapsed": "./icons/soft/folders/builder.svg",
           "expanded": "./icons/soft/folders/builderOpen.svg"
         },
+        "c": {
+          "collapsed": "./icons/soft/folders/c.svg",
+          "expanded": "./icons/soft/folders/cOpen.svg"
+        },
         "caddy": {
           "collapsed": "./icons/soft/folders/caddy.svg",
           "expanded": "./icons/soft/folders/caddyOpen.svg"
@@ -9496,6 +10184,10 @@
         "apps": {
           "collapsed": "./icons/soft/folders/client.svg",
           "expanded": "./icons/soft/folders/clientOpen.svg"
+        },
+        "clojure": {
+          "collapsed": "./icons/soft/folders/clojure.svg",
+          "expanded": "./icons/soft/folders/clojureOpen.svg"
         },
         "commands": {
           "collapsed": "./icons/soft/folders/commands.svg",
@@ -9813,6 +10505,18 @@
           "collapsed": "./icons/soft/folders/coverage.svg",
           "expanded": "./icons/soft/folders/coverageOpen.svg"
         },
+        "cpp": {
+          "collapsed": "./icons/soft/folders/cpp.svg",
+          "expanded": "./icons/soft/folders/cppOpen.svg"
+        },
+        "cs": {
+          "collapsed": "./icons/soft/folders/cs.svg",
+          "expanded": "./icons/soft/folders/csOpen.svg"
+        },
+        "dart": {
+          "collapsed": "./icons/soft/folders/dart.svg",
+          "expanded": "./icons/soft/folders/dartOpen.svg"
+        },
         "database": {
           "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
@@ -10013,6 +10717,10 @@
           "collapsed": "./icons/soft/folders/fonts.svg",
           "expanded": "./icons/soft/folders/fontsOpen.svg"
         },
+        "fortran": {
+          "collapsed": "./icons/soft/folders/fortran.svg",
+          "expanded": "./icons/soft/folders/fortranOpen.svg"
+        },
         "function": {
           "collapsed": "./icons/soft/folders/function.svg",
           "expanded": "./icons/soft/folders/functionOpen.svg"
@@ -10104,6 +10812,22 @@
         ".submodules": {
           "collapsed": "./icons/soft/folders/github.svg",
           "expanded": "./icons/soft/folders/githubOpen.svg"
+        },
+        "gleam": {
+          "collapsed": "./icons/soft/folders/gleam.svg",
+          "expanded": "./icons/soft/folders/gleamOpen.svg"
+        },
+        "go": {
+          "collapsed": "./icons/soft/folders/go.svg",
+          "expanded": "./icons/soft/folders/goOpen.svg"
+        },
+        "graphql": {
+          "collapsed": "./icons/soft/folders/graphql.svg",
+          "expanded": "./icons/soft/folders/graphqlOpen.svg"
+        },
+        "groovy": {
+          "collapsed": "./icons/soft/folders/groovy.svg",
+          "expanded": "./icons/soft/folders/groovyOpen.svg"
         },
         "helm": {
           "collapsed": "./icons/soft/folders/helm.svg",
@@ -10269,6 +10993,10 @@
           "collapsed": "./icons/soft/folders/input.svg",
           "expanded": "./icons/soft/folders/inputOpen.svg"
         },
+        "java": {
+          "collapsed": "./icons/soft/folders/java.svg",
+          "expanded": "./icons/soft/folders/javaOpen.svg"
+        },
         "javascript": {
           "collapsed": "./icons/soft/folders/javascript.svg",
           "expanded": "./icons/soft/folders/javascriptOpen.svg"
@@ -10300,6 +11028,18 @@
         "schemas": {
           "collapsed": "./icons/soft/folders/json.svg",
           "expanded": "./icons/soft/folders/jsonOpen.svg"
+        },
+        "julia": {
+          "collapsed": "./icons/soft/folders/julia.svg",
+          "expanded": "./icons/soft/folders/juliaOpen.svg"
+        },
+        "kotlin": {
+          "collapsed": "./icons/soft/folders/kotlin.svg",
+          "expanded": "./icons/soft/folders/kotlinOpen.svg"
+        },
+        "latex": {
+          "collapsed": "./icons/soft/folders/latex.svg",
+          "expanded": "./icons/soft/folders/latexOpen.svg"
         },
         "layout": {
           "collapsed": "./icons/soft/folders/layout.svg",
@@ -10349,6 +11089,14 @@
           "collapsed": "./icons/soft/folders/lib.svg",
           "expanded": "./icons/soft/folders/libOpen.svg"
         },
+        "liquid": {
+          "collapsed": "./icons/soft/folders/liquid.svg",
+          "expanded": "./icons/soft/folders/liquidOpen.svg"
+        },
+        "lua": {
+          "collapsed": "./icons/soft/folders/lua.svg",
+          "expanded": "./icons/soft/folders/luaOpen.svg"
+        },
         "luau": {
           "collapsed": "./icons/soft/folders/luau.svg",
           "expanded": "./icons/soft/folders/luauOpen.svg"
@@ -10372,6 +11120,14 @@
         ".lune": {
           "collapsed": "./icons/soft/folders/lune.svg",
           "expanded": "./icons/soft/folders/luneOpen.svg"
+        },
+        "makefile": {
+          "collapsed": "./icons/soft/folders/makefile.svg",
+          "expanded": "./icons/soft/folders/makefileOpen.svg"
+        },
+        "markdown": {
+          "collapsed": "./icons/soft/folders/markdown.svg",
+          "expanded": "./icons/soft/folders/markdownOpen.svg"
         },
         "marketing": {
           "collapsed": "./icons/soft/folders/marketing.svg",
@@ -10557,6 +11313,14 @@
           "collapsed": "./icons/soft/folders/nginx.svg",
           "expanded": "./icons/soft/folders/nginxOpen.svg"
         },
+        "nim": {
+          "collapsed": "./icons/soft/folders/nim.svg",
+          "expanded": "./icons/soft/folders/nimOpen.svg"
+        },
+        "nix": {
+          "collapsed": "./icons/soft/folders/nix.svg",
+          "expanded": "./icons/soft/folders/nixOpen.svg"
+        },
         "nuxt": {
           "collapsed": "./icons/soft/folders/nuxt.svg",
           "expanded": "./icons/soft/folders/nuxtOpen.svg"
@@ -10564,6 +11328,14 @@
         ".nuxt": {
           "collapsed": "./icons/soft/folders/nuxt.svg",
           "expanded": "./icons/soft/folders/nuxtOpen.svg"
+        },
+        "objc": {
+          "collapsed": "./icons/soft/folders/objc.svg",
+          "expanded": "./icons/soft/folders/objcOpen.svg"
+        },
+        "odin": {
+          "collapsed": "./icons/soft/folders/odin.svg",
+          "expanded": "./icons/soft/folders/odinOpen.svg"
         },
         "package": {
           "collapsed": "./icons/soft/folders/package.svg",
@@ -10617,6 +11389,22 @@
           "collapsed": "./icons/soft/folders/page.svg",
           "expanded": "./icons/soft/folders/pageOpen.svg"
         },
+        "pcss": {
+          "collapsed": "./icons/soft/folders/pcss.svg",
+          "expanded": "./icons/soft/folders/pcssOpen.svg"
+        },
+        "perl": {
+          "collapsed": "./icons/soft/folders/perl.svg",
+          "expanded": "./icons/soft/folders/perlOpen.svg"
+        },
+        "php": {
+          "collapsed": "./icons/soft/folders/php.svg",
+          "expanded": "./icons/soft/folders/phpOpen.svg"
+        },
+        "powershell": {
+          "collapsed": "./icons/soft/folders/powershell.svg",
+          "expanded": "./icons/soft/folders/powershellOpen.svg"
+        },
         "proto": {
           "collapsed": "./icons/soft/folders/proto.svg",
           "expanded": "./icons/soft/folders/protoOpen.svg"
@@ -10636,6 +11424,10 @@
         "providers": {
           "collapsed": "./icons/soft/folders/provider.svg",
           "expanded": "./icons/soft/folders/providerOpen.svg"
+        },
+        "python": {
+          "collapsed": "./icons/soft/folders/python.svg",
+          "expanded": "./icons/soft/folders/pythonOpen.svg"
         },
         "renovate": {
           "collapsed": "./icons/soft/folders/renovate.svg",
@@ -10688,6 +11480,18 @@
         "routing": {
           "collapsed": "./icons/soft/folders/routes.svg",
           "expanded": "./icons/soft/folders/routesOpen.svg"
+        },
+        "ruby": {
+          "collapsed": "./icons/soft/folders/ruby.svg",
+          "expanded": "./icons/soft/folders/rubyOpen.svg"
+        },
+        "rust": {
+          "collapsed": "./icons/soft/folders/rust.svg",
+          "expanded": "./icons/soft/folders/rustOpen.svg"
+        },
+        "scala": {
+          "collapsed": "./icons/soft/folders/scala.svg",
+          "expanded": "./icons/soft/folders/scalaOpen.svg"
         },
         "script": {
           "collapsed": "./icons/soft/folders/script.svg",
@@ -10752,6 +11556,10 @@
         "workflows": {
           "collapsed": "./icons/soft/folders/service.svg",
           "expanded": "./icons/soft/folders/serviceOpen.svg"
+        },
+        "shell": {
+          "collapsed": "./icons/soft/folders/shell.svg",
+          "expanded": "./icons/soft/folders/shellOpen.svg"
         },
         "source": {
           "collapsed": "./icons/soft/folders/source.svg",
@@ -10852,6 +11660,10 @@
         "svgs": {
           "collapsed": "./icons/soft/folders/svg.svg",
           "expanded": "./icons/soft/folders/svgOpen.svg"
+        },
+        "swift": {
+          "collapsed": "./icons/soft/folders/swift.svg",
+          "expanded": "./icons/soft/folders/swiftOpen.svg"
         },
         "temp": {
           "collapsed": "./icons/soft/folders/temp.svg",
@@ -11132,6 +11944,10 @@
         ".yarn": {
           "collapsed": "./icons/soft/folders/yarn.svg",
           "expanded": "./icons/soft/folders/yarnOpen.svg"
+        },
+        "zig": {
+          "collapsed": "./icons/soft/folders/zig.svg",
+          "expanded": "./icons/soft/folders/zigOpen.svg"
         }
       },
       "file_stems": {
@@ -13018,6 +13834,12 @@
         "folder_animation_open": {
           "path": "./icons/soft/folders/animationOpen.svg"
         },
+        "folder_assembly": {
+          "path": "./icons/soft/folders/assembly.svg"
+        },
+        "folder_assembly_open": {
+          "path": "./icons/soft/folders/assemblyOpen.svg"
+        },
         "folder_assets": {
           "path": "./icons/soft/folders/assets.svg"
         },
@@ -13054,6 +13876,12 @@
         "folder_builder_open": {
           "path": "./icons/soft/folders/builderOpen.svg"
         },
+        "folder_c": {
+          "path": "./icons/soft/folders/c.svg"
+        },
+        "folder_c_open": {
+          "path": "./icons/soft/folders/cOpen.svg"
+        },
         "folder_caddy": {
           "path": "./icons/soft/folders/caddy.svg"
         },
@@ -13077,6 +13905,12 @@
         },
         "folder_client_open": {
           "path": "./icons/soft/folders/clientOpen.svg"
+        },
+        "folder_clojure": {
+          "path": "./icons/soft/folders/clojure.svg"
+        },
+        "folder_clojure_open": {
+          "path": "./icons/soft/folders/clojureOpen.svg"
         },
         "folder_commands": {
           "path": "./icons/soft/folders/commands.svg"
@@ -13126,6 +13960,24 @@
         "folder_coverage_open": {
           "path": "./icons/soft/folders/coverageOpen.svg"
         },
+        "folder_cpp": {
+          "path": "./icons/soft/folders/cpp.svg"
+        },
+        "folder_cpp_open": {
+          "path": "./icons/soft/folders/cppOpen.svg"
+        },
+        "folder_cs": {
+          "path": "./icons/soft/folders/cs.svg"
+        },
+        "folder_cs_open": {
+          "path": "./icons/soft/folders/csOpen.svg"
+        },
+        "folder_dart": {
+          "path": "./icons/soft/folders/dart.svg"
+        },
+        "folder_dart_open": {
+          "path": "./icons/soft/folders/dartOpen.svg"
+        },
         "folder_database": {
           "path": "./icons/soft/folders/database.svg"
         },
@@ -13168,6 +14020,12 @@
         "folder_fonts_open": {
           "path": "./icons/soft/folders/fontsOpen.svg"
         },
+        "folder_fortran": {
+          "path": "./icons/soft/folders/fortran.svg"
+        },
+        "folder_fortran_open": {
+          "path": "./icons/soft/folders/fortranOpen.svg"
+        },
         "folder_function": {
           "path": "./icons/soft/folders/function.svg"
         },
@@ -13185,6 +14043,30 @@
         },
         "folder_github_open": {
           "path": "./icons/soft/folders/githubOpen.svg"
+        },
+        "folder_gleam": {
+          "path": "./icons/soft/folders/gleam.svg"
+        },
+        "folder_gleam_open": {
+          "path": "./icons/soft/folders/gleamOpen.svg"
+        },
+        "folder_go": {
+          "path": "./icons/soft/folders/go.svg"
+        },
+        "folder_go_open": {
+          "path": "./icons/soft/folders/goOpen.svg"
+        },
+        "folder_graphql": {
+          "path": "./icons/soft/folders/graphql.svg"
+        },
+        "folder_graphql_open": {
+          "path": "./icons/soft/folders/graphqlOpen.svg"
+        },
+        "folder_groovy": {
+          "path": "./icons/soft/folders/groovy.svg"
+        },
+        "folder_groovy_open": {
+          "path": "./icons/soft/folders/groovyOpen.svg"
         },
         "folder_helm": {
           "path": "./icons/soft/folders/helm.svg"
@@ -13210,6 +14092,12 @@
         "folder_input_open": {
           "path": "./icons/soft/folders/inputOpen.svg"
         },
+        "folder_java": {
+          "path": "./icons/soft/folders/java.svg"
+        },
+        "folder_java_open": {
+          "path": "./icons/soft/folders/javaOpen.svg"
+        },
         "folder_javascript": {
           "path": "./icons/soft/folders/javascript.svg"
         },
@@ -13228,6 +14116,24 @@
         "folder_json_open": {
           "path": "./icons/soft/folders/jsonOpen.svg"
         },
+        "folder_julia": {
+          "path": "./icons/soft/folders/julia.svg"
+        },
+        "folder_julia_open": {
+          "path": "./icons/soft/folders/juliaOpen.svg"
+        },
+        "folder_kotlin": {
+          "path": "./icons/soft/folders/kotlin.svg"
+        },
+        "folder_kotlin_open": {
+          "path": "./icons/soft/folders/kotlinOpen.svg"
+        },
+        "folder_latex": {
+          "path": "./icons/soft/folders/latex.svg"
+        },
+        "folder_latex_open": {
+          "path": "./icons/soft/folders/latexOpen.svg"
+        },
         "folder_layout": {
           "path": "./icons/soft/folders/layout.svg"
         },
@@ -13240,6 +14146,18 @@
         "folder_lib_open": {
           "path": "./icons/soft/folders/libOpen.svg"
         },
+        "folder_liquid": {
+          "path": "./icons/soft/folders/liquid.svg"
+        },
+        "folder_liquid_open": {
+          "path": "./icons/soft/folders/liquidOpen.svg"
+        },
+        "folder_lua": {
+          "path": "./icons/soft/folders/lua.svg"
+        },
+        "folder_lua_open": {
+          "path": "./icons/soft/folders/luaOpen.svg"
+        },
         "folder_luau": {
           "path": "./icons/soft/folders/luau.svg"
         },
@@ -13251,6 +14169,18 @@
         },
         "folder_lune_open": {
           "path": "./icons/soft/folders/luneOpen.svg"
+        },
+        "folder_makefile": {
+          "path": "./icons/soft/folders/makefile.svg"
+        },
+        "folder_makefile_open": {
+          "path": "./icons/soft/folders/makefileOpen.svg"
+        },
+        "folder_markdown": {
+          "path": "./icons/soft/folders/markdown.svg"
+        },
+        "folder_markdown_open": {
+          "path": "./icons/soft/folders/markdownOpen.svg"
         },
         "folder_marketing": {
           "path": "./icons/soft/folders/marketing.svg"
@@ -13282,6 +14212,18 @@
         "folder_nginx_open": {
           "path": "./icons/soft/folders/nginxOpen.svg"
         },
+        "folder_nim": {
+          "path": "./icons/soft/folders/nim.svg"
+        },
+        "folder_nim_open": {
+          "path": "./icons/soft/folders/nimOpen.svg"
+        },
+        "folder_nix": {
+          "path": "./icons/soft/folders/nix.svg"
+        },
+        "folder_nix_open": {
+          "path": "./icons/soft/folders/nixOpen.svg"
+        },
         "folder_node": {
           "path": "./icons/soft/folders/node.svg"
         },
@@ -13293,6 +14235,18 @@
         },
         "folder_nuxt_open": {
           "path": "./icons/soft/folders/nuxtOpen.svg"
+        },
+        "folder_objc": {
+          "path": "./icons/soft/folders/objc.svg"
+        },
+        "folder_objc_open": {
+          "path": "./icons/soft/folders/objcOpen.svg"
+        },
+        "folder_odin": {
+          "path": "./icons/soft/folders/odin.svg"
+        },
+        "folder_odin_open": {
+          "path": "./icons/soft/folders/odinOpen.svg"
         },
         "folder_package": {
           "path": "./icons/soft/folders/package.svg"
@@ -13306,6 +14260,30 @@
         "folder_page_open": {
           "path": "./icons/soft/folders/pageOpen.svg"
         },
+        "folder_pcss": {
+          "path": "./icons/soft/folders/pcss.svg"
+        },
+        "folder_pcss_open": {
+          "path": "./icons/soft/folders/pcssOpen.svg"
+        },
+        "folder_perl": {
+          "path": "./icons/soft/folders/perl.svg"
+        },
+        "folder_perl_open": {
+          "path": "./icons/soft/folders/perlOpen.svg"
+        },
+        "folder_php": {
+          "path": "./icons/soft/folders/php.svg"
+        },
+        "folder_php_open": {
+          "path": "./icons/soft/folders/phpOpen.svg"
+        },
+        "folder_powershell": {
+          "path": "./icons/soft/folders/powershell.svg"
+        },
+        "folder_powershell_open": {
+          "path": "./icons/soft/folders/powershellOpen.svg"
+        },
         "folder_proto": {
           "path": "./icons/soft/folders/proto.svg"
         },
@@ -13317,6 +14295,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/soft/folders/providerOpen.svg"
+        },
+        "folder_python": {
+          "path": "./icons/soft/folders/python.svg"
+        },
+        "folder_python_open": {
+          "path": "./icons/soft/folders/pythonOpen.svg"
         },
         "folder_renovate": {
           "path": "./icons/soft/folders/renovate.svg"
@@ -13336,6 +14320,24 @@
         "folder_routes_open": {
           "path": "./icons/soft/folders/routesOpen.svg"
         },
+        "folder_ruby": {
+          "path": "./icons/soft/folders/ruby.svg"
+        },
+        "folder_ruby_open": {
+          "path": "./icons/soft/folders/rubyOpen.svg"
+        },
+        "folder_rust": {
+          "path": "./icons/soft/folders/rust.svg"
+        },
+        "folder_rust_open": {
+          "path": "./icons/soft/folders/rustOpen.svg"
+        },
+        "folder_scala": {
+          "path": "./icons/soft/folders/scala.svg"
+        },
+        "folder_scala_open": {
+          "path": "./icons/soft/folders/scalaOpen.svg"
+        },
         "folder_script": {
           "path": "./icons/soft/folders/script.svg"
         },
@@ -13353,6 +14355,12 @@
         },
         "folder_service_open": {
           "path": "./icons/soft/folders/serviceOpen.svg"
+        },
+        "folder_shell": {
+          "path": "./icons/soft/folders/shell.svg"
+        },
+        "folder_shell_open": {
+          "path": "./icons/soft/folders/shellOpen.svg"
         },
         "folder_source": {
           "path": "./icons/soft/folders/source.svg"
@@ -13377,6 +14385,12 @@
         },
         "folder_svg_open": {
           "path": "./icons/soft/folders/svgOpen.svg"
+        },
+        "folder_swift": {
+          "path": "./icons/soft/folders/swift.svg"
+        },
+        "folder_swift_open": {
+          "path": "./icons/soft/folders/swiftOpen.svg"
         },
         "folder_temp": {
           "path": "./icons/soft/folders/temp.svg"
@@ -13437,6 +14451,12 @@
         },
         "folder_yarn_open": {
           "path": "./icons/soft/folders/yarnOpen.svg"
+        },
+        "folder_zig": {
+          "path": "./icons/soft/folders/zig.svg"
+        },
+        "folder_zig_open": {
+          "path": "./icons/soft/folders/zigOpen.svg"
         },
         "font": {
           "path": "./icons/soft/generic/font.svg"
@@ -13922,6 +14942,10 @@
           "collapsed": "./icons/warm/folders/animation.svg",
           "expanded": "./icons/warm/folders/animationOpen.svg"
         },
+        "assembly": {
+          "collapsed": "./icons/warm/folders/assembly.svg",
+          "expanded": "./icons/warm/folders/assemblyOpen.svg"
+        },
         "audio": {
           "collapsed": "./icons/warm/folders/audio.svg",
           "expanded": "./icons/warm/folders/audioOpen.svg"
@@ -14042,6 +15066,10 @@
           "collapsed": "./icons/warm/folders/builder.svg",
           "expanded": "./icons/warm/folders/builderOpen.svg"
         },
+        "c": {
+          "collapsed": "./icons/warm/folders/c.svg",
+          "expanded": "./icons/warm/folders/cOpen.svg"
+        },
         "caddy": {
           "collapsed": "./icons/warm/folders/caddy.svg",
           "expanded": "./icons/warm/folders/caddyOpen.svg"
@@ -14117,6 +15145,10 @@
         "apps": {
           "collapsed": "./icons/warm/folders/client.svg",
           "expanded": "./icons/warm/folders/clientOpen.svg"
+        },
+        "clojure": {
+          "collapsed": "./icons/warm/folders/clojure.svg",
+          "expanded": "./icons/warm/folders/clojureOpen.svg"
         },
         "commands": {
           "collapsed": "./icons/warm/folders/commands.svg",
@@ -14434,6 +15466,18 @@
           "collapsed": "./icons/warm/folders/coverage.svg",
           "expanded": "./icons/warm/folders/coverageOpen.svg"
         },
+        "cpp": {
+          "collapsed": "./icons/warm/folders/cpp.svg",
+          "expanded": "./icons/warm/folders/cppOpen.svg"
+        },
+        "cs": {
+          "collapsed": "./icons/warm/folders/cs.svg",
+          "expanded": "./icons/warm/folders/csOpen.svg"
+        },
+        "dart": {
+          "collapsed": "./icons/warm/folders/dart.svg",
+          "expanded": "./icons/warm/folders/dartOpen.svg"
+        },
         "database": {
           "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
@@ -14634,6 +15678,10 @@
           "collapsed": "./icons/warm/folders/fonts.svg",
           "expanded": "./icons/warm/folders/fontsOpen.svg"
         },
+        "fortran": {
+          "collapsed": "./icons/warm/folders/fortran.svg",
+          "expanded": "./icons/warm/folders/fortranOpen.svg"
+        },
         "function": {
           "collapsed": "./icons/warm/folders/function.svg",
           "expanded": "./icons/warm/folders/functionOpen.svg"
@@ -14725,6 +15773,22 @@
         ".submodules": {
           "collapsed": "./icons/warm/folders/github.svg",
           "expanded": "./icons/warm/folders/githubOpen.svg"
+        },
+        "gleam": {
+          "collapsed": "./icons/warm/folders/gleam.svg",
+          "expanded": "./icons/warm/folders/gleamOpen.svg"
+        },
+        "go": {
+          "collapsed": "./icons/warm/folders/go.svg",
+          "expanded": "./icons/warm/folders/goOpen.svg"
+        },
+        "graphql": {
+          "collapsed": "./icons/warm/folders/graphql.svg",
+          "expanded": "./icons/warm/folders/graphqlOpen.svg"
+        },
+        "groovy": {
+          "collapsed": "./icons/warm/folders/groovy.svg",
+          "expanded": "./icons/warm/folders/groovyOpen.svg"
         },
         "helm": {
           "collapsed": "./icons/warm/folders/helm.svg",
@@ -14890,6 +15954,10 @@
           "collapsed": "./icons/warm/folders/input.svg",
           "expanded": "./icons/warm/folders/inputOpen.svg"
         },
+        "java": {
+          "collapsed": "./icons/warm/folders/java.svg",
+          "expanded": "./icons/warm/folders/javaOpen.svg"
+        },
         "javascript": {
           "collapsed": "./icons/warm/folders/javascript.svg",
           "expanded": "./icons/warm/folders/javascriptOpen.svg"
@@ -14921,6 +15989,18 @@
         "schemas": {
           "collapsed": "./icons/warm/folders/json.svg",
           "expanded": "./icons/warm/folders/jsonOpen.svg"
+        },
+        "julia": {
+          "collapsed": "./icons/warm/folders/julia.svg",
+          "expanded": "./icons/warm/folders/juliaOpen.svg"
+        },
+        "kotlin": {
+          "collapsed": "./icons/warm/folders/kotlin.svg",
+          "expanded": "./icons/warm/folders/kotlinOpen.svg"
+        },
+        "latex": {
+          "collapsed": "./icons/warm/folders/latex.svg",
+          "expanded": "./icons/warm/folders/latexOpen.svg"
         },
         "layout": {
           "collapsed": "./icons/warm/folders/layout.svg",
@@ -14970,6 +16050,14 @@
           "collapsed": "./icons/warm/folders/lib.svg",
           "expanded": "./icons/warm/folders/libOpen.svg"
         },
+        "liquid": {
+          "collapsed": "./icons/warm/folders/liquid.svg",
+          "expanded": "./icons/warm/folders/liquidOpen.svg"
+        },
+        "lua": {
+          "collapsed": "./icons/warm/folders/lua.svg",
+          "expanded": "./icons/warm/folders/luaOpen.svg"
+        },
         "luau": {
           "collapsed": "./icons/warm/folders/luau.svg",
           "expanded": "./icons/warm/folders/luauOpen.svg"
@@ -14993,6 +16081,14 @@
         ".lune": {
           "collapsed": "./icons/warm/folders/lune.svg",
           "expanded": "./icons/warm/folders/luneOpen.svg"
+        },
+        "makefile": {
+          "collapsed": "./icons/warm/folders/makefile.svg",
+          "expanded": "./icons/warm/folders/makefileOpen.svg"
+        },
+        "markdown": {
+          "collapsed": "./icons/warm/folders/markdown.svg",
+          "expanded": "./icons/warm/folders/markdownOpen.svg"
         },
         "marketing": {
           "collapsed": "./icons/warm/folders/marketing.svg",
@@ -15178,6 +16274,14 @@
           "collapsed": "./icons/warm/folders/nginx.svg",
           "expanded": "./icons/warm/folders/nginxOpen.svg"
         },
+        "nim": {
+          "collapsed": "./icons/warm/folders/nim.svg",
+          "expanded": "./icons/warm/folders/nimOpen.svg"
+        },
+        "nix": {
+          "collapsed": "./icons/warm/folders/nix.svg",
+          "expanded": "./icons/warm/folders/nixOpen.svg"
+        },
         "nuxt": {
           "collapsed": "./icons/warm/folders/nuxt.svg",
           "expanded": "./icons/warm/folders/nuxtOpen.svg"
@@ -15185,6 +16289,14 @@
         ".nuxt": {
           "collapsed": "./icons/warm/folders/nuxt.svg",
           "expanded": "./icons/warm/folders/nuxtOpen.svg"
+        },
+        "objc": {
+          "collapsed": "./icons/warm/folders/objc.svg",
+          "expanded": "./icons/warm/folders/objcOpen.svg"
+        },
+        "odin": {
+          "collapsed": "./icons/warm/folders/odin.svg",
+          "expanded": "./icons/warm/folders/odinOpen.svg"
         },
         "package": {
           "collapsed": "./icons/warm/folders/package.svg",
@@ -15238,6 +16350,22 @@
           "collapsed": "./icons/warm/folders/page.svg",
           "expanded": "./icons/warm/folders/pageOpen.svg"
         },
+        "pcss": {
+          "collapsed": "./icons/warm/folders/pcss.svg",
+          "expanded": "./icons/warm/folders/pcssOpen.svg"
+        },
+        "perl": {
+          "collapsed": "./icons/warm/folders/perl.svg",
+          "expanded": "./icons/warm/folders/perlOpen.svg"
+        },
+        "php": {
+          "collapsed": "./icons/warm/folders/php.svg",
+          "expanded": "./icons/warm/folders/phpOpen.svg"
+        },
+        "powershell": {
+          "collapsed": "./icons/warm/folders/powershell.svg",
+          "expanded": "./icons/warm/folders/powershellOpen.svg"
+        },
         "proto": {
           "collapsed": "./icons/warm/folders/proto.svg",
           "expanded": "./icons/warm/folders/protoOpen.svg"
@@ -15257,6 +16385,10 @@
         "providers": {
           "collapsed": "./icons/warm/folders/provider.svg",
           "expanded": "./icons/warm/folders/providerOpen.svg"
+        },
+        "python": {
+          "collapsed": "./icons/warm/folders/python.svg",
+          "expanded": "./icons/warm/folders/pythonOpen.svg"
         },
         "renovate": {
           "collapsed": "./icons/warm/folders/renovate.svg",
@@ -15309,6 +16441,18 @@
         "routing": {
           "collapsed": "./icons/warm/folders/routes.svg",
           "expanded": "./icons/warm/folders/routesOpen.svg"
+        },
+        "ruby": {
+          "collapsed": "./icons/warm/folders/ruby.svg",
+          "expanded": "./icons/warm/folders/rubyOpen.svg"
+        },
+        "rust": {
+          "collapsed": "./icons/warm/folders/rust.svg",
+          "expanded": "./icons/warm/folders/rustOpen.svg"
+        },
+        "scala": {
+          "collapsed": "./icons/warm/folders/scala.svg",
+          "expanded": "./icons/warm/folders/scalaOpen.svg"
         },
         "script": {
           "collapsed": "./icons/warm/folders/script.svg",
@@ -15373,6 +16517,10 @@
         "workflows": {
           "collapsed": "./icons/warm/folders/service.svg",
           "expanded": "./icons/warm/folders/serviceOpen.svg"
+        },
+        "shell": {
+          "collapsed": "./icons/warm/folders/shell.svg",
+          "expanded": "./icons/warm/folders/shellOpen.svg"
         },
         "source": {
           "collapsed": "./icons/warm/folders/source.svg",
@@ -15473,6 +16621,10 @@
         "svgs": {
           "collapsed": "./icons/warm/folders/svg.svg",
           "expanded": "./icons/warm/folders/svgOpen.svg"
+        },
+        "swift": {
+          "collapsed": "./icons/warm/folders/swift.svg",
+          "expanded": "./icons/warm/folders/swiftOpen.svg"
         },
         "temp": {
           "collapsed": "./icons/warm/folders/temp.svg",
@@ -15753,6 +16905,10 @@
         ".yarn": {
           "collapsed": "./icons/warm/folders/yarn.svg",
           "expanded": "./icons/warm/folders/yarnOpen.svg"
+        },
+        "zig": {
+          "collapsed": "./icons/warm/folders/zig.svg",
+          "expanded": "./icons/warm/folders/zigOpen.svg"
         }
       },
       "file_stems": {
@@ -17639,6 +18795,12 @@
         "folder_animation_open": {
           "path": "./icons/warm/folders/animationOpen.svg"
         },
+        "folder_assembly": {
+          "path": "./icons/warm/folders/assembly.svg"
+        },
+        "folder_assembly_open": {
+          "path": "./icons/warm/folders/assemblyOpen.svg"
+        },
         "folder_assets": {
           "path": "./icons/warm/folders/assets.svg"
         },
@@ -17675,6 +18837,12 @@
         "folder_builder_open": {
           "path": "./icons/warm/folders/builderOpen.svg"
         },
+        "folder_c": {
+          "path": "./icons/warm/folders/c.svg"
+        },
+        "folder_c_open": {
+          "path": "./icons/warm/folders/cOpen.svg"
+        },
         "folder_caddy": {
           "path": "./icons/warm/folders/caddy.svg"
         },
@@ -17698,6 +18866,12 @@
         },
         "folder_client_open": {
           "path": "./icons/warm/folders/clientOpen.svg"
+        },
+        "folder_clojure": {
+          "path": "./icons/warm/folders/clojure.svg"
+        },
+        "folder_clojure_open": {
+          "path": "./icons/warm/folders/clojureOpen.svg"
         },
         "folder_commands": {
           "path": "./icons/warm/folders/commands.svg"
@@ -17747,6 +18921,24 @@
         "folder_coverage_open": {
           "path": "./icons/warm/folders/coverageOpen.svg"
         },
+        "folder_cpp": {
+          "path": "./icons/warm/folders/cpp.svg"
+        },
+        "folder_cpp_open": {
+          "path": "./icons/warm/folders/cppOpen.svg"
+        },
+        "folder_cs": {
+          "path": "./icons/warm/folders/cs.svg"
+        },
+        "folder_cs_open": {
+          "path": "./icons/warm/folders/csOpen.svg"
+        },
+        "folder_dart": {
+          "path": "./icons/warm/folders/dart.svg"
+        },
+        "folder_dart_open": {
+          "path": "./icons/warm/folders/dartOpen.svg"
+        },
         "folder_database": {
           "path": "./icons/warm/folders/database.svg"
         },
@@ -17789,6 +18981,12 @@
         "folder_fonts_open": {
           "path": "./icons/warm/folders/fontsOpen.svg"
         },
+        "folder_fortran": {
+          "path": "./icons/warm/folders/fortran.svg"
+        },
+        "folder_fortran_open": {
+          "path": "./icons/warm/folders/fortranOpen.svg"
+        },
         "folder_function": {
           "path": "./icons/warm/folders/function.svg"
         },
@@ -17806,6 +19004,30 @@
         },
         "folder_github_open": {
           "path": "./icons/warm/folders/githubOpen.svg"
+        },
+        "folder_gleam": {
+          "path": "./icons/warm/folders/gleam.svg"
+        },
+        "folder_gleam_open": {
+          "path": "./icons/warm/folders/gleamOpen.svg"
+        },
+        "folder_go": {
+          "path": "./icons/warm/folders/go.svg"
+        },
+        "folder_go_open": {
+          "path": "./icons/warm/folders/goOpen.svg"
+        },
+        "folder_graphql": {
+          "path": "./icons/warm/folders/graphql.svg"
+        },
+        "folder_graphql_open": {
+          "path": "./icons/warm/folders/graphqlOpen.svg"
+        },
+        "folder_groovy": {
+          "path": "./icons/warm/folders/groovy.svg"
+        },
+        "folder_groovy_open": {
+          "path": "./icons/warm/folders/groovyOpen.svg"
         },
         "folder_helm": {
           "path": "./icons/warm/folders/helm.svg"
@@ -17831,6 +19053,12 @@
         "folder_input_open": {
           "path": "./icons/warm/folders/inputOpen.svg"
         },
+        "folder_java": {
+          "path": "./icons/warm/folders/java.svg"
+        },
+        "folder_java_open": {
+          "path": "./icons/warm/folders/javaOpen.svg"
+        },
         "folder_javascript": {
           "path": "./icons/warm/folders/javascript.svg"
         },
@@ -17849,6 +19077,24 @@
         "folder_json_open": {
           "path": "./icons/warm/folders/jsonOpen.svg"
         },
+        "folder_julia": {
+          "path": "./icons/warm/folders/julia.svg"
+        },
+        "folder_julia_open": {
+          "path": "./icons/warm/folders/juliaOpen.svg"
+        },
+        "folder_kotlin": {
+          "path": "./icons/warm/folders/kotlin.svg"
+        },
+        "folder_kotlin_open": {
+          "path": "./icons/warm/folders/kotlinOpen.svg"
+        },
+        "folder_latex": {
+          "path": "./icons/warm/folders/latex.svg"
+        },
+        "folder_latex_open": {
+          "path": "./icons/warm/folders/latexOpen.svg"
+        },
         "folder_layout": {
           "path": "./icons/warm/folders/layout.svg"
         },
@@ -17861,6 +19107,18 @@
         "folder_lib_open": {
           "path": "./icons/warm/folders/libOpen.svg"
         },
+        "folder_liquid": {
+          "path": "./icons/warm/folders/liquid.svg"
+        },
+        "folder_liquid_open": {
+          "path": "./icons/warm/folders/liquidOpen.svg"
+        },
+        "folder_lua": {
+          "path": "./icons/warm/folders/lua.svg"
+        },
+        "folder_lua_open": {
+          "path": "./icons/warm/folders/luaOpen.svg"
+        },
         "folder_luau": {
           "path": "./icons/warm/folders/luau.svg"
         },
@@ -17872,6 +19130,18 @@
         },
         "folder_lune_open": {
           "path": "./icons/warm/folders/luneOpen.svg"
+        },
+        "folder_makefile": {
+          "path": "./icons/warm/folders/makefile.svg"
+        },
+        "folder_makefile_open": {
+          "path": "./icons/warm/folders/makefileOpen.svg"
+        },
+        "folder_markdown": {
+          "path": "./icons/warm/folders/markdown.svg"
+        },
+        "folder_markdown_open": {
+          "path": "./icons/warm/folders/markdownOpen.svg"
         },
         "folder_marketing": {
           "path": "./icons/warm/folders/marketing.svg"
@@ -17903,6 +19173,18 @@
         "folder_nginx_open": {
           "path": "./icons/warm/folders/nginxOpen.svg"
         },
+        "folder_nim": {
+          "path": "./icons/warm/folders/nim.svg"
+        },
+        "folder_nim_open": {
+          "path": "./icons/warm/folders/nimOpen.svg"
+        },
+        "folder_nix": {
+          "path": "./icons/warm/folders/nix.svg"
+        },
+        "folder_nix_open": {
+          "path": "./icons/warm/folders/nixOpen.svg"
+        },
         "folder_node": {
           "path": "./icons/warm/folders/node.svg"
         },
@@ -17914,6 +19196,18 @@
         },
         "folder_nuxt_open": {
           "path": "./icons/warm/folders/nuxtOpen.svg"
+        },
+        "folder_objc": {
+          "path": "./icons/warm/folders/objc.svg"
+        },
+        "folder_objc_open": {
+          "path": "./icons/warm/folders/objcOpen.svg"
+        },
+        "folder_odin": {
+          "path": "./icons/warm/folders/odin.svg"
+        },
+        "folder_odin_open": {
+          "path": "./icons/warm/folders/odinOpen.svg"
         },
         "folder_package": {
           "path": "./icons/warm/folders/package.svg"
@@ -17927,6 +19221,30 @@
         "folder_page_open": {
           "path": "./icons/warm/folders/pageOpen.svg"
         },
+        "folder_pcss": {
+          "path": "./icons/warm/folders/pcss.svg"
+        },
+        "folder_pcss_open": {
+          "path": "./icons/warm/folders/pcssOpen.svg"
+        },
+        "folder_perl": {
+          "path": "./icons/warm/folders/perl.svg"
+        },
+        "folder_perl_open": {
+          "path": "./icons/warm/folders/perlOpen.svg"
+        },
+        "folder_php": {
+          "path": "./icons/warm/folders/php.svg"
+        },
+        "folder_php_open": {
+          "path": "./icons/warm/folders/phpOpen.svg"
+        },
+        "folder_powershell": {
+          "path": "./icons/warm/folders/powershell.svg"
+        },
+        "folder_powershell_open": {
+          "path": "./icons/warm/folders/powershellOpen.svg"
+        },
         "folder_proto": {
           "path": "./icons/warm/folders/proto.svg"
         },
@@ -17938,6 +19256,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/warm/folders/providerOpen.svg"
+        },
+        "folder_python": {
+          "path": "./icons/warm/folders/python.svg"
+        },
+        "folder_python_open": {
+          "path": "./icons/warm/folders/pythonOpen.svg"
         },
         "folder_renovate": {
           "path": "./icons/warm/folders/renovate.svg"
@@ -17957,6 +19281,24 @@
         "folder_routes_open": {
           "path": "./icons/warm/folders/routesOpen.svg"
         },
+        "folder_ruby": {
+          "path": "./icons/warm/folders/ruby.svg"
+        },
+        "folder_ruby_open": {
+          "path": "./icons/warm/folders/rubyOpen.svg"
+        },
+        "folder_rust": {
+          "path": "./icons/warm/folders/rust.svg"
+        },
+        "folder_rust_open": {
+          "path": "./icons/warm/folders/rustOpen.svg"
+        },
+        "folder_scala": {
+          "path": "./icons/warm/folders/scala.svg"
+        },
+        "folder_scala_open": {
+          "path": "./icons/warm/folders/scalaOpen.svg"
+        },
         "folder_script": {
           "path": "./icons/warm/folders/script.svg"
         },
@@ -17974,6 +19316,12 @@
         },
         "folder_service_open": {
           "path": "./icons/warm/folders/serviceOpen.svg"
+        },
+        "folder_shell": {
+          "path": "./icons/warm/folders/shell.svg"
+        },
+        "folder_shell_open": {
+          "path": "./icons/warm/folders/shellOpen.svg"
         },
         "folder_source": {
           "path": "./icons/warm/folders/source.svg"
@@ -17998,6 +19346,12 @@
         },
         "folder_svg_open": {
           "path": "./icons/warm/folders/svgOpen.svg"
+        },
+        "folder_swift": {
+          "path": "./icons/warm/folders/swift.svg"
+        },
+        "folder_swift_open": {
+          "path": "./icons/warm/folders/swiftOpen.svg"
         },
         "folder_temp": {
           "path": "./icons/warm/folders/temp.svg"
@@ -18058,6 +19412,12 @@
         },
         "folder_yarn_open": {
           "path": "./icons/warm/folders/yarnOpen.svg"
+        },
+        "folder_zig": {
+          "path": "./icons/warm/folders/zig.svg"
+        },
+        "folder_zig_open": {
+          "path": "./icons/warm/folders/zigOpen.svg"
         },
         "font": {
           "path": "./icons/warm/generic/font.svg"
