@@ -81,6 +81,25 @@ const sameName = resolveIconConfig(
 assert.equal(sameName.associations.fileExtensions["a.ts"], "x");
 assert.equal(sameName.associations.fileExtensions["b.ts"], "y");
 
+// Opt-in built-in tanstack pack maps product suffixes across TS/TSX/JS/JSX.
+const tanstack = resolveIconConfig({
+  user: { activeIconPacks: ["nest", "tanstack"] },
+  workspace: {},
+});
+assert.equal(tanstack.associations.fileExtensions["query.ts"], "tanstack-query");
+assert.equal(tanstack.associations.fileExtensions["query.tsx"], "tanstack-query");
+assert.equal(tanstack.associations.fileExtensions["query.js"], "tanstack-query");
+assert.equal(tanstack.associations.fileExtensions["query.jsx"], "tanstack-query");
+assert.equal(tanstack.associations.fileExtensions["table.tsx"], "tanstack-table");
+assert.equal(tanstack.associations.fileExtensions["start.jsx"], "tanstack-start");
+assert.equal(tanstack.associations.fileExtensions["react-charts.ts"], "tanstack-react-charts");
+assert.equal(
+  Object.values(tanstack.associations.fileExtensions).filter((value) =>
+    value.startsWith("tanstack-"),
+  ).length,
+  100,
+);
+
 // Unknown pack and extends cycles report diagnostics without throwing.
 const unknown = resolveIconConfig({ user: { activeIconPacks: ["missing"] }, workspace: {} }, {});
 assert.ok(

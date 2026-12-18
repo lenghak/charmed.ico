@@ -158,9 +158,11 @@ Do not re-add; these are already implemented and pushed.
   official TanStack category colors mapped to Charmed tokens — Framework →
   `green`, Data & State → `orange`, UI → `teal`, UX/Performance → `yellow`,
   Tooling → `gray`. Default exact triggers: `tsr.config.json`, `__root.tsx`
-  → `tanstack-router`; `.cta.json` → `tanstack-create-tsrouter-app`; other
-  product keys are available for custom associations/packs. Old removed
-  TanStack asset not reused.
+  → `tanstack-router`; `.cta.json` → `tanstack-create-tsrouter-app`.
+  Opt-in built-in `tanstack` pack maps all 25 product suffixes across
+  `ts`/`tsx`/`js`/`jsx` (100 extension associations) to the matching
+  `tanstack-<product>` variants; not default-enabled due generic-name
+  collisions. Old removed TanStack asset not reused.
 - **SBT (re-approved 2026-12-18 from ab77cc5):** `tools/sbt.svg` (fresh
   official `eed3si9n/sbt-logo` 2017 wordmark, CC BY-SA 4.0; dark red-brown
   #380D09 mapped to `orange` token, same-colour outline for 16px weight);
@@ -291,7 +293,8 @@ highest false-positive risk (Angular `*.module/service/pipe.ts`…) — reject.
   `*.route.ts` collide with GraphQL/SQL/Next.js conventions (F-high). Only
   safe exact names map by default: `routeTree.gen.ts`/`.js` → `tanstack`,
   `tsr.config.json`/`__root.tsx` → `tanstack-router`, `.cta.json` →
-  `tanstack-create-tsrouter-app`.
+  `tanstack-create-tsrouter-app`. An opt-in built-in `tanstack` pack maps
+  `<product>.{ts,tsx,js,jsx}` for all 25 products (100 extensions).
 - **Trigger-less brands:** Reka UI, Radix UI, Lucide, Iconify, CVA, Pinia
   (file), Vue DevTools, Volar, UnJS/H3/ofetch/Unplugin, OTLP/OpenTracing,
   VictoriaMetrics, OpenObserve, SigNoz, SkyWalking, Micrometer, Actuator,
