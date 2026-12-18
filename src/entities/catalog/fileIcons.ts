@@ -125,10 +125,6 @@ export const fileIcons: FileIcons = {
       "rokit.toml",
       "rotriever.toml",
       "uv.toml",
-      // todo: design icons for these
-      "deno.json",
-      "deno.jsonc",
-      "gemfile",
     ],
   },
   "package-lock": {
@@ -141,9 +137,6 @@ export const fileIcons: FileIcons = {
       "poetry.lock",
       "rotriever.lock",
       "uv.lock",
-      // todo: design icons for these
-      "deno.lock",
-      "gemfile.lock",
     ],
   },
   "react-typescript": {
@@ -384,14 +377,21 @@ export const fileIcons: FileIcons = {
   codeowners: {
     names: ["codeowners", "owners"],
   },
-  config: {
-    languages: [
-      // TODO: design icons for these
-      "editorconfig",
-      "ini",
-      "properties",
-      "spring-boot-properties",
+  commitlint: {
+    names: [
+      ".commitlint.yaml",
+      ".commitlint.yml",
+      ".commitlintrc",
+      ".commitlintrc.cjs",
+      ".commitlintrc.cts",
+      ".commitlintrc.js",
+      ".commitlintrc.json",
+      ".commitlintrc.ts",
+      ".commitlintrc.yaml",
+      ".commitlintrc.yml",
     ],
+  },
+  config: {
     extensions: [
       "config.json",
       "config.yaml",
@@ -405,11 +405,9 @@ export const fileIcons: FileIcons = {
       "config.mts",
       "config.lua",
       "config.luau",
-      "ini",
       "dlc",
       "config",
       "conf",
-      "properties",
       "prop",
       "settings",
       "option",
@@ -418,69 +416,6 @@ export const fileIcons: FileIcons = {
       "sln.dotsettings",
       "sln.dotsettings.user",
       "cfg",
-      // TODO: design icons for these
-      "env",
-      "envrc",
-    ],
-    names: [
-      // TODO: design icons for these
-      "cspell.json",
-      ".cspell.json",
-      ".commitlintrc",
-      ".commitlintrc.js",
-      ".commitlintrc.cjs",
-      ".commitlintrc.ts",
-      ".commitlintrc.cts",
-      ".commitlintrc.json",
-      ".commitlintrc.yaml",
-      ".commitlintrc.yml",
-      ".commitlint.yaml",
-      ".commitlint.yml",
-      ".editorconfig",
-      ".env.defaults",
-      ".env.example",
-      ".env.sample",
-      ".env.template",
-      ".env.schema",
-      ".env.local",
-      ".env.dev",
-      ".env.development",
-      ".env.alpha",
-      ".env.e2e",
-      ".env.qa",
-      ".env.dist",
-      ".env.prod",
-      ".env.production",
-      ".env.stage",
-      ".env.staging",
-      ".env.preview",
-      ".env.test",
-      ".env.testing",
-      ".env.development.local",
-      ".env.qa.local",
-      ".env.production.local",
-      ".env.staging.local",
-      ".env.test.local",
-      ".env.uat",
-      ".env.cat",
-      "esbuild.js",
-      "esbuild.ts",
-      "esbuild.cjs",
-      "esbuild.mjs",
-      ".firebaserc",
-      "fvm_config.json",
-      "gatsby-config.js",
-      "gatsby-config.mjs",
-      "gatsby-config.ts",
-      "jvm.options",
-      ".jvmopts",
-      ".huskyrc",
-      ".huskyrc.json",
-      ".huskyrc.js",
-      ".huskyrc.yaml",
-      ".huskyrc.yml",
-      "lest.toml",
-      "lombok.config",
     ],
   },
   cpp: {
@@ -490,6 +425,9 @@ export const fileIcons: FileIcons = {
   cs: {
     languages: ["csharp"],
     extensions: ["cs", "csx", "csharp"],
+  },
+  cspell: {
+    names: [".cspell.json", "cspell.json"],
   },
   css: {
     languages: ["css"],
@@ -529,6 +467,9 @@ export const fileIcons: FileIcons = {
       "pls",
       "ldif",
     ],
+  },
+  deno: {
+    names: ["deno.json", "deno.jsonc", "deno.lock"],
   },
   docker: {
     languages: ["dockerfile", "dockercompose"],
@@ -712,6 +653,45 @@ export const fileIcons: FileIcons = {
       "devcontainer.json",
     ],
   },
+  editorconfig: {
+    languages: ["editorconfig"],
+    names: [".editorconfig"],
+  },
+  env: {
+    extensions: ["env", "envrc"],
+    names: [
+      ".env",
+      ".env.alpha",
+      ".env.cat",
+      ".env.defaults",
+      ".env.dev",
+      ".env.development",
+      ".env.development.local",
+      ".env.dist",
+      ".env.e2e",
+      ".env.example",
+      ".env.local",
+      ".env.preview",
+      ".env.prod",
+      ".env.production",
+      ".env.production.local",
+      ".env.qa",
+      ".env.qa.local",
+      ".env.sample",
+      ".env.schema",
+      ".env.stage",
+      ".env.staging",
+      ".env.staging.local",
+      ".env.template",
+      ".env.test",
+      ".env.test.local",
+      ".env.testing",
+      ".env.uat",
+    ],
+  },
+  esbuild: {
+    names: ["esbuild.cjs", "esbuild.js", "esbuild.mjs", "esbuild.ts"],
+  },
   eslint: {
     names: [
       ".eslintignore",
@@ -735,6 +715,12 @@ export const fileIcons: FileIcons = {
   event: {
     extensions: ["zap", "blink"],
   },
+  firebase: {
+    names: [".firebaserc"],
+  },
+  flutter: {
+    names: [".fvmrc", "fvm_config.json"],
+  },
   font: {
     extensions: [
       "woff",
@@ -756,6 +742,9 @@ export const fileIcons: FileIcons = {
   },
   fortran: {
     extensions: ["f90", "f95", "f03", "f08"],
+  },
+  gatsby: {
+    names: ["gatsby-config.js", "gatsby-config.mjs", "gatsby-config.ts"],
   },
   git: {
     languages: ["git", "git-commit", "git-rebase", "ignore"],
@@ -841,6 +830,9 @@ export const fileIcons: FileIcons = {
     languages: ["html"],
     extensions: ["htm", "html", "xhtml", "html_vm", "asp"],
   },
+  husky: {
+    names: [".huskyrc", ".huskyrc.js", ".huskyrc.json", ".huskyrc.yaml", ".huskyrc.yml"],
+  },
   image: {
     extensions: [
       "png",
@@ -897,9 +889,14 @@ export const fileIcons: FileIcons = {
       "icns",
     ],
   },
+  ini: {
+    languages: ["ini"],
+    extensions: ["ini"],
+  },
   java: {
     languages: ["java"],
     extensions: ["jar", "java", "class", "jsp", "war", "ear"],
+    names: [".jvmopts", "jvm.options", "lombok.config"],
   },
   javascript: {
     languages: ["javascript"],
@@ -989,6 +986,9 @@ export const fileIcons: FileIcons = {
   latex: {
     languages: ["tex", "doctex", "latex", "latex-expl3"],
     extensions: ["tex", "sty", "dtx", "ltx"],
+  },
+  lest: {
+    names: ["lest.toml"],
   },
   license: {
     extensions: ["cer", "cert", "crt", "pfx"],
@@ -1089,16 +1089,7 @@ export const fileIcons: FileIcons = {
     names: ["flake.lock"],
   },
   node: {
-    names: [
-      "package.json",
-      ".nvmrc",
-      ".esmrc",
-      ".node-version",
-      // todo: design icons for these
-      "pnpm-lock.yaml",
-      "pnpm-workspace.yaml",
-      ".pnpmfile.cjs",
-    ],
+    names: ["package.json", ".nvmrc", ".esmrc", ".node-version"],
   },
   npm: {
     names: [".npmignore", ".npmrc"],
@@ -1182,6 +1173,9 @@ export const fileIcons: FileIcons = {
     languages: ["php"],
     extensions: ["php", "phtml"],
   },
+  pnpm: {
+    names: [".pnpmfile.cjs", "pnpm-lock.yaml", "pnpm-workspace.yaml"],
+  },
   powershell: {
     languages: ["bat", "powershell"],
     extensions: ["bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"],
@@ -1216,6 +1210,10 @@ export const fileIcons: FileIcons = {
   },
   prometheus: {
     names: ["prometheus.yml", "prometheus.yaml"],
+  },
+  properties: {
+    languages: ["properties"],
+    extensions: ["properties"],
   },
   proto: {
     languages: ["proto", "proto3", "protobuf"],
@@ -1257,7 +1255,7 @@ export const fileIcons: FileIcons = {
   ruby: {
     languages: ["ruby"],
     extensions: ["rb", "erb", "rbs"],
-    names: [".ruby-version"],
+    names: [".ruby-version", "gemfile", "gemfile.lock"],
   },
   rust: {
     languages: ["rust"],
@@ -1303,6 +1301,9 @@ export const fileIcons: FileIcons = {
       "post-rewrite",
       "pre-push",
     ],
+  },
+  spring: {
+    languages: ["spring-boot-properties"],
   },
   storybook: {
     extensions: [
