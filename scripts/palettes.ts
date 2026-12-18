@@ -27,7 +27,7 @@ export const basePalette = {
   grayFolder: "#7E7E92",
   grayFolderAlt: "#BEBED1",
   green: "#84D877",
-  ice: "#E8F4FF",
+  ice: "#AEC0DA",
   magenta: "#F269A4",
   magentaFolder: "#FF519C",
   magentaFolderAlt: "#FF8CC7",
