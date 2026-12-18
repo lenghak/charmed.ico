@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **485 manifest icons** (272 folder keys = 136 closed/open
-pairs + 213 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **491 manifest icons** (272 folder keys = 136 closed/open
+pairs + 219 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.12.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -164,27 +164,32 @@ Do not re-add; these are already implemented and pushed.
   `tanstack-<product>` variants; not default-enabled due generic-name
   collisions. Old removed TanStack asset not reused.
 - **Framework icons and opt-in packs (2026-12-18):** new `frameworks/`
-  icons `solid.svg` (official flat 2-tone blue, same-colour stroke thickening
-  +1.2px effective), `qwik.svg` (official 2-colour cyan/purple, white middle
-  bolt removed), `preact.svg` (official orbit + dot glyph-only, purple,
-  React-width fit), `lit.svg` (official 4-shape flame, teal/blue/darkTeal),
-  `alpine.svg` (official 2-polygon mark with rounded corners,
-  teal/darkTeal), `angular.svg` (official v17+ shield, red token),
-  `ember.svg` (official E glyph-only, red, circle background removed),
-  `rxjs.svg` (official RxJS mark, purple/magenta/white eye), and `tsrx.svg`
-  (official TSRX lettering split into LaTeX-style stacked TS/RX, purple, no
-  tile). New mask-cut folder pairs: `folder_solid`, `folder_qwik`,
-  `folder_preact`, `folder_lit`, `folder_alpine`, `folder_angular`,
-  `folder_ember`, `folder_rxjs`; `folder_react*.svg` redundant clipPath refs
-  cleaned. Default `tauri`? no — default `.tsrx` extension and languageId
-  map to `tsrx`. New built-in opt-in packs (own packs for Angular and
-  RxJS): `react`, `solid`, `qwik`, `preact`, `svelte`, `vue`, `lit`,
-  `alpine`, `angular`, `ember`, `rxjs`, `astro` alongside `nest` (default)
-  and `tanstack` (opt-in, 14 built-in packs total); map component extensions
-  (`jsx`/`tsx`/`tsrx` where applicable), languageIds and folder scopes
-  (`components`, framework folder names; Angular role suffixes/config names;
-  Ember `gjs`/`gts`/`hbs`; Lit opt-in `lit.*` suffixes; RxJS `rxjs`/
-  `operators` folders). Preview-gated 2026-12-18.
+  icons `solid.svg` (official flat 2-tone blue with official dark/light colour
+  adaptation through new `ice` palette token — near-white on dark palettes,
+  dark blue on Light; same-colour stroke thickening +1.2px effective),
+  `qwik.svg` (official cyan/purple + literal white lightning bolt restored),
+  `preact.svg` (official orbit + dot glyph-only, purple, rebuilt with uniform
+  1.5px house strokes), `lit.svg` (official 4-shape flame,
+  teal/blue/darkTeal), `alpine.svg` (official 2-polygon mark with rounded
+  corners, teal/darkTeal), `angular.svg` (official v17+ shield, red token),
+  `ember.svg` (official E glyph-only, red, circle removed), `rxjs` base +
+  6 concept variants (`rxjs-observable`, `rxjs-observer`, `rxjs-operator`,
+  `rxjs-scheduler`, `rxjs-subject`, `rxjs-subscription` in
+  `frameworks/rxjs/`), and `tsrx.svg` (official TSRX lettering split into
+  LaTeX-style stacked TS/RX, purple, no tile). New mask-cut folder pairs:
+  `folder_solid`, `folder_qwik`, `folder_preact`, `folder_lit`,
+  `folder_alpine`, `folder_angular`, `folder_ember`, `folder_rxjs`;
+  `folder_react*.svg` redundant clipPath refs cleaned. Default `.tsrx`
+  extension and languageId map to `tsrx`. New built-in opt-in packs (own
+  packs for Angular and RxJS): `react`, `solid`, `qwik`, `preact`, `svelte`,
+  `vue`, `lit`, `alpine`, `angular`, `ember`, `rxjs`, `astro` alongside
+  `nest` (default) and `tanstack` (opt-in, 14 built-in packs total); map
+  component extensions (`jsx`/`tsx`/`tsrx` where applicable), languageIds and
+  folder scopes (`components`, framework folder names; Angular role
+  suffixes/config names; Ember `gjs`/`gts`/`hbs`; Lit opt-in `lit.*`
+  suffixes; RxJS `rxjs.*` + concept suffixes across `ts/tsx/js/jsx/tsrx`
+  (35 associations) and folders `rxjs`/`operators`/`observables`/`observers`/
+  `schedulers`/`subjects`/`subscriptions`). Preview-gated 2026-12-18.
 - **SBT (re-approved 2026-12-18 from ab77cc5):** `tools/sbt.svg` (fresh
   official `eed3si9n/sbt-logo` 2017 wordmark, CC BY-SA 4.0; dark red-brown
   #380D09 mapped to `orange` token, same-colour outline for 16px weight);

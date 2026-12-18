@@ -168,11 +168,34 @@ export const emberPack: IconPackDefinition = {
   },
 };
 
+const rxjsConcepts = [
+  "observable",
+  "observer",
+  "operator",
+  "scheduler",
+  "subject",
+  "subscription",
+] as const;
+
+const rxjsExtensions: Record<string, string> = {};
+for (const extension of ["ts", "tsx", "js", "jsx", "tsrx"] as const) {
+  rxjsExtensions[`rxjs.${extension}`] = "rxjs";
+  for (const concept of rxjsConcepts) {
+    rxjsExtensions[`${concept}.${extension}`] = `rxjs-${concept}`;
+  }
+}
+
 export const rxjsPack: IconPackDefinition = {
   associations: {
+    extensions: rxjsExtensions,
     folders: {
+      observables: "folder_rxjs",
+      observers: "folder_rxjs",
       operators: "folder_rxjs",
       rxjs: "folder_rxjs",
+      schedulers: "folder_rxjs",
+      subjects: "folder_rxjs",
+      subscriptions: "folder_rxjs",
     },
   },
 };

@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **485 manifest icons** (272 folder
-  keys = 136 closed/open pairs + 213 other keys, including `_file`,
+- Verified baseline at time of writing: **491 manifest icons** (272 folder
+  keys = 136 closed/open pairs + 219 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.12.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -529,12 +529,13 @@ TanStack (fresh Simple Icons emblem in `red` + 25 product color clones from
 official categories + opt-in `tanstack` pack mapping 100 `<product>.{ts,tsx,js,jsx}` suffixes) · SBT (official wordmark in `orange` with same-colour
 outline) · Ant (original Charmed ant mascot in `red` following PHP/Gradle
 style) · Framework packs (2026-12-18: new `solid`, `qwik`, `preact`, `lit`,
-`alpine`, `angular`, `ember`, `rxjs`, `tsrx` file icons + `folder_solid`/
-`qwik`/`preact`/`lit`/`alpine`/`angular`/`ember`/`rxjs` mask-cut pairs;
-default `.tsrx` → `tsrx`; 12 opt-in framework packs `react`, `solid`,
-`qwik`, `preact`, `svelte`, `vue`, `lit`, `alpine`, `angular`, `ember`,
-`rxjs`, `astro` mapping component extensions + folder scopes; `folder_react`
-redundant clipPath refs cleaned; 14 built-in packs total, default `[nest]`) ·
+`alpine`, `angular`, `ember`, `rxjs` (+6 concept variants), `tsrx` file
+icons + `folder_solid`/`qwik`/`preact`/`lit`/`alpine`/`angular`/`ember`/
+`rxjs` mask-cut pairs; default `.tsrx` → `tsrx`; 12 opt-in framework packs
+`react`, `solid`, `qwik`, `preact`, `svelte`, `vue`, `lit`, `alpine`,
+`angular`, `ember`, `rxjs` (35 suffix associations), `astro` mapping
+component extensions + folder scopes; `folder_react` redundant clipPath refs
+cleaned; 14 built-in packs total, default `[nest]`) ·
 Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
