@@ -8,6 +8,7 @@ export const iconManifest: Record<string, string> = {
   "astro-config": "frameworks/astro/config.svg",
   "bun-lock": "tools/bun/lock.svg",
   "c-header": "languages/c/header.svg",
+  caddy: "tools/caddy.svg",
   "code-of-conduct": "meta/code-of-conduct.svg",
   "cpp-header": "languages/cpp/header.svg",
   "drizzle-orm": "tools/drizzle-orm.svg",

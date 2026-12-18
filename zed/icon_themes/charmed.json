@@ -2029,6 +2029,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
+        "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
@@ -2625,6 +2626,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
+        "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
@@ -3665,6 +3667,9 @@
         },
         "c-header": {
           "path": "./icons/base/languages/c/header.svg"
+        },
+        "caddy": {
+          "path": "./icons/base/tools/caddy.svg"
         },
         "changelog": {
           "path": "./icons/base/meta/changelog.svg"
@@ -6579,6 +6584,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
+        "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
@@ -7175,6 +7181,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
+        "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
@@ -8215,6 +8222,9 @@
         },
         "c-header": {
           "path": "./icons/light/languages/c/header.svg"
+        },
+        "caddy": {
+          "path": "./icons/light/tools/caddy.svg"
         },
         "changelog": {
           "path": "./icons/light/meta/changelog.svg"
@@ -11129,6 +11139,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
+        "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
@@ -11725,6 +11736,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
+        "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
@@ -12765,6 +12777,9 @@
         },
         "c-header": {
           "path": "./icons/soft/languages/c/header.svg"
+        },
+        "caddy": {
+          "path": "./icons/soft/tools/caddy.svg"
         },
         "changelog": {
           "path": "./icons/soft/meta/changelog.svg"
@@ -15679,6 +15694,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
+        "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
@@ -16275,6 +16291,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
+        "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
@@ -17315,6 +17332,9 @@
         },
         "c-header": {
           "path": "./icons/warm/languages/c/header.svg"
+        },
+        "caddy": {
+          "path": "./icons/warm/tools/caddy.svg"
         },
         "changelog": {
           "path": "./icons/warm/meta/changelog.svg"
