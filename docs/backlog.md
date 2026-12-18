@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **386 manifest icons** (212 folder keys = 106 closed/open
+current repository: **430 manifest icons** (256 folder keys = 128 closed/open
 pairs + 174 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
@@ -151,6 +151,15 @@ Do not re-add; these are already implemented and pushed.
   multicolour marks stay original on `grayFolder` (gleam on `magentaFolder`,
   shell on `seafoamFolder`). Folder names equal the language key
   (`python/`, `rust/`, `go/`, …). Preview-gated 2026-12-18.
+- **All language-named folder pairs, part 2 (2026-12-18):** added the same
+  mask-cut folder pairs for the remaining language-associated file icons and
+  shared language assets: css, html, scss, astro, binary, cmake, csv, docker,
+  git, godot, hcl, ini (config gear for ini/editorconfig/properties), prisma,
+  react, svelte, terraform, text, toml, vue, workflow, xml, yaml. Exact
+  language folder names map to dedicated pairs (`css`, `html`, `scss`, `sass`,
+  `workflow`/`workflows` moved off `styles`/`page`/`service`; `binary` moved
+  off `bin`); existing semantic folders (`styles`, `page`, `bin`, `config`,
+  `json`, `svg`, `database`) stay. Preview-gated 2026-12-18.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.

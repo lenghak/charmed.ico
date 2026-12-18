@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **386 manifest icons** (212 folder
-  keys = 106 closed/open pairs + 174 other keys, including `_file`,
+- Verified baseline at time of writing: **430 manifest icons** (256 folder
+  keys = 128 closed/open pairs + 174 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.11.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -518,7 +518,10 @@ faceted heart in palette tokens + new `deepGreen` token) · OpenTelemetry
 Wally-style) · Helm (re-approved from 5e1e667: MDI ship’s wheel in
 `tealFolder`) · 34 language-named folder pairs (2026-12-18: every
 `icons/languages/*` glyph without an exact-name folder now has a mask-cut
-folder pair and exact folder-name mapping) · Tier-0 association bundles (JVM,
+folder pair and exact folder-name mapping) · 22 more language/tool/data
+folder pairs (2026-12-18: css/html/scss, astro, binary, cmake, csv, docker,
+git, godot, hcl, ini/config languages, prisma, react, svelte, terraform,
+text, toml, vue, workflow, xml, yaml) · Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
