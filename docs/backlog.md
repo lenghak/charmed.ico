@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **312 manifest icons** (138 folder keys = 69 closed/open
+current repository: **318 manifest icons** (144 folder keys = 72 closed/open
 pairs + 174 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
@@ -121,7 +121,8 @@ Do not re-add; these are already implemented and pushed.
 - **NGINX (re-approved 2026-12-18):** `tools/nginx.svg` (our rounded
   C-family hexagon container + exact NGINX N glyph, original `#019639` green
   - `#FFFFFF` N preserved Wally-style); exact `nginx.conf` name mapping.
-    Catppuccin/vscode/Material folder references not shipped.
+    `folder_nginx` / `folder_nginx_open` shipped: grayFolder body + exact
+    rounded hex glyph, mask-cut; folder name `nginx`.
 - **Bazel (re-approved 2026-12-18 from 5e1e667):** `tools/bazel.svg`
   (exact vscode-icons faceted-heart geometry with Rounded C same-colour round
   joins; palette-mapped `green`/`seafoam`/`seafoamFolder`/new `deepGreen`
@@ -136,8 +137,9 @@ Do not re-add; these are already implemented and pushed.
 - **Helm (re-approved 2026-12-18 from 5e1e667):** `tools/helm.svg`
   (MDI full ship’s-wheel icon `mdi:helm`, Apache-2.0, recoloured to
   `tealFolder`; chosen over wordmark and official rungs-only options);
-  exact `Chart.yaml` name mapping. Material `folder-helm` reference not
-  shipped.
+  exact `Chart.yaml` name mapping. `folder_helm` / `folder_helm_open`
+  shipped: tealFolder body + tealFolderAlt wheel glyph, mask-cut; folder
+  name `helm`.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.

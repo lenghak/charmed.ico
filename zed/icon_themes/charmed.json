@@ -179,6 +179,10 @@
           "collapsed": "./icons/base/folders/builder.svg",
           "expanded": "./icons/base/folders/builderOpen.svg"
         },
+        "caddy": {
+          "collapsed": "./icons/base/folders/caddy.svg",
+          "expanded": "./icons/base/folders/caddyOpen.svg"
+        },
         "camera": {
           "collapsed": "./icons/base/folders/camera.svg",
           "expanded": "./icons/base/folders/cameraOpen.svg"
@@ -859,6 +863,10 @@
           "collapsed": "./icons/base/folders/github.svg",
           "expanded": "./icons/base/folders/githubOpen.svg"
         },
+        "helm": {
+          "collapsed": "./icons/base/folders/helm.svg",
+          "expanded": "./icons/base/folders/helmOpen.svg"
+        },
         "hooks": {
           "collapsed": "./icons/base/folders/hooks.svg",
           "expanded": "./icons/base/folders/hooksOpen.svg"
@@ -1302,6 +1310,10 @@
         "commons": {
           "collapsed": "./icons/base/folders/module.svg",
           "expanded": "./icons/base/folders/moduleOpen.svg"
+        },
+        "nginx": {
+          "collapsed": "./icons/base/folders/nginx.svg",
+          "expanded": "./icons/base/folders/nginxOpen.svg"
         },
         "nuxt": {
           "collapsed": "./icons/base/folders/nuxt.svg",
@@ -3800,6 +3812,12 @@
         "folder_builder_open": {
           "path": "./icons/base/folders/builderOpen.svg"
         },
+        "folder_caddy": {
+          "path": "./icons/base/folders/caddy.svg"
+        },
+        "folder_caddy_open": {
+          "path": "./icons/base/folders/caddyOpen.svg"
+        },
         "folder_camera": {
           "path": "./icons/base/folders/camera.svg"
         },
@@ -3926,6 +3944,12 @@
         "folder_github_open": {
           "path": "./icons/base/folders/githubOpen.svg"
         },
+        "folder_helm": {
+          "path": "./icons/base/folders/helm.svg"
+        },
+        "folder_helm_open": {
+          "path": "./icons/base/folders/helmOpen.svg"
+        },
         "folder_hooks": {
           "path": "./icons/base/folders/hooks.svg"
         },
@@ -4009,6 +4033,12 @@
         },
         "folder_module_open": {
           "path": "./icons/base/folders/moduleOpen.svg"
+        },
+        "folder_nginx": {
+          "path": "./icons/base/folders/nginx.svg"
+        },
+        "folder_nginx_open": {
+          "path": "./icons/base/folders/nginxOpen.svg"
         },
         "folder_node": {
           "path": "./icons/base/folders/node.svg"
@@ -4770,6 +4800,10 @@
           "collapsed": "./icons/light/folders/builder.svg",
           "expanded": "./icons/light/folders/builderOpen.svg"
         },
+        "caddy": {
+          "collapsed": "./icons/light/folders/caddy.svg",
+          "expanded": "./icons/light/folders/caddyOpen.svg"
+        },
         "camera": {
           "collapsed": "./icons/light/folders/camera.svg",
           "expanded": "./icons/light/folders/cameraOpen.svg"
@@ -5450,6 +5484,10 @@
           "collapsed": "./icons/light/folders/github.svg",
           "expanded": "./icons/light/folders/githubOpen.svg"
         },
+        "helm": {
+          "collapsed": "./icons/light/folders/helm.svg",
+          "expanded": "./icons/light/folders/helmOpen.svg"
+        },
         "hooks": {
           "collapsed": "./icons/light/folders/hooks.svg",
           "expanded": "./icons/light/folders/hooksOpen.svg"
@@ -5893,6 +5931,10 @@
         "commons": {
           "collapsed": "./icons/light/folders/module.svg",
           "expanded": "./icons/light/folders/moduleOpen.svg"
+        },
+        "nginx": {
+          "collapsed": "./icons/light/folders/nginx.svg",
+          "expanded": "./icons/light/folders/nginxOpen.svg"
         },
         "nuxt": {
           "collapsed": "./icons/light/folders/nuxt.svg",
@@ -8391,6 +8433,12 @@
         "folder_builder_open": {
           "path": "./icons/light/folders/builderOpen.svg"
         },
+        "folder_caddy": {
+          "path": "./icons/light/folders/caddy.svg"
+        },
+        "folder_caddy_open": {
+          "path": "./icons/light/folders/caddyOpen.svg"
+        },
         "folder_camera": {
           "path": "./icons/light/folders/camera.svg"
         },
@@ -8517,6 +8565,12 @@
         "folder_github_open": {
           "path": "./icons/light/folders/githubOpen.svg"
         },
+        "folder_helm": {
+          "path": "./icons/light/folders/helm.svg"
+        },
+        "folder_helm_open": {
+          "path": "./icons/light/folders/helmOpen.svg"
+        },
         "folder_hooks": {
           "path": "./icons/light/folders/hooks.svg"
         },
@@ -8600,6 +8654,12 @@
         },
         "folder_module_open": {
           "path": "./icons/light/folders/moduleOpen.svg"
+        },
+        "folder_nginx": {
+          "path": "./icons/light/folders/nginx.svg"
+        },
+        "folder_nginx_open": {
+          "path": "./icons/light/folders/nginxOpen.svg"
         },
         "folder_node": {
           "path": "./icons/light/folders/node.svg"
@@ -9361,6 +9421,10 @@
           "collapsed": "./icons/soft/folders/builder.svg",
           "expanded": "./icons/soft/folders/builderOpen.svg"
         },
+        "caddy": {
+          "collapsed": "./icons/soft/folders/caddy.svg",
+          "expanded": "./icons/soft/folders/caddyOpen.svg"
+        },
         "camera": {
           "collapsed": "./icons/soft/folders/camera.svg",
           "expanded": "./icons/soft/folders/cameraOpen.svg"
@@ -10041,6 +10105,10 @@
           "collapsed": "./icons/soft/folders/github.svg",
           "expanded": "./icons/soft/folders/githubOpen.svg"
         },
+        "helm": {
+          "collapsed": "./icons/soft/folders/helm.svg",
+          "expanded": "./icons/soft/folders/helmOpen.svg"
+        },
         "hooks": {
           "collapsed": "./icons/soft/folders/hooks.svg",
           "expanded": "./icons/soft/folders/hooksOpen.svg"
@@ -10484,6 +10552,10 @@
         "commons": {
           "collapsed": "./icons/soft/folders/module.svg",
           "expanded": "./icons/soft/folders/moduleOpen.svg"
+        },
+        "nginx": {
+          "collapsed": "./icons/soft/folders/nginx.svg",
+          "expanded": "./icons/soft/folders/nginxOpen.svg"
         },
         "nuxt": {
           "collapsed": "./icons/soft/folders/nuxt.svg",
@@ -12982,6 +13054,12 @@
         "folder_builder_open": {
           "path": "./icons/soft/folders/builderOpen.svg"
         },
+        "folder_caddy": {
+          "path": "./icons/soft/folders/caddy.svg"
+        },
+        "folder_caddy_open": {
+          "path": "./icons/soft/folders/caddyOpen.svg"
+        },
         "folder_camera": {
           "path": "./icons/soft/folders/camera.svg"
         },
@@ -13108,6 +13186,12 @@
         "folder_github_open": {
           "path": "./icons/soft/folders/githubOpen.svg"
         },
+        "folder_helm": {
+          "path": "./icons/soft/folders/helm.svg"
+        },
+        "folder_helm_open": {
+          "path": "./icons/soft/folders/helmOpen.svg"
+        },
         "folder_hooks": {
           "path": "./icons/soft/folders/hooks.svg"
         },
@@ -13191,6 +13275,12 @@
         },
         "folder_module_open": {
           "path": "./icons/soft/folders/moduleOpen.svg"
+        },
+        "folder_nginx": {
+          "path": "./icons/soft/folders/nginx.svg"
+        },
+        "folder_nginx_open": {
+          "path": "./icons/soft/folders/nginxOpen.svg"
         },
         "folder_node": {
           "path": "./icons/soft/folders/node.svg"
@@ -13952,6 +14042,10 @@
           "collapsed": "./icons/warm/folders/builder.svg",
           "expanded": "./icons/warm/folders/builderOpen.svg"
         },
+        "caddy": {
+          "collapsed": "./icons/warm/folders/caddy.svg",
+          "expanded": "./icons/warm/folders/caddyOpen.svg"
+        },
         "camera": {
           "collapsed": "./icons/warm/folders/camera.svg",
           "expanded": "./icons/warm/folders/cameraOpen.svg"
@@ -14632,6 +14726,10 @@
           "collapsed": "./icons/warm/folders/github.svg",
           "expanded": "./icons/warm/folders/githubOpen.svg"
         },
+        "helm": {
+          "collapsed": "./icons/warm/folders/helm.svg",
+          "expanded": "./icons/warm/folders/helmOpen.svg"
+        },
         "hooks": {
           "collapsed": "./icons/warm/folders/hooks.svg",
           "expanded": "./icons/warm/folders/hooksOpen.svg"
@@ -15075,6 +15173,10 @@
         "commons": {
           "collapsed": "./icons/warm/folders/module.svg",
           "expanded": "./icons/warm/folders/moduleOpen.svg"
+        },
+        "nginx": {
+          "collapsed": "./icons/warm/folders/nginx.svg",
+          "expanded": "./icons/warm/folders/nginxOpen.svg"
         },
         "nuxt": {
           "collapsed": "./icons/warm/folders/nuxt.svg",
@@ -17573,6 +17675,12 @@
         "folder_builder_open": {
           "path": "./icons/warm/folders/builderOpen.svg"
         },
+        "folder_caddy": {
+          "path": "./icons/warm/folders/caddy.svg"
+        },
+        "folder_caddy_open": {
+          "path": "./icons/warm/folders/caddyOpen.svg"
+        },
         "folder_camera": {
           "path": "./icons/warm/folders/camera.svg"
         },
@@ -17699,6 +17807,12 @@
         "folder_github_open": {
           "path": "./icons/warm/folders/githubOpen.svg"
         },
+        "folder_helm": {
+          "path": "./icons/warm/folders/helm.svg"
+        },
+        "folder_helm_open": {
+          "path": "./icons/warm/folders/helmOpen.svg"
+        },
         "folder_hooks": {
           "path": "./icons/warm/folders/hooks.svg"
         },
@@ -17782,6 +17896,12 @@
         },
         "folder_module_open": {
           "path": "./icons/warm/folders/moduleOpen.svg"
+        },
+        "folder_nginx": {
+          "path": "./icons/warm/folders/nginx.svg"
+        },
+        "folder_nginx_open": {
+          "path": "./icons/warm/folders/nginxOpen.svg"
         },
         "folder_node": {
           "path": "./icons/warm/folders/node.svg"

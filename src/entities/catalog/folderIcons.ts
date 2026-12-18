@@ -22,6 +22,7 @@ export const folderIcons: FolderIcons = {
   ],
   bin: ["binaries", "binary"],
   builder: ["builder", "builders", "factory", "factories", "constructor", "constructors"],
+  caddy: ["caddy"],
   camera: [
     "camera",
     "cameras",
@@ -156,6 +157,7 @@ export const folderIcons: FolderIcons = {
     "submodules",
     ".submodules",
   ],
+  helm: ["helm"],
   hooks: ["hooks", "hook", "composables", "composable"],
   image: [
     "asset",
@@ -230,6 +232,7 @@ export const folderIcons: FolderIcons = {
     "common",
     "commons",
   ],
+  nginx: ["nginx"],
   node: [],
   nuxt: ["nuxt", ".nuxt"],
   package: ["package", "packages", ".cargo", "pkg", "pkgs", "crate", "crates"],
