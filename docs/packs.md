@@ -54,7 +54,7 @@ override earlier ones on conflicts.
 
 ```jsonc
 {
-  "charmed.ico.activeIconPacks": ["angular", "nest", "preact"],
+  "charmed.ico.activeIconPacks": ["nest", "solid"],
 }
 ```
 
@@ -79,6 +79,32 @@ workspace):
 }
 ```
 
+Built-in **framework packs** are **opt-in** and workspace-scoped. Enable
+one framework pack per workspace (later entries win on collisions) to map
+component files and folder basenames to framework icons:
+
+| Pack                      | File associations                                                                                                                 | Folder associations                            |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| `react`                   | `jsx` → `react`; `tsx`, `tsrx` → `react-typescript`; both React languageIds                                                       | `components`, `react` → `folder_react`         |
+| `solid`, `qwik`, `preact` | `jsx`, `tsx`, `tsrx` → framework icon; both React languageIds                                                                     | `components`, framework name → `folder_<name>` |
+| `svelte`                  | `svelte` → `svelte` (existing)                                                                                                    | `components`, `svelte` → `folder_svelte`       |
+| `vue`                     | `vue` → `vue` (existing); `jsx`, `tsx`, `tsrx` → `vue`                                                                            | `components`, `vue` → `folder_vue`             |
+| `lit`                     | opt-in dotted suffixes `lit.ts`, `lit.tsx`, `lit.js`, `lit.jsx` → `lit`                                                           | `components`, `lit` → `folder_lit`             |
+| `alpine`                  | no official extension; folder scope only (add custom `files`/`extensions`)                                                        | `components`, `alpine` → `folder_alpine`       |
+| `angular`                 | `component.ts/js/html`, `directive.ts/js`, `pipe.ts/js` → `angular`; exact `angular.json`, `.angular-cli.json`, `ng-package.json` | `components`, `angular` → `folder_angular`     |
+| `ember`                   | `gjs`, `gts`, `hbs` → `ember`                                                                                                     | `components`, `ember` → `folder_ember`         |
+| `rxjs`                    | no official extension; folder scope only (add custom `files`/`extensions`)                                                        | `rxjs`, `operators` → `folder_rxjs`            |
+| `astro`                   | `astro` → `astro` (existing)                                                                                                      | `components`, `astro` → `folder_astro`         |
+
+Default active packs stays `["nest"]`; `nest`, `tanstack`, and framework
+packs are opt-in. Defaults include `.jsx` → `react`, `.tsx` →
+`react-typescript`, `.svelte` → `svelte`, `.vue` → `vue`, `.astro` →
+`astro`, and `.tsrx` + languageId `tsrx` → `tsrx`. A framework pack
+overrides `.jsx`/`.tsx`/`.tsrx` for its workspace so Solid/Qwik/Preact/Vue
+projects do not show React icons. Folder mappings use exact basenames and
+automatically pair with `_open` variants; file rules stay workspace-wide
+(no path/glob scoping).
+
 ### `charmed.ico.iconPacks`
 
 Define custom packs or override built-in packs. Packs can extend another
@@ -87,7 +113,7 @@ pack and expose `icons` and `associations`:
 ```jsonc
 {
   "charmed.ico.iconPacks": {
-    "preact": {
+    "my-preact": {
       "extends": "react",
       "icons": {
         "preact": "assets/preact.svg",
@@ -96,7 +122,7 @@ pack and expose `icons` and `associations`:
       "associations": {
         "languages": { "javascriptreact": "preact" },
         "extensions": { "jsx": "preact", "tsx": "preact-typescript" },
-        "folders": { "components": "folder_component" },
+        "folders": { "components": "folder_preact" },
       },
     },
   },
@@ -118,7 +144,7 @@ warnings appear once and are written to the **Charmed Icons** output channel.
 
 ## Folder vs path scoping
 
-Folder-name associations (`"components": "folder_react_components"`) are
+Folder-name associations (`"components": "folder_react"`) are
 supported per pack. Scoping files _under a folder path_ (for example
 `apps/web/**` to a pack) is not possible in VS Code's file icon theme API;
 use workspace settings or separate VS Code profiles for project-level

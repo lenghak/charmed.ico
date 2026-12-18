@@ -39,6 +39,14 @@
           "collapsed": "./icons/base/folders/admin.svg",
           "expanded": "./icons/base/folders/adminOpen.svg"
         },
+        "alpine": {
+          "collapsed": "./icons/base/folders/alpine.svg",
+          "expanded": "./icons/base/folders/alpineOpen.svg"
+        },
+        "angular": {
+          "collapsed": "./icons/base/folders/angular.svg",
+          "expanded": "./icons/base/folders/angularOpen.svg"
+        },
         "animation": {
           "collapsed": "./icons/base/folders/animation.svg",
           "expanded": "./icons/base/folders/animationOpen.svg"
@@ -779,6 +787,10 @@
           "collapsed": "./icons/base/folders/effects.svg",
           "expanded": "./icons/base/folders/effectsOpen.svg"
         },
+        "ember": {
+          "collapsed": "./icons/base/folders/ember.svg",
+          "expanded": "./icons/base/folders/emberOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/base/folders/error.svg",
           "expanded": "./icons/base/folders/errorOpen.svg"
@@ -1247,6 +1259,10 @@
           "collapsed": "./icons/base/folders/liquid.svg",
           "expanded": "./icons/base/folders/liquidOpen.svg"
         },
+        "lit": {
+          "collapsed": "./icons/base/folders/lit.svg",
+          "expanded": "./icons/base/folders/litOpen.svg"
+        },
         "lua": {
           "collapsed": "./icons/base/folders/lua.svg",
           "expanded": "./icons/base/folders/luaOpen.svg"
@@ -1555,6 +1571,10 @@
           "collapsed": "./icons/base/folders/powershell.svg",
           "expanded": "./icons/base/folders/powershellOpen.svg"
         },
+        "preact": {
+          "collapsed": "./icons/base/folders/preact.svg",
+          "expanded": "./icons/base/folders/preactOpen.svg"
+        },
         "prisma": {
           "collapsed": "./icons/base/folders/prisma.svg",
           "expanded": "./icons/base/folders/prismaOpen.svg"
@@ -1582,6 +1602,10 @@
         "python": {
           "collapsed": "./icons/base/folders/python.svg",
           "expanded": "./icons/base/folders/pythonOpen.svg"
+        },
+        "qwik": {
+          "collapsed": "./icons/base/folders/qwik.svg",
+          "expanded": "./icons/base/folders/qwikOpen.svg"
         },
         "react": {
           "collapsed": "./icons/base/folders/react.svg",
@@ -1650,6 +1674,10 @@
         "rust": {
           "collapsed": "./icons/base/folders/rust.svg",
           "expanded": "./icons/base/folders/rustOpen.svg"
+        },
+        "rxjs": {
+          "collapsed": "./icons/base/folders/rxjs.svg",
+          "expanded": "./icons/base/folders/rxjsOpen.svg"
         },
         "scala": {
           "collapsed": "./icons/base/folders/scala.svg",
@@ -1722,6 +1750,10 @@
         "shell": {
           "collapsed": "./icons/base/folders/shell.svg",
           "expanded": "./icons/base/folders/shellOpen.svg"
+        },
+        "solid": {
+          "collapsed": "./icons/base/folders/solid.svg",
+          "expanded": "./icons/base/folders/solidOpen.svg"
         },
         "source": {
           "collapsed": "./icons/base/folders/source.svg",
@@ -4006,6 +4038,7 @@
         "tsbuildinfo": "json",
         "tscn": "godot-assets",
         "tsql": "database",
+        "tsrx": "tsrx",
         "tsv": "csv",
         "tsx": "react-typescript",
         "tsx.snap": "test-blue",
@@ -4069,6 +4102,12 @@
         },
         "_folder_open": {
           "path": "./icons/base/_folder_open.svg"
+        },
+        "alpine": {
+          "path": "./icons/base/frameworks/alpine.svg"
+        },
+        "angular": {
+          "path": "./icons/base/frameworks/angular.svg"
         },
         "ant": {
           "path": "./icons/base/tools/ant.svg"
@@ -4157,6 +4196,9 @@
         "drizzle-orm": {
           "path": "./icons/base/tools/drizzle-orm.svg"
         },
+        "ember": {
+          "path": "./icons/base/frameworks/ember.svg"
+        },
         "eslint": {
           "path": "./icons/base/tools/eslint.svg"
         },
@@ -4168,6 +4210,18 @@
         },
         "folder_admin_open": {
           "path": "./icons/base/folders/adminOpen.svg"
+        },
+        "folder_alpine": {
+          "path": "./icons/base/folders/alpine.svg"
+        },
+        "folder_alpine_open": {
+          "path": "./icons/base/folders/alpineOpen.svg"
+        },
+        "folder_angular": {
+          "path": "./icons/base/folders/angular.svg"
+        },
+        "folder_angular_open": {
+          "path": "./icons/base/folders/angularOpen.svg"
         },
         "folder_animation": {
           "path": "./icons/base/folders/animation.svg"
@@ -4379,6 +4433,12 @@
         "folder_effects_open": {
           "path": "./icons/base/folders/effectsOpen.svg"
         },
+        "folder_ember": {
+          "path": "./icons/base/folders/ember.svg"
+        },
+        "folder_ember_open": {
+          "path": "./icons/base/folders/emberOpen.svg"
+        },
         "folder_error": {
           "path": "./icons/base/folders/error.svg"
         },
@@ -4559,6 +4619,12 @@
         "folder_liquid_open": {
           "path": "./icons/base/folders/liquidOpen.svg"
         },
+        "folder_lit": {
+          "path": "./icons/base/folders/lit.svg"
+        },
+        "folder_lit_open": {
+          "path": "./icons/base/folders/litOpen.svg"
+        },
         "folder_lua": {
           "path": "./icons/base/folders/lua.svg"
         },
@@ -4691,6 +4757,12 @@
         "folder_powershell_open": {
           "path": "./icons/base/folders/powershellOpen.svg"
         },
+        "folder_preact": {
+          "path": "./icons/base/folders/preact.svg"
+        },
+        "folder_preact_open": {
+          "path": "./icons/base/folders/preactOpen.svg"
+        },
         "folder_prisma": {
           "path": "./icons/base/folders/prisma.svg"
         },
@@ -4714,6 +4786,12 @@
         },
         "folder_python_open": {
           "path": "./icons/base/folders/pythonOpen.svg"
+        },
+        "folder_qwik": {
+          "path": "./icons/base/folders/qwik.svg"
+        },
+        "folder_qwik_open": {
+          "path": "./icons/base/folders/qwikOpen.svg"
         },
         "folder_react": {
           "path": "./icons/base/folders/react.svg"
@@ -4751,6 +4829,12 @@
         "folder_rust_open": {
           "path": "./icons/base/folders/rustOpen.svg"
         },
+        "folder_rxjs": {
+          "path": "./icons/base/folders/rxjs.svg"
+        },
+        "folder_rxjs_open": {
+          "path": "./icons/base/folders/rxjsOpen.svg"
+        },
         "folder_scala": {
           "path": "./icons/base/folders/scala.svg"
         },
@@ -4786,6 +4870,12 @@
         },
         "folder_shell_open": {
           "path": "./icons/base/folders/shellOpen.svg"
+        },
+        "folder_solid": {
+          "path": "./icons/base/folders/solid.svg"
+        },
+        "folder_solid_open": {
+          "path": "./icons/base/folders/solidOpen.svg"
         },
         "folder_source": {
           "path": "./icons/base/folders/source.svg"
@@ -5024,6 +5114,9 @@
         "liquid": {
           "path": "./icons/base/languages/liquid.svg"
         },
+        "lit": {
+          "path": "./icons/base/frameworks/lit.svg"
+        },
         "lock": {
           "path": "./icons/base/generic/lock.svg"
         },
@@ -5201,6 +5294,9 @@
         "powershell": {
           "path": "./icons/base/languages/powershell.svg"
         },
+        "preact": {
+          "path": "./icons/base/frameworks/preact.svg"
+        },
         "prettier": {
           "path": "./icons/base/tools/prettier.svg"
         },
@@ -5215,6 +5311,9 @@
         },
         "python": {
           "path": "./icons/base/languages/python.svg"
+        },
+        "qwik": {
+          "path": "./icons/base/frameworks/qwik.svg"
         },
         "react": {
           "path": "./icons/base/frameworks/react/react.svg"
@@ -5249,6 +5348,9 @@
         "rust-config": {
           "path": "./icons/base/languages/rust/config.svg"
         },
+        "rxjs": {
+          "path": "./icons/base/frameworks/rxjs.svg"
+        },
         "sbt": {
           "path": "./icons/base/tools/sbt.svg"
         },
@@ -5266,6 +5368,9 @@
         },
         "shell": {
           "path": "./icons/base/languages/shell.svg"
+        },
+        "solid": {
+          "path": "./icons/base/frameworks/solid.svg"
         },
         "storybook": {
           "path": "./icons/base/frameworks/storybook.svg"
@@ -5384,6 +5489,9 @@
         "toml": {
           "path": "./icons/base/data/toml.svg"
         },
+        "tsrx": {
+          "path": "./icons/base/frameworks/tsrx.svg"
+        },
         "typescript": {
           "path": "./icons/base/languages/typescript/typescript.svg"
         },
@@ -5481,6 +5589,14 @@
         "moderation": {
           "collapsed": "./icons/light/folders/admin.svg",
           "expanded": "./icons/light/folders/adminOpen.svg"
+        },
+        "alpine": {
+          "collapsed": "./icons/light/folders/alpine.svg",
+          "expanded": "./icons/light/folders/alpineOpen.svg"
+        },
+        "angular": {
+          "collapsed": "./icons/light/folders/angular.svg",
+          "expanded": "./icons/light/folders/angularOpen.svg"
         },
         "animation": {
           "collapsed": "./icons/light/folders/animation.svg",
@@ -6222,6 +6338,10 @@
           "collapsed": "./icons/light/folders/effects.svg",
           "expanded": "./icons/light/folders/effectsOpen.svg"
         },
+        "ember": {
+          "collapsed": "./icons/light/folders/ember.svg",
+          "expanded": "./icons/light/folders/emberOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/light/folders/error.svg",
           "expanded": "./icons/light/folders/errorOpen.svg"
@@ -6690,6 +6810,10 @@
           "collapsed": "./icons/light/folders/liquid.svg",
           "expanded": "./icons/light/folders/liquidOpen.svg"
         },
+        "lit": {
+          "collapsed": "./icons/light/folders/lit.svg",
+          "expanded": "./icons/light/folders/litOpen.svg"
+        },
         "lua": {
           "collapsed": "./icons/light/folders/lua.svg",
           "expanded": "./icons/light/folders/luaOpen.svg"
@@ -6998,6 +7122,10 @@
           "collapsed": "./icons/light/folders/powershell.svg",
           "expanded": "./icons/light/folders/powershellOpen.svg"
         },
+        "preact": {
+          "collapsed": "./icons/light/folders/preact.svg",
+          "expanded": "./icons/light/folders/preactOpen.svg"
+        },
         "prisma": {
           "collapsed": "./icons/light/folders/prisma.svg",
           "expanded": "./icons/light/folders/prismaOpen.svg"
@@ -7025,6 +7153,10 @@
         "python": {
           "collapsed": "./icons/light/folders/python.svg",
           "expanded": "./icons/light/folders/pythonOpen.svg"
+        },
+        "qwik": {
+          "collapsed": "./icons/light/folders/qwik.svg",
+          "expanded": "./icons/light/folders/qwikOpen.svg"
         },
         "react": {
           "collapsed": "./icons/light/folders/react.svg",
@@ -7093,6 +7225,10 @@
         "rust": {
           "collapsed": "./icons/light/folders/rust.svg",
           "expanded": "./icons/light/folders/rustOpen.svg"
+        },
+        "rxjs": {
+          "collapsed": "./icons/light/folders/rxjs.svg",
+          "expanded": "./icons/light/folders/rxjsOpen.svg"
         },
         "scala": {
           "collapsed": "./icons/light/folders/scala.svg",
@@ -7165,6 +7301,10 @@
         "shell": {
           "collapsed": "./icons/light/folders/shell.svg",
           "expanded": "./icons/light/folders/shellOpen.svg"
+        },
+        "solid": {
+          "collapsed": "./icons/light/folders/solid.svg",
+          "expanded": "./icons/light/folders/solidOpen.svg"
         },
         "source": {
           "collapsed": "./icons/light/folders/source.svg",
@@ -9449,6 +9589,7 @@
         "tsbuildinfo": "json",
         "tscn": "godot-assets",
         "tsql": "database",
+        "tsrx": "tsrx",
         "tsv": "csv",
         "tsx": "react-typescript",
         "tsx.snap": "test-blue",
@@ -9512,6 +9653,12 @@
         },
         "_folder_open": {
           "path": "./icons/light/_folder_open.svg"
+        },
+        "alpine": {
+          "path": "./icons/light/frameworks/alpine.svg"
+        },
+        "angular": {
+          "path": "./icons/light/frameworks/angular.svg"
         },
         "ant": {
           "path": "./icons/light/tools/ant.svg"
@@ -9600,6 +9747,9 @@
         "drizzle-orm": {
           "path": "./icons/light/tools/drizzle-orm.svg"
         },
+        "ember": {
+          "path": "./icons/light/frameworks/ember.svg"
+        },
         "eslint": {
           "path": "./icons/light/tools/eslint.svg"
         },
@@ -9611,6 +9761,18 @@
         },
         "folder_admin_open": {
           "path": "./icons/light/folders/adminOpen.svg"
+        },
+        "folder_alpine": {
+          "path": "./icons/light/folders/alpine.svg"
+        },
+        "folder_alpine_open": {
+          "path": "./icons/light/folders/alpineOpen.svg"
+        },
+        "folder_angular": {
+          "path": "./icons/light/folders/angular.svg"
+        },
+        "folder_angular_open": {
+          "path": "./icons/light/folders/angularOpen.svg"
         },
         "folder_animation": {
           "path": "./icons/light/folders/animation.svg"
@@ -9822,6 +9984,12 @@
         "folder_effects_open": {
           "path": "./icons/light/folders/effectsOpen.svg"
         },
+        "folder_ember": {
+          "path": "./icons/light/folders/ember.svg"
+        },
+        "folder_ember_open": {
+          "path": "./icons/light/folders/emberOpen.svg"
+        },
         "folder_error": {
           "path": "./icons/light/folders/error.svg"
         },
@@ -10002,6 +10170,12 @@
         "folder_liquid_open": {
           "path": "./icons/light/folders/liquidOpen.svg"
         },
+        "folder_lit": {
+          "path": "./icons/light/folders/lit.svg"
+        },
+        "folder_lit_open": {
+          "path": "./icons/light/folders/litOpen.svg"
+        },
         "folder_lua": {
           "path": "./icons/light/folders/lua.svg"
         },
@@ -10134,6 +10308,12 @@
         "folder_powershell_open": {
           "path": "./icons/light/folders/powershellOpen.svg"
         },
+        "folder_preact": {
+          "path": "./icons/light/folders/preact.svg"
+        },
+        "folder_preact_open": {
+          "path": "./icons/light/folders/preactOpen.svg"
+        },
         "folder_prisma": {
           "path": "./icons/light/folders/prisma.svg"
         },
@@ -10157,6 +10337,12 @@
         },
         "folder_python_open": {
           "path": "./icons/light/folders/pythonOpen.svg"
+        },
+        "folder_qwik": {
+          "path": "./icons/light/folders/qwik.svg"
+        },
+        "folder_qwik_open": {
+          "path": "./icons/light/folders/qwikOpen.svg"
         },
         "folder_react": {
           "path": "./icons/light/folders/react.svg"
@@ -10194,6 +10380,12 @@
         "folder_rust_open": {
           "path": "./icons/light/folders/rustOpen.svg"
         },
+        "folder_rxjs": {
+          "path": "./icons/light/folders/rxjs.svg"
+        },
+        "folder_rxjs_open": {
+          "path": "./icons/light/folders/rxjsOpen.svg"
+        },
         "folder_scala": {
           "path": "./icons/light/folders/scala.svg"
         },
@@ -10229,6 +10421,12 @@
         },
         "folder_shell_open": {
           "path": "./icons/light/folders/shellOpen.svg"
+        },
+        "folder_solid": {
+          "path": "./icons/light/folders/solid.svg"
+        },
+        "folder_solid_open": {
+          "path": "./icons/light/folders/solidOpen.svg"
         },
         "folder_source": {
           "path": "./icons/light/folders/source.svg"
@@ -10467,6 +10665,9 @@
         "liquid": {
           "path": "./icons/light/languages/liquid.svg"
         },
+        "lit": {
+          "path": "./icons/light/frameworks/lit.svg"
+        },
         "lock": {
           "path": "./icons/light/generic/lock.svg"
         },
@@ -10644,6 +10845,9 @@
         "powershell": {
           "path": "./icons/light/languages/powershell.svg"
         },
+        "preact": {
+          "path": "./icons/light/frameworks/preact.svg"
+        },
         "prettier": {
           "path": "./icons/light/tools/prettier.svg"
         },
@@ -10658,6 +10862,9 @@
         },
         "python": {
           "path": "./icons/light/languages/python.svg"
+        },
+        "qwik": {
+          "path": "./icons/light/frameworks/qwik.svg"
         },
         "react": {
           "path": "./icons/light/frameworks/react/react.svg"
@@ -10692,6 +10899,9 @@
         "rust-config": {
           "path": "./icons/light/languages/rust/config.svg"
         },
+        "rxjs": {
+          "path": "./icons/light/frameworks/rxjs.svg"
+        },
         "sbt": {
           "path": "./icons/light/tools/sbt.svg"
         },
@@ -10709,6 +10919,9 @@
         },
         "shell": {
           "path": "./icons/light/languages/shell.svg"
+        },
+        "solid": {
+          "path": "./icons/light/frameworks/solid.svg"
         },
         "storybook": {
           "path": "./icons/light/frameworks/storybook.svg"
@@ -10827,6 +11040,9 @@
         "toml": {
           "path": "./icons/light/data/toml.svg"
         },
+        "tsrx": {
+          "path": "./icons/light/frameworks/tsrx.svg"
+        },
         "typescript": {
           "path": "./icons/light/languages/typescript/typescript.svg"
         },
@@ -10924,6 +11140,14 @@
         "moderation": {
           "collapsed": "./icons/soft/folders/admin.svg",
           "expanded": "./icons/soft/folders/adminOpen.svg"
+        },
+        "alpine": {
+          "collapsed": "./icons/soft/folders/alpine.svg",
+          "expanded": "./icons/soft/folders/alpineOpen.svg"
+        },
+        "angular": {
+          "collapsed": "./icons/soft/folders/angular.svg",
+          "expanded": "./icons/soft/folders/angularOpen.svg"
         },
         "animation": {
           "collapsed": "./icons/soft/folders/animation.svg",
@@ -11665,6 +11889,10 @@
           "collapsed": "./icons/soft/folders/effects.svg",
           "expanded": "./icons/soft/folders/effectsOpen.svg"
         },
+        "ember": {
+          "collapsed": "./icons/soft/folders/ember.svg",
+          "expanded": "./icons/soft/folders/emberOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/soft/folders/error.svg",
           "expanded": "./icons/soft/folders/errorOpen.svg"
@@ -12133,6 +12361,10 @@
           "collapsed": "./icons/soft/folders/liquid.svg",
           "expanded": "./icons/soft/folders/liquidOpen.svg"
         },
+        "lit": {
+          "collapsed": "./icons/soft/folders/lit.svg",
+          "expanded": "./icons/soft/folders/litOpen.svg"
+        },
         "lua": {
           "collapsed": "./icons/soft/folders/lua.svg",
           "expanded": "./icons/soft/folders/luaOpen.svg"
@@ -12441,6 +12673,10 @@
           "collapsed": "./icons/soft/folders/powershell.svg",
           "expanded": "./icons/soft/folders/powershellOpen.svg"
         },
+        "preact": {
+          "collapsed": "./icons/soft/folders/preact.svg",
+          "expanded": "./icons/soft/folders/preactOpen.svg"
+        },
         "prisma": {
           "collapsed": "./icons/soft/folders/prisma.svg",
           "expanded": "./icons/soft/folders/prismaOpen.svg"
@@ -12468,6 +12704,10 @@
         "python": {
           "collapsed": "./icons/soft/folders/python.svg",
           "expanded": "./icons/soft/folders/pythonOpen.svg"
+        },
+        "qwik": {
+          "collapsed": "./icons/soft/folders/qwik.svg",
+          "expanded": "./icons/soft/folders/qwikOpen.svg"
         },
         "react": {
           "collapsed": "./icons/soft/folders/react.svg",
@@ -12536,6 +12776,10 @@
         "rust": {
           "collapsed": "./icons/soft/folders/rust.svg",
           "expanded": "./icons/soft/folders/rustOpen.svg"
+        },
+        "rxjs": {
+          "collapsed": "./icons/soft/folders/rxjs.svg",
+          "expanded": "./icons/soft/folders/rxjsOpen.svg"
         },
         "scala": {
           "collapsed": "./icons/soft/folders/scala.svg",
@@ -12608,6 +12852,10 @@
         "shell": {
           "collapsed": "./icons/soft/folders/shell.svg",
           "expanded": "./icons/soft/folders/shellOpen.svg"
+        },
+        "solid": {
+          "collapsed": "./icons/soft/folders/solid.svg",
+          "expanded": "./icons/soft/folders/solidOpen.svg"
         },
         "source": {
           "collapsed": "./icons/soft/folders/source.svg",
@@ -14892,6 +15140,7 @@
         "tsbuildinfo": "json",
         "tscn": "godot-assets",
         "tsql": "database",
+        "tsrx": "tsrx",
         "tsv": "csv",
         "tsx": "react-typescript",
         "tsx.snap": "test-blue",
@@ -14955,6 +15204,12 @@
         },
         "_folder_open": {
           "path": "./icons/soft/_folder_open.svg"
+        },
+        "alpine": {
+          "path": "./icons/soft/frameworks/alpine.svg"
+        },
+        "angular": {
+          "path": "./icons/soft/frameworks/angular.svg"
         },
         "ant": {
           "path": "./icons/soft/tools/ant.svg"
@@ -15043,6 +15298,9 @@
         "drizzle-orm": {
           "path": "./icons/soft/tools/drizzle-orm.svg"
         },
+        "ember": {
+          "path": "./icons/soft/frameworks/ember.svg"
+        },
         "eslint": {
           "path": "./icons/soft/tools/eslint.svg"
         },
@@ -15054,6 +15312,18 @@
         },
         "folder_admin_open": {
           "path": "./icons/soft/folders/adminOpen.svg"
+        },
+        "folder_alpine": {
+          "path": "./icons/soft/folders/alpine.svg"
+        },
+        "folder_alpine_open": {
+          "path": "./icons/soft/folders/alpineOpen.svg"
+        },
+        "folder_angular": {
+          "path": "./icons/soft/folders/angular.svg"
+        },
+        "folder_angular_open": {
+          "path": "./icons/soft/folders/angularOpen.svg"
         },
         "folder_animation": {
           "path": "./icons/soft/folders/animation.svg"
@@ -15265,6 +15535,12 @@
         "folder_effects_open": {
           "path": "./icons/soft/folders/effectsOpen.svg"
         },
+        "folder_ember": {
+          "path": "./icons/soft/folders/ember.svg"
+        },
+        "folder_ember_open": {
+          "path": "./icons/soft/folders/emberOpen.svg"
+        },
         "folder_error": {
           "path": "./icons/soft/folders/error.svg"
         },
@@ -15445,6 +15721,12 @@
         "folder_liquid_open": {
           "path": "./icons/soft/folders/liquidOpen.svg"
         },
+        "folder_lit": {
+          "path": "./icons/soft/folders/lit.svg"
+        },
+        "folder_lit_open": {
+          "path": "./icons/soft/folders/litOpen.svg"
+        },
         "folder_lua": {
           "path": "./icons/soft/folders/lua.svg"
         },
@@ -15577,6 +15859,12 @@
         "folder_powershell_open": {
           "path": "./icons/soft/folders/powershellOpen.svg"
         },
+        "folder_preact": {
+          "path": "./icons/soft/folders/preact.svg"
+        },
+        "folder_preact_open": {
+          "path": "./icons/soft/folders/preactOpen.svg"
+        },
         "folder_prisma": {
           "path": "./icons/soft/folders/prisma.svg"
         },
@@ -15600,6 +15888,12 @@
         },
         "folder_python_open": {
           "path": "./icons/soft/folders/pythonOpen.svg"
+        },
+        "folder_qwik": {
+          "path": "./icons/soft/folders/qwik.svg"
+        },
+        "folder_qwik_open": {
+          "path": "./icons/soft/folders/qwikOpen.svg"
         },
         "folder_react": {
           "path": "./icons/soft/folders/react.svg"
@@ -15637,6 +15931,12 @@
         "folder_rust_open": {
           "path": "./icons/soft/folders/rustOpen.svg"
         },
+        "folder_rxjs": {
+          "path": "./icons/soft/folders/rxjs.svg"
+        },
+        "folder_rxjs_open": {
+          "path": "./icons/soft/folders/rxjsOpen.svg"
+        },
         "folder_scala": {
           "path": "./icons/soft/folders/scala.svg"
         },
@@ -15672,6 +15972,12 @@
         },
         "folder_shell_open": {
           "path": "./icons/soft/folders/shellOpen.svg"
+        },
+        "folder_solid": {
+          "path": "./icons/soft/folders/solid.svg"
+        },
+        "folder_solid_open": {
+          "path": "./icons/soft/folders/solidOpen.svg"
         },
         "folder_source": {
           "path": "./icons/soft/folders/source.svg"
@@ -15910,6 +16216,9 @@
         "liquid": {
           "path": "./icons/soft/languages/liquid.svg"
         },
+        "lit": {
+          "path": "./icons/soft/frameworks/lit.svg"
+        },
         "lock": {
           "path": "./icons/soft/generic/lock.svg"
         },
@@ -16087,6 +16396,9 @@
         "powershell": {
           "path": "./icons/soft/languages/powershell.svg"
         },
+        "preact": {
+          "path": "./icons/soft/frameworks/preact.svg"
+        },
         "prettier": {
           "path": "./icons/soft/tools/prettier.svg"
         },
@@ -16101,6 +16413,9 @@
         },
         "python": {
           "path": "./icons/soft/languages/python.svg"
+        },
+        "qwik": {
+          "path": "./icons/soft/frameworks/qwik.svg"
         },
         "react": {
           "path": "./icons/soft/frameworks/react/react.svg"
@@ -16135,6 +16450,9 @@
         "rust-config": {
           "path": "./icons/soft/languages/rust/config.svg"
         },
+        "rxjs": {
+          "path": "./icons/soft/frameworks/rxjs.svg"
+        },
         "sbt": {
           "path": "./icons/soft/tools/sbt.svg"
         },
@@ -16152,6 +16470,9 @@
         },
         "shell": {
           "path": "./icons/soft/languages/shell.svg"
+        },
+        "solid": {
+          "path": "./icons/soft/frameworks/solid.svg"
         },
         "storybook": {
           "path": "./icons/soft/frameworks/storybook.svg"
@@ -16270,6 +16591,9 @@
         "toml": {
           "path": "./icons/soft/data/toml.svg"
         },
+        "tsrx": {
+          "path": "./icons/soft/frameworks/tsrx.svg"
+        },
         "typescript": {
           "path": "./icons/soft/languages/typescript/typescript.svg"
         },
@@ -16367,6 +16691,14 @@
         "moderation": {
           "collapsed": "./icons/warm/folders/admin.svg",
           "expanded": "./icons/warm/folders/adminOpen.svg"
+        },
+        "alpine": {
+          "collapsed": "./icons/warm/folders/alpine.svg",
+          "expanded": "./icons/warm/folders/alpineOpen.svg"
+        },
+        "angular": {
+          "collapsed": "./icons/warm/folders/angular.svg",
+          "expanded": "./icons/warm/folders/angularOpen.svg"
         },
         "animation": {
           "collapsed": "./icons/warm/folders/animation.svg",
@@ -17108,6 +17440,10 @@
           "collapsed": "./icons/warm/folders/effects.svg",
           "expanded": "./icons/warm/folders/effectsOpen.svg"
         },
+        "ember": {
+          "collapsed": "./icons/warm/folders/ember.svg",
+          "expanded": "./icons/warm/folders/emberOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/warm/folders/error.svg",
           "expanded": "./icons/warm/folders/errorOpen.svg"
@@ -17576,6 +17912,10 @@
           "collapsed": "./icons/warm/folders/liquid.svg",
           "expanded": "./icons/warm/folders/liquidOpen.svg"
         },
+        "lit": {
+          "collapsed": "./icons/warm/folders/lit.svg",
+          "expanded": "./icons/warm/folders/litOpen.svg"
+        },
         "lua": {
           "collapsed": "./icons/warm/folders/lua.svg",
           "expanded": "./icons/warm/folders/luaOpen.svg"
@@ -17884,6 +18224,10 @@
           "collapsed": "./icons/warm/folders/powershell.svg",
           "expanded": "./icons/warm/folders/powershellOpen.svg"
         },
+        "preact": {
+          "collapsed": "./icons/warm/folders/preact.svg",
+          "expanded": "./icons/warm/folders/preactOpen.svg"
+        },
         "prisma": {
           "collapsed": "./icons/warm/folders/prisma.svg",
           "expanded": "./icons/warm/folders/prismaOpen.svg"
@@ -17911,6 +18255,10 @@
         "python": {
           "collapsed": "./icons/warm/folders/python.svg",
           "expanded": "./icons/warm/folders/pythonOpen.svg"
+        },
+        "qwik": {
+          "collapsed": "./icons/warm/folders/qwik.svg",
+          "expanded": "./icons/warm/folders/qwikOpen.svg"
         },
         "react": {
           "collapsed": "./icons/warm/folders/react.svg",
@@ -17979,6 +18327,10 @@
         "rust": {
           "collapsed": "./icons/warm/folders/rust.svg",
           "expanded": "./icons/warm/folders/rustOpen.svg"
+        },
+        "rxjs": {
+          "collapsed": "./icons/warm/folders/rxjs.svg",
+          "expanded": "./icons/warm/folders/rxjsOpen.svg"
         },
         "scala": {
           "collapsed": "./icons/warm/folders/scala.svg",
@@ -18051,6 +18403,10 @@
         "shell": {
           "collapsed": "./icons/warm/folders/shell.svg",
           "expanded": "./icons/warm/folders/shellOpen.svg"
+        },
+        "solid": {
+          "collapsed": "./icons/warm/folders/solid.svg",
+          "expanded": "./icons/warm/folders/solidOpen.svg"
         },
         "source": {
           "collapsed": "./icons/warm/folders/source.svg",
@@ -20335,6 +20691,7 @@
         "tsbuildinfo": "json",
         "tscn": "godot-assets",
         "tsql": "database",
+        "tsrx": "tsrx",
         "tsv": "csv",
         "tsx": "react-typescript",
         "tsx.snap": "test-blue",
@@ -20398,6 +20755,12 @@
         },
         "_folder_open": {
           "path": "./icons/warm/_folder_open.svg"
+        },
+        "alpine": {
+          "path": "./icons/warm/frameworks/alpine.svg"
+        },
+        "angular": {
+          "path": "./icons/warm/frameworks/angular.svg"
         },
         "ant": {
           "path": "./icons/warm/tools/ant.svg"
@@ -20486,6 +20849,9 @@
         "drizzle-orm": {
           "path": "./icons/warm/tools/drizzle-orm.svg"
         },
+        "ember": {
+          "path": "./icons/warm/frameworks/ember.svg"
+        },
         "eslint": {
           "path": "./icons/warm/tools/eslint.svg"
         },
@@ -20497,6 +20863,18 @@
         },
         "folder_admin_open": {
           "path": "./icons/warm/folders/adminOpen.svg"
+        },
+        "folder_alpine": {
+          "path": "./icons/warm/folders/alpine.svg"
+        },
+        "folder_alpine_open": {
+          "path": "./icons/warm/folders/alpineOpen.svg"
+        },
+        "folder_angular": {
+          "path": "./icons/warm/folders/angular.svg"
+        },
+        "folder_angular_open": {
+          "path": "./icons/warm/folders/angularOpen.svg"
         },
         "folder_animation": {
           "path": "./icons/warm/folders/animation.svg"
@@ -20708,6 +21086,12 @@
         "folder_effects_open": {
           "path": "./icons/warm/folders/effectsOpen.svg"
         },
+        "folder_ember": {
+          "path": "./icons/warm/folders/ember.svg"
+        },
+        "folder_ember_open": {
+          "path": "./icons/warm/folders/emberOpen.svg"
+        },
         "folder_error": {
           "path": "./icons/warm/folders/error.svg"
         },
@@ -20888,6 +21272,12 @@
         "folder_liquid_open": {
           "path": "./icons/warm/folders/liquidOpen.svg"
         },
+        "folder_lit": {
+          "path": "./icons/warm/folders/lit.svg"
+        },
+        "folder_lit_open": {
+          "path": "./icons/warm/folders/litOpen.svg"
+        },
         "folder_lua": {
           "path": "./icons/warm/folders/lua.svg"
         },
@@ -21020,6 +21410,12 @@
         "folder_powershell_open": {
           "path": "./icons/warm/folders/powershellOpen.svg"
         },
+        "folder_preact": {
+          "path": "./icons/warm/folders/preact.svg"
+        },
+        "folder_preact_open": {
+          "path": "./icons/warm/folders/preactOpen.svg"
+        },
         "folder_prisma": {
           "path": "./icons/warm/folders/prisma.svg"
         },
@@ -21043,6 +21439,12 @@
         },
         "folder_python_open": {
           "path": "./icons/warm/folders/pythonOpen.svg"
+        },
+        "folder_qwik": {
+          "path": "./icons/warm/folders/qwik.svg"
+        },
+        "folder_qwik_open": {
+          "path": "./icons/warm/folders/qwikOpen.svg"
         },
         "folder_react": {
           "path": "./icons/warm/folders/react.svg"
@@ -21080,6 +21482,12 @@
         "folder_rust_open": {
           "path": "./icons/warm/folders/rustOpen.svg"
         },
+        "folder_rxjs": {
+          "path": "./icons/warm/folders/rxjs.svg"
+        },
+        "folder_rxjs_open": {
+          "path": "./icons/warm/folders/rxjsOpen.svg"
+        },
         "folder_scala": {
           "path": "./icons/warm/folders/scala.svg"
         },
@@ -21115,6 +21523,12 @@
         },
         "folder_shell_open": {
           "path": "./icons/warm/folders/shellOpen.svg"
+        },
+        "folder_solid": {
+          "path": "./icons/warm/folders/solid.svg"
+        },
+        "folder_solid_open": {
+          "path": "./icons/warm/folders/solidOpen.svg"
         },
         "folder_source": {
           "path": "./icons/warm/folders/source.svg"
@@ -21353,6 +21767,9 @@
         "liquid": {
           "path": "./icons/warm/languages/liquid.svg"
         },
+        "lit": {
+          "path": "./icons/warm/frameworks/lit.svg"
+        },
         "lock": {
           "path": "./icons/warm/generic/lock.svg"
         },
@@ -21530,6 +21947,9 @@
         "powershell": {
           "path": "./icons/warm/languages/powershell.svg"
         },
+        "preact": {
+          "path": "./icons/warm/frameworks/preact.svg"
+        },
         "prettier": {
           "path": "./icons/warm/tools/prettier.svg"
         },
@@ -21544,6 +21964,9 @@
         },
         "python": {
           "path": "./icons/warm/languages/python.svg"
+        },
+        "qwik": {
+          "path": "./icons/warm/frameworks/qwik.svg"
         },
         "react": {
           "path": "./icons/warm/frameworks/react/react.svg"
@@ -21578,6 +22001,9 @@
         "rust-config": {
           "path": "./icons/warm/languages/rust/config.svg"
         },
+        "rxjs": {
+          "path": "./icons/warm/frameworks/rxjs.svg"
+        },
         "sbt": {
           "path": "./icons/warm/tools/sbt.svg"
         },
@@ -21595,6 +22021,9 @@
         },
         "shell": {
           "path": "./icons/warm/languages/shell.svg"
+        },
+        "solid": {
+          "path": "./icons/warm/frameworks/solid.svg"
         },
         "storybook": {
           "path": "./icons/warm/frameworks/storybook.svg"
@@ -21712,6 +22141,9 @@
         },
         "toml": {
           "path": "./icons/warm/data/toml.svg"
+        },
+        "tsrx": {
+          "path": "./icons/warm/frameworks/tsrx.svg"
         },
         "typescript": {
           "path": "./icons/warm/languages/typescript/typescript.svg"

@@ -98,7 +98,7 @@
           "items": {
             "type": "string"
           },
-          "markdownDescription": "Enabled built-in and custom icon packs. Built-in: `nest` (default) and `tanstack` (opt-in; maps 25 product suffixes across ts/tsx/js/jsx). Later entries override earlier ones on conflicts. Workspace settings replace user settings."
+          "markdownDescription": "Enabled built-in and custom icon packs. Built-in: `nest` (default), `tanstack` (opt-in TanStack product suffix pack), and opt-in framework packs: `react`, `solid`, `qwik`, `preact`, `svelte`, `vue`, `lit`, `alpine`, `angular`, `ember`, `rxjs`, `astro` (map component extensions + folder scopes). Later entries override earlier ones on conflicts. Workspace settings replace user settings."
         },
         "charmed.ico.iconPacks": {
           "type": "object",

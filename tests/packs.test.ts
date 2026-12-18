@@ -100,6 +100,71 @@ assert.equal(
   100,
 );
 
+// Default TSRX mapping is always available, independent of framework packs.
+assert.equal(defaults.associations.fileExtensions.tsrx, "tsrx");
+assert.equal(defaults.associations.languageIds.tsrx, "tsrx");
+assert.equal(defaults.associations.folderNames.solid, "folder_solid");
+
+// Framework packs are opt-in and map JSX/TSX/TSRX plus folder basenames.
+const solid = resolveIconConfig({
+  user: { activeIconPacks: ["nest", "solid"] },
+  workspace: {},
+});
+assert.equal(solid.associations.fileExtensions.jsx, "solid");
+assert.equal(solid.associations.fileExtensions.tsx, "solid");
+assert.equal(solid.associations.fileExtensions.tsrx, "solid");
+assert.equal(solid.associations.languageIds.typescriptreact, "solid");
+assert.equal(solid.associations.folderNames.components, "folder_solid");
+
+const qwik = resolveIconConfig({
+  user: { activeIconPacks: ["qwik"] },
+  workspace: {},
+});
+assert.equal(qwik.associations.fileExtensions.tsx, "qwik");
+assert.equal(qwik.associations.folderNames.qwik, "folder_qwik");
+
+const preact = resolveIconConfig({
+  user: { activeIconPacks: ["preact"] },
+  workspace: {},
+});
+assert.equal(preact.associations.fileExtensions.tsrx, "preact");
+assert.equal(preact.associations.folderNames.components, "folder_preact");
+
+// Angular and RxJS have their own built-in packs.
+const angular = resolveIconConfig({
+  user: { activeIconPacks: ["angular"] },
+  workspace: {},
+});
+assert.equal(angular.associations.fileExtensions["component.ts"], "angular");
+assert.equal(angular.associations.fileExtensions["directive.js"], "angular");
+assert.equal(angular.associations.fileNames["angular.json"], "angular");
+assert.equal(angular.associations.folderNames.components, "folder_angular");
+assert.equal(angular.associations.folderNames.angular, "folder_angular");
+
+const rxjs = resolveIconConfig({
+  user: { activeIconPacks: ["rxjs"] },
+  workspace: {},
+});
+assert.equal(rxjs.associations.folderNames.rxjs, "folder_rxjs");
+assert.equal(rxjs.associations.folderNames.operators, "folder_rxjs");
+
+// Lit opt-in suffixes and Ember extensions/folders.
+const lit = resolveIconConfig({
+  user: { activeIconPacks: ["lit"] },
+  workspace: {},
+});
+assert.equal(lit.associations.fileExtensions["lit.ts"], "lit");
+assert.equal(lit.associations.fileExtensions["lit.tsx"], "lit");
+assert.equal(lit.associations.folderNames.lit, "folder_lit");
+
+const ember = resolveIconConfig({
+  user: { activeIconPacks: ["ember"] },
+  workspace: {},
+});
+assert.equal(ember.associations.fileExtensions.gjs, "ember");
+assert.equal(ember.associations.fileExtensions.hbs, "ember");
+assert.equal(ember.associations.folderNames.ember, "folder_ember");
+
 // Unknown pack and extends cycles report diagnostics without throwing.
 const unknown = resolveIconConfig({ user: { activeIconPacks: ["missing"] }, workspace: {} }, {});
 assert.ok(

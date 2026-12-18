@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **460 manifest icons** (256 folder keys = 128 closed/open
-pairs + 204 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **485 manifest icons** (272 folder keys = 136 closed/open
+pairs + 213 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.12.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -163,6 +163,28 @@ Do not re-add; these are already implemented and pushed.
   `ts`/`tsx`/`js`/`jsx` (100 extension associations) to the matching
   `tanstack-<product>` variants; not default-enabled due generic-name
   collisions. Old removed TanStack asset not reused.
+- **Framework icons and opt-in packs (2026-12-18):** new `frameworks/`
+  icons `solid.svg` (official flat 2-tone blue, same-colour stroke thickening
+  +1.2px effective), `qwik.svg` (official 2-colour cyan/purple, white middle
+  bolt removed), `preact.svg` (official orbit + dot glyph-only, purple,
+  React-width fit), `lit.svg` (official 4-shape flame, teal/blue/darkTeal),
+  `alpine.svg` (official 2-polygon mark with rounded corners,
+  teal/darkTeal), `angular.svg` (official v17+ shield, red token),
+  `ember.svg` (official E glyph-only, red, circle background removed),
+  `rxjs.svg` (official RxJS mark, purple/magenta/white eye), and `tsrx.svg`
+  (official TSRX lettering split into LaTeX-style stacked TS/RX, purple, no
+  tile). New mask-cut folder pairs: `folder_solid`, `folder_qwik`,
+  `folder_preact`, `folder_lit`, `folder_alpine`, `folder_angular`,
+  `folder_ember`, `folder_rxjs`; `folder_react*.svg` redundant clipPath refs
+  cleaned. Default `tauri`? no — default `.tsrx` extension and languageId
+  map to `tsrx`. New built-in opt-in packs (own packs for Angular and
+  RxJS): `react`, `solid`, `qwik`, `preact`, `svelte`, `vue`, `lit`,
+  `alpine`, `angular`, `ember`, `rxjs`, `astro` alongside `nest` (default)
+  and `tanstack` (opt-in, 14 built-in packs total); map component extensions
+  (`jsx`/`tsx`/`tsrx` where applicable), languageIds and folder scopes
+  (`components`, framework folder names; Angular role suffixes/config names;
+  Ember `gjs`/`gts`/`hbs`; Lit opt-in `lit.*` suffixes; RxJS `rxjs`/
+  `operators` folders). Preview-gated 2026-12-18.
 - **SBT (re-approved 2026-12-18 from ab77cc5):** `tools/sbt.svg` (fresh
   official `eed3si9n/sbt-logo` 2017 wordmark, CC BY-SA 4.0; dark red-brown
   #380D09 mapped to `orange` token, same-colour outline for 16px weight);
@@ -219,7 +241,8 @@ Clojure was also removed in that commit and restored at its new path in
 Rather than re-attempt the whole set, pick a small high-value subset with
 exact triggers. Suggested order if approved: **Pug/Stylus**.
 Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, Loki,
-Tempo, TanStack, SBT, and Ant shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
+Tempo, TanStack, SBT, Ant, and the framework icon/pack batch shipped
+2026-12-18; Liquid shipped 2026-12-17; keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.
