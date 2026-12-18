@@ -521,7 +521,9 @@ Wally-style) · Helm (re-approved from 5e1e667: MDI ship’s wheel in
 folder pair and exact folder-name mapping) · 22 more language/tool/data
 folder pairs (2026-12-18: css/html/scss, astro, binary, cmake, csv, docker,
 git, godot, hcl, ini/config languages, prisma, react, svelte, terraform,
-text, toml, vue, workflow, xml, yaml) · Tier-0 association bundles (JVM,
+text, toml, vue, workflow, xml, yaml) · Docker 2026 logo refresh
+(official Moby whale without containers in `teal`; folder pair updated) ·
+Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
