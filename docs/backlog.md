@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **307 manifest icons** (138 folder keys = 69 closed/open
-pairs + 169 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **308 manifest icons** (138 folder keys = 69 closed/open
+pairs + 170 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -114,6 +114,10 @@ Do not re-add; these are already implemented and pushed.
   `_folder_open` frame masked with the same glyph cut) and map folder names
   `renovate`, `.renovate` (moved off `folder_config`). Inspired by
   Catppuccin's folder pair.
+- **Caddy (re-approved 2026-12-18):** `tools/caddy.svg` (simplified
+  Charmed generic lock glyph filled `green`; official 2023 lock+link vector
+  rejected for 16px); exact `Caddyfile` name mapping. Catppuccin has a
+  `folder_caddy`/`folder_caddy_open` reference; folder not shipped.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.
@@ -128,16 +132,16 @@ maintainer explicitly approves a re-attempt.
 
 | Removed icon(s)                                                                                 | Triggers                                                                | Notes / recommendation                               |
 | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------- |
-| NGINX, Caddy                                                                                    | `nginx.conf`, `Caddyfile`                                               | Strong exact enterprise triggers                     |
+| NGINX                                                                                           | `nginx.conf`                                                            | Strong exact enterprise trigger                      |
 | Pug, Stylus                                                                                     | `.pug`, `.styl`                                                         | Extension languages; lower priority                  |
 | SBT                                                                                             | `build.sbt`, `.sbt`                                                     | `.sbt` → `scala` interim is possible without an SVG  |
 | Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested |
 | Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains    |
 
-### Removed in `5e1e667` — 9 assets remain removed
+### Removed in `5e1e667` — 8 assets remain removed
 
 Ant (`build.xml`), Bazel (`BUILD`, `BUILD.bazel`, `MODULE.bazel`,
-`WORKSPACE*`, `.bazelrc`), Caddy (`Caddyfile`), Helm (`Chart.yaml` only),
+`WORKSPACE*`, `.bazelrc`), Helm (`Chart.yaml` only),
 Loki (`loki.yaml/yml`), OpenTelemetry (`otelcol.yaml/yml`,
 `otel-collector.yaml/yml`), Shader (`glsl`, `hlsl`, `wgsl` and related
 extensions), TanStack (`routeTree.gen.ts` only), Tempo (`tempo.yaml/yml`).
@@ -147,9 +151,9 @@ Clojure was also removed in that commit and restored at its new path in
 ### Recommendation (pending maintainer decision)
 
 Rather than re-attempt the whole set, pick a small high-value subset with
-exact triggers. Suggested order if approved: **NGINX/Caddy → Bazel →
+exact triggers. Suggested order if approved: **NGINX → Bazel →
 OpenTelemetry → Helm → Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus**.
-Jenkins, Groovy, and Renovate shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
+Jenkins, Groovy, Renovate, and Caddy shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.
@@ -167,7 +171,7 @@ false-positive risk). `renovate.*` now maps to `renovate` (shipped
 ## 4. Tier 1 remaining — new brand SVGs (only after approval)
 
 All remaining original Tier-1 brands are in §2 (removed by cleanup):
-OpenTelemetry, Helm, Loki, Tempo, NGINX, Caddy,
+OpenTelemetry, Helm, Loki, Tempo, NGINX,
 Bazel, TanStack. Do not draw or re-register any of them until the
 maintainer chooses the subset. Each needs a fresh brief (fidelity mode,
 authoritative source, exact triggers) and the §5 preview gate.

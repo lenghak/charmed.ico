@@ -25,11 +25,11 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **307 manifest icons** (138 folder
-  keys = 69 closed/open pairs + 169 other keys, including `_file`,
+- Verified baseline at time of writing: **308 manifest icons** (138 folder
+  keys = 69 closed/open pairs + 170 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.11.0.
   This includes the re-approved Jest addition, Protobuf file + folder
-  pair, Liquid, Jenkins, Groovy, and Renovate (2026-12-17/18).
+  pair, Liquid, Jenkins, Groovy, Renovate, and Caddy (2026-12-17/18).
   _Always re-verify_ (`git status -sb`, `git log --oneline -3`,
   `bun run check-architecture`) before quoting numbers.
 
@@ -509,17 +509,18 @@ same-colour outline; no folder) · Jenkins (re-approved from #20: exact
 Devicon full official butler + red circle, 12 literal brand hexes preserved
 Wally-style) · Renovate (re-approved from #20: Simple Icons bold
 paint-roller in `teal` + full-glyph `folder_renovate`/`folder_renovate_open`
-pair on `blueFolder`) · Tier-0 association bundles (JVM,
+pair on `blueFolder`) · Caddy (re-approved 2026-12-18: simplified Charmed
+lock glyph filled `green`; official lock+link vector rejected) · Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
 
 Removed as unapproved/withdrawn: 15 assets remain removed from `ab77cc5`
 (#20: Office suite, NGINX, Pug, SBT, Stylus,
-example/moonwave folder pairs) and 9 in `5e1e667` (Ant, Bazel,
-Caddy, Helm, Loki, OTel, Shader, TanStack, Tempo; Clojure was restored in
+example/moonwave folder pairs) and 8 in `5e1e667` (Ant, Bazel,
+Helm, Loki, OTel, Shader, TanStack, Tempo; Clojure was restored in
 `4086418`). Jest and Protobuf were re-attempted through the preview gate
-and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins, Groovy, and Renovate shipped
+and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins, Groovy, Renovate, and Caddy shipped
 2026-12-18. Remaining removed icons are **not** in the active queue until the
 maintainer approves a subset. Kustomize/Pulumi were never
 committed (preview candidates only).

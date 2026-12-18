@@ -24,6 +24,9 @@ export const fileIcons: FileIcons = {
   "c-header": {
     extensions: ["h"],
   },
+  caddy: {
+    names: ["Caddyfile"],
+  },
   "code-of-conduct": {
     names: [
       "code_of_conduct",
