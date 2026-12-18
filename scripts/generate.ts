@@ -6,7 +6,7 @@ import { resolveIconConfig } from "~/features/packs";
 import { IconVariant } from "~/shared/constants";
 import { createTheme } from "~/shared/theme";
 import { listIcons } from "./listIcons";
-import { basePalette, lightPalette, mixHex, softPalette } from "./palettes";
+import { basePalette, lightPalette, softPalette, warmPalette } from "./palettes";
 
 const icons = listIcons();
 const iconPaths = icons.map((icon) => icon.path);
@@ -59,21 +59,11 @@ async function createThemeFiles() {
   }
 }
 
-function createPalette(colorProcessor: (color: string) => string) {
-  return Object.entries(basePalette).reduce<Partial<Palette>>((acc, [key, value]) => {
-    acc[key as keyof Palette] = colorProcessor(value);
-    return acc;
-  }, {});
-}
-
 await Promise.all([
   generateIconVariant(IconVariant.Base, basePalette),
   generateIconVariant(IconVariant.Light, lightPalette),
   generateIconVariant(IconVariant.Soft, softPalette),
-  generateIconVariant(
-    IconVariant.Warm,
-    createPalette((color) => mixHex(color, "#ff4400", 7)),
-  ),
+  generateIconVariant(IconVariant.Warm, warmPalette),
 ]);
 
 await createThemeFiles();
