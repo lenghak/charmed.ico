@@ -2615,6 +2615,8 @@
         "license.md": "license",
         "license.rst": "license",
         "license.txt": "license",
+        "loki.yaml": "loki",
+        "loki.yml": "loki",
         "lombok.config": "config",
         "lpm.lock": "package-lock",
         "lpm.toml": "package-config",
@@ -2750,6 +2752,8 @@
         "tailwind.ts": "tailwind",
         "tarmac-manifest.toml": "roblox-lock",
         "tarmac.toml": "roblox-config",
+        "tempo.yaml": "tempo",
+        "tempo.yml": "tempo",
         "test.lua": "test-blue",
         "test.luau": "test-teal",
         "tests.lua": "test-blue",
@@ -3284,6 +3288,8 @@
         "license.md": "license",
         "license.rst": "license",
         "license.txt": "license",
+        "loki.yaml": "loki",
+        "loki.yml": "loki",
         "lombok.config": "config",
         "lpm.lock": "package-lock",
         "lpm.toml": "package-config",
@@ -3419,6 +3425,8 @@
         "tailwind.ts": "tailwind",
         "tarmac-manifest.toml": "roblox-lock",
         "tarmac.toml": "roblox-config",
+        "tempo.yaml": "tempo",
+        "tempo.yml": "tempo",
         "test.lua": "test-blue",
         "test.luau": "test-teal",
         "tests.lua": "test-blue",
@@ -5004,6 +5012,9 @@
         "lock": {
           "path": "./icons/base/generic/lock.svg"
         },
+        "loki": {
+          "path": "./icons/base/tools/loki.svg"
+        },
         "lua": {
           "path": "./icons/base/languages/lua/lua.svg"
         },
@@ -5252,6 +5263,9 @@
         },
         "tailwind": {
           "path": "./icons/base/frameworks/tailwind.svg"
+        },
+        "tempo": {
+          "path": "./icons/base/tools/tempo.svg"
         },
         "terraform": {
           "path": "./icons/base/tools/terraform.svg"
@@ -7948,6 +7962,8 @@
         "license.md": "license",
         "license.rst": "license",
         "license.txt": "license",
+        "loki.yaml": "loki",
+        "loki.yml": "loki",
         "lombok.config": "config",
         "lpm.lock": "package-lock",
         "lpm.toml": "package-config",
@@ -8083,6 +8099,8 @@
         "tailwind.ts": "tailwind",
         "tarmac-manifest.toml": "roblox-lock",
         "tarmac.toml": "roblox-config",
+        "tempo.yaml": "tempo",
+        "tempo.yml": "tempo",
         "test.lua": "test-blue",
         "test.luau": "test-teal",
         "tests.lua": "test-blue",
@@ -8617,6 +8635,8 @@
         "license.md": "license",
         "license.rst": "license",
         "license.txt": "license",
+        "loki.yaml": "loki",
+        "loki.yml": "loki",
         "lombok.config": "config",
         "lpm.lock": "package-lock",
         "lpm.toml": "package-config",
@@ -8752,6 +8772,8 @@
         "tailwind.ts": "tailwind",
         "tarmac-manifest.toml": "roblox-lock",
         "tarmac.toml": "roblox-config",
+        "tempo.yaml": "tempo",
+        "tempo.yml": "tempo",
         "test.lua": "test-blue",
         "test.luau": "test-teal",
         "tests.lua": "test-blue",
@@ -10337,6 +10359,9 @@
         "lock": {
           "path": "./icons/light/generic/lock.svg"
         },
+        "loki": {
+          "path": "./icons/light/tools/loki.svg"
+        },
         "lua": {
           "path": "./icons/light/languages/lua/lua.svg"
         },
@@ -10585,6 +10610,9 @@
         },
         "tailwind": {
           "path": "./icons/light/frameworks/tailwind.svg"
+        },
+        "tempo": {
+          "path": "./icons/light/tools/tempo.svg"
         },
         "terraform": {
           "path": "./icons/light/tools/terraform.svg"
@@ -13281,6 +13309,8 @@
         "license.md": "license",
         "license.rst": "license",
         "license.txt": "license",
+        "loki.yaml": "loki",
+        "loki.yml": "loki",
         "lombok.config": "config",
         "lpm.lock": "package-lock",
         "lpm.toml": "package-config",
@@ -13416,6 +13446,8 @@
         "tailwind.ts": "tailwind",
         "tarmac-manifest.toml": "roblox-lock",
         "tarmac.toml": "roblox-config",
+        "tempo.yaml": "tempo",
+        "tempo.yml": "tempo",
         "test.lua": "test-blue",
         "test.luau": "test-teal",
         "tests.lua": "test-blue",
@@ -13950,6 +13982,8 @@
         "license.md": "license",
         "license.rst": "license",
         "license.txt": "license",
+        "loki.yaml": "loki",
+        "loki.yml": "loki",
         "lombok.config": "config",
         "lpm.lock": "package-lock",
         "lpm.toml": "package-config",
@@ -14085,6 +14119,8 @@
         "tailwind.ts": "tailwind",
         "tarmac-manifest.toml": "roblox-lock",
         "tarmac.toml": "roblox-config",
+        "tempo.yaml": "tempo",
+        "tempo.yml": "tempo",
         "test.lua": "test-blue",
         "test.luau": "test-teal",
         "tests.lua": "test-blue",
@@ -15670,6 +15706,9 @@
         "lock": {
           "path": "./icons/soft/generic/lock.svg"
         },
+        "loki": {
+          "path": "./icons/soft/tools/loki.svg"
+        },
         "lua": {
           "path": "./icons/soft/languages/lua/lua.svg"
         },
@@ -15918,6 +15957,9 @@
         },
         "tailwind": {
           "path": "./icons/soft/frameworks/tailwind.svg"
+        },
+        "tempo": {
+          "path": "./icons/soft/tools/tempo.svg"
         },
         "terraform": {
           "path": "./icons/soft/tools/terraform.svg"
@@ -18614,6 +18656,8 @@
         "license.md": "license",
         "license.rst": "license",
         "license.txt": "license",
+        "loki.yaml": "loki",
+        "loki.yml": "loki",
         "lombok.config": "config",
         "lpm.lock": "package-lock",
         "lpm.toml": "package-config",
@@ -18749,6 +18793,8 @@
         "tailwind.ts": "tailwind",
         "tarmac-manifest.toml": "roblox-lock",
         "tarmac.toml": "roblox-config",
+        "tempo.yaml": "tempo",
+        "tempo.yml": "tempo",
         "test.lua": "test-blue",
         "test.luau": "test-teal",
         "tests.lua": "test-blue",
@@ -19283,6 +19329,8 @@
         "license.md": "license",
         "license.rst": "license",
         "license.txt": "license",
+        "loki.yaml": "loki",
+        "loki.yml": "loki",
         "lombok.config": "config",
         "lpm.lock": "package-lock",
         "lpm.toml": "package-config",
@@ -19418,6 +19466,8 @@
         "tailwind.ts": "tailwind",
         "tarmac-manifest.toml": "roblox-lock",
         "tarmac.toml": "roblox-config",
+        "tempo.yaml": "tempo",
+        "tempo.yml": "tempo",
         "test.lua": "test-blue",
         "test.luau": "test-teal",
         "tests.lua": "test-blue",
@@ -21003,6 +21053,9 @@
         "lock": {
           "path": "./icons/warm/generic/lock.svg"
         },
+        "loki": {
+          "path": "./icons/warm/tools/loki.svg"
+        },
         "lua": {
           "path": "./icons/warm/languages/lua/lua.svg"
         },
@@ -21251,6 +21304,9 @@
         },
         "tailwind": {
           "path": "./icons/warm/frameworks/tailwind.svg"
+        },
+        "tempo": {
+          "path": "./icons/warm/tools/tempo.svg"
         },
         "terraform": {
           "path": "./icons/warm/tools/terraform.svg"

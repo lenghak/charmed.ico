@@ -2,9 +2,9 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **430 manifest icons** (256 folder keys = 128 closed/open
-pairs + 174 other keys including `_file`, `_folder`, `_folder_open`),
-extension `lenghakhok.charmedico` v0.11.0.
+current repository: **432 manifest icons** (256 folder keys = 128 closed/open
+pairs + 176 other keys including `_file`, `_folder`, `_folder_open`),
+extension `lenghakhok.charmedico` v0.12.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
 `littensy/charmed-icons` (see `docs/icon-design.md` §Provenance for fork
@@ -141,6 +141,15 @@ Do not re-add; these are already implemented and pushed.
   exact `Chart.yaml` name mapping. `folder_helm` / `folder_helm_open`
   shipped: tealFolder body + tealFolderAlt wheel glyph, mask-cut; folder
   name `helm`.
+- **Loki (re-approved 2026-12-18 from 5e1e667):** `tools/loki.svg`
+  (fresh official Grafana Labs `logo-loki.svg` paths flattened to
+  `orangeFolder`; same-colour outline 1.2 in the 48-grid brings 16px ink
+  from 19.6% to 28.8% matching Grafana/Tempo; 14.5px tall); exact names
+  `loki.yaml`, `loki.yml`. Old removed Loki asset not reused.
+- **Tempo (re-approved 2026-12-18 from 5e1e667):** `tools/tempo.svg`
+  (fresh official Grafana Labs `grafana-tempo.svg` single path flattened to
+  `orangeFolder`; 14.5×11.81px, ink 28.8%); exact names `tempo.yaml`,
+  `tempo.yml`. Old removed Tempo asset not reused.
 - **Language-named folder pairs (2026-12-18):** every language mark in
   `icons/languages/` without an exact-name folder now has a mask-cut Charmed
   folder pair and an exact folder-name mapping: assembly, c, clojure, cpp,
@@ -179,20 +188,19 @@ maintainer explicitly approves a re-attempt.
 | Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested |
 | Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains    |
 
-### Removed in `5e1e667` — 5 assets remain removed
+### Removed in `5e1e667` — 3 assets remain removed
 
-Ant (`build.xml`), Loki (`loki.yaml/yml`),
-Shader (`glsl`, `hlsl`, `wgsl` and related
-extensions), TanStack (`routeTree.gen.ts` only), Tempo (`tempo.yaml/yml`).
+Ant (`build.xml`), Shader (`glsl`, `hlsl`, `wgsl` and related
+extensions), TanStack (`routeTree.gen.ts` only).
 Clojure was also removed in that commit and restored at its new path in
-`4086418`.
+`4086418`; Loki and Tempo were re-approved and shipped 2026-12-18 (§1).
 
 ### Recommendation (pending maintainer decision)
 
 Rather than re-attempt the whole set, pick a small high-value subset with
-exact triggers. Suggested order if approved: **Loki/Tempo →
-TanStack/SBT/Ant → Pug/Stylus**. Jenkins, Groovy, Renovate, Caddy, NGINX,
-Bazel, OpenTelemetry, and Helm shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
+exact triggers. Suggested order if approved: **TanStack/SBT/Ant → Pug/Stylus**.
+Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, Loki,
+and Tempo shipped 2026-12-18; Liquid shipped 2026-12-17; keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.
@@ -210,7 +218,6 @@ false-positive risk). `renovate.*` now maps to `renovate` (shipped
 ## 4. Tier 1 remaining — new brand SVGs (only after approval)
 
 All remaining original Tier-1 brands are in §2 (removed by cleanup):
-Loki, Tempo,
 TanStack. Do not draw or re-register any of them until the
 maintainer chooses the subset. Each needs a fresh brief (fidelity mode,
 authoritative source, exact triggers) and the §5 preview gate.
