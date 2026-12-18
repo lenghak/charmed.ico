@@ -25,11 +25,11 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **311 manifest icons** (138 folder
-  keys = 69 closed/open pairs + 173 other keys, including `_file`,
+- Verified baseline at time of writing: **312 manifest icons** (138 folder
+  keys = 69 closed/open pairs + 174 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.11.0.
   This includes the re-approved Jest addition, Protobuf file + folder
-  pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, and OpenTelemetry (2026-12-17/18).
+  pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, and Helm (2026-12-17/18).
   _Always re-verify_ (`git status -sb`, `git log --oneline -3`,
   `bun run check-architecture`) before quoting numbers.
 
@@ -515,16 +515,17 @@ lock glyph filled `green`; official lock+link vector rejected) · NGINX
 original green/white Wally-style) · Bazel (re-approved from 5e1e667: Rounded C
 faceted heart in palette tokens + new `deepGreen` token) · OpenTelemetry
 (re-approved from 5e1e667: exact Devicon telescope, original blue/amber
-Wally-style) · Tier-0 association bundles (JVM,
+Wally-style) · Helm (re-approved from 5e1e667: MDI ship’s wheel in
+`tealFolder`) · Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
 
 Removed as unapproved/withdrawn: 14 assets remain removed from `ab77cc5`
 (#20: Office suite, Pug, SBT, Stylus,
-example/moonwave folder pairs) and 6 in `5e1e667` (Ant, Helm, Loki, Shader,
+example/moonwave folder pairs) and 5 in `5e1e667` (Ant, Loki, Shader,
 TanStack, Tempo; Clojure was restored in `4086418`). Jest and Protobuf were re-attempted through the preview gate
-and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, and OpenTelemetry shipped
+and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, and Helm shipped
 2026-12-18. Remaining removed icons are **not** in the active queue until the
 maintainer approves a subset. Kustomize/Pulumi were never
 committed (preview candidates only).

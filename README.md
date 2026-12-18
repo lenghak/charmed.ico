@@ -100,13 +100,13 @@ added since.
 | **Frontend**                | Vue, Nuxt, shadcn, Storybook, Vitest, Jest, Liquid                                    |
 | **JVM & build tools**       | Kotlin, Java, Gradle, Maven, Clojure, Groovy, Bazel, CMake                            |
 | **Databases**               | Prisma and database-related files                                                     |
-| **DevOps**                  | Docker, Jenkins, Renovate, Caddy, NGINX                                               |
+| **DevOps**                  | Docker, Jenkins, Renovate, Caddy, NGINX, Helm                                         |
 | **Observability**           | Prometheus, Grafana, OpenTelemetry                                                    |
 | **Roblox & Luau**           | Luau, Rojo, Lune, Wally, and the original Charmed collection                          |
 
 Filename-aware too: `nest-cli.json` → NestJS, `kubb.config.ts` → Kubb,
 `schema.prisma` → Prisma, `components.json` → shadcn, `jest.config.ts` →
-Jest, `api.proto` → Protobuf, `theme.liquid` → Liquid, `Main.groovy` → Groovy, `Jenkinsfile` → Jenkins, `renovate.json` → Renovate, `Caddyfile` → Caddy, `nginx.conf` → NGINX, `BUILD.bazel` → Bazel, `otelcol.yaml` → OpenTelemetry, `pom.xml` → Maven.
+Jest, `api.proto` → Protobuf, `theme.liquid` → Liquid, `Main.groovy` → Groovy, `Jenkinsfile` → Jenkins, `renovate.json` → Renovate, `Caddyfile` → Caddy, `nginx.conf` → NGINX, `BUILD.bazel` → Bazel, `otelcol.yaml` → OpenTelemetry, `Chart.yaml` → Helm, `pom.xml` → Maven.
 
 **Details that make a difference**
 
