@@ -18,6 +18,9 @@ export const fileIcons: FileIcons = {
       "astro.config.mts",
     ],
   },
+  bazel: {
+    names: ["BUILD", "BUILD.bazel", "MODULE.bazel", "WORKSPACE", "WORKSPACE.bazel", ".bazelrc"],
+  },
   "bun-lock": {
     names: ["bun.lock", "bun.lockb"],
   },

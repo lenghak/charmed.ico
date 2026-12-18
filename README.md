@@ -98,7 +98,7 @@ added since.
 | **TypeScript & JavaScript** | TypeScript, JavaScript, JSX, TSX, configuration files, and common development tooling |
 | **Backend & APIs**          | NestJS (including per-role icons), Kubb, GraphQL, OpenAPI, Swagger, Protobuf, Nitro   |
 | **Frontend**                | Vue, Nuxt, shadcn, Storybook, Vitest, Jest, Liquid                                    |
-| **JVM & build tools**       | Kotlin, Java, Gradle, Maven, Clojure, Groovy, CMake                                   |
+| **JVM & build tools**       | Kotlin, Java, Gradle, Maven, Clojure, Groovy, Bazel, CMake                            |
 | **Databases**               | Prisma and database-related files                                                     |
 | **DevOps**                  | Docker, Jenkins, Renovate, Caddy, NGINX                                               |
 | **Observability**           | Prometheus, Grafana                                                                   |
@@ -106,7 +106,7 @@ added since.
 
 Filename-aware too: `nest-cli.json` → NestJS, `kubb.config.ts` → Kubb,
 `schema.prisma` → Prisma, `components.json` → shadcn, `jest.config.ts` →
-Jest, `api.proto` → Protobuf, `theme.liquid` → Liquid, `Main.groovy` → Groovy, `Jenkinsfile` → Jenkins, `renovate.json` → Renovate, `Caddyfile` → Caddy, `nginx.conf` → NGINX, `pom.xml` → Maven.
+Jest, `api.proto` → Protobuf, `theme.liquid` → Liquid, `Main.groovy` → Groovy, `Jenkinsfile` → Jenkins, `renovate.json` → Renovate, `Caddyfile` → Caddy, `nginx.conf` → NGINX, `BUILD.bazel` → Bazel, `pom.xml` → Maven.
 
 **Details that make a difference**
 
