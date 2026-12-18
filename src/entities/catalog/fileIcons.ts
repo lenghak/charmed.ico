@@ -1019,6 +1019,9 @@ export const fileIcons: FileIcons = {
   lock: {
     extensions: ["lock"],
   },
+  loki: {
+    names: ["loki.yaml", "loki.yml"],
+  },
   lua: {
     languages: ["lua"],
     extensions: ["lua"],
@@ -1335,6 +1338,9 @@ export const fileIcons: FileIcons = {
       "tailwind.config.cts",
       "tailwind.config.mts",
     ],
+  },
+  tempo: {
+    names: ["tempo.yaml", "tempo.yml"],
   },
   terraform: {
     languages: ["tf"],
