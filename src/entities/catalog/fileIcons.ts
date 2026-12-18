@@ -981,6 +981,9 @@ export const fileIcons: FileIcons = {
   next: {
     names: ["next.config.js", "next.config.mjs", "next.config.ts", "next.config.mts"],
   },
+  nginx: {
+    names: ["nginx.conf"],
+  },
   nim: {
     languages: ["nim", "nimble"],
     extensions: ["nim", "nims", "nimble", "paths"],

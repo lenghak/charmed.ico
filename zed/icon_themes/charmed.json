@@ -2297,6 +2297,7 @@
         "next.config.mjs": "next",
         "next.config.mts": "next",
         "next.config.ts": "next",
+        "nginx.conf": "nginx",
         "nitro.config.cjs": "nitro",
         "nitro.config.cts": "nitro",
         "nitro.config.js": "nitro",
@@ -2894,6 +2895,7 @@
         "next.config.mjs": "next",
         "next.config.mts": "next",
         "next.config.ts": "next",
+        "nginx.conf": "nginx",
         "nitro.config.cjs": "nitro",
         "nitro.config.cts": "nitro",
         "nitro.config.js": "nitro",
@@ -4345,6 +4347,9 @@
         },
         "next": {
           "path": "./icons/base/frameworks/next.svg"
+        },
+        "nginx": {
+          "path": "./icons/base/tools/nginx.svg"
         },
         "nim": {
           "path": "./icons/base/languages/nim.svg"
@@ -6852,6 +6857,7 @@
         "next.config.mjs": "next",
         "next.config.mts": "next",
         "next.config.ts": "next",
+        "nginx.conf": "nginx",
         "nitro.config.cjs": "nitro",
         "nitro.config.cts": "nitro",
         "nitro.config.js": "nitro",
@@ -7449,6 +7455,7 @@
         "next.config.mjs": "next",
         "next.config.mts": "next",
         "next.config.ts": "next",
+        "nginx.conf": "nginx",
         "nitro.config.cjs": "nitro",
         "nitro.config.cts": "nitro",
         "nitro.config.js": "nitro",
@@ -8900,6 +8907,9 @@
         },
         "next": {
           "path": "./icons/light/frameworks/next.svg"
+        },
+        "nginx": {
+          "path": "./icons/light/tools/nginx.svg"
         },
         "nim": {
           "path": "./icons/light/languages/nim.svg"
@@ -11407,6 +11417,7 @@
         "next.config.mjs": "next",
         "next.config.mts": "next",
         "next.config.ts": "next",
+        "nginx.conf": "nginx",
         "nitro.config.cjs": "nitro",
         "nitro.config.cts": "nitro",
         "nitro.config.js": "nitro",
@@ -12004,6 +12015,7 @@
         "next.config.mjs": "next",
         "next.config.mts": "next",
         "next.config.ts": "next",
+        "nginx.conf": "nginx",
         "nitro.config.cjs": "nitro",
         "nitro.config.cts": "nitro",
         "nitro.config.js": "nitro",
@@ -13455,6 +13467,9 @@
         },
         "next": {
           "path": "./icons/soft/frameworks/next.svg"
+        },
+        "nginx": {
+          "path": "./icons/soft/tools/nginx.svg"
         },
         "nim": {
           "path": "./icons/soft/languages/nim.svg"
@@ -15962,6 +15977,7 @@
         "next.config.mjs": "next",
         "next.config.mts": "next",
         "next.config.ts": "next",
+        "nginx.conf": "nginx",
         "nitro.config.cjs": "nitro",
         "nitro.config.cts": "nitro",
         "nitro.config.js": "nitro",
@@ -16559,6 +16575,7 @@
         "next.config.mjs": "next",
         "next.config.mts": "next",
         "next.config.ts": "next",
+        "nginx.conf": "nginx",
         "nitro.config.cjs": "nitro",
         "nitro.config.cts": "nitro",
         "nitro.config.js": "nitro",
@@ -18010,6 +18027,9 @@
         },
         "next": {
           "path": "./icons/warm/frameworks/next.svg"
+        },
+        "nginx": {
+          "path": "./icons/warm/tools/nginx.svg"
         },
         "nim": {
           "path": "./icons/warm/languages/nim.svg"
