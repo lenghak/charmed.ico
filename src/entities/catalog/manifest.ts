@@ -234,6 +234,7 @@ export const iconManifest: Record<string, string> = {
   graphql: "languages/graphql.svg",
   groovy: "languages/groovy.svg",
   hcl: "data/hcl.svg",
+  helm: "tools/helm.svg",
   html: "languages/html.svg",
   image: "generic/image.svg",
   java: "languages/java.svg",

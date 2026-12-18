@@ -2033,6 +2033,7 @@
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
+        "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
@@ -2641,6 +2642,7 @@
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
+        "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
@@ -4205,6 +4207,9 @@
         },
         "hcl": {
           "path": "./icons/base/data/hcl.svg"
+        },
+        "helm": {
+          "path": "./icons/base/tools/helm.svg"
         },
         "html": {
           "path": "./icons/base/languages/html.svg"
@@ -6619,6 +6624,7 @@
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
+        "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
@@ -7227,6 +7233,7 @@
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
+        "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
@@ -8791,6 +8798,9 @@
         },
         "hcl": {
           "path": "./icons/light/data/hcl.svg"
+        },
+        "helm": {
+          "path": "./icons/light/tools/helm.svg"
         },
         "html": {
           "path": "./icons/light/languages/html.svg"
@@ -11205,6 +11215,7 @@
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
+        "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
@@ -11813,6 +11824,7 @@
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
+        "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
@@ -13377,6 +13389,9 @@
         },
         "hcl": {
           "path": "./icons/soft/data/hcl.svg"
+        },
+        "helm": {
+          "path": "./icons/soft/tools/helm.svg"
         },
         "html": {
           "path": "./icons/soft/languages/html.svg"
@@ -15791,6 +15806,7 @@
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
+        "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
@@ -16399,6 +16415,7 @@
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
+        "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
         "WORKSPACE": "bazel",
@@ -17963,6 +17980,9 @@
         },
         "hcl": {
           "path": "./icons/warm/data/hcl.svg"
+        },
+        "helm": {
+          "path": "./icons/warm/tools/helm.svg"
         },
         "html": {
           "path": "./icons/warm/languages/html.svg"
