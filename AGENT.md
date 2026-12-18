@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **432 manifest icons** (256 folder
-  keys = 128 closed/open pairs + 176 other keys, including `_file`,
+- Verified baseline at time of writing: **435 manifest icons** (256 folder
+  keys = 128 closed/open pairs + 179 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.12.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -525,17 +525,20 @@ text, toml, vue, workflow, xml, yaml) · Docker 2026 logo refresh
 (official Moby whale without containers in `teal`; folder pair updated) ·
 Loki and Tempo (re-approved from 5e1e667: fresh official Grafana Labs
 marks in flat `orangeFolder`; Loki same-colour outline for 16px weight) ·
-Tier-0 association bundles (JVM,
+TanStack (fresh Simple Icons emblem in `red`) · SBT (official wordmark in
+`red` with same-colour outline) · Ant (original Charmed ant mascot in `teal`
+matching PHP/Gradle) · Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
 
-Removed as unapproved/withdrawn: 14 assets remain removed from `ab77cc5`
-(#20: Office suite, Pug, SBT, Stylus,
-example/moonwave folder pairs) and 3 in `5e1e667` (Ant, Shader, TanStack;
-Clojure restored in `4086418`, Loki/Tempo shipped 2026-12-18). Jest and Protobuf were re-attempted through the preview gate
-and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, Loki, and Tempo shipped
-2026-12-18. Remaining removed icons are **not** in the active queue until the
+Removed as unapproved/withdrawn: 13 assets remain removed from `ab77cc5`
+(#20: Office suite, Pug, Stylus, example/moonwave folder pairs) and 1 in
+`5e1e667` (Shader; Clojure restored in `4086418`; Loki, Tempo, TanStack, and
+Ant shipped 2026-12-18). Jest and Protobuf were re-attempted through the
+preview gate and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins,
+Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, Loki, Tempo,
+TanStack, SBT, and Ant shipped 2026-12-18. Remaining removed icons are **not** in the active queue until the
 maintainer approves a subset. Kustomize/Pulumi were never
 committed (preview candidates only).
 
