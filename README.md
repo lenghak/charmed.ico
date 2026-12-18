@@ -12,7 +12,7 @@ built for TypeScript, JavaScript, Roblox, JVM, Vue, Nuxt, NestJS, and
 DevOps.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-8bd5ca?style=flat-square)](LICENSE.md)
-[![Version: 0.11.0](https://img.shields.io/badge/version-0.11.0-cba6f7?style=flat-square)](CHANGELOG.md)
+[![Version: 0.13.0](https://img.shields.io/badge/version-0.13.0-cba6f7?style=flat-square)](CHANGELOG.md)
 [![VS Code icon theme](https://img.shields.io/badge/VS_Code-icon_theme-89b4fa?style=flat-square&logo=visualstudiocode&logoColor=white)](#get-started)
 [![Fork of littensy/charmed-icons](https://img.shields.io/badge/fork_of-charmed--icons-f5c2e7?style=flat-square)](https://github.com/littensy/charmed-icons)
 

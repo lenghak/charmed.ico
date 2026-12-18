@@ -8,6 +8,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.13.0](https://github.com/Lenghak/charmed.ico/compare/cfcd79eb54f09dc669a71648f874fa40bd5894fc..v0.13.0) - 2026-12-18
+#### Features
+- refine framework icons and add RxJS variants (#61) - ([e6e754f](https://github.com/Lenghak/charmed.ico/commit/e6e754f0b3794165cc51f9107404ed0ac1984134)) - [@Lenghak](https://github.com/Lenghak)
+- add framework icon packs and TSX/TSRX support (#60) - ([8e8d341](https://github.com/Lenghak/charmed.ico/commit/8e8d341961454dc9912d7940be48dda2259076e0)) - [@Lenghak](https://github.com/Lenghak)
+- add opt-in TanStack suffix icon pack (#59) - ([1762ef3](https://github.com/Lenghak/charmed.ico/commit/1762ef36c2b61bdd17d48c4db4d76f8eedce530f)) - [@Lenghak](https://github.com/Lenghak)
+- add TanStack product variants and color updates (#58) - ([f639672](https://github.com/Lenghak/charmed.ico/commit/f6396720714be224bb52d0163b5407fa8b4e8ef5)) - [@Lenghak](https://github.com/Lenghak)
+- add TanStack, SBT, and Ant icons (#57) - ([8d06903](https://github.com/Lenghak/charmed.ico/commit/8d069033e0a596eddbc43ed7de91c4acd4eba143)) - [@Lenghak](https://github.com/Lenghak)
+- use bare Prometheus torch glyph (#52) - ([5064c20](https://github.com/Lenghak/charmed.ico/commit/5064c202372ba605fbb5062151ced5409237ab25)) - [@Lenghak](https://github.com/Lenghak)
+- add Loki and Tempo icons (#51) - ([c6741bf](https://github.com/Lenghak/charmed.ico/commit/c6741bf03693367e968a4deed3e0b0c7d6777af9)) - [@Lenghak](https://github.com/Lenghak)
+- add hyphenated Docker Compose role names (#50) - ([9e9d7b5](https://github.com/Lenghak/charmed.ico/commit/9e9d7b57f266612049472a2529629adf10069f7b)) - [@Lenghak](https://github.com/Lenghak)
+- update docker icon to 2026 Moby logo (#49) - ([cfcd79e](https://github.com/Lenghak/charmed.ico/commit/cfcd79eb54f09dc669a71648f874fa40bd5894fc)) - [@Lenghak](https://github.com/Lenghak)
+#### Bug Fixes
+- include Preact orbit strokes in folder mask (#62) - ([1ce8ebd](https://github.com/Lenghak/charmed.ico/commit/1ce8ebdc58289399349b78584b3ede22724851a5)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.12.0](https://github.com/Lenghak/charmed.ico/compare/7f7990b5139bbb95a3f6a567149e54f3dafb754a..v0.12.0) - 2026-12-18
 #### Features
 - add remaining language-named folder pairs (#46) - ([4154a81](https://github.com/Lenghak/charmed.ico/commit/4154a8135187329b9c209f5e1b3cce479e0f7824)) - [@Lenghak](https://github.com/Lenghak)

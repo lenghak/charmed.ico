@@ -4,7 +4,7 @@ Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
 current repository: **491 manifest icons** (272 folder keys = 136 closed/open
 pairs + 219 other keys including `_file`, `_folder`, `_folder_open`),
-extension `lenghakhok.charmedico` v0.12.0.
+extension `lenghakhok.charmedico` v0.13.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
 `littensy/charmed-icons` (see `docs/icondesign.md` §Provenance for fork
