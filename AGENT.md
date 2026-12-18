@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **435 manifest icons** (256 folder
-  keys = 128 closed/open pairs + 179 other keys, including `_file`,
+- Verified baseline at time of writing: **460 manifest icons** (256 folder
+  keys = 128 closed/open pairs + 204 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.12.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -525,9 +525,10 @@ text, toml, vue, workflow, xml, yaml) · Docker 2026 logo refresh
 (official Moby whale without containers in `teal`; folder pair updated) ·
 Loki and Tempo (re-approved from 5e1e667: fresh official Grafana Labs
 marks in flat `orangeFolder`; Loki same-colour outline for 16px weight) ·
-TanStack (fresh Simple Icons emblem in `red`) · SBT (official wordmark in
-`red` with same-colour outline) · Ant (original Charmed ant mascot in `teal`
-matching PHP/Gradle) · Tier-0 association bundles (JVM,
+TanStack (fresh Simple Icons emblem in `red` + 25 product color clones from
+official categories) · SBT (official wordmark in `orange` with same-colour
+outline) · Ant (original Charmed ant mascot in `red` following PHP/Gradle
+style) · Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.

@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **435 manifest icons** (256 folder keys = 128 closed/open
-pairs + 179 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **460 manifest icons** (256 folder keys = 128 closed/open
+pairs + 204 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.12.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -150,16 +150,23 @@ Do not re-add; these are already implemented and pushed.
   (fresh official Grafana Labs `grafana-tempo.svg` single path flattened to
   `orangeFolder`; 14.5×11.81px, ink 28.8%); exact names `tempo.yaml`,
   `tempo.yml`. Old removed Tempo asset not reused.
-- **TanStack (re-approved 2026-12-18 from 5e1e667):** `frameworks/tanstack.svg`
-  (fresh current Simple Icons TanStack palm/oval emblem, added 2025 with
-  permission; 14.5px tall, filled `red` token); exact name
-  `routeTree.gen.ts` only. Old removed TanStack asset not reused.
+- **TanStack (re-approved 2026-12-18 from 5e1e667):**
+  `frameworks/tanstack/tanstack.svg` base (fresh current Simple Icons
+  TanStack palm/oval emblem, added 2025 with permission; 14.5px tall, filled
+  `red` token) maps `routeTree.gen.ts` / `routeTree.gen.js`. Added 25 product
+  color clones in `frameworks/tanstack/` (`tanstack-<product>` keys) using
+  official TanStack category colors mapped to Charmed tokens — Framework →
+  `green`, Data & State → `orange`, UI → `teal`, UX/Performance → `yellow`,
+  Tooling → `gray`. Default exact triggers: `tsr.config.json`, `__root.tsx`
+  → `tanstack-router`; `.cta.json` → `tanstack-create-tsrouter-app`; other
+  product keys are available for custom associations/packs. Old removed
+  TanStack asset not reused.
 - **SBT (re-approved 2026-12-18 from ab77cc5):** `tools/sbt.svg` (fresh
   official `eed3si9n/sbt-logo` 2017 wordmark, CC BY-SA 4.0; dark red-brown
-  #380D09 mapped to `red` token, same-colour outline for 16px weight);
+  #380D09 mapped to `orange` token, same-colour outline for 16px weight);
   exact triggers `build.sbt`, `*.sbt` moved off `scala`.
 - **Ant (re-approved 2026-12-18 from 5e1e667):** custom original Charmed ant
-  mascot in `teal` matching the PHP/Gradle solid-mascot family (not the ASF
+  mascot in `red` matching the PHP/Gradle solid-mascot style (not the ASF
   oak-leaf logo); exact trigger `build.xml` only.
 - **Language-named folder pairs (2026-12-18):** every language mark in
   `icons/languages/` without an exact-name folder now has a mask-cut Charmed
@@ -277,11 +284,14 @@ highest false-positive risk (Angular `*.module/service/pipe.ts`…) — reject.
   dependencies/annotations only. `application*.yml` is shared with
   Quarkus/Micronaut/Jakarta (F-risk); at most one Spring leaf icon later if
   tied to exact `application.*` names, accepting that risk.
-- **TanStack per-product icons** (Query/Table/Form/Virtual/Store/Start/
-  Pacer/Ranger/DB/DevTools) — no trigger files; suffixes `*.query.ts`,
-  `*.columns.ts`, `*.form.ts`, `*.mutation.ts`, `*.route.ts` collide with
-  GraphQL/SQL/Next.js conventions (F-high). The umbrella `routeTree.gen.ts`
-  icon was removed in `5e1e667` and is on hold (§2).
+- **TanStack per-product icons** — 25 product color clones now exist as
+  `tanstack-<product>` registry keys (`frameworks/tanstack/*.svg`) using
+  official TanStack category colors; no default suffix triggers are mapped
+  because `*.query.ts`, `*.columns.ts`, `*.form.ts`, `*.mutation.ts`,
+  `*.route.ts` collide with GraphQL/SQL/Next.js conventions (F-high). Only
+  safe exact names map by default: `routeTree.gen.ts`/`.js` → `tanstack`,
+  `tsr.config.json`/`__root.tsx` → `tanstack-router`, `.cta.json` →
+  `tanstack-create-tsrouter-app`.
 - **Trigger-less brands:** Reka UI, Radix UI, Lucide, Iconify, CVA, Pinia
   (file), Vue DevTools, Volar, UnJS/H3/ofetch/Unplugin, OTLP/OpenTracing,
   VictoriaMetrics, OpenObserve, SigNoz, SkyWalking, Micrometer, Actuator,
