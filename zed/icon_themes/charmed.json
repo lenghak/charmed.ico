@@ -443,10 +443,6 @@
           "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
-        ".renovate": {
-          "collapsed": "./icons/base/folders/config.svg",
-          "expanded": "./icons/base/folders/configOpen.svg"
-        },
         ".turbo": {
           "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
@@ -1386,6 +1382,14 @@
         "providers": {
           "collapsed": "./icons/base/folders/provider.svg",
           "expanded": "./icons/base/folders/providerOpen.svg"
+        },
+        "renovate": {
+          "collapsed": "./icons/base/folders/renovate.svg",
+          "expanded": "./icons/base/folders/renovateOpen.svg"
+        },
+        ".renovate": {
+          "collapsed": "./icons/base/folders/renovate.svg",
+          "expanded": "./icons/base/folders/renovateOpen.svg"
         },
         "roblox": {
           "collapsed": "./icons/base/folders/roblox.svg",
@@ -4010,6 +4014,12 @@
         "folder_provider_open": {
           "path": "./icons/base/folders/providerOpen.svg"
         },
+        "folder_renovate": {
+          "path": "./icons/base/folders/renovate.svg"
+        },
+        "folder_renovate_open": {
+          "path": "./icons/base/folders/renovateOpen.svg"
+        },
         "folder_roblox": {
           "path": "./icons/base/folders/roblox.svg"
         },
@@ -4983,10 +4993,6 @@
           "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
-        ".renovate": {
-          "collapsed": "./icons/light/folders/config.svg",
-          "expanded": "./icons/light/folders/configOpen.svg"
-        },
         ".turbo": {
           "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
@@ -5926,6 +5932,14 @@
         "providers": {
           "collapsed": "./icons/light/folders/provider.svg",
           "expanded": "./icons/light/folders/providerOpen.svg"
+        },
+        "renovate": {
+          "collapsed": "./icons/light/folders/renovate.svg",
+          "expanded": "./icons/light/folders/renovateOpen.svg"
+        },
+        ".renovate": {
+          "collapsed": "./icons/light/folders/renovate.svg",
+          "expanded": "./icons/light/folders/renovateOpen.svg"
         },
         "roblox": {
           "collapsed": "./icons/light/folders/roblox.svg",
@@ -8550,6 +8564,12 @@
         "folder_provider_open": {
           "path": "./icons/light/folders/providerOpen.svg"
         },
+        "folder_renovate": {
+          "path": "./icons/light/folders/renovate.svg"
+        },
+        "folder_renovate_open": {
+          "path": "./icons/light/folders/renovateOpen.svg"
+        },
         "folder_roblox": {
           "path": "./icons/light/folders/roblox.svg"
         },
@@ -9523,10 +9543,6 @@
           "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
-        ".renovate": {
-          "collapsed": "./icons/soft/folders/config.svg",
-          "expanded": "./icons/soft/folders/configOpen.svg"
-        },
         ".turbo": {
           "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
@@ -10466,6 +10482,14 @@
         "providers": {
           "collapsed": "./icons/soft/folders/provider.svg",
           "expanded": "./icons/soft/folders/providerOpen.svg"
+        },
+        "renovate": {
+          "collapsed": "./icons/soft/folders/renovate.svg",
+          "expanded": "./icons/soft/folders/renovateOpen.svg"
+        },
+        ".renovate": {
+          "collapsed": "./icons/soft/folders/renovate.svg",
+          "expanded": "./icons/soft/folders/renovateOpen.svg"
         },
         "roblox": {
           "collapsed": "./icons/soft/folders/roblox.svg",
@@ -13090,6 +13114,12 @@
         "folder_provider_open": {
           "path": "./icons/soft/folders/providerOpen.svg"
         },
+        "folder_renovate": {
+          "path": "./icons/soft/folders/renovate.svg"
+        },
+        "folder_renovate_open": {
+          "path": "./icons/soft/folders/renovateOpen.svg"
+        },
         "folder_roblox": {
           "path": "./icons/soft/folders/roblox.svg"
         },
@@ -14063,10 +14093,6 @@
           "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
-        ".renovate": {
-          "collapsed": "./icons/warm/folders/config.svg",
-          "expanded": "./icons/warm/folders/configOpen.svg"
-        },
         ".turbo": {
           "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
@@ -15006,6 +15032,14 @@
         "providers": {
           "collapsed": "./icons/warm/folders/provider.svg",
           "expanded": "./icons/warm/folders/providerOpen.svg"
+        },
+        "renovate": {
+          "collapsed": "./icons/warm/folders/renovate.svg",
+          "expanded": "./icons/warm/folders/renovateOpen.svg"
+        },
+        ".renovate": {
+          "collapsed": "./icons/warm/folders/renovate.svg",
+          "expanded": "./icons/warm/folders/renovateOpen.svg"
         },
         "roblox": {
           "collapsed": "./icons/warm/folders/roblox.svg",
@@ -17629,6 +17663,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/warm/folders/providerOpen.svg"
+        },
+        "folder_renovate": {
+          "path": "./icons/warm/folders/renovate.svg"
+        },
+        "folder_renovate_open": {
+          "path": "./icons/warm/folders/renovateOpen.svg"
         },
         "folder_roblox": {
           "path": "./icons/warm/folders/roblox.svg"
