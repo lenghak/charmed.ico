@@ -194,7 +194,7 @@ and suggested associations.
 
 Before contributing, review the
 [Contributing Guidelines](CONTRIBUTING.md),
-[icon design guide](docs/icon-design.md),
+[icon design guide](docs/icondesign.md),
 [backlog](docs/backlog.md), and
 [Security Policy](SECURITY.md).
 
@@ -204,7 +204,7 @@ Fork of [littensy/charmed-icons](https://github.com/littensy/charmed-icons),
 itself inspired by [Catppuccin Icons](https://github.com/catppuccin/vscode-icons)
 and the Monospace Theme; original attribution and MIT license retained.
 Fork additions are AI-assisted and human-reviewed — see
-[`AGENT.md`](AGENT.md) and [`docs/icon-design.md`](docs/icon-design.md).
+[`AGENT.md`](AGENT.md) and [`docs/icondesign.md`](docs/icondesign.md).
 Upstream `littensy` releases are not releases of this fork.
 
 ---

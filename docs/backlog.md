@@ -7,14 +7,14 @@ pairs + 176 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.12.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
-`littensy/charmed-icons` (see `docs/icon-design.md` §Provenance for fork
+`littensy/charmed-icons` (see `docs/icondesign.md` §Provenance for fork
 lineage, the agent skills used, and the AI-assistance disclosure). This
 audit was originally produced by parallel AI subagents against the icon
 inventory and association engine, and was reconciled on 2026-12-17 with the
 semantic catalog slicing, scoped icon packs/custom icons, the removal of
 unapproved/withdrawn icons in `ab77cc5` (#20) and `5e1e667`, and the
 re-approved Jest addition. Every tier below still requires the §5 visual
-preview gate in `docs/icon-design.md` before implementation.
+preview gate in `docs/icondesign.md` before implementation.
 
 This replaces the raw ~297-candidate proposal with what is actually
 implementable. Most candidates collapse to association-only changes or are
@@ -45,7 +45,7 @@ maps; they do not add path matching.
 - New SVGs need a semantic-slice asset path + a `manifest.ts` entry +
   associations in `fileIcons.ts`/`folderIcons.ts` (keep-sorted) and must
   pass `bun run check-icons` (16×16, `basePalette` hexes only — see
-  `docs/icon-design.md`), `check-architecture`, `check-duplicates`,
+  `docs/icondesign.md`), `check-architecture`, `check-duplicates`,
   `check-packs`, and `typecheck`. Framework-scoped mappings go in a pack
   (`src/features/packs/builtins`, `docs/packs.md`).
 

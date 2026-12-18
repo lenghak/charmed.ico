@@ -3,7 +3,7 @@ import process from "node:process";
 import { listIcons } from "../listIcons";
 import { basePalette } from "../palettes";
 
-// Technical validation for icons/**/*.svg (grouped by folder). Design rules live in docs/icon-design.md;
+// Technical validation for icons/**/*.svg (grouped by folder). Design rules live in docs/icondesign.md;
 // this script only enforces machine-checkable structure/colour rules.
 // Errors fail the check; warnings flag complexity for human review.
 
