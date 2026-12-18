@@ -62,6 +62,23 @@ Built-in `nest` pack is enabled by default to preserve existing role suffix
 mappings (`*.controller.ts`, `*.service.ts`, etc.). Set `[]` to disable
 all packs, or a workspace-specific list to scope packs to a project.
 
+Built-in `tanstack` pack is **opt-in** and maps all 25 TanStack product
+suffixes (`ai`, `charts`, `cli`, `config`, `create-tsrouter-app`, `db`,
+`devtools`, `form`, `highlight`, `hotkeys`, `intent`, `markdown`, `mcp`,
+`oracles`, `pacer`, `query`, `ranger`, `react-charts`, `redact`, `router`,
+`start`, `store`, `table`, `virtual`, `workflow`) across
+`ts`/`tsx`/`js`/`jsx` to their `tanstack-<product>` color variants — 100
+suffix associations (e.g. `*.query.tsx`, `*.table.jsx`). Because generic
+names such as `config.ts`, `store.ts`, `query.ts`, and `table.tsx` can
+collide with other conventions, enable it explicitly (ideally scoped to a
+workspace):
+
+```jsonc
+{
+  "charmed.ico.activeIconPacks": ["nest", "tanstack"],
+}
+```
+
 ### `charmed.ico.iconPacks`
 
 Define custom packs or override built-in packs. Packs can extend another

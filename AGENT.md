@@ -526,7 +526,7 @@ text, toml, vue, workflow, xml, yaml) · Docker 2026 logo refresh
 Loki and Tempo (re-approved from 5e1e667: fresh official Grafana Labs
 marks in flat `orangeFolder`; Loki same-colour outline for 16px weight) ·
 TanStack (fresh Simple Icons emblem in `red` + 25 product color clones from
-official categories) · SBT (official wordmark in `orange` with same-colour
+official categories + opt-in `tanstack` pack mapping 100 `<product>.{ts,tsx,js,jsx}` suffixes) · SBT (official wordmark in `orange` with same-colour
 outline) · Ant (original Charmed ant mascot in `red` following PHP/Gradle
 style) · Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
