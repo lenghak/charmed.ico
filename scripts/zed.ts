@@ -78,7 +78,7 @@ for (const variant of variants) {
     const content = await readFile(join("icons", icon.path), "utf-8");
     const target = join("zed", "icons", variant.dir, icon.path);
     await mkdir(dirname(target), { recursive: true });
-    await writeFile(target, replaceSvgColors(content, variant.palette, icon.path), "utf-8");
+    await writeFile(target, replaceSvgColors(content, variant.palette), "utf-8");
   }
 }
 

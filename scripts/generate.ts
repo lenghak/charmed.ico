@@ -16,7 +16,7 @@ async function applyPalette(variant: IconVariant, palette: Partial<Palette>) {
   return Promise.all(
     iconPaths.map(async (path) => {
       const content = await readFile(join("dist", "themes", variant, "icons", path), "utf-8");
-      const modified = replaceSvgColors(content, palette, path);
+      const modified = replaceSvgColors(content, palette);
 
       await writeFile(join("dist", "themes", variant, "icons", path), modified, "utf-8");
     }),

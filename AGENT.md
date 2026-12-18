@@ -91,7 +91,7 @@ path. A Chromium-based browser is required for `bun run preview` (set
 
 - **Canvas:** `viewBox="0 0 16 16"`, `width`/`height` 16, root `fill="none"`.
 - **Palette:** every fill/stroke is a `basePalette` hex from
-  `scripts/palettes.ts` (37 tokens, 35 unique values). New hue = new token
+  `scripts/palettes.ts` (37 tokens, 36 unique values). New hue = new token
   first, so all 4 variants remap. Literal `black`/`white` only deliberately
   (checker warns; they don't remap). Sole non-palette exceptions:
   `wally*` (see registry in docs).
