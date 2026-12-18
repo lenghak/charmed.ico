@@ -240,6 +240,10 @@ export const fileIcons: FileIcons = {
       "fixture.mjs",
     ],
   },
+  tsrx: {
+    languages: ["tsrx"],
+    extensions: ["tsrx"],
+  },
   "typescript-config": {
     extensions: ["tsconfig.json"],
     names: [

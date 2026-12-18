@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **460 manifest icons** (256 folder
-  keys = 128 closed/open pairs + 204 other keys, including `_file`,
+- Verified baseline at time of writing: **485 manifest icons** (272 folder
+  keys = 136 closed/open pairs + 213 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.12.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -528,7 +528,14 @@ marks in flat `orangeFolder`; Loki same-colour outline for 16px weight) ·
 TanStack (fresh Simple Icons emblem in `red` + 25 product color clones from
 official categories + opt-in `tanstack` pack mapping 100 `<product>.{ts,tsx,js,jsx}` suffixes) · SBT (official wordmark in `orange` with same-colour
 outline) · Ant (original Charmed ant mascot in `red` following PHP/Gradle
-style) · Tier-0 association bundles (JVM,
+style) · Framework packs (2026-12-18: new `solid`, `qwik`, `preact`, `lit`,
+`alpine`, `angular`, `ember`, `rxjs`, `tsrx` file icons + `folder_solid`/
+`qwik`/`preact`/`lit`/`alpine`/`angular`/`ember`/`rxjs` mask-cut pairs;
+default `.tsrx` → `tsrx`; 12 opt-in framework packs `react`, `solid`,
+`qwik`, `preact`, `svelte`, `vue`, `lit`, `alpine`, `angular`, `ember`,
+`rxjs`, `astro` mapping component extensions + folder scopes; `folder_react`
+redundant clipPath refs cleaned; 14 built-in packs total, default `[nest]`) ·
+Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
@@ -539,7 +546,7 @@ Removed as unapproved/withdrawn: 13 assets remain removed from `ab77cc5`
 Ant shipped 2026-12-18). Jest and Protobuf were re-attempted through the
 preview gate and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins,
 Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, Loki, Tempo,
-TanStack, SBT, and Ant shipped 2026-12-18. Remaining removed icons are **not** in the active queue until the
+TanStack, SBT, Ant, and the framework pack batch shipped 2026-12-18. Remaining removed icons are **not** in the active queue until the
 maintainer approves a subset. Kustomize/Pulumi were never
 committed (preview candidates only).
 
