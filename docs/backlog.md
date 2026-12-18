@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **303 manifest icons** (136 folder keys = 68 closed/open
-pairs + 167 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **304 manifest icons** (136 folder keys = 68 closed/open
+pairs + 168 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.11.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -69,7 +69,7 @@ Do not re-add; these are already implemented and pushed.
   `.tofu`/`.tofuvars` → `terraform`; drizzle config `.mts/.cts/.mjs/.cjs`;
   config `.cts`/`.mts`; mock/fixture suffixes; tsconfig name enumerations;
   `.sbt`/`build.sbt` → `scala`; `libs.versions.toml` → `package-config`;
-  `lombok.config` → `config`; `Jenkinsfile` → `workflow` (interim).
+  `lombok.config` → `config`; `Jenkinsfile` → `jenkins` (brand shipped 2026-12-18, §1).
   `histoire.config.*` is intentionally **not** mapped (separate product —
   Storybook exception).
 - **Tier-1 brand SVGs:** NestJS (base + role clones in the default-enabled
@@ -100,6 +100,11 @@ Do not re-add; these are already implemented and pushed.
   `.groovy`/`.gvy`/`.gy`/`.gsh` extensions and `groovy` languageId. No
   dedicated Groovy folder icon exists in upstream or the major icon themes
   (vscode-icons, Material, Catppuccin), so no folder pair is added.
+- **Jenkins (re-approved 2026-12-18 from #20):** `tools/jenkins.svg`
+  (exact Devicon full official butler + red circle + cup artwork, 12 literal
+  brand hexes preserved Wally-style so it renders identically across all
+  variants); `Jenkinsfile` exact-name mapping moved off the interim
+  `workflow` icon.
 - **Foundation:** Biome, GraphQL, Nitro, Storybook retained; `folder_game`
   mask-cut pair; semantic catalog slicing, manifest, scoped icon packs and
   custom icons, architecture/pack checks and tests.
@@ -111,11 +116,10 @@ The following icons were removed as unapproved/withdrawn and currently have
 which falls back to `config`). They stay out of the active queue unless the
 maintainer explicitly approves a re-attempt.
 
-### Removed in `ab77cc5` (#20) — 17 assets remain removed
+### Removed in `ab77cc5` (#20) — 16 assets remain removed
 
 | Removed icon(s)                                                                                 | Triggers                                                                | Notes / recommendation                               |
 | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------- |
-| Jenkins                                                                                         | `Jenkinsfile`                                                           | Exact trigger; strong re-attempt candidate           |
 | Renovate                                                                                        | `renovate.json`, `renovate.json5`, `renovate.config.*`                  | Exact trigger; currently falls back to `config`      |
 | NGINX, Caddy                                                                                    | `nginx.conf`, `Caddyfile`                                               | Strong exact enterprise triggers                     |
 | Pug, Stylus                                                                                     | `.pug`, `.styl`                                                         | Extension languages; lower priority                  |
@@ -136,9 +140,9 @@ Clojure was also removed in that commit and restored at its new path in
 ### Recommendation (pending maintainer decision)
 
 Rather than re-attempt the whole set, pick a small high-value subset with
-exact triggers. Suggested order if approved: **Jenkins →
-Renovate → NGINX/Caddy → Bazel → OpenTelemetry → Helm →
-Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus**. Groovy shipped 2026-12-18 and Liquid shipped 2026-12-17; keep Office,
+exact triggers. Suggested order if approved: **Renovate →
+NGINX/Caddy → Bazel → OpenTelemetry → Helm →
+Loki/Tempo → TanStack/SBT/Ant → Pug/Stylus**. Jenkins and Groovy shipped 2026-12-18 and Liquid shipped 2026-12-17; keep Office,
 Shader, and the two remaining folder pairs removed unless explicitly
 requested. Each approved icon goes through the full §5 visual gate one at a
 time.
@@ -147,8 +151,8 @@ time.
 
 All original Tier-0 association-only items are shipped (§1). The final
 bundle added `.sbt`/`build.sbt` → `scala`, `libs.versions.toml` →
-`package-config`, `lombok.config` → `config`, and `Jenkinsfile` →
-`workflow` (interim while the removed Jenkins brand stays out).
+`package-config`, and `lombok.config` → `config`. `Jenkinsfile` now maps to
+`jenkins` after the brand re-approval (2026-12-18).
 `application*.yml` stays unbranded (shared with Quarkus/Micronaut/Jakarta —
 false-positive risk). `renovate.*` already falls back to `config` via exact
 names.
@@ -156,7 +160,7 @@ names.
 ## 4. Tier 1 remaining — new brand SVGs (only after approval)
 
 All remaining original Tier-1 brands are in §2 (removed by cleanup):
-Jenkins, Renovate, OpenTelemetry, Helm, Loki, Tempo, NGINX, Caddy,
+Renovate, OpenTelemetry, Helm, Loki, Tempo, NGINX, Caddy,
 Bazel, TanStack. Do not draw or re-register any of them until the
 maintainer chooses the subset. Each needs a fresh brief (fidelity mode,
 authoritative source, exact triggers) and the §5 preview gate.

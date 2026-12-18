@@ -10,7 +10,11 @@ import { basePalette } from "../palettes";
 const paletteHexes = new Set(Object.values(basePalette).map((value) => value.toLowerCase()));
 
 // Documented exceptions: non-palette hexes that render identically in all variants.
-const NON_PALETTE_EXCEPTIONS = new Set(["tools/wally/wally.svg", "tools/wally/lock.svg"]);
+const NON_PALETTE_EXCEPTIONS = new Set([
+  "tools/wally/wally.svg",
+  "tools/wally/lock.svg",
+  "tools/jenkins.svg",
+]);
 
 const ALLOWED_ELEMENTS = new Set([
   "svg",

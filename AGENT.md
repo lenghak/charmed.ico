@@ -25,11 +25,11 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **303 manifest icons** (136 folder
-  keys = 68 closed/open pairs + 167 other keys, including `_file`,
+- Verified baseline at time of writing: **304 manifest icons** (136 folder
+  keys = 68 closed/open pairs + 168 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.11.0.
   This includes the re-approved Jest addition, Protobuf file + folder
-  pair, Liquid, and Groovy (2026-12-17/18).
+  pair, Liquid, Jenkins, and Groovy (2026-12-17/18).
   _Always re-verify_ (`git status -sb`, `git log --oneline -3`,
   `bun run check-architecture`) before quoting numbers.
 
@@ -505,26 +505,28 @@ split-chevron original, palette-mapped, 14px fit + full-glyph
 `folder_proto` pair on `grayFolder`) · Liquid (re-approved from #116:
 Material drop silhouette in `blue` with mask-carved highlight) · Groovy
 (re-approved from #20: Material stylized-G mark in `teal`, bolded with
-same-colour outline; no folder) · Tier-0 association bundles (JVM,
+same-colour outline; no folder) · Jenkins (re-approved from #20: exact
+Devicon full official butler + red circle, 12 literal brand hexes preserved
+Wally-style) · Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
 
-Removed as unapproved/withdrawn: 17 assets remain removed from `ab77cc5`
-(#20: Office suite, Jenkins, NGINX, Pug, Renovate, SBT, Stylus,
+Removed as unapproved/withdrawn: 16 assets remain removed from `ab77cc5`
+(#20: Office suite, NGINX, Pug, Renovate, SBT, Stylus,
 example/moonwave folder pairs) and 9 in `5e1e667` (Ant, Bazel,
 Caddy, Helm, Loki, OTel, Shader, TanStack, Tempo; Clojure was restored in
 `4086418`). Jest and Protobuf were re-attempted through the preview gate
-and shipped 2026-12-17; Liquid shipped 2026-12-17 and Groovy shipped
-2026-12-18. Remaining removed icons are **not** in the active
-queue until the maintainer approves a subset. Kustomize/Pulumi were never
+and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins and Groovy shipped
+2026-12-18. Remaining removed icons are **not** in the active queue until the
+maintainer approves a subset. Kustomize/Pulumi were never
 committed (preview candidates only).
 
 Next, per `docs/backlog.md`: maintainer decides which remaining removed
 brands (if any) to re-attempt, then approved Tier-1 brands one at a time
 through the preview gate. Tier-0 association leftovers shipped 2026-12-17
 (`.sbt`/`build.sbt` → scala, `libs.versions.toml` → package-config,
-`lombok.config` → config, `Jenkinsfile` → workflow interim). Deferred/
+`lombok.config` → config). Deferred/
 rejected items and engine impossibilities stay in the backlog; do not
 resurrect rejected suffix/path branding without an explicit maintainer
 decision recorded in `docs/icon-design.md`.

@@ -100,13 +100,14 @@ added since.
 | **Frontend**                | Vue, Nuxt, shadcn, Storybook, Vitest, Jest, Liquid                                    |
 | **JVM & build tools**       | Kotlin, Java, Gradle, Maven, Clojure, Groovy, CMake                                   |
 | **Databases**               | Prisma and database-related files                                                     |
-| **DevOps**                  | Docker                                                                                |
+| **DevOps**                  | Docker, Jenkins                                                                       |
 | **Observability**           | Prometheus, Grafana                                                                   |
 | **Roblox & Luau**           | Luau, Rojo, Lune, Wally, and the original Charmed collection                          |
 
 Filename-aware too: `nest-cli.json` → NestJS, `kubb.config.ts` → Kubb,
 `schema.prisma` → Prisma, `components.json` → shadcn, `jest.config.ts` →
-Jest, `api.proto` → Protobuf, `theme.liquid` → Liquid, `Main.groovy` → Groovy, `pom.xml` → Maven.
+Jest, `api.proto` → Protobuf, `theme.liquid` → Liquid, `Main.groovy` → Groovy, `Jenkinsfile` → Jenkins,
+`pom.xml` → Maven.
 
 **Details that make a difference**
 

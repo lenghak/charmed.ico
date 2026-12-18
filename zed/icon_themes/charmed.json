@@ -2025,7 +2025,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
-        "Jenkinsfile": "workflow",
+        "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -2621,7 +2621,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
-        "Jenkinsfile": "workflow",
+        "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -4180,6 +4180,9 @@
         },
         "javascript-config": {
           "path": "./icons/base/languages/javascript/config.svg"
+        },
+        "jenkins": {
+          "path": "./icons/base/tools/jenkins.svg"
         },
         "jest": {
           "path": "./icons/base/tools/jest.svg"
@@ -6559,7 +6562,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
-        "Jenkinsfile": "workflow",
+        "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -7155,7 +7158,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
-        "Jenkinsfile": "workflow",
+        "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -8714,6 +8717,9 @@
         },
         "javascript-config": {
           "path": "./icons/light/languages/javascript/config.svg"
+        },
+        "jenkins": {
+          "path": "./icons/light/tools/jenkins.svg"
         },
         "jest": {
           "path": "./icons/light/tools/jest.svg"
@@ -11093,7 +11099,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
-        "Jenkinsfile": "workflow",
+        "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -11689,7 +11695,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
-        "Jenkinsfile": "workflow",
+        "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -13248,6 +13254,9 @@
         },
         "javascript-config": {
           "path": "./icons/soft/languages/javascript/config.svg"
+        },
+        "jenkins": {
+          "path": "./icons/soft/tools/jenkins.svg"
         },
         "jest": {
           "path": "./icons/soft/tools/jest.svg"
@@ -15627,7 +15636,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
-        "Jenkinsfile": "workflow",
+        "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -16223,7 +16232,7 @@
         ".yarnrc.yml": "yarn",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
-        "Jenkinsfile": "workflow",
+        "Jenkinsfile": "jenkins",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -17782,6 +17791,9 @@
         },
         "javascript-config": {
           "path": "./icons/warm/languages/javascript/config.svg"
+        },
+        "jenkins": {
+          "path": "./icons/warm/tools/jenkins.svg"
         },
         "jest": {
           "path": "./icons/warm/tools/jest.svg"
