@@ -5,7 +5,7 @@ import process from "node:process";
 import { folderIcons } from "~/entities/catalog/folderIcons";
 import { resolveIconConfig } from "~/features/packs";
 import { listIcons } from "./listIcons";
-import { basePalette, lightPalette, mixHex, softPalette } from "./palettes";
+import { basePalette, lightPalette, softPalette, warmPalette } from "./palettes";
 
 // Generate the Zed icon theme extension under zed/ from the same sources
 // as the VS Code theme: icons/**/*.svg grouped by folder, the file/folder
@@ -24,23 +24,11 @@ function replaceSvgColors(content: string, palette: Partial<Palette>): string {
   return content;
 }
 
-function createPalette(colorProcessor: (color: string) => string): Partial<Palette> {
-  return Object.entries(basePalette).reduce<Partial<Palette>>((acc, [key, value]) => {
-    acc[key as keyof Palette] = colorProcessor(value);
-    return acc;
-  }, {});
-}
-
 const variants = [
   { name: "Charmed", appearance: "dark", dir: "base", palette: basePalette as Partial<Palette> },
   { name: "Charmed Light", appearance: "light", dir: "light", palette: lightPalette },
   { name: "Charmed Soft", appearance: "dark", dir: "soft", palette: softPalette },
-  {
-    name: "Charmed Warm",
-    appearance: "dark",
-    dir: "warm",
-    palette: createPalette((color) => mixHex(color, "#ff4400", 7)),
-  },
+  { name: "Charmed Warm", appearance: "dark", dir: "warm", palette: warmPalette },
 ] as const;
 
 const icons = listIcons();

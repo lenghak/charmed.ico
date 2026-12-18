@@ -164,9 +164,10 @@ Do not re-add; these are already implemented and pushed.
   `tanstack-<product>` variants; not default-enabled due generic-name
   collisions. Old removed TanStack asset not reused.
 - **Framework icons and opt-in packs (2026-12-18):** new `frameworks/`
-  icons `solid.svg` (official flat 2-tone blue with official dark/light colour
-  adaptation through new `ice` palette token — near-white on dark palettes,
-  dark blue on Light; same-colour stroke thickening +1.2px effective),
+  icons `solid.svg` (official flat 2-tone blue; exactly two official colourways
+  via `solidPrimary`/`solidSecondary` — official flat-dark `#0AA0EF`/`#FFFFFF`
+  on Base/Soft/Warm and official flat-light `#008EDC`/`#0A4593` on Light;
+  same-colour stroke thickening +1.2px effective),
   `qwik.svg` (official cyan/purple + literal white lightning bolt restored),
   `preact.svg` (official orbit + dot glyph-only, purple, rebuilt with uniform
   1.5px house strokes), `lit.svg` (official 4-shape flame,

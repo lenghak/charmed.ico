@@ -27,7 +27,6 @@ export const basePalette = {
   grayFolder: "#7E7E92",
   grayFolderAlt: "#BEBED1",
   green: "#84D877",
-  ice: "#AEC0DA",
   magenta: "#F269A4",
   magentaFolder: "#FF519C",
   magentaFolderAlt: "#FF8CC7",
@@ -46,6 +45,8 @@ export const basePalette = {
   seafoam: "#41C09C",
   seafoamFolder: "#0CB081",
   seafoamFolderAlt: "#7FD2BB",
+  solidPrimary: "#0AA0EF",
+  solidSecondary: "#FFFFFF",
   teal: "#5CBAFD",
   tealFolder: "#30A6F9",
   tealFolderAlt: "#83C2FE",
@@ -61,7 +62,6 @@ export const lightPalette: Partial<Palette> = {
   blueFolderAlt: "#2961C9",
   grayFolderAlt: "#6A6A7D",
   green: "#59b557",
-  ice: "#2A5EAE",
   magenta: "#E8488D",
   magentaFolderAlt: "#DE378D",
   nodeFolderAlt: "#61BA5E",
@@ -75,6 +75,8 @@ export const lightPalette: Partial<Palette> = {
   redFolderAlt: "#DE3654",
   seafoam: "#24BC91",
   seafoamFolderAlt: "#068E70",
+  solidPrimary: "#008EDC",
+  solidSecondary: "#0A4593",
   teal: "#3aa1e8",
   tealFolderAlt: "#1880E0",
   white: "#606074",
@@ -108,10 +110,23 @@ export const softPalette: Partial<Palette> = {
   seafoam: "#5CCFAE",
   seafoamFolder: "#3CB794",
   seafoamFolderAlt: "#96E4CE",
+  solidPrimary: "#0AA0EF",
+  solidSecondary: "#FFFFFF",
   teal: "#66AFE3",
   tealFolder: "#4EABEE",
   tealFolderAlt: "#90C9FF",
   yellow: "#FFB55D",
   yellowFolder: "#F9A04D",
   yellowFolderAlt: "#FFCB8D",
+};
+
+const warmBasePalette = Object.fromEntries(
+  Object.entries(basePalette).map(([key, value]) => [key, mixHex(value, "#ff4400", 7)]),
+) as Partial<Palette>;
+
+// Solid keeps the official dark colours across every dark theme.
+export const warmPalette: Partial<Palette> = {
+  ...warmBasePalette,
+  solidPrimary: basePalette.solidPrimary,
+  solidSecondary: basePalette.solidSecondary,
 };
