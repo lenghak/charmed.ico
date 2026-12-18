@@ -276,6 +276,7 @@ export const iconManifest: Record<string, string> = {
   python: "languages/python.svg",
   react: "frameworks/react/react.svg",
   readme: "meta/readme.svg",
+  renovate: "tools/renovate.svg",
   roblox: "platforms/roblox/roblox.svg",
   ruby: "languages/ruby.svg",
   rust: "languages/rust/rust.svg",

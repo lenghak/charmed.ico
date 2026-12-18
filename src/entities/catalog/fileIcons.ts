@@ -462,14 +462,6 @@ export const fileIcons: FileIcons = {
       ".huskyrc.yml",
       "lest.toml",
       "lombok.config",
-      "renovate.json",
-      "renovate.json5",
-      "renovate.config.ts",
-      "renovate.config.js",
-      "renovate.config.mjs",
-      "renovate.config.cts",
-      "renovate.config.mts",
-      "renovate.config.cjs",
     ],
   },
   cpp: {
@@ -1151,6 +1143,18 @@ export const fileIcons: FileIcons = {
   },
   readme: {
     names: ["readme.md", "readme.rst", "readme.txt", "readme"],
+  },
+  renovate: {
+    names: [
+      "renovate.json",
+      "renovate.json5",
+      "renovate.config.ts",
+      "renovate.config.js",
+      "renovate.config.mjs",
+      "renovate.config.cts",
+      "renovate.config.mts",
+      "renovate.config.cjs",
+    ],
   },
   roblox: {
     extensions: ["rbxl", "rbxlx"],
