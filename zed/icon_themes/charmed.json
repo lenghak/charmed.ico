@@ -1882,6 +1882,7 @@
       },
       "file_stems": {
         "._sc_": "godot-assets",
+        ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
         ".commitlint.yaml": "config",
@@ -2027,10 +2028,15 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "BUILD": "bazel",
+        "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
+        "MODULE.bazel": "bazel",
+        "WORKSPACE": "bazel",
+        "WORKSPACE.bazel": "bazel",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -2480,6 +2486,7 @@
       },
       "file_suffixes": {
         "._sc_": "godot-assets",
+        ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
         ".commitlint.yaml": "config",
@@ -2625,10 +2632,15 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "BUILD": "bazel",
+        "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
+        "MODULE.bazel": "bazel",
+        "WORKSPACE": "bazel",
+        "WORKSPACE.bazel": "bazel",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -3651,6 +3663,9 @@
         },
         "audio": {
           "path": "./icons/base/generic/audio.svg"
+        },
+        "bazel": {
+          "path": "./icons/base/tools/bazel.svg"
         },
         "binary": {
           "path": "./icons/base/generic/binary.svg"
@@ -6442,6 +6457,7 @@
       },
       "file_stems": {
         "._sc_": "godot-assets",
+        ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
         ".commitlint.yaml": "config",
@@ -6587,10 +6603,15 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "BUILD": "bazel",
+        "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
+        "MODULE.bazel": "bazel",
+        "WORKSPACE": "bazel",
+        "WORKSPACE.bazel": "bazel",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -7040,6 +7061,7 @@
       },
       "file_suffixes": {
         "._sc_": "godot-assets",
+        ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
         ".commitlint.yaml": "config",
@@ -7185,10 +7207,15 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "BUILD": "bazel",
+        "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
+        "MODULE.bazel": "bazel",
+        "WORKSPACE": "bazel",
+        "WORKSPACE.bazel": "bazel",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -8211,6 +8238,9 @@
         },
         "audio": {
           "path": "./icons/light/generic/audio.svg"
+        },
+        "bazel": {
+          "path": "./icons/light/tools/bazel.svg"
         },
         "binary": {
           "path": "./icons/light/generic/binary.svg"
@@ -11002,6 +11032,7 @@
       },
       "file_stems": {
         "._sc_": "godot-assets",
+        ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
         ".commitlint.yaml": "config",
@@ -11147,10 +11178,15 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "BUILD": "bazel",
+        "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
+        "MODULE.bazel": "bazel",
+        "WORKSPACE": "bazel",
+        "WORKSPACE.bazel": "bazel",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -11600,6 +11636,7 @@
       },
       "file_suffixes": {
         "._sc_": "godot-assets",
+        ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
         ".commitlint.yaml": "config",
@@ -11745,10 +11782,15 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "BUILD": "bazel",
+        "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
+        "MODULE.bazel": "bazel",
+        "WORKSPACE": "bazel",
+        "WORKSPACE.bazel": "bazel",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -12771,6 +12813,9 @@
         },
         "audio": {
           "path": "./icons/soft/generic/audio.svg"
+        },
+        "bazel": {
+          "path": "./icons/soft/tools/bazel.svg"
         },
         "binary": {
           "path": "./icons/soft/generic/binary.svg"
@@ -15562,6 +15607,7 @@
       },
       "file_stems": {
         "._sc_": "godot-assets",
+        ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
         ".commitlint.yaml": "config",
@@ -15707,10 +15753,15 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "BUILD": "bazel",
+        "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
+        "MODULE.bazel": "bazel",
+        "WORKSPACE": "bazel",
+        "WORKSPACE.bazel": "bazel",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -16160,6 +16211,7 @@
       },
       "file_suffixes": {
         "._sc_": "godot-assets",
+        ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
         ".commitlint.yaml": "config",
@@ -16305,10 +16357,15 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "BUILD": "bazel",
+        "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
         "CMakeLists.txt": "cmake",
         "Caddyfile": "caddy",
         "Jenkinsfile": "jenkins",
+        "MODULE.bazel": "bazel",
+        "WORKSPACE": "bazel",
+        "WORKSPACE.bazel": "bazel",
         "_sc_": "godot-assets",
         "aftman.toml": "package-config",
         "app.vue": "nuxt",
@@ -17331,6 +17388,9 @@
         },
         "audio": {
           "path": "./icons/warm/generic/audio.svg"
+        },
+        "bazel": {
+          "path": "./icons/warm/tools/bazel.svg"
         },
         "binary": {
           "path": "./icons/warm/generic/binary.svg"

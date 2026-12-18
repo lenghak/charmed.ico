@@ -6,6 +6,7 @@ export const iconManifest: Record<string, string> = {
   _folder: "_folder.svg",
   _folder_open: "_folder_open.svg",
   "astro-config": "frameworks/astro/config.svg",
+  bazel: "tools/bazel.svg",
   "bun-lock": "tools/bun/lock.svg",
   "c-header": "languages/c/header.svg",
   caddy: "tools/caddy.svg",
