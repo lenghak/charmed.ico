@@ -18,9 +18,6 @@ const NON_PALETTE_EXCEPTIONS = new Set([
   "folders/nginx.svg",
   "folders/nginxOpen.svg",
   "tools/opentelemetry.svg",
-  "tools/editorconfig.svg",
-  "folders/editorconfig.svg",
-  "folders/editorconfigOpen.svg",
 ]);
 
 const ALLOWED_ELEMENTS = new Set([
