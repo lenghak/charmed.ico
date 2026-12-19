@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **506 manifest icons** (276 folder keys = 138 closed/open
-pairs + 230 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **507 manifest icons** (276 folder keys = 138 closed/open
+pairs + 231 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.13.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -76,7 +76,7 @@ Do not re-add; these are already implemented and pushed.
   `nest` pack), Kubb, OpenAPI/Swagger (one shared icon), Clojure, Maven,
   Gradle, shadcn, Vitest (config names moved off vite), Prisma, Prometheus,
   Grafana.
-- **File-icon TODO completion (2026-12-19):** approved TODO icons: Deno complete — official black & white file mark (`deno.json`/`deno.jsonc`/`deno.lock`/`import_map.json`) with restored white-circle badge `folder_deno` (`deno`/`.deno`); Deno ecosystem products `fresh` (`fresh.config.ts`/`fresh.gen.ts`, `folder_fresh` for `fresh`/`.fresh`/`islands`) and `jsr` (`jsr.json`/`jsr.jsonc`); `pnpm` (official two-colour mark; `pnpm-lock.yaml`/`pnpm-workspace.yaml`/`.pnpmfile.cjs`); `gatsby` (`gatsby-config.{js,mjs,ts}`); `firebase` (`.firebaserc`); `flutter` (`.fvmrc`/`fvm_config.json`); `editorconfig` (IconShelf/File Icons mouse mascot); `env` (`.env` + `.env.*` + `env`/`envrc`); `properties` (gray cutout tile, under further review); and `lest` (`lest.toml`); reused existing `ruby` for `Gemfile`/`Gemfile.lock` and `java` for `jvm.options`/`.jvmopts`/`lombok.config`. Disapproved / held to ship later (restored to generic `config` fallback with TODOs): `commitlint`, `spring`, `esbuild`, `ini`, `cspell`, `husky`.
+- **File-icon TODO completion (2026-12-19):** approved TODO icons: Deno (IconShelf `thesvg-color` ringless dino glyph in shared `ink` token; `deno.json`/`deno.jsonc`/`deno.lock`/`import_map.json`, `folder_deno` for `deno`/`.deno`); Deno ecosystem products Fresh (IconShelf `thesvg-color` multicolor lemon; `fresh.config.ts`/`fresh.gen.ts`, `folder_fresh` for `fresh`/`.fresh`/`islands`) and JSR (`jsr.json`/`jsr.jsonc`); `pnpm` (official two-colour mark via `pnpmYellow`/`ink`; `pnpm-lock.yaml`/`pnpm-workspace.yaml`/`.pnpmfile.cjs`); `gatsby` (`gatsby-config.{js,mjs,ts}`); `firebase` (`.firebaserc`); `flutter` (`.fvmrc`/`fvm_config.json`); `commitlint` (normal git-commit glyph, orange); `editorconfig` (IconShelf/File Icons mouse mascot); `env` (`.env` + `.env.*` + `env`/`envrc`); `properties` (gray cutout tile, under further review); and `lest` (`lest.toml`); reused existing `ruby` for `Gemfile`/`Gemfile.lock` and `java` for `jvm.options`/`.jvmopts`/`lombok.config`. Disapproved / held to ship later (restored to generic `config` fallback with TODOs): `spring`, `esbuild`, `ini`, `cspell`, `husky`.
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`
