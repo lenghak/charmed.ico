@@ -36,6 +36,8 @@ export const basePalette = {
   orangeFolderAlt: "#FFA366",
   peach: "#FFDDC8",
   pink: "#EEA8E3",
+  pnpmInk: "#FFFFFF",
+  pnpmYellow: "#F9AD00",
   purple: "#AB7AFF",
   purpleFolder: "#9B61FF",
   purpleFolderAlt: "#BDA1FF",
@@ -69,6 +71,7 @@ export const lightPalette: Partial<Palette> = {
   orangeFolderAlt: "#DA5F0D",
   peach: "#E4C1AC",
   pink: "#E990DB",
+  pnpmInk: "#4E4E4E",
   purple: "#8e4dff",
   purpleFolderAlt: "#7F5AD4",
   red: "#d1435d",
@@ -120,6 +123,13 @@ export const softPalette: Partial<Palette> = {
   yellowFolderAlt: "#FFCB8D",
 };
 
-export const warmPalette: Partial<Palette> = Object.fromEntries(
+const warmBasePalette = Object.fromEntries(
   Object.entries(basePalette).map(([key, value]) => [key, mixHex(value, "#ff4400", 7)]),
 ) as Partial<Palette>;
+
+// pnpm keeps its official yellow + ink pair across every theme.
+export const warmPalette: Partial<Palette> = {
+  ...warmBasePalette,
+  pnpmInk: basePalette.pnpmInk,
+  pnpmYellow: basePalette.pnpmYellow,
+};
