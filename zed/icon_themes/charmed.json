@@ -2215,7 +2215,7 @@
         ".commitlintrc.ts": "commitlint",
         ".commitlintrc.yaml": "commitlint",
         ".commitlintrc.yml": "commitlint",
-        ".cspell.json": "config",
+        ".cspell.json": "cspell",
         ".cta.json": "tanstack-create-tsrouter-app",
         ".cz.json": "commitizen",
         ".cz.toml": "commitizen",
@@ -2293,11 +2293,11 @@
         ".graphqlrc.yml": "graphql",
         ".htaccess": "xml",
         ".htpasswd": "key",
-        ".huskyrc": "config",
-        ".huskyrc.js": "config",
-        ".huskyrc.json": "config",
-        ".huskyrc.yaml": "config",
-        ".huskyrc.yml": "config",
+        ".huskyrc": "husky",
+        ".huskyrc.js": "husky",
+        ".huskyrc.json": "husky",
+        ".huskyrc.yaml": "husky",
+        ".huskyrc.yml": "husky",
         ".jestrc": "jest",
         ".jestrc.js": "jest",
         ".jestrc.json": "jest",
@@ -2497,7 +2497,7 @@
         "copyright.md": "license",
         "copyright.rst": "license",
         "copyright.txt": "license",
-        "cspell.json": "config",
+        "cspell.json": "cspell",
         "cz.json": "commitizen",
         "cz.toml": "commitizen",
         "cz.yaml": "commitizen",
@@ -2591,10 +2591,10 @@
         "drizzle.config.mts": "drizzle-orm",
         "drizzle.config.ts": "drizzle-orm",
         "error.vue": "nuxt",
-        "esbuild.cjs": "config",
-        "esbuild.js": "config",
-        "esbuild.mjs": "config",
-        "esbuild.ts": "config",
+        "esbuild.cjs": "esbuild",
+        "esbuild.js": "esbuild",
+        "esbuild.mjs": "esbuild",
+        "esbuild.ts": "esbuild",
         "eslint.config.cjs": "eslint",
         "eslint.config.cts": "eslint",
         "eslint.config.js": "eslint",
@@ -2910,7 +2910,7 @@
         ".commitlintrc.ts": "commitlint",
         ".commitlintrc.yaml": "commitlint",
         ".commitlintrc.yml": "commitlint",
-        ".cspell.json": "config",
+        ".cspell.json": "cspell",
         ".cta.json": "tanstack-create-tsrouter-app",
         ".cz.json": "commitizen",
         ".cz.toml": "commitizen",
@@ -2988,11 +2988,11 @@
         ".graphqlrc.yml": "graphql",
         ".htaccess": "xml",
         ".htpasswd": "key",
-        ".huskyrc": "config",
-        ".huskyrc.js": "config",
-        ".huskyrc.json": "config",
-        ".huskyrc.yaml": "config",
-        ".huskyrc.yml": "config",
+        ".huskyrc": "husky",
+        ".huskyrc.js": "husky",
+        ".huskyrc.json": "husky",
+        ".huskyrc.yaml": "husky",
+        ".huskyrc.yml": "husky",
         ".jestrc": "jest",
         ".jestrc.js": "jest",
         ".jestrc.json": "jest",
@@ -3192,7 +3192,7 @@
         "copyright.md": "license",
         "copyright.rst": "license",
         "copyright.txt": "license",
-        "cspell.json": "config",
+        "cspell.json": "cspell",
         "cz.json": "commitizen",
         "cz.toml": "commitizen",
         "cz.yaml": "commitizen",
@@ -3286,10 +3286,10 @@
         "drizzle.config.mts": "drizzle-orm",
         "drizzle.config.ts": "drizzle-orm",
         "error.vue": "nuxt",
-        "esbuild.cjs": "config",
-        "esbuild.js": "config",
-        "esbuild.mjs": "config",
-        "esbuild.ts": "config",
+        "esbuild.cjs": "esbuild",
+        "esbuild.js": "esbuild",
+        "esbuild.mjs": "esbuild",
+        "esbuild.ts": "esbuild",
         "eslint.config.cjs": "eslint",
         "eslint.config.cts": "eslint",
         "eslint.config.js": "eslint",
@@ -3799,7 +3799,7 @@
         "img": "image",
         "iml": "xml",
         "inc": "assembly",
-        "ini": "config",
+        "ini": "ini",
         "inl": "cpp-header",
         "interceptor.ts": "nest-interceptor",
         "interface.ts": "nest-interface",
@@ -4233,6 +4233,9 @@
         "cs": {
           "path": "./icons/base/languages/cs.svg"
         },
+        "cspell": {
+          "path": "./icons/base/tools/cspell.svg"
+        },
         "css": {
           "path": "./icons/base/languages/css.svg"
         },
@@ -4265,6 +4268,9 @@
         },
         "env": {
           "path": "./icons/base/generic/env.svg"
+        },
+        "esbuild": {
+          "path": "./icons/base/tools/esbuild.svg"
         },
         "eslint": {
           "path": "./icons/base/tools/eslint.svg"
@@ -5166,8 +5172,14 @@
         "html": {
           "path": "./icons/base/languages/html.svg"
         },
+        "husky": {
+          "path": "./icons/base/tools/husky.svg"
+        },
         "image": {
           "path": "./icons/base/generic/image.svg"
+        },
+        "ini": {
+          "path": "./icons/base/languages/ini.svg"
         },
         "java": {
           "path": "./icons/base/languages/java.svg"
@@ -5498,6 +5510,9 @@
         },
         "solid": {
           "path": "./icons/base/frameworks/solid.svg"
+        },
+        "spring": {
+          "path": "./icons/base/frameworks/spring.svg"
         },
         "storybook": {
           "path": "./icons/base/frameworks/storybook.svg"
@@ -7893,7 +7908,7 @@
         ".commitlintrc.ts": "commitlint",
         ".commitlintrc.yaml": "commitlint",
         ".commitlintrc.yml": "commitlint",
-        ".cspell.json": "config",
+        ".cspell.json": "cspell",
         ".cta.json": "tanstack-create-tsrouter-app",
         ".cz.json": "commitizen",
         ".cz.toml": "commitizen",
@@ -7971,11 +7986,11 @@
         ".graphqlrc.yml": "graphql",
         ".htaccess": "xml",
         ".htpasswd": "key",
-        ".huskyrc": "config",
-        ".huskyrc.js": "config",
-        ".huskyrc.json": "config",
-        ".huskyrc.yaml": "config",
-        ".huskyrc.yml": "config",
+        ".huskyrc": "husky",
+        ".huskyrc.js": "husky",
+        ".huskyrc.json": "husky",
+        ".huskyrc.yaml": "husky",
+        ".huskyrc.yml": "husky",
         ".jestrc": "jest",
         ".jestrc.js": "jest",
         ".jestrc.json": "jest",
@@ -8175,7 +8190,7 @@
         "copyright.md": "license",
         "copyright.rst": "license",
         "copyright.txt": "license",
-        "cspell.json": "config",
+        "cspell.json": "cspell",
         "cz.json": "commitizen",
         "cz.toml": "commitizen",
         "cz.yaml": "commitizen",
@@ -8269,10 +8284,10 @@
         "drizzle.config.mts": "drizzle-orm",
         "drizzle.config.ts": "drizzle-orm",
         "error.vue": "nuxt",
-        "esbuild.cjs": "config",
-        "esbuild.js": "config",
-        "esbuild.mjs": "config",
-        "esbuild.ts": "config",
+        "esbuild.cjs": "esbuild",
+        "esbuild.js": "esbuild",
+        "esbuild.mjs": "esbuild",
+        "esbuild.ts": "esbuild",
         "eslint.config.cjs": "eslint",
         "eslint.config.cts": "eslint",
         "eslint.config.js": "eslint",
@@ -8588,7 +8603,7 @@
         ".commitlintrc.ts": "commitlint",
         ".commitlintrc.yaml": "commitlint",
         ".commitlintrc.yml": "commitlint",
-        ".cspell.json": "config",
+        ".cspell.json": "cspell",
         ".cta.json": "tanstack-create-tsrouter-app",
         ".cz.json": "commitizen",
         ".cz.toml": "commitizen",
@@ -8666,11 +8681,11 @@
         ".graphqlrc.yml": "graphql",
         ".htaccess": "xml",
         ".htpasswd": "key",
-        ".huskyrc": "config",
-        ".huskyrc.js": "config",
-        ".huskyrc.json": "config",
-        ".huskyrc.yaml": "config",
-        ".huskyrc.yml": "config",
+        ".huskyrc": "husky",
+        ".huskyrc.js": "husky",
+        ".huskyrc.json": "husky",
+        ".huskyrc.yaml": "husky",
+        ".huskyrc.yml": "husky",
         ".jestrc": "jest",
         ".jestrc.js": "jest",
         ".jestrc.json": "jest",
@@ -8870,7 +8885,7 @@
         "copyright.md": "license",
         "copyright.rst": "license",
         "copyright.txt": "license",
-        "cspell.json": "config",
+        "cspell.json": "cspell",
         "cz.json": "commitizen",
         "cz.toml": "commitizen",
         "cz.yaml": "commitizen",
@@ -8964,10 +8979,10 @@
         "drizzle.config.mts": "drizzle-orm",
         "drizzle.config.ts": "drizzle-orm",
         "error.vue": "nuxt",
-        "esbuild.cjs": "config",
-        "esbuild.js": "config",
-        "esbuild.mjs": "config",
-        "esbuild.ts": "config",
+        "esbuild.cjs": "esbuild",
+        "esbuild.js": "esbuild",
+        "esbuild.mjs": "esbuild",
+        "esbuild.ts": "esbuild",
         "eslint.config.cjs": "eslint",
         "eslint.config.cts": "eslint",
         "eslint.config.js": "eslint",
@@ -9477,7 +9492,7 @@
         "img": "image",
         "iml": "xml",
         "inc": "assembly",
-        "ini": "config",
+        "ini": "ini",
         "inl": "cpp-header",
         "interceptor.ts": "nest-interceptor",
         "interface.ts": "nest-interface",
@@ -9911,6 +9926,9 @@
         "cs": {
           "path": "./icons/light/languages/cs.svg"
         },
+        "cspell": {
+          "path": "./icons/light/tools/cspell.svg"
+        },
         "css": {
           "path": "./icons/light/languages/css.svg"
         },
@@ -9943,6 +9961,9 @@
         },
         "env": {
           "path": "./icons/light/generic/env.svg"
+        },
+        "esbuild": {
+          "path": "./icons/light/tools/esbuild.svg"
         },
         "eslint": {
           "path": "./icons/light/tools/eslint.svg"
@@ -10844,8 +10865,14 @@
         "html": {
           "path": "./icons/light/languages/html.svg"
         },
+        "husky": {
+          "path": "./icons/light/tools/husky.svg"
+        },
         "image": {
           "path": "./icons/light/generic/image.svg"
+        },
+        "ini": {
+          "path": "./icons/light/languages/ini.svg"
         },
         "java": {
           "path": "./icons/light/languages/java.svg"
@@ -11176,6 +11203,9 @@
         },
         "solid": {
           "path": "./icons/light/frameworks/solid.svg"
+        },
+        "spring": {
+          "path": "./icons/light/frameworks/spring.svg"
         },
         "storybook": {
           "path": "./icons/light/frameworks/storybook.svg"
@@ -13571,7 +13601,7 @@
         ".commitlintrc.ts": "commitlint",
         ".commitlintrc.yaml": "commitlint",
         ".commitlintrc.yml": "commitlint",
-        ".cspell.json": "config",
+        ".cspell.json": "cspell",
         ".cta.json": "tanstack-create-tsrouter-app",
         ".cz.json": "commitizen",
         ".cz.toml": "commitizen",
@@ -13649,11 +13679,11 @@
         ".graphqlrc.yml": "graphql",
         ".htaccess": "xml",
         ".htpasswd": "key",
-        ".huskyrc": "config",
-        ".huskyrc.js": "config",
-        ".huskyrc.json": "config",
-        ".huskyrc.yaml": "config",
-        ".huskyrc.yml": "config",
+        ".huskyrc": "husky",
+        ".huskyrc.js": "husky",
+        ".huskyrc.json": "husky",
+        ".huskyrc.yaml": "husky",
+        ".huskyrc.yml": "husky",
         ".jestrc": "jest",
         ".jestrc.js": "jest",
         ".jestrc.json": "jest",
@@ -13853,7 +13883,7 @@
         "copyright.md": "license",
         "copyright.rst": "license",
         "copyright.txt": "license",
-        "cspell.json": "config",
+        "cspell.json": "cspell",
         "cz.json": "commitizen",
         "cz.toml": "commitizen",
         "cz.yaml": "commitizen",
@@ -13947,10 +13977,10 @@
         "drizzle.config.mts": "drizzle-orm",
         "drizzle.config.ts": "drizzle-orm",
         "error.vue": "nuxt",
-        "esbuild.cjs": "config",
-        "esbuild.js": "config",
-        "esbuild.mjs": "config",
-        "esbuild.ts": "config",
+        "esbuild.cjs": "esbuild",
+        "esbuild.js": "esbuild",
+        "esbuild.mjs": "esbuild",
+        "esbuild.ts": "esbuild",
         "eslint.config.cjs": "eslint",
         "eslint.config.cts": "eslint",
         "eslint.config.js": "eslint",
@@ -14266,7 +14296,7 @@
         ".commitlintrc.ts": "commitlint",
         ".commitlintrc.yaml": "commitlint",
         ".commitlintrc.yml": "commitlint",
-        ".cspell.json": "config",
+        ".cspell.json": "cspell",
         ".cta.json": "tanstack-create-tsrouter-app",
         ".cz.json": "commitizen",
         ".cz.toml": "commitizen",
@@ -14344,11 +14374,11 @@
         ".graphqlrc.yml": "graphql",
         ".htaccess": "xml",
         ".htpasswd": "key",
-        ".huskyrc": "config",
-        ".huskyrc.js": "config",
-        ".huskyrc.json": "config",
-        ".huskyrc.yaml": "config",
-        ".huskyrc.yml": "config",
+        ".huskyrc": "husky",
+        ".huskyrc.js": "husky",
+        ".huskyrc.json": "husky",
+        ".huskyrc.yaml": "husky",
+        ".huskyrc.yml": "husky",
         ".jestrc": "jest",
         ".jestrc.js": "jest",
         ".jestrc.json": "jest",
@@ -14548,7 +14578,7 @@
         "copyright.md": "license",
         "copyright.rst": "license",
         "copyright.txt": "license",
-        "cspell.json": "config",
+        "cspell.json": "cspell",
         "cz.json": "commitizen",
         "cz.toml": "commitizen",
         "cz.yaml": "commitizen",
@@ -14642,10 +14672,10 @@
         "drizzle.config.mts": "drizzle-orm",
         "drizzle.config.ts": "drizzle-orm",
         "error.vue": "nuxt",
-        "esbuild.cjs": "config",
-        "esbuild.js": "config",
-        "esbuild.mjs": "config",
-        "esbuild.ts": "config",
+        "esbuild.cjs": "esbuild",
+        "esbuild.js": "esbuild",
+        "esbuild.mjs": "esbuild",
+        "esbuild.ts": "esbuild",
         "eslint.config.cjs": "eslint",
         "eslint.config.cts": "eslint",
         "eslint.config.js": "eslint",
@@ -15155,7 +15185,7 @@
         "img": "image",
         "iml": "xml",
         "inc": "assembly",
-        "ini": "config",
+        "ini": "ini",
         "inl": "cpp-header",
         "interceptor.ts": "nest-interceptor",
         "interface.ts": "nest-interface",
@@ -15589,6 +15619,9 @@
         "cs": {
           "path": "./icons/soft/languages/cs.svg"
         },
+        "cspell": {
+          "path": "./icons/soft/tools/cspell.svg"
+        },
         "css": {
           "path": "./icons/soft/languages/css.svg"
         },
@@ -15621,6 +15654,9 @@
         },
         "env": {
           "path": "./icons/soft/generic/env.svg"
+        },
+        "esbuild": {
+          "path": "./icons/soft/tools/esbuild.svg"
         },
         "eslint": {
           "path": "./icons/soft/tools/eslint.svg"
@@ -16522,8 +16558,14 @@
         "html": {
           "path": "./icons/soft/languages/html.svg"
         },
+        "husky": {
+          "path": "./icons/soft/tools/husky.svg"
+        },
         "image": {
           "path": "./icons/soft/generic/image.svg"
+        },
+        "ini": {
+          "path": "./icons/soft/languages/ini.svg"
         },
         "java": {
           "path": "./icons/soft/languages/java.svg"
@@ -16854,6 +16896,9 @@
         },
         "solid": {
           "path": "./icons/soft/frameworks/solid.svg"
+        },
+        "spring": {
+          "path": "./icons/soft/frameworks/spring.svg"
         },
         "storybook": {
           "path": "./icons/soft/frameworks/storybook.svg"
@@ -19249,7 +19294,7 @@
         ".commitlintrc.ts": "commitlint",
         ".commitlintrc.yaml": "commitlint",
         ".commitlintrc.yml": "commitlint",
-        ".cspell.json": "config",
+        ".cspell.json": "cspell",
         ".cta.json": "tanstack-create-tsrouter-app",
         ".cz.json": "commitizen",
         ".cz.toml": "commitizen",
@@ -19327,11 +19372,11 @@
         ".graphqlrc.yml": "graphql",
         ".htaccess": "xml",
         ".htpasswd": "key",
-        ".huskyrc": "config",
-        ".huskyrc.js": "config",
-        ".huskyrc.json": "config",
-        ".huskyrc.yaml": "config",
-        ".huskyrc.yml": "config",
+        ".huskyrc": "husky",
+        ".huskyrc.js": "husky",
+        ".huskyrc.json": "husky",
+        ".huskyrc.yaml": "husky",
+        ".huskyrc.yml": "husky",
         ".jestrc": "jest",
         ".jestrc.js": "jest",
         ".jestrc.json": "jest",
@@ -19531,7 +19576,7 @@
         "copyright.md": "license",
         "copyright.rst": "license",
         "copyright.txt": "license",
-        "cspell.json": "config",
+        "cspell.json": "cspell",
         "cz.json": "commitizen",
         "cz.toml": "commitizen",
         "cz.yaml": "commitizen",
@@ -19625,10 +19670,10 @@
         "drizzle.config.mts": "drizzle-orm",
         "drizzle.config.ts": "drizzle-orm",
         "error.vue": "nuxt",
-        "esbuild.cjs": "config",
-        "esbuild.js": "config",
-        "esbuild.mjs": "config",
-        "esbuild.ts": "config",
+        "esbuild.cjs": "esbuild",
+        "esbuild.js": "esbuild",
+        "esbuild.mjs": "esbuild",
+        "esbuild.ts": "esbuild",
         "eslint.config.cjs": "eslint",
         "eslint.config.cts": "eslint",
         "eslint.config.js": "eslint",
@@ -19944,7 +19989,7 @@
         ".commitlintrc.ts": "commitlint",
         ".commitlintrc.yaml": "commitlint",
         ".commitlintrc.yml": "commitlint",
-        ".cspell.json": "config",
+        ".cspell.json": "cspell",
         ".cta.json": "tanstack-create-tsrouter-app",
         ".cz.json": "commitizen",
         ".cz.toml": "commitizen",
@@ -20022,11 +20067,11 @@
         ".graphqlrc.yml": "graphql",
         ".htaccess": "xml",
         ".htpasswd": "key",
-        ".huskyrc": "config",
-        ".huskyrc.js": "config",
-        ".huskyrc.json": "config",
-        ".huskyrc.yaml": "config",
-        ".huskyrc.yml": "config",
+        ".huskyrc": "husky",
+        ".huskyrc.js": "husky",
+        ".huskyrc.json": "husky",
+        ".huskyrc.yaml": "husky",
+        ".huskyrc.yml": "husky",
         ".jestrc": "jest",
         ".jestrc.js": "jest",
         ".jestrc.json": "jest",
@@ -20226,7 +20271,7 @@
         "copyright.md": "license",
         "copyright.rst": "license",
         "copyright.txt": "license",
-        "cspell.json": "config",
+        "cspell.json": "cspell",
         "cz.json": "commitizen",
         "cz.toml": "commitizen",
         "cz.yaml": "commitizen",
@@ -20320,10 +20365,10 @@
         "drizzle.config.mts": "drizzle-orm",
         "drizzle.config.ts": "drizzle-orm",
         "error.vue": "nuxt",
-        "esbuild.cjs": "config",
-        "esbuild.js": "config",
-        "esbuild.mjs": "config",
-        "esbuild.ts": "config",
+        "esbuild.cjs": "esbuild",
+        "esbuild.js": "esbuild",
+        "esbuild.mjs": "esbuild",
+        "esbuild.ts": "esbuild",
         "eslint.config.cjs": "eslint",
         "eslint.config.cts": "eslint",
         "eslint.config.js": "eslint",
@@ -20833,7 +20878,7 @@
         "img": "image",
         "iml": "xml",
         "inc": "assembly",
-        "ini": "config",
+        "ini": "ini",
         "inl": "cpp-header",
         "interceptor.ts": "nest-interceptor",
         "interface.ts": "nest-interface",
@@ -21267,6 +21312,9 @@
         "cs": {
           "path": "./icons/warm/languages/cs.svg"
         },
+        "cspell": {
+          "path": "./icons/warm/tools/cspell.svg"
+        },
         "css": {
           "path": "./icons/warm/languages/css.svg"
         },
@@ -21299,6 +21347,9 @@
         },
         "env": {
           "path": "./icons/warm/generic/env.svg"
+        },
+        "esbuild": {
+          "path": "./icons/warm/tools/esbuild.svg"
         },
         "eslint": {
           "path": "./icons/warm/tools/eslint.svg"
@@ -22200,8 +22251,14 @@
         "html": {
           "path": "./icons/warm/languages/html.svg"
         },
+        "husky": {
+          "path": "./icons/warm/tools/husky.svg"
+        },
         "image": {
           "path": "./icons/warm/generic/image.svg"
+        },
+        "ini": {
+          "path": "./icons/warm/languages/ini.svg"
         },
         "java": {
           "path": "./icons/warm/languages/java.svg"
@@ -22532,6 +22589,9 @@
         },
         "solid": {
           "path": "./icons/warm/frameworks/solid.svg"
+        },
+        "spring": {
+          "path": "./icons/warm/frameworks/spring.svg"
         },
         "storybook": {
           "path": "./icons/warm/frameworks/storybook.svg"

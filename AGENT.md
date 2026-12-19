@@ -25,9 +25,9 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **510 manifest icons** (278 folder
-  keys = 139 closed/open pairs + 232 other keys, including `_file`,
-  `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.13.0.
+- Verified baseline at time of writing: **515 manifest icons** (278 folder
+  keys = 139 closed/open pairs + 237 other keys, including `_file`,
+  `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.14.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
   _Always re-verify_ (`git status -sb`, `git log --oneline -3`,
@@ -536,13 +536,12 @@ icons + `folder_solid`/`qwik`/`preact`/`lit`/`alpine`/`angular`/`ember`/
 `angular`, `ember`, `rxjs` (35 suffix associations), `astro` mapping
 component extensions + folder scopes; `folder_react` redundant clipPath refs
 cleaned; 14 built-in packs total, default `[nest]`) · file-icon TODO
-partial completion (2026-12-19: Deno/Fresh renewed from IconShelf
+completion (2026-12-19: Deno/Fresh renewed from IconShelf
 `thesvg-color` + updated `folder_deno`/`folder_fresh`; `jsr`, `pnpm`,
 `gatsby`, `firebase`, `flutter`, `commitlint` (TheSVG mark, `_^` only),
-`commitizen` (VS Code Icons filled mark, rounded corners), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env`, `properties`, `lest` +
+`commitizen` (VS Code Icons filled mark, rounded corners), `esbuild` (TheSVG chevrons only, bold rounded), `cspell` (MDI spellcheck, bold rounded), `husky` (Phosphor paw in blue), `ini` (2px bold brackets), `spring` (Spring Boot hex, plain), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env`, `properties` (gray cog), `lest` +
 `Gemfile`/`Gemfile.lock` → ruby and `jvm.options`/`.jvmopts`/`lombok.config`
-→ java; `spring`, `esbuild`, `ini`, `cspell`, `husky` held/disapproved under
-`config` TODOs) ·
+→ java; no held file-icon TODOs remain) ·
 Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
