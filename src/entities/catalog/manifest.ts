@@ -108,6 +108,7 @@ export const iconManifest: Record<string, string> = {
   clojure: "languages/clojure.svg",
   cmake: "tools/cmake.svg",
   codeowners: "meta/codeowners.svg",
+  commitizen: "tools/commitizen.svg",
   commitlint: "tools/commitlint.svg",
   config: "generic/config.svg",
   cpp: "languages/cpp/cpp.svg",
