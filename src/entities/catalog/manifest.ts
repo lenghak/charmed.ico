@@ -118,6 +118,7 @@ export const iconManifest: Record<string, string> = {
   database: "generic/database.svg",
   deno: "tools/deno.svg",
   docker: "tools/docker.svg",
+  editorconfig: "tools/editorconfig.svg",
   ember: "frameworks/ember.svg",
   env: "generic/env.svg",
   eslint: "tools/eslint.svg",

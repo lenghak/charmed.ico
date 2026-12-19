@@ -380,7 +380,6 @@ export const fileIcons: FileIcons = {
   config: {
     languages: [
       // TODO: design icons for these
-      "editorconfig",
       "ini",
       "spring-boot-properties",
     ],
@@ -425,7 +424,6 @@ export const fileIcons: FileIcons = {
       ".commitlintrc.yml",
       ".commitlint.yaml",
       ".commitlint.yml",
-      ".editorconfig",
       "esbuild.js",
       "esbuild.ts",
       "esbuild.cjs",
@@ -668,6 +666,10 @@ export const fileIcons: FileIcons = {
       "podman-compose.yml",
       "devcontainer.json",
     ],
+  },
+  editorconfig: {
+    languages: ["editorconfig"],
+    names: [".editorconfig"],
   },
   env: {
     extensions: ["env", "envrc"],
