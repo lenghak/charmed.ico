@@ -55,6 +55,14 @@
           "collapsed": "./icons/base/folders/alpine.svg",
           "expanded": "./icons/base/folders/alpineOpen.svg"
         },
+        "alpinelinux": {
+          "collapsed": "./icons/base/folders/alpinelinux.svg",
+          "expanded": "./icons/base/folders/alpinelinuxOpen.svg"
+        },
+        "alpine-linux": {
+          "collapsed": "./icons/base/folders/alpinelinux.svg",
+          "expanded": "./icons/base/folders/alpinelinuxOpen.svg"
+        },
         "angular": {
           "collapsed": "./icons/base/folders/angular.svg",
           "expanded": "./icons/base/folders/angularOpen.svg"
@@ -90,6 +98,18 @@
         "arch-linux": {
           "collapsed": "./icons/base/folders/arch.svg",
           "expanded": "./icons/base/folders/archOpen.svg"
+        },
+        "artix": {
+          "collapsed": "./icons/base/folders/artix.svg",
+          "expanded": "./icons/base/folders/artixOpen.svg"
+        },
+        "artixlinux": {
+          "collapsed": "./icons/base/folders/artix.svg",
+          "expanded": "./icons/base/folders/artixOpen.svg"
+        },
+        "artix-linux": {
+          "collapsed": "./icons/base/folders/artix.svg",
+          "expanded": "./icons/base/folders/artixOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/base/folders/assembly.svg",
@@ -739,6 +759,14 @@
           "collapsed": "./icons/base/folders/deno.svg",
           "expanded": "./icons/base/folders/denoOpen.svg"
         },
+        "devuan": {
+          "collapsed": "./icons/base/folders/devuan.svg",
+          "expanded": "./icons/base/folders/devuanOpen.svg"
+        },
+        "devuan-linux": {
+          "collapsed": "./icons/base/folders/devuan.svg",
+          "expanded": "./icons/base/folders/devuanOpen.svg"
+        },
         "bin": {
           "collapsed": "./icons/base/folders/dist.svg",
           "expanded": "./icons/base/folders/distOpen.svg"
@@ -850,6 +878,18 @@
         "particles": {
           "collapsed": "./icons/base/folders/effects.svg",
           "expanded": "./icons/base/folders/effectsOpen.svg"
+        },
+        "elementary": {
+          "collapsed": "./icons/base/folders/elementary.svg",
+          "expanded": "./icons/base/folders/elementaryOpen.svg"
+        },
+        "elementaryos": {
+          "collapsed": "./icons/base/folders/elementary.svg",
+          "expanded": "./icons/base/folders/elementaryOpen.svg"
+        },
+        "elementary-os": {
+          "collapsed": "./icons/base/folders/elementary.svg",
+          "expanded": "./icons/base/folders/elementaryOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/base/folders/ember.svg",
@@ -1002,6 +1042,18 @@
         "games": {
           "collapsed": "./icons/base/folders/game.svg",
           "expanded": "./icons/base/folders/gameOpen.svg"
+        },
+        "garudalinux": {
+          "collapsed": "./icons/base/folders/garudalinux.svg",
+          "expanded": "./icons/base/folders/garudalinuxOpen.svg"
+        },
+        "garuda": {
+          "collapsed": "./icons/base/folders/garudalinux.svg",
+          "expanded": "./icons/base/folders/garudalinuxOpen.svg"
+        },
+        "garuda-linux": {
+          "collapsed": "./icons/base/folders/garudalinux.svg",
+          "expanded": "./icons/base/folders/garudalinuxOpen.svg"
         },
         "gentoo": {
           "collapsed": "./icons/base/folders/gentoo.svg",
@@ -1307,6 +1359,10 @@
           "collapsed": "./icons/base/folders/kotlin.svg",
           "expanded": "./icons/base/folders/kotlinOpen.svg"
         },
+        "kubuntu": {
+          "collapsed": "./icons/base/folders/kubuntu.svg",
+          "expanded": "./icons/base/folders/kubuntuOpen.svg"
+        },
         "latex": {
           "collapsed": "./icons/base/folders/latex.svg",
           "expanded": "./icons/base/folders/latexOpen.svg"
@@ -1410,6 +1466,10 @@
         ".pesde": {
           "collapsed": "./icons/base/folders/luau.svg",
           "expanded": "./icons/base/folders/luauOpen.svg"
+        },
+        "lubuntu": {
+          "collapsed": "./icons/base/folders/lubuntu.svg",
+          "expanded": "./icons/base/folders/lubuntuOpen.svg"
         },
         "lune": {
           "collapsed": "./icons/base/folders/lune.svg",
@@ -1656,12 +1716,12 @@
           "expanded": "./icons/base/folders/nixOpen.svg"
         },
         "nixos": {
-          "collapsed": "./icons/base/folders/nix.svg",
-          "expanded": "./icons/base/folders/nixOpen.svg"
+          "collapsed": "./icons/base/folders/nixos.svg",
+          "expanded": "./icons/base/folders/nixosOpen.svg"
         },
         "nix-os": {
-          "collapsed": "./icons/base/folders/nix.svg",
-          "expanded": "./icons/base/folders/nixOpen.svg"
+          "collapsed": "./icons/base/folders/nixos.svg",
+          "expanded": "./icons/base/folders/nixosOpen.svg"
         },
         "nuxt": {
           "collapsed": "./icons/base/folders/nuxt.svg",
@@ -1807,9 +1867,37 @@
           "collapsed": "./icons/base/folders/python.svg",
           "expanded": "./icons/base/folders/pythonOpen.svg"
         },
+        "qubesos": {
+          "collapsed": "./icons/base/folders/qubesos.svg",
+          "expanded": "./icons/base/folders/qubesosOpen.svg"
+        },
+        "qubes": {
+          "collapsed": "./icons/base/folders/qubesos.svg",
+          "expanded": "./icons/base/folders/qubesosOpen.svg"
+        },
+        "qubes-os": {
+          "collapsed": "./icons/base/folders/qubesos.svg",
+          "expanded": "./icons/base/folders/qubesosOpen.svg"
+        },
         "qwik": {
           "collapsed": "./icons/base/folders/qwik.svg",
           "expanded": "./icons/base/folders/qwikOpen.svg"
+        },
+        "raspberrypi": {
+          "collapsed": "./icons/base/folders/raspberrypi.svg",
+          "expanded": "./icons/base/folders/raspberrypiOpen.svg"
+        },
+        "raspbian": {
+          "collapsed": "./icons/base/folders/raspberrypi.svg",
+          "expanded": "./icons/base/folders/raspberrypiOpen.svg"
+        },
+        "raspberry-pi": {
+          "collapsed": "./icons/base/folders/raspberrypi.svg",
+          "expanded": "./icons/base/folders/raspberrypiOpen.svg"
+        },
+        "raspberry-pi-os": {
+          "collapsed": "./icons/base/folders/raspberrypi.svg",
+          "expanded": "./icons/base/folders/raspberrypiOpen.svg"
         },
         "react": {
           "collapsed": "./icons/base/folders/react.svg",
@@ -2087,6 +2175,14 @@
           "collapsed": "./icons/base/folders/swift.svg",
           "expanded": "./icons/base/folders/swiftOpen.svg"
         },
+        "tails": {
+          "collapsed": "./icons/base/folders/tails.svg",
+          "expanded": "./icons/base/folders/tailsOpen.svg"
+        },
+        "tails-os": {
+          "collapsed": "./icons/base/folders/tails.svg",
+          "expanded": "./icons/base/folders/tailsOpen.svg"
+        },
         "temp": {
           "collapsed": "./icons/base/folders/temp.svg",
           "expanded": "./icons/base/folders/tempOpen.svg"
@@ -2234,6 +2330,26 @@
         "ubuntu": {
           "collapsed": "./icons/base/folders/ubuntu.svg",
           "expanded": "./icons/base/folders/ubuntuOpen.svg"
+        },
+        "ubuntubudgie": {
+          "collapsed": "./icons/base/folders/ubuntu.svg",
+          "expanded": "./icons/base/folders/ubuntuOpen.svg"
+        },
+        "ubuntustudio": {
+          "collapsed": "./icons/base/folders/ubuntu.svg",
+          "expanded": "./icons/base/folders/ubuntuOpen.svg"
+        },
+        "edubuntu": {
+          "collapsed": "./icons/base/folders/ubuntu.svg",
+          "expanded": "./icons/base/folders/ubuntuOpen.svg"
+        },
+        "ubuntumate": {
+          "collapsed": "./icons/base/folders/ubuntumate.svg",
+          "expanded": "./icons/base/folders/ubuntumateOpen.svg"
+        },
+        "ubuntu-mate": {
+          "collapsed": "./icons/base/folders/ubuntumate.svg",
+          "expanded": "./icons/base/folders/ubuntumateOpen.svg"
         },
         "util": {
           "collapsed": "./icons/base/folders/util.svg",
@@ -2446,6 +2562,10 @@
         "xml": {
           "collapsed": "./icons/base/folders/xml.svg",
           "expanded": "./icons/base/folders/xmlOpen.svg"
+        },
+        "xubuntu": {
+          "collapsed": "./icons/base/folders/xubuntu.svg",
+          "expanded": "./icons/base/folders/xubuntuOpen.svg"
         },
         "yaml": {
           "collapsed": "./icons/base/folders/yaml.svg",
@@ -4678,6 +4798,12 @@
         "folder_alpine_open": {
           "path": "./icons/base/folders/alpineOpen.svg"
         },
+        "folder_alpinelinux": {
+          "path": "./icons/base/folders/alpinelinux.svg"
+        },
+        "folder_alpinelinux_open": {
+          "path": "./icons/base/folders/alpinelinuxOpen.svg"
+        },
         "folder_angular": {
           "path": "./icons/base/folders/angular.svg"
         },
@@ -4695,6 +4821,12 @@
         },
         "folder_arch_open": {
           "path": "./icons/base/folders/archOpen.svg"
+        },
+        "folder_artix": {
+          "path": "./icons/base/folders/artix.svg"
+        },
+        "folder_artix_open": {
+          "path": "./icons/base/folders/artixOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/base/folders/assembly.svg"
@@ -4906,6 +5038,12 @@
         "folder_deno_open": {
           "path": "./icons/base/folders/denoOpen.svg"
         },
+        "folder_devuan": {
+          "path": "./icons/base/folders/devuan.svg"
+        },
+        "folder_devuan_open": {
+          "path": "./icons/base/folders/devuanOpen.svg"
+        },
         "folder_dist": {
           "path": "./icons/base/folders/dist.svg"
         },
@@ -4935,6 +5073,12 @@
         },
         "folder_effects_open": {
           "path": "./icons/base/folders/effectsOpen.svg"
+        },
+        "folder_elementary": {
+          "path": "./icons/base/folders/elementary.svg"
+        },
+        "folder_elementary_open": {
+          "path": "./icons/base/folders/elementaryOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/base/folders/ember.svg"
@@ -4995,6 +5139,12 @@
         },
         "folder_game_open": {
           "path": "./icons/base/folders/gameOpen.svg"
+        },
+        "folder_garudalinux": {
+          "path": "./icons/base/folders/garudalinux.svg"
+        },
+        "folder_garudalinux_open": {
+          "path": "./icons/base/folders/garudalinuxOpen.svg"
         },
         "folder_gentoo": {
           "path": "./icons/base/folders/gentoo.svg"
@@ -5128,6 +5278,12 @@
         "folder_kotlin_open": {
           "path": "./icons/base/folders/kotlinOpen.svg"
         },
+        "folder_kubuntu": {
+          "path": "./icons/base/folders/kubuntu.svg"
+        },
+        "folder_kubuntu_open": {
+          "path": "./icons/base/folders/kubuntuOpen.svg"
+        },
         "folder_latex": {
           "path": "./icons/base/folders/latex.svg"
         },
@@ -5181,6 +5337,12 @@
         },
         "folder_luau_open": {
           "path": "./icons/base/folders/luauOpen.svg"
+        },
+        "folder_lubuntu": {
+          "path": "./icons/base/folders/lubuntu.svg"
+        },
+        "folder_lubuntu_open": {
+          "path": "./icons/base/folders/lubuntuOpen.svg"
         },
         "folder_lune": {
           "path": "./icons/base/folders/lune.svg"
@@ -5259,6 +5421,12 @@
         },
         "folder_nix_open": {
           "path": "./icons/base/folders/nixOpen.svg"
+        },
+        "folder_nixos": {
+          "path": "./icons/base/folders/nixos.svg"
+        },
+        "folder_nixos_open": {
+          "path": "./icons/base/folders/nixosOpen.svg"
         },
         "folder_node": {
           "path": "./icons/base/folders/node.svg"
@@ -5362,11 +5530,23 @@
         "folder_python_open": {
           "path": "./icons/base/folders/pythonOpen.svg"
         },
+        "folder_qubesos": {
+          "path": "./icons/base/folders/qubesos.svg"
+        },
+        "folder_qubesos_open": {
+          "path": "./icons/base/folders/qubesosOpen.svg"
+        },
         "folder_qwik": {
           "path": "./icons/base/folders/qwik.svg"
         },
         "folder_qwik_open": {
           "path": "./icons/base/folders/qwikOpen.svg"
+        },
+        "folder_raspberrypi": {
+          "path": "./icons/base/folders/raspberrypi.svg"
+        },
+        "folder_raspberrypi_open": {
+          "path": "./icons/base/folders/raspberrypiOpen.svg"
         },
         "folder_react": {
           "path": "./icons/base/folders/react.svg"
@@ -5512,6 +5692,12 @@
         "folder_swift_open": {
           "path": "./icons/base/folders/swiftOpen.svg"
         },
+        "folder_tails": {
+          "path": "./icons/base/folders/tails.svg"
+        },
+        "folder_tails_open": {
+          "path": "./icons/base/folders/tailsOpen.svg"
+        },
         "folder_temp": {
           "path": "./icons/base/folders/temp.svg"
         },
@@ -5565,6 +5751,12 @@
         },
         "folder_ubuntu_open": {
           "path": "./icons/base/folders/ubuntuOpen.svg"
+        },
+        "folder_ubuntumate": {
+          "path": "./icons/base/folders/ubuntumate.svg"
+        },
+        "folder_ubuntumate_open": {
+          "path": "./icons/base/folders/ubuntumateOpen.svg"
         },
         "folder_util": {
           "path": "./icons/base/folders/util.svg"
@@ -5625,6 +5817,12 @@
         },
         "folder_xml_open": {
           "path": "./icons/base/folders/xmlOpen.svg"
+        },
+        "folder_xubuntu": {
+          "path": "./icons/base/folders/xubuntu.svg"
+        },
+        "folder_xubuntu_open": {
+          "path": "./icons/base/folders/xubuntuOpen.svg"
         },
         "folder_yaml": {
           "path": "./icons/base/folders/yaml.svg"
@@ -6280,6 +6478,14 @@
           "collapsed": "./icons/light/folders/alpine.svg",
           "expanded": "./icons/light/folders/alpineOpen.svg"
         },
+        "alpinelinux": {
+          "collapsed": "./icons/light/folders/alpinelinux.svg",
+          "expanded": "./icons/light/folders/alpinelinuxOpen.svg"
+        },
+        "alpine-linux": {
+          "collapsed": "./icons/light/folders/alpinelinux.svg",
+          "expanded": "./icons/light/folders/alpinelinuxOpen.svg"
+        },
         "angular": {
           "collapsed": "./icons/light/folders/angular.svg",
           "expanded": "./icons/light/folders/angularOpen.svg"
@@ -6315,6 +6521,18 @@
         "arch-linux": {
           "collapsed": "./icons/light/folders/arch.svg",
           "expanded": "./icons/light/folders/archOpen.svg"
+        },
+        "artix": {
+          "collapsed": "./icons/light/folders/artix.svg",
+          "expanded": "./icons/light/folders/artixOpen.svg"
+        },
+        "artixlinux": {
+          "collapsed": "./icons/light/folders/artix.svg",
+          "expanded": "./icons/light/folders/artixOpen.svg"
+        },
+        "artix-linux": {
+          "collapsed": "./icons/light/folders/artix.svg",
+          "expanded": "./icons/light/folders/artixOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/light/folders/assembly.svg",
@@ -6964,6 +7182,14 @@
           "collapsed": "./icons/light/folders/deno.svg",
           "expanded": "./icons/light/folders/denoOpen.svg"
         },
+        "devuan": {
+          "collapsed": "./icons/light/folders/devuan.svg",
+          "expanded": "./icons/light/folders/devuanOpen.svg"
+        },
+        "devuan-linux": {
+          "collapsed": "./icons/light/folders/devuan.svg",
+          "expanded": "./icons/light/folders/devuanOpen.svg"
+        },
         "bin": {
           "collapsed": "./icons/light/folders/dist.svg",
           "expanded": "./icons/light/folders/distOpen.svg"
@@ -7075,6 +7301,18 @@
         "particles": {
           "collapsed": "./icons/light/folders/effects.svg",
           "expanded": "./icons/light/folders/effectsOpen.svg"
+        },
+        "elementary": {
+          "collapsed": "./icons/light/folders/elementary.svg",
+          "expanded": "./icons/light/folders/elementaryOpen.svg"
+        },
+        "elementaryos": {
+          "collapsed": "./icons/light/folders/elementary.svg",
+          "expanded": "./icons/light/folders/elementaryOpen.svg"
+        },
+        "elementary-os": {
+          "collapsed": "./icons/light/folders/elementary.svg",
+          "expanded": "./icons/light/folders/elementaryOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/light/folders/ember.svg",
@@ -7227,6 +7465,18 @@
         "games": {
           "collapsed": "./icons/light/folders/game.svg",
           "expanded": "./icons/light/folders/gameOpen.svg"
+        },
+        "garudalinux": {
+          "collapsed": "./icons/light/folders/garudalinux.svg",
+          "expanded": "./icons/light/folders/garudalinuxOpen.svg"
+        },
+        "garuda": {
+          "collapsed": "./icons/light/folders/garudalinux.svg",
+          "expanded": "./icons/light/folders/garudalinuxOpen.svg"
+        },
+        "garuda-linux": {
+          "collapsed": "./icons/light/folders/garudalinux.svg",
+          "expanded": "./icons/light/folders/garudalinuxOpen.svg"
         },
         "gentoo": {
           "collapsed": "./icons/light/folders/gentoo.svg",
@@ -7532,6 +7782,10 @@
           "collapsed": "./icons/light/folders/kotlin.svg",
           "expanded": "./icons/light/folders/kotlinOpen.svg"
         },
+        "kubuntu": {
+          "collapsed": "./icons/light/folders/kubuntu.svg",
+          "expanded": "./icons/light/folders/kubuntuOpen.svg"
+        },
         "latex": {
           "collapsed": "./icons/light/folders/latex.svg",
           "expanded": "./icons/light/folders/latexOpen.svg"
@@ -7635,6 +7889,10 @@
         ".pesde": {
           "collapsed": "./icons/light/folders/luau.svg",
           "expanded": "./icons/light/folders/luauOpen.svg"
+        },
+        "lubuntu": {
+          "collapsed": "./icons/light/folders/lubuntu.svg",
+          "expanded": "./icons/light/folders/lubuntuOpen.svg"
         },
         "lune": {
           "collapsed": "./icons/light/folders/lune.svg",
@@ -7881,12 +8139,12 @@
           "expanded": "./icons/light/folders/nixOpen.svg"
         },
         "nixos": {
-          "collapsed": "./icons/light/folders/nix.svg",
-          "expanded": "./icons/light/folders/nixOpen.svg"
+          "collapsed": "./icons/light/folders/nixos.svg",
+          "expanded": "./icons/light/folders/nixosOpen.svg"
         },
         "nix-os": {
-          "collapsed": "./icons/light/folders/nix.svg",
-          "expanded": "./icons/light/folders/nixOpen.svg"
+          "collapsed": "./icons/light/folders/nixos.svg",
+          "expanded": "./icons/light/folders/nixosOpen.svg"
         },
         "nuxt": {
           "collapsed": "./icons/light/folders/nuxt.svg",
@@ -8032,9 +8290,37 @@
           "collapsed": "./icons/light/folders/python.svg",
           "expanded": "./icons/light/folders/pythonOpen.svg"
         },
+        "qubesos": {
+          "collapsed": "./icons/light/folders/qubesos.svg",
+          "expanded": "./icons/light/folders/qubesosOpen.svg"
+        },
+        "qubes": {
+          "collapsed": "./icons/light/folders/qubesos.svg",
+          "expanded": "./icons/light/folders/qubesosOpen.svg"
+        },
+        "qubes-os": {
+          "collapsed": "./icons/light/folders/qubesos.svg",
+          "expanded": "./icons/light/folders/qubesosOpen.svg"
+        },
         "qwik": {
           "collapsed": "./icons/light/folders/qwik.svg",
           "expanded": "./icons/light/folders/qwikOpen.svg"
+        },
+        "raspberrypi": {
+          "collapsed": "./icons/light/folders/raspberrypi.svg",
+          "expanded": "./icons/light/folders/raspberrypiOpen.svg"
+        },
+        "raspbian": {
+          "collapsed": "./icons/light/folders/raspberrypi.svg",
+          "expanded": "./icons/light/folders/raspberrypiOpen.svg"
+        },
+        "raspberry-pi": {
+          "collapsed": "./icons/light/folders/raspberrypi.svg",
+          "expanded": "./icons/light/folders/raspberrypiOpen.svg"
+        },
+        "raspberry-pi-os": {
+          "collapsed": "./icons/light/folders/raspberrypi.svg",
+          "expanded": "./icons/light/folders/raspberrypiOpen.svg"
         },
         "react": {
           "collapsed": "./icons/light/folders/react.svg",
@@ -8312,6 +8598,14 @@
           "collapsed": "./icons/light/folders/swift.svg",
           "expanded": "./icons/light/folders/swiftOpen.svg"
         },
+        "tails": {
+          "collapsed": "./icons/light/folders/tails.svg",
+          "expanded": "./icons/light/folders/tailsOpen.svg"
+        },
+        "tails-os": {
+          "collapsed": "./icons/light/folders/tails.svg",
+          "expanded": "./icons/light/folders/tailsOpen.svg"
+        },
         "temp": {
           "collapsed": "./icons/light/folders/temp.svg",
           "expanded": "./icons/light/folders/tempOpen.svg"
@@ -8459,6 +8753,26 @@
         "ubuntu": {
           "collapsed": "./icons/light/folders/ubuntu.svg",
           "expanded": "./icons/light/folders/ubuntuOpen.svg"
+        },
+        "ubuntubudgie": {
+          "collapsed": "./icons/light/folders/ubuntu.svg",
+          "expanded": "./icons/light/folders/ubuntuOpen.svg"
+        },
+        "ubuntustudio": {
+          "collapsed": "./icons/light/folders/ubuntu.svg",
+          "expanded": "./icons/light/folders/ubuntuOpen.svg"
+        },
+        "edubuntu": {
+          "collapsed": "./icons/light/folders/ubuntu.svg",
+          "expanded": "./icons/light/folders/ubuntuOpen.svg"
+        },
+        "ubuntumate": {
+          "collapsed": "./icons/light/folders/ubuntumate.svg",
+          "expanded": "./icons/light/folders/ubuntumateOpen.svg"
+        },
+        "ubuntu-mate": {
+          "collapsed": "./icons/light/folders/ubuntumate.svg",
+          "expanded": "./icons/light/folders/ubuntumateOpen.svg"
         },
         "util": {
           "collapsed": "./icons/light/folders/util.svg",
@@ -8671,6 +8985,10 @@
         "xml": {
           "collapsed": "./icons/light/folders/xml.svg",
           "expanded": "./icons/light/folders/xmlOpen.svg"
+        },
+        "xubuntu": {
+          "collapsed": "./icons/light/folders/xubuntu.svg",
+          "expanded": "./icons/light/folders/xubuntuOpen.svg"
         },
         "yaml": {
           "collapsed": "./icons/light/folders/yaml.svg",
@@ -10903,6 +11221,12 @@
         "folder_alpine_open": {
           "path": "./icons/light/folders/alpineOpen.svg"
         },
+        "folder_alpinelinux": {
+          "path": "./icons/light/folders/alpinelinux.svg"
+        },
+        "folder_alpinelinux_open": {
+          "path": "./icons/light/folders/alpinelinuxOpen.svg"
+        },
         "folder_angular": {
           "path": "./icons/light/folders/angular.svg"
         },
@@ -10920,6 +11244,12 @@
         },
         "folder_arch_open": {
           "path": "./icons/light/folders/archOpen.svg"
+        },
+        "folder_artix": {
+          "path": "./icons/light/folders/artix.svg"
+        },
+        "folder_artix_open": {
+          "path": "./icons/light/folders/artixOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/light/folders/assembly.svg"
@@ -11131,6 +11461,12 @@
         "folder_deno_open": {
           "path": "./icons/light/folders/denoOpen.svg"
         },
+        "folder_devuan": {
+          "path": "./icons/light/folders/devuan.svg"
+        },
+        "folder_devuan_open": {
+          "path": "./icons/light/folders/devuanOpen.svg"
+        },
         "folder_dist": {
           "path": "./icons/light/folders/dist.svg"
         },
@@ -11160,6 +11496,12 @@
         },
         "folder_effects_open": {
           "path": "./icons/light/folders/effectsOpen.svg"
+        },
+        "folder_elementary": {
+          "path": "./icons/light/folders/elementary.svg"
+        },
+        "folder_elementary_open": {
+          "path": "./icons/light/folders/elementaryOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/light/folders/ember.svg"
@@ -11220,6 +11562,12 @@
         },
         "folder_game_open": {
           "path": "./icons/light/folders/gameOpen.svg"
+        },
+        "folder_garudalinux": {
+          "path": "./icons/light/folders/garudalinux.svg"
+        },
+        "folder_garudalinux_open": {
+          "path": "./icons/light/folders/garudalinuxOpen.svg"
         },
         "folder_gentoo": {
           "path": "./icons/light/folders/gentoo.svg"
@@ -11353,6 +11701,12 @@
         "folder_kotlin_open": {
           "path": "./icons/light/folders/kotlinOpen.svg"
         },
+        "folder_kubuntu": {
+          "path": "./icons/light/folders/kubuntu.svg"
+        },
+        "folder_kubuntu_open": {
+          "path": "./icons/light/folders/kubuntuOpen.svg"
+        },
         "folder_latex": {
           "path": "./icons/light/folders/latex.svg"
         },
@@ -11406,6 +11760,12 @@
         },
         "folder_luau_open": {
           "path": "./icons/light/folders/luauOpen.svg"
+        },
+        "folder_lubuntu": {
+          "path": "./icons/light/folders/lubuntu.svg"
+        },
+        "folder_lubuntu_open": {
+          "path": "./icons/light/folders/lubuntuOpen.svg"
         },
         "folder_lune": {
           "path": "./icons/light/folders/lune.svg"
@@ -11484,6 +11844,12 @@
         },
         "folder_nix_open": {
           "path": "./icons/light/folders/nixOpen.svg"
+        },
+        "folder_nixos": {
+          "path": "./icons/light/folders/nixos.svg"
+        },
+        "folder_nixos_open": {
+          "path": "./icons/light/folders/nixosOpen.svg"
         },
         "folder_node": {
           "path": "./icons/light/folders/node.svg"
@@ -11587,11 +11953,23 @@
         "folder_python_open": {
           "path": "./icons/light/folders/pythonOpen.svg"
         },
+        "folder_qubesos": {
+          "path": "./icons/light/folders/qubesos.svg"
+        },
+        "folder_qubesos_open": {
+          "path": "./icons/light/folders/qubesosOpen.svg"
+        },
         "folder_qwik": {
           "path": "./icons/light/folders/qwik.svg"
         },
         "folder_qwik_open": {
           "path": "./icons/light/folders/qwikOpen.svg"
+        },
+        "folder_raspberrypi": {
+          "path": "./icons/light/folders/raspberrypi.svg"
+        },
+        "folder_raspberrypi_open": {
+          "path": "./icons/light/folders/raspberrypiOpen.svg"
         },
         "folder_react": {
           "path": "./icons/light/folders/react.svg"
@@ -11737,6 +12115,12 @@
         "folder_swift_open": {
           "path": "./icons/light/folders/swiftOpen.svg"
         },
+        "folder_tails": {
+          "path": "./icons/light/folders/tails.svg"
+        },
+        "folder_tails_open": {
+          "path": "./icons/light/folders/tailsOpen.svg"
+        },
         "folder_temp": {
           "path": "./icons/light/folders/temp.svg"
         },
@@ -11790,6 +12174,12 @@
         },
         "folder_ubuntu_open": {
           "path": "./icons/light/folders/ubuntuOpen.svg"
+        },
+        "folder_ubuntumate": {
+          "path": "./icons/light/folders/ubuntumate.svg"
+        },
+        "folder_ubuntumate_open": {
+          "path": "./icons/light/folders/ubuntumateOpen.svg"
         },
         "folder_util": {
           "path": "./icons/light/folders/util.svg"
@@ -11850,6 +12240,12 @@
         },
         "folder_xml_open": {
           "path": "./icons/light/folders/xmlOpen.svg"
+        },
+        "folder_xubuntu": {
+          "path": "./icons/light/folders/xubuntu.svg"
+        },
+        "folder_xubuntu_open": {
+          "path": "./icons/light/folders/xubuntuOpen.svg"
         },
         "folder_yaml": {
           "path": "./icons/light/folders/yaml.svg"
@@ -12505,6 +12901,14 @@
           "collapsed": "./icons/soft/folders/alpine.svg",
           "expanded": "./icons/soft/folders/alpineOpen.svg"
         },
+        "alpinelinux": {
+          "collapsed": "./icons/soft/folders/alpinelinux.svg",
+          "expanded": "./icons/soft/folders/alpinelinuxOpen.svg"
+        },
+        "alpine-linux": {
+          "collapsed": "./icons/soft/folders/alpinelinux.svg",
+          "expanded": "./icons/soft/folders/alpinelinuxOpen.svg"
+        },
         "angular": {
           "collapsed": "./icons/soft/folders/angular.svg",
           "expanded": "./icons/soft/folders/angularOpen.svg"
@@ -12540,6 +12944,18 @@
         "arch-linux": {
           "collapsed": "./icons/soft/folders/arch.svg",
           "expanded": "./icons/soft/folders/archOpen.svg"
+        },
+        "artix": {
+          "collapsed": "./icons/soft/folders/artix.svg",
+          "expanded": "./icons/soft/folders/artixOpen.svg"
+        },
+        "artixlinux": {
+          "collapsed": "./icons/soft/folders/artix.svg",
+          "expanded": "./icons/soft/folders/artixOpen.svg"
+        },
+        "artix-linux": {
+          "collapsed": "./icons/soft/folders/artix.svg",
+          "expanded": "./icons/soft/folders/artixOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/soft/folders/assembly.svg",
@@ -13189,6 +13605,14 @@
           "collapsed": "./icons/soft/folders/deno.svg",
           "expanded": "./icons/soft/folders/denoOpen.svg"
         },
+        "devuan": {
+          "collapsed": "./icons/soft/folders/devuan.svg",
+          "expanded": "./icons/soft/folders/devuanOpen.svg"
+        },
+        "devuan-linux": {
+          "collapsed": "./icons/soft/folders/devuan.svg",
+          "expanded": "./icons/soft/folders/devuanOpen.svg"
+        },
         "bin": {
           "collapsed": "./icons/soft/folders/dist.svg",
           "expanded": "./icons/soft/folders/distOpen.svg"
@@ -13300,6 +13724,18 @@
         "particles": {
           "collapsed": "./icons/soft/folders/effects.svg",
           "expanded": "./icons/soft/folders/effectsOpen.svg"
+        },
+        "elementary": {
+          "collapsed": "./icons/soft/folders/elementary.svg",
+          "expanded": "./icons/soft/folders/elementaryOpen.svg"
+        },
+        "elementaryos": {
+          "collapsed": "./icons/soft/folders/elementary.svg",
+          "expanded": "./icons/soft/folders/elementaryOpen.svg"
+        },
+        "elementary-os": {
+          "collapsed": "./icons/soft/folders/elementary.svg",
+          "expanded": "./icons/soft/folders/elementaryOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/soft/folders/ember.svg",
@@ -13452,6 +13888,18 @@
         "games": {
           "collapsed": "./icons/soft/folders/game.svg",
           "expanded": "./icons/soft/folders/gameOpen.svg"
+        },
+        "garudalinux": {
+          "collapsed": "./icons/soft/folders/garudalinux.svg",
+          "expanded": "./icons/soft/folders/garudalinuxOpen.svg"
+        },
+        "garuda": {
+          "collapsed": "./icons/soft/folders/garudalinux.svg",
+          "expanded": "./icons/soft/folders/garudalinuxOpen.svg"
+        },
+        "garuda-linux": {
+          "collapsed": "./icons/soft/folders/garudalinux.svg",
+          "expanded": "./icons/soft/folders/garudalinuxOpen.svg"
         },
         "gentoo": {
           "collapsed": "./icons/soft/folders/gentoo.svg",
@@ -13757,6 +14205,10 @@
           "collapsed": "./icons/soft/folders/kotlin.svg",
           "expanded": "./icons/soft/folders/kotlinOpen.svg"
         },
+        "kubuntu": {
+          "collapsed": "./icons/soft/folders/kubuntu.svg",
+          "expanded": "./icons/soft/folders/kubuntuOpen.svg"
+        },
         "latex": {
           "collapsed": "./icons/soft/folders/latex.svg",
           "expanded": "./icons/soft/folders/latexOpen.svg"
@@ -13860,6 +14312,10 @@
         ".pesde": {
           "collapsed": "./icons/soft/folders/luau.svg",
           "expanded": "./icons/soft/folders/luauOpen.svg"
+        },
+        "lubuntu": {
+          "collapsed": "./icons/soft/folders/lubuntu.svg",
+          "expanded": "./icons/soft/folders/lubuntuOpen.svg"
         },
         "lune": {
           "collapsed": "./icons/soft/folders/lune.svg",
@@ -14106,12 +14562,12 @@
           "expanded": "./icons/soft/folders/nixOpen.svg"
         },
         "nixos": {
-          "collapsed": "./icons/soft/folders/nix.svg",
-          "expanded": "./icons/soft/folders/nixOpen.svg"
+          "collapsed": "./icons/soft/folders/nixos.svg",
+          "expanded": "./icons/soft/folders/nixosOpen.svg"
         },
         "nix-os": {
-          "collapsed": "./icons/soft/folders/nix.svg",
-          "expanded": "./icons/soft/folders/nixOpen.svg"
+          "collapsed": "./icons/soft/folders/nixos.svg",
+          "expanded": "./icons/soft/folders/nixosOpen.svg"
         },
         "nuxt": {
           "collapsed": "./icons/soft/folders/nuxt.svg",
@@ -14257,9 +14713,37 @@
           "collapsed": "./icons/soft/folders/python.svg",
           "expanded": "./icons/soft/folders/pythonOpen.svg"
         },
+        "qubesos": {
+          "collapsed": "./icons/soft/folders/qubesos.svg",
+          "expanded": "./icons/soft/folders/qubesosOpen.svg"
+        },
+        "qubes": {
+          "collapsed": "./icons/soft/folders/qubesos.svg",
+          "expanded": "./icons/soft/folders/qubesosOpen.svg"
+        },
+        "qubes-os": {
+          "collapsed": "./icons/soft/folders/qubesos.svg",
+          "expanded": "./icons/soft/folders/qubesosOpen.svg"
+        },
         "qwik": {
           "collapsed": "./icons/soft/folders/qwik.svg",
           "expanded": "./icons/soft/folders/qwikOpen.svg"
+        },
+        "raspberrypi": {
+          "collapsed": "./icons/soft/folders/raspberrypi.svg",
+          "expanded": "./icons/soft/folders/raspberrypiOpen.svg"
+        },
+        "raspbian": {
+          "collapsed": "./icons/soft/folders/raspberrypi.svg",
+          "expanded": "./icons/soft/folders/raspberrypiOpen.svg"
+        },
+        "raspberry-pi": {
+          "collapsed": "./icons/soft/folders/raspberrypi.svg",
+          "expanded": "./icons/soft/folders/raspberrypiOpen.svg"
+        },
+        "raspberry-pi-os": {
+          "collapsed": "./icons/soft/folders/raspberrypi.svg",
+          "expanded": "./icons/soft/folders/raspberrypiOpen.svg"
         },
         "react": {
           "collapsed": "./icons/soft/folders/react.svg",
@@ -14537,6 +15021,14 @@
           "collapsed": "./icons/soft/folders/swift.svg",
           "expanded": "./icons/soft/folders/swiftOpen.svg"
         },
+        "tails": {
+          "collapsed": "./icons/soft/folders/tails.svg",
+          "expanded": "./icons/soft/folders/tailsOpen.svg"
+        },
+        "tails-os": {
+          "collapsed": "./icons/soft/folders/tails.svg",
+          "expanded": "./icons/soft/folders/tailsOpen.svg"
+        },
         "temp": {
           "collapsed": "./icons/soft/folders/temp.svg",
           "expanded": "./icons/soft/folders/tempOpen.svg"
@@ -14684,6 +15176,26 @@
         "ubuntu": {
           "collapsed": "./icons/soft/folders/ubuntu.svg",
           "expanded": "./icons/soft/folders/ubuntuOpen.svg"
+        },
+        "ubuntubudgie": {
+          "collapsed": "./icons/soft/folders/ubuntu.svg",
+          "expanded": "./icons/soft/folders/ubuntuOpen.svg"
+        },
+        "ubuntustudio": {
+          "collapsed": "./icons/soft/folders/ubuntu.svg",
+          "expanded": "./icons/soft/folders/ubuntuOpen.svg"
+        },
+        "edubuntu": {
+          "collapsed": "./icons/soft/folders/ubuntu.svg",
+          "expanded": "./icons/soft/folders/ubuntuOpen.svg"
+        },
+        "ubuntumate": {
+          "collapsed": "./icons/soft/folders/ubuntumate.svg",
+          "expanded": "./icons/soft/folders/ubuntumateOpen.svg"
+        },
+        "ubuntu-mate": {
+          "collapsed": "./icons/soft/folders/ubuntumate.svg",
+          "expanded": "./icons/soft/folders/ubuntumateOpen.svg"
         },
         "util": {
           "collapsed": "./icons/soft/folders/util.svg",
@@ -14896,6 +15408,10 @@
         "xml": {
           "collapsed": "./icons/soft/folders/xml.svg",
           "expanded": "./icons/soft/folders/xmlOpen.svg"
+        },
+        "xubuntu": {
+          "collapsed": "./icons/soft/folders/xubuntu.svg",
+          "expanded": "./icons/soft/folders/xubuntuOpen.svg"
         },
         "yaml": {
           "collapsed": "./icons/soft/folders/yaml.svg",
@@ -17128,6 +17644,12 @@
         "folder_alpine_open": {
           "path": "./icons/soft/folders/alpineOpen.svg"
         },
+        "folder_alpinelinux": {
+          "path": "./icons/soft/folders/alpinelinux.svg"
+        },
+        "folder_alpinelinux_open": {
+          "path": "./icons/soft/folders/alpinelinuxOpen.svg"
+        },
         "folder_angular": {
           "path": "./icons/soft/folders/angular.svg"
         },
@@ -17145,6 +17667,12 @@
         },
         "folder_arch_open": {
           "path": "./icons/soft/folders/archOpen.svg"
+        },
+        "folder_artix": {
+          "path": "./icons/soft/folders/artix.svg"
+        },
+        "folder_artix_open": {
+          "path": "./icons/soft/folders/artixOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/soft/folders/assembly.svg"
@@ -17356,6 +17884,12 @@
         "folder_deno_open": {
           "path": "./icons/soft/folders/denoOpen.svg"
         },
+        "folder_devuan": {
+          "path": "./icons/soft/folders/devuan.svg"
+        },
+        "folder_devuan_open": {
+          "path": "./icons/soft/folders/devuanOpen.svg"
+        },
         "folder_dist": {
           "path": "./icons/soft/folders/dist.svg"
         },
@@ -17385,6 +17919,12 @@
         },
         "folder_effects_open": {
           "path": "./icons/soft/folders/effectsOpen.svg"
+        },
+        "folder_elementary": {
+          "path": "./icons/soft/folders/elementary.svg"
+        },
+        "folder_elementary_open": {
+          "path": "./icons/soft/folders/elementaryOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/soft/folders/ember.svg"
@@ -17445,6 +17985,12 @@
         },
         "folder_game_open": {
           "path": "./icons/soft/folders/gameOpen.svg"
+        },
+        "folder_garudalinux": {
+          "path": "./icons/soft/folders/garudalinux.svg"
+        },
+        "folder_garudalinux_open": {
+          "path": "./icons/soft/folders/garudalinuxOpen.svg"
         },
         "folder_gentoo": {
           "path": "./icons/soft/folders/gentoo.svg"
@@ -17578,6 +18124,12 @@
         "folder_kotlin_open": {
           "path": "./icons/soft/folders/kotlinOpen.svg"
         },
+        "folder_kubuntu": {
+          "path": "./icons/soft/folders/kubuntu.svg"
+        },
+        "folder_kubuntu_open": {
+          "path": "./icons/soft/folders/kubuntuOpen.svg"
+        },
         "folder_latex": {
           "path": "./icons/soft/folders/latex.svg"
         },
@@ -17631,6 +18183,12 @@
         },
         "folder_luau_open": {
           "path": "./icons/soft/folders/luauOpen.svg"
+        },
+        "folder_lubuntu": {
+          "path": "./icons/soft/folders/lubuntu.svg"
+        },
+        "folder_lubuntu_open": {
+          "path": "./icons/soft/folders/lubuntuOpen.svg"
         },
         "folder_lune": {
           "path": "./icons/soft/folders/lune.svg"
@@ -17709,6 +18267,12 @@
         },
         "folder_nix_open": {
           "path": "./icons/soft/folders/nixOpen.svg"
+        },
+        "folder_nixos": {
+          "path": "./icons/soft/folders/nixos.svg"
+        },
+        "folder_nixos_open": {
+          "path": "./icons/soft/folders/nixosOpen.svg"
         },
         "folder_node": {
           "path": "./icons/soft/folders/node.svg"
@@ -17812,11 +18376,23 @@
         "folder_python_open": {
           "path": "./icons/soft/folders/pythonOpen.svg"
         },
+        "folder_qubesos": {
+          "path": "./icons/soft/folders/qubesos.svg"
+        },
+        "folder_qubesos_open": {
+          "path": "./icons/soft/folders/qubesosOpen.svg"
+        },
         "folder_qwik": {
           "path": "./icons/soft/folders/qwik.svg"
         },
         "folder_qwik_open": {
           "path": "./icons/soft/folders/qwikOpen.svg"
+        },
+        "folder_raspberrypi": {
+          "path": "./icons/soft/folders/raspberrypi.svg"
+        },
+        "folder_raspberrypi_open": {
+          "path": "./icons/soft/folders/raspberrypiOpen.svg"
         },
         "folder_react": {
           "path": "./icons/soft/folders/react.svg"
@@ -17962,6 +18538,12 @@
         "folder_swift_open": {
           "path": "./icons/soft/folders/swiftOpen.svg"
         },
+        "folder_tails": {
+          "path": "./icons/soft/folders/tails.svg"
+        },
+        "folder_tails_open": {
+          "path": "./icons/soft/folders/tailsOpen.svg"
+        },
         "folder_temp": {
           "path": "./icons/soft/folders/temp.svg"
         },
@@ -18015,6 +18597,12 @@
         },
         "folder_ubuntu_open": {
           "path": "./icons/soft/folders/ubuntuOpen.svg"
+        },
+        "folder_ubuntumate": {
+          "path": "./icons/soft/folders/ubuntumate.svg"
+        },
+        "folder_ubuntumate_open": {
+          "path": "./icons/soft/folders/ubuntumateOpen.svg"
         },
         "folder_util": {
           "path": "./icons/soft/folders/util.svg"
@@ -18075,6 +18663,12 @@
         },
         "folder_xml_open": {
           "path": "./icons/soft/folders/xmlOpen.svg"
+        },
+        "folder_xubuntu": {
+          "path": "./icons/soft/folders/xubuntu.svg"
+        },
+        "folder_xubuntu_open": {
+          "path": "./icons/soft/folders/xubuntuOpen.svg"
         },
         "folder_yaml": {
           "path": "./icons/soft/folders/yaml.svg"
@@ -18730,6 +19324,14 @@
           "collapsed": "./icons/warm/folders/alpine.svg",
           "expanded": "./icons/warm/folders/alpineOpen.svg"
         },
+        "alpinelinux": {
+          "collapsed": "./icons/warm/folders/alpinelinux.svg",
+          "expanded": "./icons/warm/folders/alpinelinuxOpen.svg"
+        },
+        "alpine-linux": {
+          "collapsed": "./icons/warm/folders/alpinelinux.svg",
+          "expanded": "./icons/warm/folders/alpinelinuxOpen.svg"
+        },
         "angular": {
           "collapsed": "./icons/warm/folders/angular.svg",
           "expanded": "./icons/warm/folders/angularOpen.svg"
@@ -18765,6 +19367,18 @@
         "arch-linux": {
           "collapsed": "./icons/warm/folders/arch.svg",
           "expanded": "./icons/warm/folders/archOpen.svg"
+        },
+        "artix": {
+          "collapsed": "./icons/warm/folders/artix.svg",
+          "expanded": "./icons/warm/folders/artixOpen.svg"
+        },
+        "artixlinux": {
+          "collapsed": "./icons/warm/folders/artix.svg",
+          "expanded": "./icons/warm/folders/artixOpen.svg"
+        },
+        "artix-linux": {
+          "collapsed": "./icons/warm/folders/artix.svg",
+          "expanded": "./icons/warm/folders/artixOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/warm/folders/assembly.svg",
@@ -19414,6 +20028,14 @@
           "collapsed": "./icons/warm/folders/deno.svg",
           "expanded": "./icons/warm/folders/denoOpen.svg"
         },
+        "devuan": {
+          "collapsed": "./icons/warm/folders/devuan.svg",
+          "expanded": "./icons/warm/folders/devuanOpen.svg"
+        },
+        "devuan-linux": {
+          "collapsed": "./icons/warm/folders/devuan.svg",
+          "expanded": "./icons/warm/folders/devuanOpen.svg"
+        },
         "bin": {
           "collapsed": "./icons/warm/folders/dist.svg",
           "expanded": "./icons/warm/folders/distOpen.svg"
@@ -19525,6 +20147,18 @@
         "particles": {
           "collapsed": "./icons/warm/folders/effects.svg",
           "expanded": "./icons/warm/folders/effectsOpen.svg"
+        },
+        "elementary": {
+          "collapsed": "./icons/warm/folders/elementary.svg",
+          "expanded": "./icons/warm/folders/elementaryOpen.svg"
+        },
+        "elementaryos": {
+          "collapsed": "./icons/warm/folders/elementary.svg",
+          "expanded": "./icons/warm/folders/elementaryOpen.svg"
+        },
+        "elementary-os": {
+          "collapsed": "./icons/warm/folders/elementary.svg",
+          "expanded": "./icons/warm/folders/elementaryOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/warm/folders/ember.svg",
@@ -19677,6 +20311,18 @@
         "games": {
           "collapsed": "./icons/warm/folders/game.svg",
           "expanded": "./icons/warm/folders/gameOpen.svg"
+        },
+        "garudalinux": {
+          "collapsed": "./icons/warm/folders/garudalinux.svg",
+          "expanded": "./icons/warm/folders/garudalinuxOpen.svg"
+        },
+        "garuda": {
+          "collapsed": "./icons/warm/folders/garudalinux.svg",
+          "expanded": "./icons/warm/folders/garudalinuxOpen.svg"
+        },
+        "garuda-linux": {
+          "collapsed": "./icons/warm/folders/garudalinux.svg",
+          "expanded": "./icons/warm/folders/garudalinuxOpen.svg"
         },
         "gentoo": {
           "collapsed": "./icons/warm/folders/gentoo.svg",
@@ -19982,6 +20628,10 @@
           "collapsed": "./icons/warm/folders/kotlin.svg",
           "expanded": "./icons/warm/folders/kotlinOpen.svg"
         },
+        "kubuntu": {
+          "collapsed": "./icons/warm/folders/kubuntu.svg",
+          "expanded": "./icons/warm/folders/kubuntuOpen.svg"
+        },
         "latex": {
           "collapsed": "./icons/warm/folders/latex.svg",
           "expanded": "./icons/warm/folders/latexOpen.svg"
@@ -20085,6 +20735,10 @@
         ".pesde": {
           "collapsed": "./icons/warm/folders/luau.svg",
           "expanded": "./icons/warm/folders/luauOpen.svg"
+        },
+        "lubuntu": {
+          "collapsed": "./icons/warm/folders/lubuntu.svg",
+          "expanded": "./icons/warm/folders/lubuntuOpen.svg"
         },
         "lune": {
           "collapsed": "./icons/warm/folders/lune.svg",
@@ -20331,12 +20985,12 @@
           "expanded": "./icons/warm/folders/nixOpen.svg"
         },
         "nixos": {
-          "collapsed": "./icons/warm/folders/nix.svg",
-          "expanded": "./icons/warm/folders/nixOpen.svg"
+          "collapsed": "./icons/warm/folders/nixos.svg",
+          "expanded": "./icons/warm/folders/nixosOpen.svg"
         },
         "nix-os": {
-          "collapsed": "./icons/warm/folders/nix.svg",
-          "expanded": "./icons/warm/folders/nixOpen.svg"
+          "collapsed": "./icons/warm/folders/nixos.svg",
+          "expanded": "./icons/warm/folders/nixosOpen.svg"
         },
         "nuxt": {
           "collapsed": "./icons/warm/folders/nuxt.svg",
@@ -20482,9 +21136,37 @@
           "collapsed": "./icons/warm/folders/python.svg",
           "expanded": "./icons/warm/folders/pythonOpen.svg"
         },
+        "qubesos": {
+          "collapsed": "./icons/warm/folders/qubesos.svg",
+          "expanded": "./icons/warm/folders/qubesosOpen.svg"
+        },
+        "qubes": {
+          "collapsed": "./icons/warm/folders/qubesos.svg",
+          "expanded": "./icons/warm/folders/qubesosOpen.svg"
+        },
+        "qubes-os": {
+          "collapsed": "./icons/warm/folders/qubesos.svg",
+          "expanded": "./icons/warm/folders/qubesosOpen.svg"
+        },
         "qwik": {
           "collapsed": "./icons/warm/folders/qwik.svg",
           "expanded": "./icons/warm/folders/qwikOpen.svg"
+        },
+        "raspberrypi": {
+          "collapsed": "./icons/warm/folders/raspberrypi.svg",
+          "expanded": "./icons/warm/folders/raspberrypiOpen.svg"
+        },
+        "raspbian": {
+          "collapsed": "./icons/warm/folders/raspberrypi.svg",
+          "expanded": "./icons/warm/folders/raspberrypiOpen.svg"
+        },
+        "raspberry-pi": {
+          "collapsed": "./icons/warm/folders/raspberrypi.svg",
+          "expanded": "./icons/warm/folders/raspberrypiOpen.svg"
+        },
+        "raspberry-pi-os": {
+          "collapsed": "./icons/warm/folders/raspberrypi.svg",
+          "expanded": "./icons/warm/folders/raspberrypiOpen.svg"
         },
         "react": {
           "collapsed": "./icons/warm/folders/react.svg",
@@ -20762,6 +21444,14 @@
           "collapsed": "./icons/warm/folders/swift.svg",
           "expanded": "./icons/warm/folders/swiftOpen.svg"
         },
+        "tails": {
+          "collapsed": "./icons/warm/folders/tails.svg",
+          "expanded": "./icons/warm/folders/tailsOpen.svg"
+        },
+        "tails-os": {
+          "collapsed": "./icons/warm/folders/tails.svg",
+          "expanded": "./icons/warm/folders/tailsOpen.svg"
+        },
         "temp": {
           "collapsed": "./icons/warm/folders/temp.svg",
           "expanded": "./icons/warm/folders/tempOpen.svg"
@@ -20909,6 +21599,26 @@
         "ubuntu": {
           "collapsed": "./icons/warm/folders/ubuntu.svg",
           "expanded": "./icons/warm/folders/ubuntuOpen.svg"
+        },
+        "ubuntubudgie": {
+          "collapsed": "./icons/warm/folders/ubuntu.svg",
+          "expanded": "./icons/warm/folders/ubuntuOpen.svg"
+        },
+        "ubuntustudio": {
+          "collapsed": "./icons/warm/folders/ubuntu.svg",
+          "expanded": "./icons/warm/folders/ubuntuOpen.svg"
+        },
+        "edubuntu": {
+          "collapsed": "./icons/warm/folders/ubuntu.svg",
+          "expanded": "./icons/warm/folders/ubuntuOpen.svg"
+        },
+        "ubuntumate": {
+          "collapsed": "./icons/warm/folders/ubuntumate.svg",
+          "expanded": "./icons/warm/folders/ubuntumateOpen.svg"
+        },
+        "ubuntu-mate": {
+          "collapsed": "./icons/warm/folders/ubuntumate.svg",
+          "expanded": "./icons/warm/folders/ubuntumateOpen.svg"
         },
         "util": {
           "collapsed": "./icons/warm/folders/util.svg",
@@ -21121,6 +21831,10 @@
         "xml": {
           "collapsed": "./icons/warm/folders/xml.svg",
           "expanded": "./icons/warm/folders/xmlOpen.svg"
+        },
+        "xubuntu": {
+          "collapsed": "./icons/warm/folders/xubuntu.svg",
+          "expanded": "./icons/warm/folders/xubuntuOpen.svg"
         },
         "yaml": {
           "collapsed": "./icons/warm/folders/yaml.svg",
@@ -23353,6 +24067,12 @@
         "folder_alpine_open": {
           "path": "./icons/warm/folders/alpineOpen.svg"
         },
+        "folder_alpinelinux": {
+          "path": "./icons/warm/folders/alpinelinux.svg"
+        },
+        "folder_alpinelinux_open": {
+          "path": "./icons/warm/folders/alpinelinuxOpen.svg"
+        },
         "folder_angular": {
           "path": "./icons/warm/folders/angular.svg"
         },
@@ -23370,6 +24090,12 @@
         },
         "folder_arch_open": {
           "path": "./icons/warm/folders/archOpen.svg"
+        },
+        "folder_artix": {
+          "path": "./icons/warm/folders/artix.svg"
+        },
+        "folder_artix_open": {
+          "path": "./icons/warm/folders/artixOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/warm/folders/assembly.svg"
@@ -23581,6 +24307,12 @@
         "folder_deno_open": {
           "path": "./icons/warm/folders/denoOpen.svg"
         },
+        "folder_devuan": {
+          "path": "./icons/warm/folders/devuan.svg"
+        },
+        "folder_devuan_open": {
+          "path": "./icons/warm/folders/devuanOpen.svg"
+        },
         "folder_dist": {
           "path": "./icons/warm/folders/dist.svg"
         },
@@ -23610,6 +24342,12 @@
         },
         "folder_effects_open": {
           "path": "./icons/warm/folders/effectsOpen.svg"
+        },
+        "folder_elementary": {
+          "path": "./icons/warm/folders/elementary.svg"
+        },
+        "folder_elementary_open": {
+          "path": "./icons/warm/folders/elementaryOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/warm/folders/ember.svg"
@@ -23670,6 +24408,12 @@
         },
         "folder_game_open": {
           "path": "./icons/warm/folders/gameOpen.svg"
+        },
+        "folder_garudalinux": {
+          "path": "./icons/warm/folders/garudalinux.svg"
+        },
+        "folder_garudalinux_open": {
+          "path": "./icons/warm/folders/garudalinuxOpen.svg"
         },
         "folder_gentoo": {
           "path": "./icons/warm/folders/gentoo.svg"
@@ -23803,6 +24547,12 @@
         "folder_kotlin_open": {
           "path": "./icons/warm/folders/kotlinOpen.svg"
         },
+        "folder_kubuntu": {
+          "path": "./icons/warm/folders/kubuntu.svg"
+        },
+        "folder_kubuntu_open": {
+          "path": "./icons/warm/folders/kubuntuOpen.svg"
+        },
         "folder_latex": {
           "path": "./icons/warm/folders/latex.svg"
         },
@@ -23856,6 +24606,12 @@
         },
         "folder_luau_open": {
           "path": "./icons/warm/folders/luauOpen.svg"
+        },
+        "folder_lubuntu": {
+          "path": "./icons/warm/folders/lubuntu.svg"
+        },
+        "folder_lubuntu_open": {
+          "path": "./icons/warm/folders/lubuntuOpen.svg"
         },
         "folder_lune": {
           "path": "./icons/warm/folders/lune.svg"
@@ -23934,6 +24690,12 @@
         },
         "folder_nix_open": {
           "path": "./icons/warm/folders/nixOpen.svg"
+        },
+        "folder_nixos": {
+          "path": "./icons/warm/folders/nixos.svg"
+        },
+        "folder_nixos_open": {
+          "path": "./icons/warm/folders/nixosOpen.svg"
         },
         "folder_node": {
           "path": "./icons/warm/folders/node.svg"
@@ -24037,11 +24799,23 @@
         "folder_python_open": {
           "path": "./icons/warm/folders/pythonOpen.svg"
         },
+        "folder_qubesos": {
+          "path": "./icons/warm/folders/qubesos.svg"
+        },
+        "folder_qubesos_open": {
+          "path": "./icons/warm/folders/qubesosOpen.svg"
+        },
         "folder_qwik": {
           "path": "./icons/warm/folders/qwik.svg"
         },
         "folder_qwik_open": {
           "path": "./icons/warm/folders/qwikOpen.svg"
+        },
+        "folder_raspberrypi": {
+          "path": "./icons/warm/folders/raspberrypi.svg"
+        },
+        "folder_raspberrypi_open": {
+          "path": "./icons/warm/folders/raspberrypiOpen.svg"
         },
         "folder_react": {
           "path": "./icons/warm/folders/react.svg"
@@ -24187,6 +24961,12 @@
         "folder_swift_open": {
           "path": "./icons/warm/folders/swiftOpen.svg"
         },
+        "folder_tails": {
+          "path": "./icons/warm/folders/tails.svg"
+        },
+        "folder_tails_open": {
+          "path": "./icons/warm/folders/tailsOpen.svg"
+        },
         "folder_temp": {
           "path": "./icons/warm/folders/temp.svg"
         },
@@ -24240,6 +25020,12 @@
         },
         "folder_ubuntu_open": {
           "path": "./icons/warm/folders/ubuntuOpen.svg"
+        },
+        "folder_ubuntumate": {
+          "path": "./icons/warm/folders/ubuntumate.svg"
+        },
+        "folder_ubuntumate_open": {
+          "path": "./icons/warm/folders/ubuntumateOpen.svg"
         },
         "folder_util": {
           "path": "./icons/warm/folders/util.svg"
@@ -24300,6 +25086,12 @@
         },
         "folder_xml_open": {
           "path": "./icons/warm/folders/xmlOpen.svg"
+        },
+        "folder_xubuntu": {
+          "path": "./icons/warm/folders/xubuntu.svg"
+        },
+        "folder_xubuntu_open": {
+          "path": "./icons/warm/folders/xubuntuOpen.svg"
         },
         "folder_yaml": {
           "path": "./icons/warm/folders/yaml.svg"

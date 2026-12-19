@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **567 manifest icons** (330 folder
-  keys = 165 closed/open pairs + 237 other keys, including `_file`,
+- Verified baseline at time of writing: **593 manifest icons** (356 folder
+  keys = 178 closed/open pairs + 237 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.14.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -542,8 +542,8 @@ completion (2026-12-19: Deno/Fresh renewed from IconShelf
 `commitizen` (VS Code Icons filled mark, rounded corners), `esbuild` (TheSVG chevrons only, rounded 14px), `cspell` (MDI spellcheck, 14.5px), `husky` (Phosphor paw in yellow), `ini` (YAML curly brackets + gray 2px key lines), `spring` (extracted Spring leaf, 0.5px rounding stroke; config/profile filenames + languageIds), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env`, `properties` (gray cog), `lest` +
 `Gemfile`/`Gemfile.lock` → ruby and `jvm.options`/`.jvmopts`/`lombok.config`
 → java; no held file-icon TODOs remain) · OS/distro + Winc folder pairs
-(26 pairs / 52 SVGs: 23 Linux distros incl. Tux, macOS, Windows, Winc;
-NixOS aliases `folder_nix`) ·
+(39 pairs / 78 SVGs: 36 Linux distros incl. Tux, Alpine Linux, elementary OS,
+Tails, Ubuntu flavors, NixOS + macOS, Windows, Winc) ·
 Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
