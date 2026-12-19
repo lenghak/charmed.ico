@@ -783,6 +783,10 @@
           "collapsed": "./icons/base/folders/docs.svg",
           "expanded": "./icons/base/folders/docsOpen.svg"
         },
+        "editorconfig": {
+          "collapsed": "./icons/base/folders/editorconfig.svg",
+          "expanded": "./icons/base/folders/editorconfigOpen.svg"
+        },
         "effects": {
           "collapsed": "./icons/base/folders/effects.svg",
           "expanded": "./icons/base/folders/effectsOpen.svg"
@@ -1140,10 +1144,6 @@
           "expanded": "./icons/base/folders/imageOpen.svg"
         },
         "ini": {
-          "collapsed": "./icons/base/folders/ini.svg",
-          "expanded": "./icons/base/folders/iniOpen.svg"
-        },
-        "editorconfig": {
           "collapsed": "./icons/base/folders/ini.svg",
           "expanded": "./icons/base/folders/iniOpen.svg"
         },
@@ -4485,6 +4485,12 @@
         "folder_docs_open": {
           "path": "./icons/base/folders/docsOpen.svg"
         },
+        "folder_editorconfig": {
+          "path": "./icons/base/folders/editorconfig.svg"
+        },
+        "folder_editorconfig_open": {
+          "path": "./icons/base/folders/editorconfigOpen.svg"
+        },
         "folder_effects": {
           "path": "./icons/base/folders/effects.svg"
         },
@@ -6434,6 +6440,10 @@
           "collapsed": "./icons/light/folders/docs.svg",
           "expanded": "./icons/light/folders/docsOpen.svg"
         },
+        "editorconfig": {
+          "collapsed": "./icons/light/folders/editorconfig.svg",
+          "expanded": "./icons/light/folders/editorconfigOpen.svg"
+        },
         "effects": {
           "collapsed": "./icons/light/folders/effects.svg",
           "expanded": "./icons/light/folders/effectsOpen.svg"
@@ -6791,10 +6801,6 @@
           "expanded": "./icons/light/folders/imageOpen.svg"
         },
         "ini": {
-          "collapsed": "./icons/light/folders/ini.svg",
-          "expanded": "./icons/light/folders/iniOpen.svg"
-        },
-        "editorconfig": {
           "collapsed": "./icons/light/folders/ini.svg",
           "expanded": "./icons/light/folders/iniOpen.svg"
         },
@@ -10136,6 +10142,12 @@
         "folder_docs_open": {
           "path": "./icons/light/folders/docsOpen.svg"
         },
+        "folder_editorconfig": {
+          "path": "./icons/light/folders/editorconfig.svg"
+        },
+        "folder_editorconfig_open": {
+          "path": "./icons/light/folders/editorconfigOpen.svg"
+        },
         "folder_effects": {
           "path": "./icons/light/folders/effects.svg"
         },
@@ -12085,6 +12097,10 @@
           "collapsed": "./icons/soft/folders/docs.svg",
           "expanded": "./icons/soft/folders/docsOpen.svg"
         },
+        "editorconfig": {
+          "collapsed": "./icons/soft/folders/editorconfig.svg",
+          "expanded": "./icons/soft/folders/editorconfigOpen.svg"
+        },
         "effects": {
           "collapsed": "./icons/soft/folders/effects.svg",
           "expanded": "./icons/soft/folders/effectsOpen.svg"
@@ -12442,10 +12458,6 @@
           "expanded": "./icons/soft/folders/imageOpen.svg"
         },
         "ini": {
-          "collapsed": "./icons/soft/folders/ini.svg",
-          "expanded": "./icons/soft/folders/iniOpen.svg"
-        },
-        "editorconfig": {
           "collapsed": "./icons/soft/folders/ini.svg",
           "expanded": "./icons/soft/folders/iniOpen.svg"
         },
@@ -15787,6 +15799,12 @@
         "folder_docs_open": {
           "path": "./icons/soft/folders/docsOpen.svg"
         },
+        "folder_editorconfig": {
+          "path": "./icons/soft/folders/editorconfig.svg"
+        },
+        "folder_editorconfig_open": {
+          "path": "./icons/soft/folders/editorconfigOpen.svg"
+        },
         "folder_effects": {
           "path": "./icons/soft/folders/effects.svg"
         },
@@ -17736,6 +17754,10 @@
           "collapsed": "./icons/warm/folders/docs.svg",
           "expanded": "./icons/warm/folders/docsOpen.svg"
         },
+        "editorconfig": {
+          "collapsed": "./icons/warm/folders/editorconfig.svg",
+          "expanded": "./icons/warm/folders/editorconfigOpen.svg"
+        },
         "effects": {
           "collapsed": "./icons/warm/folders/effects.svg",
           "expanded": "./icons/warm/folders/effectsOpen.svg"
@@ -18093,10 +18115,6 @@
           "expanded": "./icons/warm/folders/imageOpen.svg"
         },
         "ini": {
-          "collapsed": "./icons/warm/folders/ini.svg",
-          "expanded": "./icons/warm/folders/iniOpen.svg"
-        },
-        "editorconfig": {
           "collapsed": "./icons/warm/folders/ini.svg",
           "expanded": "./icons/warm/folders/iniOpen.svg"
         },
@@ -21437,6 +21455,12 @@
         },
         "folder_docs_open": {
           "path": "./icons/warm/folders/docsOpen.svg"
+        },
+        "folder_editorconfig": {
+          "path": "./icons/warm/folders/editorconfig.svg"
+        },
+        "folder_editorconfig_open": {
+          "path": "./icons/warm/folders/editorconfigOpen.svg"
         },
         "folder_effects": {
           "path": "./icons/warm/folders/effects.svg"

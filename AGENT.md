@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **507 manifest icons** (276 folder
-  keys = 138 closed/open pairs + 231 other keys, including `_file`,
+- Verified baseline at time of writing: **509 manifest icons** (278 folder
+  keys = 139 closed/open pairs + 231 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.13.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -539,7 +539,7 @@ cleaned; 14 built-in packs total, default `[nest]`) · file-icon TODO
 partial completion (2026-12-19: Deno/Fresh renewed from IconShelf
 `thesvg-color` + updated `folder_deno`/`folder_fresh`; `jsr`, `pnpm`,
 `gatsby`, `firebase`, `flutter`, `commitlint` (git-commit glyph),
-`editorconfig` (File Icons), `env`, `properties`, `lest` +
+`editorconfig` (File Icons + `folder_editorconfig` pair), `env`, `properties`, `lest` +
 `Gemfile`/`Gemfile.lock` → ruby and `jvm.options`/`.jvmopts`/`lombok.config`
 → java; `spring`, `esbuild`, `ini`, `cspell`, `husky` held/disapproved under
 `config` TODOs) ·

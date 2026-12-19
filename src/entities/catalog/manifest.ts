@@ -202,6 +202,8 @@ export const iconManifest: Record<string, string> = {
   folder_docker_open: "folders/dockerOpen.svg",
   folder_docs: "folders/docs.svg",
   folder_docs_open: "folders/docsOpen.svg",
+  folder_editorconfig: "folders/editorconfig.svg",
+  folder_editorconfig_open: "folders/editorconfigOpen.svg",
   folder_effects: "folders/effects.svg",
   folder_effects_open: "folders/effectsOpen.svg",
   folder_ember: "folders/ember.svg",

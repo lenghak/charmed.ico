@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **507 manifest icons** (276 folder keys = 138 closed/open
+current repository: **509 manifest icons** (278 folder keys = 139 closed/open
 pairs + 231 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.13.0.
 
@@ -76,7 +76,7 @@ Do not re-add; these are already implemented and pushed.
   `nest` pack), Kubb, OpenAPI/Swagger (one shared icon), Clojure, Maven,
   Gradle, shadcn, Vitest (config names moved off vite), Prisma, Prometheus,
   Grafana.
-- **File-icon TODO completion (2026-12-19):** approved TODO icons: Deno (IconShelf `thesvg-color` ringless dino glyph in shared `ink` token; `deno.json`/`deno.jsonc`/`deno.lock`/`import_map.json`, `folder_deno` for `deno`/`.deno`); Deno ecosystem products Fresh (IconShelf `thesvg-color` multicolor lemon; `fresh.config.ts`/`fresh.gen.ts`, `folder_fresh` for `fresh`/`.fresh`/`islands`) and JSR (`jsr.json`/`jsr.jsonc`); `pnpm` (official two-colour mark via `pnpmYellow`/`ink`; `pnpm-lock.yaml`/`pnpm-workspace.yaml`/`.pnpmfile.cjs`); `gatsby` (`gatsby-config.{js,mjs,ts}`); `firebase` (`.firebaserc`); `flutter` (`.fvmrc`/`fvm_config.json`); `commitlint` (normal git-commit glyph, orange); `editorconfig` (IconShelf/File Icons mouse mascot in official site gray/`#FEFEFE`); `env` (`.env` + `.env.*` + `env`/`envrc`); `properties` (gray cutout tile, under further review); and `lest` (`lest.toml`); reused existing `ruby` for `Gemfile`/`Gemfile.lock` and `java` for `jvm.options`/`.jvmopts`/`lombok.config`. Disapproved / held to ship later (restored to generic `config` fallback with TODOs): `spring`, `esbuild`, `ini`, `cspell`, `husky`.
+- **File-icon TODO completion (2026-12-19):** approved TODO icons: Deno (IconShelf `thesvg-color` ringless dino glyph in shared `ink` token; `deno.json`/`deno.jsonc`/`deno.lock`/`import_map.json`, `folder_deno` for `deno`/`.deno`); Deno ecosystem products Fresh (IconShelf `thesvg-color` multicolor lemon; `fresh.config.ts`/`fresh.gen.ts`, `folder_fresh` for `fresh`/`.fresh`/`islands`) and JSR (`jsr.json`/`jsr.jsonc`); `pnpm` (official two-colour mark via `pnpmYellow`/`ink`; `pnpm-lock.yaml`/`pnpm-workspace.yaml`/`.pnpmfile.cjs`); `gatsby` (`gatsby-config.{js,mjs,ts}`); `firebase` (`.firebaserc`); `flutter` (`.fvmrc`/`fvm_config.json`); `commitlint` (normal git-commit glyph, orange); `editorconfig` (IconShelf/File Icons mouse mascot in official site gray/`#FEFEFE`, plus `folder_editorconfig` pair for `editorconfig` folders); `env` (`.env` + `.env.*` + `env`/`envrc`); `properties` (gray cutout tile, under further review); and `lest` (`lest.toml`); reused existing `ruby` for `Gemfile`/`Gemfile.lock` and `java` for `jvm.options`/`.jvmopts`/`lombok.config`. Disapproved / held to ship later (restored to generic `config` fallback with TODOs): `spring`, `esbuild`, `ini`, `cspell`, `husky`.
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`
@@ -213,7 +213,7 @@ Do not re-add; these are already implemented and pushed.
 - **All language-named folder pairs, part 2 (2026-12-18):** added the same
   mask-cut folder pairs for the remaining language-associated file icons and
   shared language assets: css, html, scss, astro, binary, cmake, csv, docker,
-  git, godot, hcl, ini (config gear for ini/editorconfig/properties), prisma,
+  git, godot, hcl, ini (config gear for ini/properties), prisma,
   react, svelte, terraform, text, toml, vue, workflow, xml, yaml. Exact
   language folder names map to dedicated pairs (`css`, `html`, `scss`, `sass`,
   `workflow`/`workflows` moved off `styles`/`page`/`service`; `binary` moved
