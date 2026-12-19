@@ -8,6 +8,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.15.0](https://github.com/Lenghak/charmed.ico/compare/1428533073fbcbd094ca41eb013dd5466d5fd849..v0.15.0) - 2026-12-19
+#### Features
+- add more Linux distro folder pairs (#92) - ([058c359](https://github.com/Lenghak/charmed.ico/commit/058c359694ac4f2b9a1695bb0dcafa4691d9621e)) - [@Lenghak](https://github.com/Lenghak)
+- add OS, Linux distro, and Winc folder pairs (#91) - ([1bd5a60](https://github.com/Lenghak/charmed.ico/commit/1bd5a60046d09decfd15c8d60f8feecd3e40504c)) - [@Lenghak](https://github.com/Lenghak)
+- use extracted rounded Spring leaf for Spring config files (#89) - ([12e5352](https://github.com/Lenghak/charmed.ico/commit/12e535268de121f13bddaa84f84cd005e813ed3e)) - [@Lenghak](https://github.com/Lenghak)
+- complete held file icons and add properties cog (#87) - ([e9016ed](https://github.com/Lenghak/charmed.ico/commit/e9016ed7bc0f62e1366ed6ac642bc69ba9a5dc86)) - [@Lenghak](https://github.com/Lenghak)
+#### Bug Fixes
+- use config cog for .env and restore original cutout-masked Linux Tux (#96) - ([3718348](https://github.com/Lenghak/charmed.ico/commit/3718348dcfb8423ab71826ac15d52374192562d8)) - [@Lenghak](https://github.com/Lenghak)
+- env credential password icon, restore Devuan/Winc, theme Tux belly, fix Windows square (#95) - ([c8b3dc8](https://github.com/Lenghak/charmed.ico/commit/c8b3dc8d3bcf7e8d0dc3ccd2d9e6cbe10171a0cf)) - [@Lenghak](https://github.com/Lenghak)
+- replace rejected .ENV wordmark tile with document env glyph (#94) - ([1acc641](https://github.com/Lenghak/charmed.ico/commit/1acc6414d32ca8e524bc57b35b0898410b1327ee)) - [@Lenghak](https://github.com/Lenghak)
+- round OS/distro folder logos, add white Tux belly, normalize line weights (#93) - ([238ddb4](https://github.com/Lenghak/charmed.ico/commit/238ddb4dd72d496f41bf320e311d46b97f672d39)) - [@Lenghak](https://github.com/Lenghak)
+- refine Spring leaf, warm Husky paw, and share YAML brackets for INI (#90) - ([aea5a1e](https://github.com/Lenghak/charmed.ico/commit/aea5a1e9c0d16822b5330a3dfff3b3eaa2815823)) - [@Lenghak](https://github.com/Lenghak)
+- lighten esbuild and cspell to match house weight (#88) - ([e5cabcc](https://github.com/Lenghak/charmed.ico/commit/e5cabcc8a112b0942a05a2886b64b0e0f84ff29a)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.14.0](https://github.com/Lenghak/charmed.ico/compare/9530a2eb47b6d56a9d63775a6e2028f3ce317448..v0.14.0) - 2026-12-19
 #### Features
 - add TheSVG commitlint and rounded stroke Commitizen icons (#79) - ([e8cb5d9](https://github.com/Lenghak/charmed.ico/commit/e8cb5d918043d801bc899883aeff528c9b8e129a)) - [@Lenghak](https://github.com/Lenghak)

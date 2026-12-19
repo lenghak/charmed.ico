@@ -3,7 +3,7 @@
   "name": "charmedico",
   "displayName": "charmed.ico",
   "type": "module",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "packageManager": "bun@1.4.5",
   "description": "Charming pastel file & folder icons for TypeScript, JavaScript, and DevOps projects - four palette variants.",
   "author": "Lenghak",
