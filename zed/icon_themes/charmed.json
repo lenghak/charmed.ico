@@ -2205,19 +2205,19 @@
         ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
-        ".commitlint.yaml": "commitlint",
-        ".commitlint.yml": "commitlint",
-        ".commitlintrc": "commitlint",
-        ".commitlintrc.cjs": "commitlint",
-        ".commitlintrc.cts": "commitlint",
-        ".commitlintrc.js": "commitlint",
-        ".commitlintrc.json": "commitlint",
-        ".commitlintrc.ts": "commitlint",
-        ".commitlintrc.yaml": "commitlint",
-        ".commitlintrc.yml": "commitlint",
+        ".commitlint.yaml": "config",
+        ".commitlint.yml": "config",
+        ".commitlintrc": "config",
+        ".commitlintrc.cjs": "config",
+        ".commitlintrc.cts": "config",
+        ".commitlintrc.js": "config",
+        ".commitlintrc.json": "config",
+        ".commitlintrc.ts": "config",
+        ".commitlintrc.yaml": "config",
+        ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "editorconfig",
+        ".editorconfig": "config",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -2891,19 +2891,19 @@
         ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
-        ".commitlint.yaml": "commitlint",
-        ".commitlint.yml": "commitlint",
-        ".commitlintrc": "commitlint",
-        ".commitlintrc.cjs": "commitlint",
-        ".commitlintrc.cts": "commitlint",
-        ".commitlintrc.js": "commitlint",
-        ".commitlintrc.json": "commitlint",
-        ".commitlintrc.ts": "commitlint",
-        ".commitlintrc.yaml": "commitlint",
-        ".commitlintrc.yml": "commitlint",
+        ".commitlint.yaml": "config",
+        ".commitlint.yml": "config",
+        ".commitlintrc": "config",
+        ".commitlintrc.cjs": "config",
+        ".commitlintrc.cts": "config",
+        ".commitlintrc.js": "config",
+        ".commitlintrc.json": "config",
+        ".commitlintrc.ts": "config",
+        ".commitlintrc.yaml": "config",
+        ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "editorconfig",
+        ".editorconfig": "config",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -4197,9 +4197,6 @@
         "codeowners": {
           "path": "./icons/base/meta/codeowners.svg"
         },
-        "commitlint": {
-          "path": "./icons/base/tools/commitlint.svg"
-        },
         "config": {
           "path": "./icons/base/generic/config.svg"
         },
@@ -4235,9 +4232,6 @@
         },
         "drizzle-orm": {
           "path": "./icons/base/tools/drizzle-orm.svg"
-        },
-        "editorconfig": {
-          "path": "./icons/base/tools/editorconfig.svg"
         },
         "ember": {
           "path": "./icons/base/frameworks/ember.svg"
@@ -5471,9 +5465,6 @@
         },
         "solid": {
           "path": "./icons/base/frameworks/solid.svg"
-        },
-        "spring": {
-          "path": "./icons/base/frameworks/spring.svg"
         },
         "storybook": {
           "path": "./icons/base/frameworks/storybook.svg"
@@ -7859,19 +7850,19 @@
         ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
-        ".commitlint.yaml": "commitlint",
-        ".commitlint.yml": "commitlint",
-        ".commitlintrc": "commitlint",
-        ".commitlintrc.cjs": "commitlint",
-        ".commitlintrc.cts": "commitlint",
-        ".commitlintrc.js": "commitlint",
-        ".commitlintrc.json": "commitlint",
-        ".commitlintrc.ts": "commitlint",
-        ".commitlintrc.yaml": "commitlint",
-        ".commitlintrc.yml": "commitlint",
+        ".commitlint.yaml": "config",
+        ".commitlint.yml": "config",
+        ".commitlintrc": "config",
+        ".commitlintrc.cjs": "config",
+        ".commitlintrc.cts": "config",
+        ".commitlintrc.js": "config",
+        ".commitlintrc.json": "config",
+        ".commitlintrc.ts": "config",
+        ".commitlintrc.yaml": "config",
+        ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "editorconfig",
+        ".editorconfig": "config",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -8545,19 +8536,19 @@
         ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
-        ".commitlint.yaml": "commitlint",
-        ".commitlint.yml": "commitlint",
-        ".commitlintrc": "commitlint",
-        ".commitlintrc.cjs": "commitlint",
-        ".commitlintrc.cts": "commitlint",
-        ".commitlintrc.js": "commitlint",
-        ".commitlintrc.json": "commitlint",
-        ".commitlintrc.ts": "commitlint",
-        ".commitlintrc.yaml": "commitlint",
-        ".commitlintrc.yml": "commitlint",
+        ".commitlint.yaml": "config",
+        ".commitlint.yml": "config",
+        ".commitlintrc": "config",
+        ".commitlintrc.cjs": "config",
+        ".commitlintrc.cts": "config",
+        ".commitlintrc.js": "config",
+        ".commitlintrc.json": "config",
+        ".commitlintrc.ts": "config",
+        ".commitlintrc.yaml": "config",
+        ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "editorconfig",
+        ".editorconfig": "config",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -9851,9 +9842,6 @@
         "codeowners": {
           "path": "./icons/light/meta/codeowners.svg"
         },
-        "commitlint": {
-          "path": "./icons/light/tools/commitlint.svg"
-        },
         "config": {
           "path": "./icons/light/generic/config.svg"
         },
@@ -9889,9 +9877,6 @@
         },
         "drizzle-orm": {
           "path": "./icons/light/tools/drizzle-orm.svg"
-        },
-        "editorconfig": {
-          "path": "./icons/light/tools/editorconfig.svg"
         },
         "ember": {
           "path": "./icons/light/frameworks/ember.svg"
@@ -11125,9 +11110,6 @@
         },
         "solid": {
           "path": "./icons/light/frameworks/solid.svg"
-        },
-        "spring": {
-          "path": "./icons/light/frameworks/spring.svg"
         },
         "storybook": {
           "path": "./icons/light/frameworks/storybook.svg"
@@ -13513,19 +13495,19 @@
         ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
-        ".commitlint.yaml": "commitlint",
-        ".commitlint.yml": "commitlint",
-        ".commitlintrc": "commitlint",
-        ".commitlintrc.cjs": "commitlint",
-        ".commitlintrc.cts": "commitlint",
-        ".commitlintrc.js": "commitlint",
-        ".commitlintrc.json": "commitlint",
-        ".commitlintrc.ts": "commitlint",
-        ".commitlintrc.yaml": "commitlint",
-        ".commitlintrc.yml": "commitlint",
+        ".commitlint.yaml": "config",
+        ".commitlint.yml": "config",
+        ".commitlintrc": "config",
+        ".commitlintrc.cjs": "config",
+        ".commitlintrc.cts": "config",
+        ".commitlintrc.js": "config",
+        ".commitlintrc.json": "config",
+        ".commitlintrc.ts": "config",
+        ".commitlintrc.yaml": "config",
+        ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "editorconfig",
+        ".editorconfig": "config",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -14199,19 +14181,19 @@
         ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
-        ".commitlint.yaml": "commitlint",
-        ".commitlint.yml": "commitlint",
-        ".commitlintrc": "commitlint",
-        ".commitlintrc.cjs": "commitlint",
-        ".commitlintrc.cts": "commitlint",
-        ".commitlintrc.js": "commitlint",
-        ".commitlintrc.json": "commitlint",
-        ".commitlintrc.ts": "commitlint",
-        ".commitlintrc.yaml": "commitlint",
-        ".commitlintrc.yml": "commitlint",
+        ".commitlint.yaml": "config",
+        ".commitlint.yml": "config",
+        ".commitlintrc": "config",
+        ".commitlintrc.cjs": "config",
+        ".commitlintrc.cts": "config",
+        ".commitlintrc.js": "config",
+        ".commitlintrc.json": "config",
+        ".commitlintrc.ts": "config",
+        ".commitlintrc.yaml": "config",
+        ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "editorconfig",
+        ".editorconfig": "config",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -15505,9 +15487,6 @@
         "codeowners": {
           "path": "./icons/soft/meta/codeowners.svg"
         },
-        "commitlint": {
-          "path": "./icons/soft/tools/commitlint.svg"
-        },
         "config": {
           "path": "./icons/soft/generic/config.svg"
         },
@@ -15543,9 +15522,6 @@
         },
         "drizzle-orm": {
           "path": "./icons/soft/tools/drizzle-orm.svg"
-        },
-        "editorconfig": {
-          "path": "./icons/soft/tools/editorconfig.svg"
         },
         "ember": {
           "path": "./icons/soft/frameworks/ember.svg"
@@ -16779,9 +16755,6 @@
         },
         "solid": {
           "path": "./icons/soft/frameworks/solid.svg"
-        },
-        "spring": {
-          "path": "./icons/soft/frameworks/spring.svg"
         },
         "storybook": {
           "path": "./icons/soft/frameworks/storybook.svg"
@@ -19167,19 +19140,19 @@
         ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
-        ".commitlint.yaml": "commitlint",
-        ".commitlint.yml": "commitlint",
-        ".commitlintrc": "commitlint",
-        ".commitlintrc.cjs": "commitlint",
-        ".commitlintrc.cts": "commitlint",
-        ".commitlintrc.js": "commitlint",
-        ".commitlintrc.json": "commitlint",
-        ".commitlintrc.ts": "commitlint",
-        ".commitlintrc.yaml": "commitlint",
-        ".commitlintrc.yml": "commitlint",
+        ".commitlint.yaml": "config",
+        ".commitlint.yml": "config",
+        ".commitlintrc": "config",
+        ".commitlintrc.cjs": "config",
+        ".commitlintrc.cts": "config",
+        ".commitlintrc.js": "config",
+        ".commitlintrc.json": "config",
+        ".commitlintrc.ts": "config",
+        ".commitlintrc.yaml": "config",
+        ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "editorconfig",
+        ".editorconfig": "config",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -19853,19 +19826,19 @@
         ".bazelrc": "bazel",
         ".biome.json": "biome",
         ".biome.jsonc": "biome",
-        ".commitlint.yaml": "commitlint",
-        ".commitlint.yml": "commitlint",
-        ".commitlintrc": "commitlint",
-        ".commitlintrc.cjs": "commitlint",
-        ".commitlintrc.cts": "commitlint",
-        ".commitlintrc.js": "commitlint",
-        ".commitlintrc.json": "commitlint",
-        ".commitlintrc.ts": "commitlint",
-        ".commitlintrc.yaml": "commitlint",
-        ".commitlintrc.yml": "commitlint",
+        ".commitlint.yaml": "config",
+        ".commitlint.yml": "config",
+        ".commitlintrc": "config",
+        ".commitlintrc.cjs": "config",
+        ".commitlintrc.cts": "config",
+        ".commitlintrc.js": "config",
+        ".commitlintrc.json": "config",
+        ".commitlintrc.ts": "config",
+        ".commitlintrc.yaml": "config",
+        ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "editorconfig",
+        ".editorconfig": "config",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -21159,9 +21132,6 @@
         "codeowners": {
           "path": "./icons/warm/meta/codeowners.svg"
         },
-        "commitlint": {
-          "path": "./icons/warm/tools/commitlint.svg"
-        },
         "config": {
           "path": "./icons/warm/generic/config.svg"
         },
@@ -21197,9 +21167,6 @@
         },
         "drizzle-orm": {
           "path": "./icons/warm/tools/drizzle-orm.svg"
-        },
-        "editorconfig": {
-          "path": "./icons/warm/tools/editorconfig.svg"
         },
         "ember": {
           "path": "./icons/warm/frameworks/ember.svg"
@@ -22433,9 +22400,6 @@
         },
         "solid": {
           "path": "./icons/warm/frameworks/solid.svg"
-        },
-        "spring": {
-          "path": "./icons/warm/frameworks/spring.svg"
         },
         "storybook": {
           "path": "./icons/warm/frameworks/storybook.svg"

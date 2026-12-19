@@ -377,24 +377,12 @@ export const fileIcons: FileIcons = {
   codeowners: {
     names: ["codeowners", "owners"],
   },
-  commitlint: {
-    names: [
-      ".commitlint.yaml",
-      ".commitlint.yml",
-      ".commitlintrc",
-      ".commitlintrc.cjs",
-      ".commitlintrc.cts",
-      ".commitlintrc.js",
-      ".commitlintrc.json",
-      ".commitlintrc.ts",
-      ".commitlintrc.yaml",
-      ".commitlintrc.yml",
-    ],
-  },
   config: {
     languages: [
       // TODO: design icons for these
+      "editorconfig",
       "ini",
+      "spring-boot-properties",
     ],
     extensions: [
       "config.json",
@@ -427,6 +415,17 @@ export const fileIcons: FileIcons = {
       // TODO: design icons for these
       "cspell.json",
       ".cspell.json",
+      ".commitlintrc",
+      ".commitlintrc.js",
+      ".commitlintrc.cjs",
+      ".commitlintrc.ts",
+      ".commitlintrc.cts",
+      ".commitlintrc.json",
+      ".commitlintrc.yaml",
+      ".commitlintrc.yml",
+      ".commitlint.yaml",
+      ".commitlint.yml",
+      ".editorconfig",
       "esbuild.js",
       "esbuild.ts",
       "esbuild.cjs",
@@ -669,10 +668,6 @@ export const fileIcons: FileIcons = {
       "podman-compose.yml",
       "devcontainer.json",
     ],
-  },
-  editorconfig: {
-    languages: ["editorconfig"],
-    names: [".editorconfig"],
   },
   env: {
     extensions: ["env", "envrc"],
@@ -1314,9 +1309,6 @@ export const fileIcons: FileIcons = {
       "post-rewrite",
       "pre-push",
     ],
-  },
-  spring: {
-    languages: ["spring-boot-properties"],
   },
   storybook: {
     extensions: [
