@@ -377,6 +377,19 @@ export const fileIcons: FileIcons = {
   codeowners: {
     names: ["codeowners", "owners"],
   },
+  commitizen: {
+    names: [
+      ".cz.json",
+      ".cz.toml",
+      ".cz.yaml",
+      ".cz.yml",
+      ".czrc",
+      "cz.json",
+      "cz.toml",
+      "cz.yaml",
+      "cz.yml",
+    ],
+  },
   commitlint: {
     names: [
       ".commitlint.yaml",
