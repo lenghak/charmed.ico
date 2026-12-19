@@ -392,6 +392,10 @@ export const fileIcons: FileIcons = {
     ],
   },
   config: {
+    languages: [
+      // TODO: design icons for these
+      "ini",
+    ],
     extensions: [
       "config.json",
       "config.yaml",
@@ -405,6 +409,8 @@ export const fileIcons: FileIcons = {
       "config.mts",
       "config.lua",
       "config.luau",
+      // TODO: design icons for these
+      "ini",
       "dlc",
       "config",
       "conf",
@@ -417,6 +423,20 @@ export const fileIcons: FileIcons = {
       "sln.dotsettings.user",
       "cfg",
     ],
+    names: [
+      // TODO: design icons for these
+      "cspell.json",
+      ".cspell.json",
+      "esbuild.js",
+      "esbuild.ts",
+      "esbuild.cjs",
+      "esbuild.mjs",
+      ".huskyrc",
+      ".huskyrc.json",
+      ".huskyrc.js",
+      ".huskyrc.yaml",
+      ".huskyrc.yml",
+    ],
   },
   cpp: {
     languages: ["cpp"],
@@ -425,9 +445,6 @@ export const fileIcons: FileIcons = {
   cs: {
     languages: ["csharp"],
     extensions: ["cs", "csx", "csharp"],
-  },
-  cspell: {
-    names: [".cspell.json", "cspell.json"],
   },
   css: {
     languages: ["css"],
@@ -689,9 +706,6 @@ export const fileIcons: FileIcons = {
       ".env.uat",
     ],
   },
-  esbuild: {
-    names: ["esbuild.cjs", "esbuild.js", "esbuild.mjs", "esbuild.ts"],
-  },
   eslint: {
     names: [
       ".eslintignore",
@@ -830,9 +844,6 @@ export const fileIcons: FileIcons = {
     languages: ["html"],
     extensions: ["htm", "html", "xhtml", "html_vm", "asp"],
   },
-  husky: {
-    names: [".huskyrc", ".huskyrc.js", ".huskyrc.json", ".huskyrc.yaml", ".huskyrc.yml"],
-  },
   image: {
     extensions: [
       "png",
@@ -888,10 +899,6 @@ export const fileIcons: FileIcons = {
       "pnm",
       "icns",
     ],
-  },
-  ini: {
-    languages: ["ini"],
-    extensions: ["ini"],
   },
   java: {
     languages: ["java"],

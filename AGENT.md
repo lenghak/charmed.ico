@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **506 manifest icons** (272 folder
-  keys = 136 closed/open pairs + 234 other keys, including `_file`,
+- Verified baseline at time of writing: **502 manifest icons** (272 folder
+  keys = 136 closed/open pairs + 230 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.13.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -91,7 +91,7 @@ path. A Chromium-based browser is required for `bun run preview` (set
 
 - **Canvas:** `viewBox="0 0 16 16"`, `width`/`height` 16, root `fill="none"`.
 - **Palette:** every fill/stroke is a `basePalette` hex from
-  `scripts/palettes.ts` (37 tokens, 36 unique values). New hue = new token
+  `scripts/palettes.ts` (39 tokens, 38 unique values). New hue = new token
   first, so all 4 variants remap. Literal `black`/`white` only deliberately
   (checker warns; they don't remap). Sole non-palette exceptions:
   `wally*` (see registry in docs).
@@ -536,10 +536,11 @@ icons + `folder_solid`/`qwik`/`preact`/`lit`/`alpine`/`angular`/`ember`/
 `angular`, `ember`, `rxjs` (35 suffix associations), `astro` mapping
 component extensions + folder scopes; `folder_react` redundant clipPath refs
 cleaned; 14 built-in packs total, default `[nest]`) · file-icon TODO
-completion (2026-12-18: `deno`, `pnpm`, `esbuild`, `gatsby`, `firebase`,
-`flutter`, `spring`, `env`, `editorconfig`, `ini`, `properties`, `commitlint`,
-`cspell`, `husky`, `lest` + `Gemfile`/`Gemfile.lock` → ruby and
-`jvm.options`/`.jvmopts`/`lombok.config` → java) ·
+partial completion (2026-12-19: `deno`, `pnpm`, `gatsby`, `firebase`,
+`flutter`, `spring`, `env`, `editorconfig`, `properties`, `commitlint`,
+`lest` + `Gemfile`/`Gemfile.lock` → ruby and
+`jvm.options`/`.jvmopts`/`lombok.config` → java; `esbuild`, `ini`, `cspell`,
+`husky` held under `config` TODOs) ·
 Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker

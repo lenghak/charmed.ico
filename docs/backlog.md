@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **506 manifest icons** (272 folder keys = 136 closed/open
-pairs + 234 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **502 manifest icons** (272 folder keys = 136 closed/open
+pairs + 230 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.13.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -76,7 +76,7 @@ Do not re-add; these are already implemented and pushed.
   `nest` pack), Kubb, OpenAPI/Swagger (one shared icon), Clojure, Maven,
   Gradle, shadcn, Vitest (config names moved off vite), Prisma, Prometheus,
   Grafana.
-- **File-icon TODO completion (2026-12-18):** resolved all six `// TODO: design icons for these` groups in `fileIcons.ts`: added `deno` (`deno.json`/`deno.jsonc`/`deno.lock`), `pnpm` (`pnpm-lock.yaml`/`pnpm-workspace.yaml`/`.pnpmfile.cjs`), `esbuild` (`esbuild.{js,ts,cjs,mjs}`), `gatsby` (`gatsby-config.{js,mjs,ts}`), `firebase` (`.firebaserc`), `flutter` (`.fvmrc`/`fvm_config.json`), `spring` (`spring-boot-properties`), `env` (`.env` + all `.env.*` variants + `env`/`envrc` extensions), `editorconfig`, `ini`, `properties`, `commitlint`, `cspell`, `husky`, and `lest`; reused existing `ruby` for `Gemfile`/`Gemfile.lock` and `java` for `jvm.options`/`.jvmopts`/`lombok.config`.
+- **File-icon TODO completion (2026-12-19):** resolved the approved TODO icons: `deno` (`deno.json`/`deno.jsonc`/`deno.lock`), `pnpm` (`pnpm-lock.yaml`/`pnpm-workspace.yaml`/`.pnpmfile.cjs`), `gatsby` (`gatsby-config.{js,mjs,ts}`), `firebase` (`.firebaserc`), `flutter` (`.fvmrc`/`fvm_config.json`), `spring` (`spring-boot-properties`), `env` (`.env` + `.env.*` + `env`/`envrc`), `editorconfig`, `properties`, `commitlint`, and `lest`; reused existing `ruby` for `Gemfile`/`Gemfile.lock` and `java` for `jvm.options`/`.jvmopts`/`lombok.config`. Held pending redesign: `esbuild`, `ini`, `cspell`, `husky` (restored to generic `config` fallback with TODOs).
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`
