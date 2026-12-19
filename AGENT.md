@@ -539,7 +539,7 @@ cleaned; 14 built-in packs total, default `[nest]`) · file-icon TODO
 completion (2026-12-19: Deno/Fresh renewed from IconShelf
 `thesvg-color` + updated `folder_deno`/`folder_fresh`; `jsr`, `pnpm`,
 `gatsby`, `firebase`, `flutter`, `commitlint` (TheSVG mark, `_^` only),
-`commitizen` (VS Code Icons filled mark, rounded corners), `esbuild` (TheSVG chevrons only, bold rounded), `cspell` (MDI spellcheck, bold rounded), `husky` (Phosphor paw in blue), `ini` (2px bold brackets), `spring` (Spring Boot hex, plain), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env`, `properties` (gray cog), `lest` +
+`commitizen` (VS Code Icons filled mark, rounded corners), `esbuild` (TheSVG chevrons only, rounded 14px), `cspell` (MDI spellcheck, 14.5px), `husky` (Phosphor paw in blue), `ini` (2px bold brackets), `spring` (Spring Boot hex, plain), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env`, `properties` (gray cog), `lest` +
 `Gemfile`/`Gemfile.lock` → ruby and `jvm.options`/`.jvmopts`/`lombok.config`
 → java; no held file-icon TODOs remain) ·
 Tier-0 association bundles (JVM,
