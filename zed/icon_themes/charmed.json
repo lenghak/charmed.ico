@@ -39,6 +39,18 @@
           "collapsed": "./icons/base/folders/admin.svg",
           "expanded": "./icons/base/folders/adminOpen.svg"
         },
+        "alma": {
+          "collapsed": "./icons/base/folders/alma.svg",
+          "expanded": "./icons/base/folders/almaOpen.svg"
+        },
+        "almalinux": {
+          "collapsed": "./icons/base/folders/alma.svg",
+          "expanded": "./icons/base/folders/almaOpen.svg"
+        },
+        "alma-linux": {
+          "collapsed": "./icons/base/folders/alma.svg",
+          "expanded": "./icons/base/folders/almaOpen.svg"
+        },
         "alpine": {
           "collapsed": "./icons/base/folders/alpine.svg",
           "expanded": "./icons/base/folders/alpineOpen.svg"
@@ -66,6 +78,18 @@
         "animated": {
           "collapsed": "./icons/base/folders/animation.svg",
           "expanded": "./icons/base/folders/animationOpen.svg"
+        },
+        "arch": {
+          "collapsed": "./icons/base/folders/arch.svg",
+          "expanded": "./icons/base/folders/archOpen.svg"
+        },
+        "archlinux": {
+          "collapsed": "./icons/base/folders/arch.svg",
+          "expanded": "./icons/base/folders/archOpen.svg"
+        },
+        "arch-linux": {
+          "collapsed": "./icons/base/folders/arch.svg",
+          "expanded": "./icons/base/folders/archOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/base/folders/assembly.svg",
@@ -199,6 +223,14 @@
           "collapsed": "./icons/base/folders/c.svg",
           "expanded": "./icons/base/folders/cOpen.svg"
         },
+        "cachyos": {
+          "collapsed": "./icons/base/folders/cachyos.svg",
+          "expanded": "./icons/base/folders/cachyosOpen.svg"
+        },
+        "cachy": {
+          "collapsed": "./icons/base/folders/cachyos.svg",
+          "expanded": "./icons/base/folders/cachyosOpen.svg"
+        },
         "caddy": {
           "collapsed": "./icons/base/folders/caddy.svg",
           "expanded": "./icons/base/folders/caddyOpen.svg"
@@ -238,6 +270,14 @@
         "thumbnails": {
           "collapsed": "./icons/base/folders/camera.svg",
           "expanded": "./icons/base/folders/cameraOpen.svg"
+        },
+        "centos": {
+          "collapsed": "./icons/base/folders/centos.svg",
+          "expanded": "./icons/base/folders/centosOpen.svg"
+        },
+        "centos-stream": {
+          "collapsed": "./icons/base/folders/centos.svg",
+          "expanded": "./icons/base/folders/centosOpen.svg"
         },
         ".changeset": {
           "collapsed": "./icons/base/folders/changesets.svg",
@@ -679,6 +719,18 @@
           "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
+        "debian": {
+          "collapsed": "./icons/base/folders/debian.svg",
+          "expanded": "./icons/base/folders/debianOpen.svg"
+        },
+        "deepin": {
+          "collapsed": "./icons/base/folders/deepin.svg",
+          "expanded": "./icons/base/folders/deepinOpen.svg"
+        },
+        "deepinos": {
+          "collapsed": "./icons/base/folders/deepin.svg",
+          "expanded": "./icons/base/folders/deepinOpen.svg"
+        },
         "deno": {
           "collapsed": "./icons/base/folders/deno.svg",
           "expanded": "./icons/base/folders/denoOpen.svg"
@@ -803,6 +855,18 @@
           "collapsed": "./icons/base/folders/ember.svg",
           "expanded": "./icons/base/folders/emberOpen.svg"
         },
+        "endeavouros": {
+          "collapsed": "./icons/base/folders/endeavouros.svg",
+          "expanded": "./icons/base/folders/endeavourosOpen.svg"
+        },
+        "endeavour-os": {
+          "collapsed": "./icons/base/folders/endeavouros.svg",
+          "expanded": "./icons/base/folders/endeavourosOpen.svg"
+        },
+        "endeavour": {
+          "collapsed": "./icons/base/folders/endeavouros.svg",
+          "expanded": "./icons/base/folders/endeavourosOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/base/folders/error.svg",
           "expanded": "./icons/base/folders/errorOpen.svg"
@@ -842,6 +906,10 @@
         "remotes": {
           "collapsed": "./icons/base/folders/event.svg",
           "expanded": "./icons/base/folders/eventOpen.svg"
+        },
+        "fedora": {
+          "collapsed": "./icons/base/folders/fedora.svg",
+          "expanded": "./icons/base/folders/fedoraOpen.svg"
         },
         "fonts": {
           "collapsed": "./icons/base/folders/fonts.svg",
@@ -934,6 +1002,10 @@
         "games": {
           "collapsed": "./icons/base/folders/game.svg",
           "expanded": "./icons/base/folders/gameOpen.svg"
+        },
+        "gentoo": {
+          "collapsed": "./icons/base/folders/gentoo.svg",
+          "expanded": "./icons/base/folders/gentooOpen.svg"
         },
         "git": {
           "collapsed": "./icons/base/folders/git.svg",
@@ -1219,6 +1291,18 @@
           "collapsed": "./icons/base/folders/julia.svg",
           "expanded": "./icons/base/folders/juliaOpen.svg"
         },
+        "kali": {
+          "collapsed": "./icons/base/folders/kali.svg",
+          "expanded": "./icons/base/folders/kaliOpen.svg"
+        },
+        "kalilinux": {
+          "collapsed": "./icons/base/folders/kali.svg",
+          "expanded": "./icons/base/folders/kaliOpen.svg"
+        },
+        "kali-linux": {
+          "collapsed": "./icons/base/folders/kali.svg",
+          "expanded": "./icons/base/folders/kaliOpen.svg"
+        },
         "kotlin": {
           "collapsed": "./icons/base/folders/kotlin.svg",
           "expanded": "./icons/base/folders/kotlinOpen.svg"
@@ -1275,6 +1359,30 @@
           "collapsed": "./icons/base/folders/lib.svg",
           "expanded": "./icons/base/folders/libOpen.svg"
         },
+        "linux": {
+          "collapsed": "./icons/base/folders/linux.svg",
+          "expanded": "./icons/base/folders/linuxOpen.svg"
+        },
+        "unix": {
+          "collapsed": "./icons/base/folders/linux.svg",
+          "expanded": "./icons/base/folders/linuxOpen.svg"
+        },
+        "tux": {
+          "collapsed": "./icons/base/folders/linux.svg",
+          "expanded": "./icons/base/folders/linuxOpen.svg"
+        },
+        "linuxmint": {
+          "collapsed": "./icons/base/folders/linuxmint.svg",
+          "expanded": "./icons/base/folders/linuxmintOpen.svg"
+        },
+        "mint": {
+          "collapsed": "./icons/base/folders/linuxmint.svg",
+          "expanded": "./icons/base/folders/linuxmintOpen.svg"
+        },
+        "linux-mint": {
+          "collapsed": "./icons/base/folders/linuxmint.svg",
+          "expanded": "./icons/base/folders/linuxmintOpen.svg"
+        },
         "liquid": {
           "collapsed": "./icons/base/folders/liquid.svg",
           "expanded": "./icons/base/folders/liquidOpen.svg"
@@ -1311,9 +1419,37 @@
           "collapsed": "./icons/base/folders/lune.svg",
           "expanded": "./icons/base/folders/luneOpen.svg"
         },
+        "macos": {
+          "collapsed": "./icons/base/folders/macos.svg",
+          "expanded": "./icons/base/folders/macosOpen.svg"
+        },
+        "mac-os": {
+          "collapsed": "./icons/base/folders/macos.svg",
+          "expanded": "./icons/base/folders/macosOpen.svg"
+        },
+        "mac": {
+          "collapsed": "./icons/base/folders/macos.svg",
+          "expanded": "./icons/base/folders/macosOpen.svg"
+        },
+        "osx": {
+          "collapsed": "./icons/base/folders/macos.svg",
+          "expanded": "./icons/base/folders/macosOpen.svg"
+        },
+        "darwin": {
+          "collapsed": "./icons/base/folders/macos.svg",
+          "expanded": "./icons/base/folders/macosOpen.svg"
+        },
+        "apple": {
+          "collapsed": "./icons/base/folders/macos.svg",
+          "expanded": "./icons/base/folders/macosOpen.svg"
+        },
         "makefile": {
           "collapsed": "./icons/base/folders/makefile.svg",
           "expanded": "./icons/base/folders/makefileOpen.svg"
+        },
+        "manjaro": {
+          "collapsed": "./icons/base/folders/manjaro.svg",
+          "expanded": "./icons/base/folders/manjaroOpen.svg"
         },
         "markdown": {
           "collapsed": "./icons/base/folders/markdown.svg",
@@ -1499,6 +1635,14 @@
           "collapsed": "./icons/base/folders/module.svg",
           "expanded": "./icons/base/folders/moduleOpen.svg"
         },
+        "mxlinux": {
+          "collapsed": "./icons/base/folders/mxlinux.svg",
+          "expanded": "./icons/base/folders/mxlinuxOpen.svg"
+        },
+        "mx-linux": {
+          "collapsed": "./icons/base/folders/mxlinux.svg",
+          "expanded": "./icons/base/folders/mxlinuxOpen.svg"
+        },
         "nginx": {
           "collapsed": "./icons/base/folders/nginx.svg",
           "expanded": "./icons/base/folders/nginxOpen.svg"
@@ -1508,6 +1652,14 @@
           "expanded": "./icons/base/folders/nimOpen.svg"
         },
         "nix": {
+          "collapsed": "./icons/base/folders/nix.svg",
+          "expanded": "./icons/base/folders/nixOpen.svg"
+        },
+        "nixos": {
+          "collapsed": "./icons/base/folders/nix.svg",
+          "expanded": "./icons/base/folders/nixOpen.svg"
+        },
+        "nix-os": {
           "collapsed": "./icons/base/folders/nix.svg",
           "expanded": "./icons/base/folders/nixOpen.svg"
         },
@@ -1526,6 +1678,22 @@
         "odin": {
           "collapsed": "./icons/base/folders/odin.svg",
           "expanded": "./icons/base/folders/odinOpen.svg"
+        },
+        "opensuse": {
+          "collapsed": "./icons/base/folders/opensuse.svg",
+          "expanded": "./icons/base/folders/opensuseOpen.svg"
+        },
+        "suse": {
+          "collapsed": "./icons/base/folders/opensuse.svg",
+          "expanded": "./icons/base/folders/opensuseOpen.svg"
+        },
+        "opensuse-tumbleweed": {
+          "collapsed": "./icons/base/folders/opensuse.svg",
+          "expanded": "./icons/base/folders/opensuseOpen.svg"
+        },
+        "opensuse-leap": {
+          "collapsed": "./icons/base/folders/opensuse.svg",
+          "expanded": "./icons/base/folders/opensuseOpen.svg"
         },
         "package": {
           "collapsed": "./icons/base/folders/package.svg",
@@ -1587,6 +1755,22 @@
           "collapsed": "./icons/base/folders/php.svg",
           "expanded": "./icons/base/folders/phpOpen.svg"
         },
+        "popos": {
+          "collapsed": "./icons/base/folders/popos.svg",
+          "expanded": "./icons/base/folders/poposOpen.svg"
+        },
+        "pop-os": {
+          "collapsed": "./icons/base/folders/popos.svg",
+          "expanded": "./icons/base/folders/poposOpen.svg"
+        },
+        "pop_os": {
+          "collapsed": "./icons/base/folders/popos.svg",
+          "expanded": "./icons/base/folders/poposOpen.svg"
+        },
+        "pop!_os": {
+          "collapsed": "./icons/base/folders/popos.svg",
+          "expanded": "./icons/base/folders/poposOpen.svg"
+        },
         "powershell": {
           "collapsed": "./icons/base/folders/powershell.svg",
           "expanded": "./icons/base/folders/powershellOpen.svg"
@@ -1635,6 +1819,18 @@
           "collapsed": "./icons/base/folders/react.svg",
           "expanded": "./icons/base/folders/reactOpen.svg"
         },
+        "redhat": {
+          "collapsed": "./icons/base/folders/redhat.svg",
+          "expanded": "./icons/base/folders/redhatOpen.svg"
+        },
+        "red-hat": {
+          "collapsed": "./icons/base/folders/redhat.svg",
+          "expanded": "./icons/base/folders/redhatOpen.svg"
+        },
+        "rhel": {
+          "collapsed": "./icons/base/folders/redhat.svg",
+          "expanded": "./icons/base/folders/redhatOpen.svg"
+        },
         "renovate": {
           "collapsed": "./icons/base/folders/renovate.svg",
           "expanded": "./icons/base/folders/renovateOpen.svg"
@@ -1666,6 +1862,18 @@
         "universes": {
           "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
+        },
+        "rocky": {
+          "collapsed": "./icons/base/folders/rocky.svg",
+          "expanded": "./icons/base/folders/rockyOpen.svg"
+        },
+        "rockylinux": {
+          "collapsed": "./icons/base/folders/rocky.svg",
+          "expanded": "./icons/base/folders/rockyOpen.svg"
+        },
+        "rocky-linux": {
+          "collapsed": "./icons/base/folders/rocky.svg",
+          "expanded": "./icons/base/folders/rockyOpen.svg"
         },
         "routes": {
           "collapsed": "./icons/base/folders/routes.svg",
@@ -1771,9 +1979,17 @@
           "collapsed": "./icons/base/folders/shell.svg",
           "expanded": "./icons/base/folders/shellOpen.svg"
         },
+        "slackware": {
+          "collapsed": "./icons/base/folders/slackware.svg",
+          "expanded": "./icons/base/folders/slackwareOpen.svg"
+        },
         "solid": {
           "collapsed": "./icons/base/folders/solid.svg",
           "expanded": "./icons/base/folders/solidOpen.svg"
+        },
+        "solus": {
+          "collapsed": "./icons/base/folders/solus.svg",
+          "expanded": "./icons/base/folders/solusOpen.svg"
         },
         "source": {
           "collapsed": "./icons/base/folders/source.svg",
@@ -2015,6 +2231,10 @@
           "collapsed": "./icons/base/folders/typescript.svg",
           "expanded": "./icons/base/folders/typescriptOpen.svg"
         },
+        "ubuntu": {
+          "collapsed": "./icons/base/folders/ubuntu.svg",
+          "expanded": "./icons/base/folders/ubuntuOpen.svg"
+        },
         "util": {
           "collapsed": "./icons/base/folders/util.svg",
           "expanded": "./icons/base/folders/utilOpen.svg"
@@ -2062,6 +2282,18 @@
         "movies": {
           "collapsed": "./icons/base/folders/video.svg",
           "expanded": "./icons/base/folders/videoOpen.svg"
+        },
+        "void": {
+          "collapsed": "./icons/base/folders/void.svg",
+          "expanded": "./icons/base/folders/voidOpen.svg"
+        },
+        "voidlinux": {
+          "collapsed": "./icons/base/folders/void.svg",
+          "expanded": "./icons/base/folders/voidOpen.svg"
+        },
+        "void-linux": {
+          "collapsed": "./icons/base/folders/void.svg",
+          "expanded": "./icons/base/folders/voidOpen.svg"
         },
         ".vscode": {
           "collapsed": "./icons/base/folders/vscode.svg",
@@ -2171,6 +2403,34 @@
           "collapsed": "./icons/base/folders/web.svg",
           "expanded": "./icons/base/folders/webOpen.svg"
         },
+        ".winc": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        ".wincs": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "windows": {
+          "collapsed": "./icons/base/folders/windows.svg",
+          "expanded": "./icons/base/folders/windowsOpen.svg"
+        },
+        "win": {
+          "collapsed": "./icons/base/folders/windows.svg",
+          "expanded": "./icons/base/folders/windowsOpen.svg"
+        },
+        "win32": {
+          "collapsed": "./icons/base/folders/windows.svg",
+          "expanded": "./icons/base/folders/windowsOpen.svg"
+        },
+        "win64": {
+          "collapsed": "./icons/base/folders/windows.svg",
+          "expanded": "./icons/base/folders/windowsOpen.svg"
+        },
         "workflow": {
           "collapsed": "./icons/base/folders/workflow.svg",
           "expanded": "./icons/base/folders/workflowOpen.svg"
@@ -2198,6 +2458,18 @@
         "zig": {
           "collapsed": "./icons/base/folders/zig.svg",
           "expanded": "./icons/base/folders/zigOpen.svg"
+        },
+        "zorin": {
+          "collapsed": "./icons/base/folders/zorin.svg",
+          "expanded": "./icons/base/folders/zorinOpen.svg"
+        },
+        "zorin-os": {
+          "collapsed": "./icons/base/folders/zorin.svg",
+          "expanded": "./icons/base/folders/zorinOpen.svg"
+        },
+        "zorinos": {
+          "collapsed": "./icons/base/folders/zorin.svg",
+          "expanded": "./icons/base/folders/zorinOpen.svg"
         }
       },
       "file_stems": {
@@ -4394,6 +4666,12 @@
         "folder_admin_open": {
           "path": "./icons/base/folders/adminOpen.svg"
         },
+        "folder_alma": {
+          "path": "./icons/base/folders/alma.svg"
+        },
+        "folder_alma_open": {
+          "path": "./icons/base/folders/almaOpen.svg"
+        },
         "folder_alpine": {
           "path": "./icons/base/folders/alpine.svg"
         },
@@ -4411,6 +4689,12 @@
         },
         "folder_animation_open": {
           "path": "./icons/base/folders/animationOpen.svg"
+        },
+        "folder_arch": {
+          "path": "./icons/base/folders/arch.svg"
+        },
+        "folder_arch_open": {
+          "path": "./icons/base/folders/archOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/base/folders/assembly.svg"
@@ -4472,6 +4756,12 @@
         "folder_c_open": {
           "path": "./icons/base/folders/cOpen.svg"
         },
+        "folder_cachyos": {
+          "path": "./icons/base/folders/cachyos.svg"
+        },
+        "folder_cachyos_open": {
+          "path": "./icons/base/folders/cachyosOpen.svg"
+        },
         "folder_caddy": {
           "path": "./icons/base/folders/caddy.svg"
         },
@@ -4483,6 +4773,12 @@
         },
         "folder_camera_open": {
           "path": "./icons/base/folders/cameraOpen.svg"
+        },
+        "folder_centos": {
+          "path": "./icons/base/folders/centos.svg"
+        },
+        "folder_centos_open": {
+          "path": "./icons/base/folders/centosOpen.svg"
         },
         "folder_changesets": {
           "path": "./icons/base/folders/changesets.svg"
@@ -4592,6 +4888,18 @@
         "folder_database_open": {
           "path": "./icons/base/folders/databaseOpen.svg"
         },
+        "folder_debian": {
+          "path": "./icons/base/folders/debian.svg"
+        },
+        "folder_debian_open": {
+          "path": "./icons/base/folders/debianOpen.svg"
+        },
+        "folder_deepin": {
+          "path": "./icons/base/folders/deepin.svg"
+        },
+        "folder_deepin_open": {
+          "path": "./icons/base/folders/deepinOpen.svg"
+        },
         "folder_deno": {
           "path": "./icons/base/folders/deno.svg"
         },
@@ -4634,6 +4942,12 @@
         "folder_ember_open": {
           "path": "./icons/base/folders/emberOpen.svg"
         },
+        "folder_endeavouros": {
+          "path": "./icons/base/folders/endeavouros.svg"
+        },
+        "folder_endeavouros_open": {
+          "path": "./icons/base/folders/endeavourosOpen.svg"
+        },
         "folder_error": {
           "path": "./icons/base/folders/error.svg"
         },
@@ -4645,6 +4959,12 @@
         },
         "folder_event_open": {
           "path": "./icons/base/folders/eventOpen.svg"
+        },
+        "folder_fedora": {
+          "path": "./icons/base/folders/fedora.svg"
+        },
+        "folder_fedora_open": {
+          "path": "./icons/base/folders/fedoraOpen.svg"
         },
         "folder_fonts": {
           "path": "./icons/base/folders/fonts.svg"
@@ -4675,6 +4995,12 @@
         },
         "folder_game_open": {
           "path": "./icons/base/folders/gameOpen.svg"
+        },
+        "folder_gentoo": {
+          "path": "./icons/base/folders/gentoo.svg"
+        },
+        "folder_gentoo_open": {
+          "path": "./icons/base/folders/gentooOpen.svg"
         },
         "folder_git": {
           "path": "./icons/base/folders/git.svg"
@@ -4790,6 +5116,12 @@
         "folder_julia_open": {
           "path": "./icons/base/folders/juliaOpen.svg"
         },
+        "folder_kali": {
+          "path": "./icons/base/folders/kali.svg"
+        },
+        "folder_kali_open": {
+          "path": "./icons/base/folders/kaliOpen.svg"
+        },
         "folder_kotlin": {
           "path": "./icons/base/folders/kotlin.svg"
         },
@@ -4813,6 +5145,18 @@
         },
         "folder_lib_open": {
           "path": "./icons/base/folders/libOpen.svg"
+        },
+        "folder_linux": {
+          "path": "./icons/base/folders/linux.svg"
+        },
+        "folder_linux_open": {
+          "path": "./icons/base/folders/linuxOpen.svg"
+        },
+        "folder_linuxmint": {
+          "path": "./icons/base/folders/linuxmint.svg"
+        },
+        "folder_linuxmint_open": {
+          "path": "./icons/base/folders/linuxmintOpen.svg"
         },
         "folder_liquid": {
           "path": "./icons/base/folders/liquid.svg"
@@ -4844,11 +5188,23 @@
         "folder_lune_open": {
           "path": "./icons/base/folders/luneOpen.svg"
         },
+        "folder_macos": {
+          "path": "./icons/base/folders/macos.svg"
+        },
+        "folder_macos_open": {
+          "path": "./icons/base/folders/macosOpen.svg"
+        },
         "folder_makefile": {
           "path": "./icons/base/folders/makefile.svg"
         },
         "folder_makefile_open": {
           "path": "./icons/base/folders/makefileOpen.svg"
+        },
+        "folder_manjaro": {
+          "path": "./icons/base/folders/manjaro.svg"
+        },
+        "folder_manjaro_open": {
+          "path": "./icons/base/folders/manjaroOpen.svg"
         },
         "folder_markdown": {
           "path": "./icons/base/folders/markdown.svg"
@@ -4879,6 +5235,12 @@
         },
         "folder_module_open": {
           "path": "./icons/base/folders/moduleOpen.svg"
+        },
+        "folder_mxlinux": {
+          "path": "./icons/base/folders/mxlinux.svg"
+        },
+        "folder_mxlinux_open": {
+          "path": "./icons/base/folders/mxlinuxOpen.svg"
         },
         "folder_nginx": {
           "path": "./icons/base/folders/nginx.svg"
@@ -4922,6 +5284,12 @@
         "folder_odin_open": {
           "path": "./icons/base/folders/odinOpen.svg"
         },
+        "folder_opensuse": {
+          "path": "./icons/base/folders/opensuse.svg"
+        },
+        "folder_opensuse_open": {
+          "path": "./icons/base/folders/opensuseOpen.svg"
+        },
         "folder_package": {
           "path": "./icons/base/folders/package.svg"
         },
@@ -4951,6 +5319,12 @@
         },
         "folder_php_open": {
           "path": "./icons/base/folders/phpOpen.svg"
+        },
+        "folder_popos": {
+          "path": "./icons/base/folders/popos.svg"
+        },
+        "folder_popos_open": {
+          "path": "./icons/base/folders/poposOpen.svg"
         },
         "folder_powershell": {
           "path": "./icons/base/folders/powershell.svg"
@@ -5000,6 +5374,12 @@
         "folder_react_open": {
           "path": "./icons/base/folders/reactOpen.svg"
         },
+        "folder_redhat": {
+          "path": "./icons/base/folders/redhat.svg"
+        },
+        "folder_redhat_open": {
+          "path": "./icons/base/folders/redhatOpen.svg"
+        },
         "folder_renovate": {
           "path": "./icons/base/folders/renovate.svg"
         },
@@ -5011,6 +5391,12 @@
         },
         "folder_roblox_open": {
           "path": "./icons/base/folders/robloxOpen.svg"
+        },
+        "folder_rocky": {
+          "path": "./icons/base/folders/rocky.svg"
+        },
+        "folder_rocky_open": {
+          "path": "./icons/base/folders/rockyOpen.svg"
         },
         "folder_routes": {
           "path": "./icons/base/folders/routes.svg"
@@ -5072,11 +5458,23 @@
         "folder_shell_open": {
           "path": "./icons/base/folders/shellOpen.svg"
         },
+        "folder_slackware": {
+          "path": "./icons/base/folders/slackware.svg"
+        },
+        "folder_slackware_open": {
+          "path": "./icons/base/folders/slackwareOpen.svg"
+        },
         "folder_solid": {
           "path": "./icons/base/folders/solid.svg"
         },
         "folder_solid_open": {
           "path": "./icons/base/folders/solidOpen.svg"
+        },
+        "folder_solus": {
+          "path": "./icons/base/folders/solus.svg"
+        },
+        "folder_solus_open": {
+          "path": "./icons/base/folders/solusOpen.svg"
         },
         "folder_source": {
           "path": "./icons/base/folders/source.svg"
@@ -5162,6 +5560,12 @@
         "folder_typescript_open": {
           "path": "./icons/base/folders/typescriptOpen.svg"
         },
+        "folder_ubuntu": {
+          "path": "./icons/base/folders/ubuntu.svg"
+        },
+        "folder_ubuntu_open": {
+          "path": "./icons/base/folders/ubuntuOpen.svg"
+        },
         "folder_util": {
           "path": "./icons/base/folders/util.svg"
         },
@@ -5173,6 +5577,12 @@
         },
         "folder_video_open": {
           "path": "./icons/base/folders/videoOpen.svg"
+        },
+        "folder_void": {
+          "path": "./icons/base/folders/void.svg"
+        },
+        "folder_void_open": {
+          "path": "./icons/base/folders/voidOpen.svg"
         },
         "folder_vscode": {
           "path": "./icons/base/folders/vscode.svg"
@@ -5191,6 +5601,18 @@
         },
         "folder_web_open": {
           "path": "./icons/base/folders/webOpen.svg"
+        },
+        "folder_winc": {
+          "path": "./icons/base/folders/winc.svg"
+        },
+        "folder_winc_open": {
+          "path": "./icons/base/folders/wincOpen.svg"
+        },
+        "folder_windows": {
+          "path": "./icons/base/folders/windows.svg"
+        },
+        "folder_windows_open": {
+          "path": "./icons/base/folders/windowsOpen.svg"
         },
         "folder_workflow": {
           "path": "./icons/base/folders/workflow.svg"
@@ -5221,6 +5643,12 @@
         },
         "folder_zig_open": {
           "path": "./icons/base/folders/zigOpen.svg"
+        },
+        "folder_zorin": {
+          "path": "./icons/base/folders/zorin.svg"
+        },
+        "folder_zorin_open": {
+          "path": "./icons/base/folders/zorinOpen.svg"
         },
         "font": {
           "path": "./icons/base/generic/font.svg"
@@ -5836,6 +6264,18 @@
           "collapsed": "./icons/light/folders/admin.svg",
           "expanded": "./icons/light/folders/adminOpen.svg"
         },
+        "alma": {
+          "collapsed": "./icons/light/folders/alma.svg",
+          "expanded": "./icons/light/folders/almaOpen.svg"
+        },
+        "almalinux": {
+          "collapsed": "./icons/light/folders/alma.svg",
+          "expanded": "./icons/light/folders/almaOpen.svg"
+        },
+        "alma-linux": {
+          "collapsed": "./icons/light/folders/alma.svg",
+          "expanded": "./icons/light/folders/almaOpen.svg"
+        },
         "alpine": {
           "collapsed": "./icons/light/folders/alpine.svg",
           "expanded": "./icons/light/folders/alpineOpen.svg"
@@ -5863,6 +6303,18 @@
         "animated": {
           "collapsed": "./icons/light/folders/animation.svg",
           "expanded": "./icons/light/folders/animationOpen.svg"
+        },
+        "arch": {
+          "collapsed": "./icons/light/folders/arch.svg",
+          "expanded": "./icons/light/folders/archOpen.svg"
+        },
+        "archlinux": {
+          "collapsed": "./icons/light/folders/arch.svg",
+          "expanded": "./icons/light/folders/archOpen.svg"
+        },
+        "arch-linux": {
+          "collapsed": "./icons/light/folders/arch.svg",
+          "expanded": "./icons/light/folders/archOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/light/folders/assembly.svg",
@@ -5996,6 +6448,14 @@
           "collapsed": "./icons/light/folders/c.svg",
           "expanded": "./icons/light/folders/cOpen.svg"
         },
+        "cachyos": {
+          "collapsed": "./icons/light/folders/cachyos.svg",
+          "expanded": "./icons/light/folders/cachyosOpen.svg"
+        },
+        "cachy": {
+          "collapsed": "./icons/light/folders/cachyos.svg",
+          "expanded": "./icons/light/folders/cachyosOpen.svg"
+        },
         "caddy": {
           "collapsed": "./icons/light/folders/caddy.svg",
           "expanded": "./icons/light/folders/caddyOpen.svg"
@@ -6035,6 +6495,14 @@
         "thumbnails": {
           "collapsed": "./icons/light/folders/camera.svg",
           "expanded": "./icons/light/folders/cameraOpen.svg"
+        },
+        "centos": {
+          "collapsed": "./icons/light/folders/centos.svg",
+          "expanded": "./icons/light/folders/centosOpen.svg"
+        },
+        "centos-stream": {
+          "collapsed": "./icons/light/folders/centos.svg",
+          "expanded": "./icons/light/folders/centosOpen.svg"
         },
         ".changeset": {
           "collapsed": "./icons/light/folders/changesets.svg",
@@ -6476,6 +6944,18 @@
           "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
+        "debian": {
+          "collapsed": "./icons/light/folders/debian.svg",
+          "expanded": "./icons/light/folders/debianOpen.svg"
+        },
+        "deepin": {
+          "collapsed": "./icons/light/folders/deepin.svg",
+          "expanded": "./icons/light/folders/deepinOpen.svg"
+        },
+        "deepinos": {
+          "collapsed": "./icons/light/folders/deepin.svg",
+          "expanded": "./icons/light/folders/deepinOpen.svg"
+        },
         "deno": {
           "collapsed": "./icons/light/folders/deno.svg",
           "expanded": "./icons/light/folders/denoOpen.svg"
@@ -6600,6 +7080,18 @@
           "collapsed": "./icons/light/folders/ember.svg",
           "expanded": "./icons/light/folders/emberOpen.svg"
         },
+        "endeavouros": {
+          "collapsed": "./icons/light/folders/endeavouros.svg",
+          "expanded": "./icons/light/folders/endeavourosOpen.svg"
+        },
+        "endeavour-os": {
+          "collapsed": "./icons/light/folders/endeavouros.svg",
+          "expanded": "./icons/light/folders/endeavourosOpen.svg"
+        },
+        "endeavour": {
+          "collapsed": "./icons/light/folders/endeavouros.svg",
+          "expanded": "./icons/light/folders/endeavourosOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/light/folders/error.svg",
           "expanded": "./icons/light/folders/errorOpen.svg"
@@ -6639,6 +7131,10 @@
         "remotes": {
           "collapsed": "./icons/light/folders/event.svg",
           "expanded": "./icons/light/folders/eventOpen.svg"
+        },
+        "fedora": {
+          "collapsed": "./icons/light/folders/fedora.svg",
+          "expanded": "./icons/light/folders/fedoraOpen.svg"
         },
         "fonts": {
           "collapsed": "./icons/light/folders/fonts.svg",
@@ -6731,6 +7227,10 @@
         "games": {
           "collapsed": "./icons/light/folders/game.svg",
           "expanded": "./icons/light/folders/gameOpen.svg"
+        },
+        "gentoo": {
+          "collapsed": "./icons/light/folders/gentoo.svg",
+          "expanded": "./icons/light/folders/gentooOpen.svg"
         },
         "git": {
           "collapsed": "./icons/light/folders/git.svg",
@@ -7016,6 +7516,18 @@
           "collapsed": "./icons/light/folders/julia.svg",
           "expanded": "./icons/light/folders/juliaOpen.svg"
         },
+        "kali": {
+          "collapsed": "./icons/light/folders/kali.svg",
+          "expanded": "./icons/light/folders/kaliOpen.svg"
+        },
+        "kalilinux": {
+          "collapsed": "./icons/light/folders/kali.svg",
+          "expanded": "./icons/light/folders/kaliOpen.svg"
+        },
+        "kali-linux": {
+          "collapsed": "./icons/light/folders/kali.svg",
+          "expanded": "./icons/light/folders/kaliOpen.svg"
+        },
         "kotlin": {
           "collapsed": "./icons/light/folders/kotlin.svg",
           "expanded": "./icons/light/folders/kotlinOpen.svg"
@@ -7072,6 +7584,30 @@
           "collapsed": "./icons/light/folders/lib.svg",
           "expanded": "./icons/light/folders/libOpen.svg"
         },
+        "linux": {
+          "collapsed": "./icons/light/folders/linux.svg",
+          "expanded": "./icons/light/folders/linuxOpen.svg"
+        },
+        "unix": {
+          "collapsed": "./icons/light/folders/linux.svg",
+          "expanded": "./icons/light/folders/linuxOpen.svg"
+        },
+        "tux": {
+          "collapsed": "./icons/light/folders/linux.svg",
+          "expanded": "./icons/light/folders/linuxOpen.svg"
+        },
+        "linuxmint": {
+          "collapsed": "./icons/light/folders/linuxmint.svg",
+          "expanded": "./icons/light/folders/linuxmintOpen.svg"
+        },
+        "mint": {
+          "collapsed": "./icons/light/folders/linuxmint.svg",
+          "expanded": "./icons/light/folders/linuxmintOpen.svg"
+        },
+        "linux-mint": {
+          "collapsed": "./icons/light/folders/linuxmint.svg",
+          "expanded": "./icons/light/folders/linuxmintOpen.svg"
+        },
         "liquid": {
           "collapsed": "./icons/light/folders/liquid.svg",
           "expanded": "./icons/light/folders/liquidOpen.svg"
@@ -7108,9 +7644,37 @@
           "collapsed": "./icons/light/folders/lune.svg",
           "expanded": "./icons/light/folders/luneOpen.svg"
         },
+        "macos": {
+          "collapsed": "./icons/light/folders/macos.svg",
+          "expanded": "./icons/light/folders/macosOpen.svg"
+        },
+        "mac-os": {
+          "collapsed": "./icons/light/folders/macos.svg",
+          "expanded": "./icons/light/folders/macosOpen.svg"
+        },
+        "mac": {
+          "collapsed": "./icons/light/folders/macos.svg",
+          "expanded": "./icons/light/folders/macosOpen.svg"
+        },
+        "osx": {
+          "collapsed": "./icons/light/folders/macos.svg",
+          "expanded": "./icons/light/folders/macosOpen.svg"
+        },
+        "darwin": {
+          "collapsed": "./icons/light/folders/macos.svg",
+          "expanded": "./icons/light/folders/macosOpen.svg"
+        },
+        "apple": {
+          "collapsed": "./icons/light/folders/macos.svg",
+          "expanded": "./icons/light/folders/macosOpen.svg"
+        },
         "makefile": {
           "collapsed": "./icons/light/folders/makefile.svg",
           "expanded": "./icons/light/folders/makefileOpen.svg"
+        },
+        "manjaro": {
+          "collapsed": "./icons/light/folders/manjaro.svg",
+          "expanded": "./icons/light/folders/manjaroOpen.svg"
         },
         "markdown": {
           "collapsed": "./icons/light/folders/markdown.svg",
@@ -7296,6 +7860,14 @@
           "collapsed": "./icons/light/folders/module.svg",
           "expanded": "./icons/light/folders/moduleOpen.svg"
         },
+        "mxlinux": {
+          "collapsed": "./icons/light/folders/mxlinux.svg",
+          "expanded": "./icons/light/folders/mxlinuxOpen.svg"
+        },
+        "mx-linux": {
+          "collapsed": "./icons/light/folders/mxlinux.svg",
+          "expanded": "./icons/light/folders/mxlinuxOpen.svg"
+        },
         "nginx": {
           "collapsed": "./icons/light/folders/nginx.svg",
           "expanded": "./icons/light/folders/nginxOpen.svg"
@@ -7305,6 +7877,14 @@
           "expanded": "./icons/light/folders/nimOpen.svg"
         },
         "nix": {
+          "collapsed": "./icons/light/folders/nix.svg",
+          "expanded": "./icons/light/folders/nixOpen.svg"
+        },
+        "nixos": {
+          "collapsed": "./icons/light/folders/nix.svg",
+          "expanded": "./icons/light/folders/nixOpen.svg"
+        },
+        "nix-os": {
           "collapsed": "./icons/light/folders/nix.svg",
           "expanded": "./icons/light/folders/nixOpen.svg"
         },
@@ -7323,6 +7903,22 @@
         "odin": {
           "collapsed": "./icons/light/folders/odin.svg",
           "expanded": "./icons/light/folders/odinOpen.svg"
+        },
+        "opensuse": {
+          "collapsed": "./icons/light/folders/opensuse.svg",
+          "expanded": "./icons/light/folders/opensuseOpen.svg"
+        },
+        "suse": {
+          "collapsed": "./icons/light/folders/opensuse.svg",
+          "expanded": "./icons/light/folders/opensuseOpen.svg"
+        },
+        "opensuse-tumbleweed": {
+          "collapsed": "./icons/light/folders/opensuse.svg",
+          "expanded": "./icons/light/folders/opensuseOpen.svg"
+        },
+        "opensuse-leap": {
+          "collapsed": "./icons/light/folders/opensuse.svg",
+          "expanded": "./icons/light/folders/opensuseOpen.svg"
         },
         "package": {
           "collapsed": "./icons/light/folders/package.svg",
@@ -7384,6 +7980,22 @@
           "collapsed": "./icons/light/folders/php.svg",
           "expanded": "./icons/light/folders/phpOpen.svg"
         },
+        "popos": {
+          "collapsed": "./icons/light/folders/popos.svg",
+          "expanded": "./icons/light/folders/poposOpen.svg"
+        },
+        "pop-os": {
+          "collapsed": "./icons/light/folders/popos.svg",
+          "expanded": "./icons/light/folders/poposOpen.svg"
+        },
+        "pop_os": {
+          "collapsed": "./icons/light/folders/popos.svg",
+          "expanded": "./icons/light/folders/poposOpen.svg"
+        },
+        "pop!_os": {
+          "collapsed": "./icons/light/folders/popos.svg",
+          "expanded": "./icons/light/folders/poposOpen.svg"
+        },
         "powershell": {
           "collapsed": "./icons/light/folders/powershell.svg",
           "expanded": "./icons/light/folders/powershellOpen.svg"
@@ -7432,6 +8044,18 @@
           "collapsed": "./icons/light/folders/react.svg",
           "expanded": "./icons/light/folders/reactOpen.svg"
         },
+        "redhat": {
+          "collapsed": "./icons/light/folders/redhat.svg",
+          "expanded": "./icons/light/folders/redhatOpen.svg"
+        },
+        "red-hat": {
+          "collapsed": "./icons/light/folders/redhat.svg",
+          "expanded": "./icons/light/folders/redhatOpen.svg"
+        },
+        "rhel": {
+          "collapsed": "./icons/light/folders/redhat.svg",
+          "expanded": "./icons/light/folders/redhatOpen.svg"
+        },
         "renovate": {
           "collapsed": "./icons/light/folders/renovate.svg",
           "expanded": "./icons/light/folders/renovateOpen.svg"
@@ -7463,6 +8087,18 @@
         "universes": {
           "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
+        },
+        "rocky": {
+          "collapsed": "./icons/light/folders/rocky.svg",
+          "expanded": "./icons/light/folders/rockyOpen.svg"
+        },
+        "rockylinux": {
+          "collapsed": "./icons/light/folders/rocky.svg",
+          "expanded": "./icons/light/folders/rockyOpen.svg"
+        },
+        "rocky-linux": {
+          "collapsed": "./icons/light/folders/rocky.svg",
+          "expanded": "./icons/light/folders/rockyOpen.svg"
         },
         "routes": {
           "collapsed": "./icons/light/folders/routes.svg",
@@ -7568,9 +8204,17 @@
           "collapsed": "./icons/light/folders/shell.svg",
           "expanded": "./icons/light/folders/shellOpen.svg"
         },
+        "slackware": {
+          "collapsed": "./icons/light/folders/slackware.svg",
+          "expanded": "./icons/light/folders/slackwareOpen.svg"
+        },
         "solid": {
           "collapsed": "./icons/light/folders/solid.svg",
           "expanded": "./icons/light/folders/solidOpen.svg"
+        },
+        "solus": {
+          "collapsed": "./icons/light/folders/solus.svg",
+          "expanded": "./icons/light/folders/solusOpen.svg"
         },
         "source": {
           "collapsed": "./icons/light/folders/source.svg",
@@ -7812,6 +8456,10 @@
           "collapsed": "./icons/light/folders/typescript.svg",
           "expanded": "./icons/light/folders/typescriptOpen.svg"
         },
+        "ubuntu": {
+          "collapsed": "./icons/light/folders/ubuntu.svg",
+          "expanded": "./icons/light/folders/ubuntuOpen.svg"
+        },
         "util": {
           "collapsed": "./icons/light/folders/util.svg",
           "expanded": "./icons/light/folders/utilOpen.svg"
@@ -7859,6 +8507,18 @@
         "movies": {
           "collapsed": "./icons/light/folders/video.svg",
           "expanded": "./icons/light/folders/videoOpen.svg"
+        },
+        "void": {
+          "collapsed": "./icons/light/folders/void.svg",
+          "expanded": "./icons/light/folders/voidOpen.svg"
+        },
+        "voidlinux": {
+          "collapsed": "./icons/light/folders/void.svg",
+          "expanded": "./icons/light/folders/voidOpen.svg"
+        },
+        "void-linux": {
+          "collapsed": "./icons/light/folders/void.svg",
+          "expanded": "./icons/light/folders/voidOpen.svg"
         },
         ".vscode": {
           "collapsed": "./icons/light/folders/vscode.svg",
@@ -7968,6 +8628,34 @@
           "collapsed": "./icons/light/folders/web.svg",
           "expanded": "./icons/light/folders/webOpen.svg"
         },
+        ".winc": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        ".wincs": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "windows": {
+          "collapsed": "./icons/light/folders/windows.svg",
+          "expanded": "./icons/light/folders/windowsOpen.svg"
+        },
+        "win": {
+          "collapsed": "./icons/light/folders/windows.svg",
+          "expanded": "./icons/light/folders/windowsOpen.svg"
+        },
+        "win32": {
+          "collapsed": "./icons/light/folders/windows.svg",
+          "expanded": "./icons/light/folders/windowsOpen.svg"
+        },
+        "win64": {
+          "collapsed": "./icons/light/folders/windows.svg",
+          "expanded": "./icons/light/folders/windowsOpen.svg"
+        },
         "workflow": {
           "collapsed": "./icons/light/folders/workflow.svg",
           "expanded": "./icons/light/folders/workflowOpen.svg"
@@ -7995,6 +8683,18 @@
         "zig": {
           "collapsed": "./icons/light/folders/zig.svg",
           "expanded": "./icons/light/folders/zigOpen.svg"
+        },
+        "zorin": {
+          "collapsed": "./icons/light/folders/zorin.svg",
+          "expanded": "./icons/light/folders/zorinOpen.svg"
+        },
+        "zorin-os": {
+          "collapsed": "./icons/light/folders/zorin.svg",
+          "expanded": "./icons/light/folders/zorinOpen.svg"
+        },
+        "zorinos": {
+          "collapsed": "./icons/light/folders/zorin.svg",
+          "expanded": "./icons/light/folders/zorinOpen.svg"
         }
       },
       "file_stems": {
@@ -10191,6 +10891,12 @@
         "folder_admin_open": {
           "path": "./icons/light/folders/adminOpen.svg"
         },
+        "folder_alma": {
+          "path": "./icons/light/folders/alma.svg"
+        },
+        "folder_alma_open": {
+          "path": "./icons/light/folders/almaOpen.svg"
+        },
         "folder_alpine": {
           "path": "./icons/light/folders/alpine.svg"
         },
@@ -10208,6 +10914,12 @@
         },
         "folder_animation_open": {
           "path": "./icons/light/folders/animationOpen.svg"
+        },
+        "folder_arch": {
+          "path": "./icons/light/folders/arch.svg"
+        },
+        "folder_arch_open": {
+          "path": "./icons/light/folders/archOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/light/folders/assembly.svg"
@@ -10269,6 +10981,12 @@
         "folder_c_open": {
           "path": "./icons/light/folders/cOpen.svg"
         },
+        "folder_cachyos": {
+          "path": "./icons/light/folders/cachyos.svg"
+        },
+        "folder_cachyos_open": {
+          "path": "./icons/light/folders/cachyosOpen.svg"
+        },
         "folder_caddy": {
           "path": "./icons/light/folders/caddy.svg"
         },
@@ -10280,6 +10998,12 @@
         },
         "folder_camera_open": {
           "path": "./icons/light/folders/cameraOpen.svg"
+        },
+        "folder_centos": {
+          "path": "./icons/light/folders/centos.svg"
+        },
+        "folder_centos_open": {
+          "path": "./icons/light/folders/centosOpen.svg"
         },
         "folder_changesets": {
           "path": "./icons/light/folders/changesets.svg"
@@ -10389,6 +11113,18 @@
         "folder_database_open": {
           "path": "./icons/light/folders/databaseOpen.svg"
         },
+        "folder_debian": {
+          "path": "./icons/light/folders/debian.svg"
+        },
+        "folder_debian_open": {
+          "path": "./icons/light/folders/debianOpen.svg"
+        },
+        "folder_deepin": {
+          "path": "./icons/light/folders/deepin.svg"
+        },
+        "folder_deepin_open": {
+          "path": "./icons/light/folders/deepinOpen.svg"
+        },
         "folder_deno": {
           "path": "./icons/light/folders/deno.svg"
         },
@@ -10431,6 +11167,12 @@
         "folder_ember_open": {
           "path": "./icons/light/folders/emberOpen.svg"
         },
+        "folder_endeavouros": {
+          "path": "./icons/light/folders/endeavouros.svg"
+        },
+        "folder_endeavouros_open": {
+          "path": "./icons/light/folders/endeavourosOpen.svg"
+        },
         "folder_error": {
           "path": "./icons/light/folders/error.svg"
         },
@@ -10442,6 +11184,12 @@
         },
         "folder_event_open": {
           "path": "./icons/light/folders/eventOpen.svg"
+        },
+        "folder_fedora": {
+          "path": "./icons/light/folders/fedora.svg"
+        },
+        "folder_fedora_open": {
+          "path": "./icons/light/folders/fedoraOpen.svg"
         },
         "folder_fonts": {
           "path": "./icons/light/folders/fonts.svg"
@@ -10472,6 +11220,12 @@
         },
         "folder_game_open": {
           "path": "./icons/light/folders/gameOpen.svg"
+        },
+        "folder_gentoo": {
+          "path": "./icons/light/folders/gentoo.svg"
+        },
+        "folder_gentoo_open": {
+          "path": "./icons/light/folders/gentooOpen.svg"
         },
         "folder_git": {
           "path": "./icons/light/folders/git.svg"
@@ -10587,6 +11341,12 @@
         "folder_julia_open": {
           "path": "./icons/light/folders/juliaOpen.svg"
         },
+        "folder_kali": {
+          "path": "./icons/light/folders/kali.svg"
+        },
+        "folder_kali_open": {
+          "path": "./icons/light/folders/kaliOpen.svg"
+        },
         "folder_kotlin": {
           "path": "./icons/light/folders/kotlin.svg"
         },
@@ -10610,6 +11370,18 @@
         },
         "folder_lib_open": {
           "path": "./icons/light/folders/libOpen.svg"
+        },
+        "folder_linux": {
+          "path": "./icons/light/folders/linux.svg"
+        },
+        "folder_linux_open": {
+          "path": "./icons/light/folders/linuxOpen.svg"
+        },
+        "folder_linuxmint": {
+          "path": "./icons/light/folders/linuxmint.svg"
+        },
+        "folder_linuxmint_open": {
+          "path": "./icons/light/folders/linuxmintOpen.svg"
         },
         "folder_liquid": {
           "path": "./icons/light/folders/liquid.svg"
@@ -10641,11 +11413,23 @@
         "folder_lune_open": {
           "path": "./icons/light/folders/luneOpen.svg"
         },
+        "folder_macos": {
+          "path": "./icons/light/folders/macos.svg"
+        },
+        "folder_macos_open": {
+          "path": "./icons/light/folders/macosOpen.svg"
+        },
         "folder_makefile": {
           "path": "./icons/light/folders/makefile.svg"
         },
         "folder_makefile_open": {
           "path": "./icons/light/folders/makefileOpen.svg"
+        },
+        "folder_manjaro": {
+          "path": "./icons/light/folders/manjaro.svg"
+        },
+        "folder_manjaro_open": {
+          "path": "./icons/light/folders/manjaroOpen.svg"
         },
         "folder_markdown": {
           "path": "./icons/light/folders/markdown.svg"
@@ -10676,6 +11460,12 @@
         },
         "folder_module_open": {
           "path": "./icons/light/folders/moduleOpen.svg"
+        },
+        "folder_mxlinux": {
+          "path": "./icons/light/folders/mxlinux.svg"
+        },
+        "folder_mxlinux_open": {
+          "path": "./icons/light/folders/mxlinuxOpen.svg"
         },
         "folder_nginx": {
           "path": "./icons/light/folders/nginx.svg"
@@ -10719,6 +11509,12 @@
         "folder_odin_open": {
           "path": "./icons/light/folders/odinOpen.svg"
         },
+        "folder_opensuse": {
+          "path": "./icons/light/folders/opensuse.svg"
+        },
+        "folder_opensuse_open": {
+          "path": "./icons/light/folders/opensuseOpen.svg"
+        },
         "folder_package": {
           "path": "./icons/light/folders/package.svg"
         },
@@ -10748,6 +11544,12 @@
         },
         "folder_php_open": {
           "path": "./icons/light/folders/phpOpen.svg"
+        },
+        "folder_popos": {
+          "path": "./icons/light/folders/popos.svg"
+        },
+        "folder_popos_open": {
+          "path": "./icons/light/folders/poposOpen.svg"
         },
         "folder_powershell": {
           "path": "./icons/light/folders/powershell.svg"
@@ -10797,6 +11599,12 @@
         "folder_react_open": {
           "path": "./icons/light/folders/reactOpen.svg"
         },
+        "folder_redhat": {
+          "path": "./icons/light/folders/redhat.svg"
+        },
+        "folder_redhat_open": {
+          "path": "./icons/light/folders/redhatOpen.svg"
+        },
         "folder_renovate": {
           "path": "./icons/light/folders/renovate.svg"
         },
@@ -10808,6 +11616,12 @@
         },
         "folder_roblox_open": {
           "path": "./icons/light/folders/robloxOpen.svg"
+        },
+        "folder_rocky": {
+          "path": "./icons/light/folders/rocky.svg"
+        },
+        "folder_rocky_open": {
+          "path": "./icons/light/folders/rockyOpen.svg"
         },
         "folder_routes": {
           "path": "./icons/light/folders/routes.svg"
@@ -10869,11 +11683,23 @@
         "folder_shell_open": {
           "path": "./icons/light/folders/shellOpen.svg"
         },
+        "folder_slackware": {
+          "path": "./icons/light/folders/slackware.svg"
+        },
+        "folder_slackware_open": {
+          "path": "./icons/light/folders/slackwareOpen.svg"
+        },
         "folder_solid": {
           "path": "./icons/light/folders/solid.svg"
         },
         "folder_solid_open": {
           "path": "./icons/light/folders/solidOpen.svg"
+        },
+        "folder_solus": {
+          "path": "./icons/light/folders/solus.svg"
+        },
+        "folder_solus_open": {
+          "path": "./icons/light/folders/solusOpen.svg"
         },
         "folder_source": {
           "path": "./icons/light/folders/source.svg"
@@ -10959,6 +11785,12 @@
         "folder_typescript_open": {
           "path": "./icons/light/folders/typescriptOpen.svg"
         },
+        "folder_ubuntu": {
+          "path": "./icons/light/folders/ubuntu.svg"
+        },
+        "folder_ubuntu_open": {
+          "path": "./icons/light/folders/ubuntuOpen.svg"
+        },
         "folder_util": {
           "path": "./icons/light/folders/util.svg"
         },
@@ -10970,6 +11802,12 @@
         },
         "folder_video_open": {
           "path": "./icons/light/folders/videoOpen.svg"
+        },
+        "folder_void": {
+          "path": "./icons/light/folders/void.svg"
+        },
+        "folder_void_open": {
+          "path": "./icons/light/folders/voidOpen.svg"
         },
         "folder_vscode": {
           "path": "./icons/light/folders/vscode.svg"
@@ -10988,6 +11826,18 @@
         },
         "folder_web_open": {
           "path": "./icons/light/folders/webOpen.svg"
+        },
+        "folder_winc": {
+          "path": "./icons/light/folders/winc.svg"
+        },
+        "folder_winc_open": {
+          "path": "./icons/light/folders/wincOpen.svg"
+        },
+        "folder_windows": {
+          "path": "./icons/light/folders/windows.svg"
+        },
+        "folder_windows_open": {
+          "path": "./icons/light/folders/windowsOpen.svg"
         },
         "folder_workflow": {
           "path": "./icons/light/folders/workflow.svg"
@@ -11018,6 +11868,12 @@
         },
         "folder_zig_open": {
           "path": "./icons/light/folders/zigOpen.svg"
+        },
+        "folder_zorin": {
+          "path": "./icons/light/folders/zorin.svg"
+        },
+        "folder_zorin_open": {
+          "path": "./icons/light/folders/zorinOpen.svg"
         },
         "font": {
           "path": "./icons/light/generic/font.svg"
@@ -11633,6 +12489,18 @@
           "collapsed": "./icons/soft/folders/admin.svg",
           "expanded": "./icons/soft/folders/adminOpen.svg"
         },
+        "alma": {
+          "collapsed": "./icons/soft/folders/alma.svg",
+          "expanded": "./icons/soft/folders/almaOpen.svg"
+        },
+        "almalinux": {
+          "collapsed": "./icons/soft/folders/alma.svg",
+          "expanded": "./icons/soft/folders/almaOpen.svg"
+        },
+        "alma-linux": {
+          "collapsed": "./icons/soft/folders/alma.svg",
+          "expanded": "./icons/soft/folders/almaOpen.svg"
+        },
         "alpine": {
           "collapsed": "./icons/soft/folders/alpine.svg",
           "expanded": "./icons/soft/folders/alpineOpen.svg"
@@ -11660,6 +12528,18 @@
         "animated": {
           "collapsed": "./icons/soft/folders/animation.svg",
           "expanded": "./icons/soft/folders/animationOpen.svg"
+        },
+        "arch": {
+          "collapsed": "./icons/soft/folders/arch.svg",
+          "expanded": "./icons/soft/folders/archOpen.svg"
+        },
+        "archlinux": {
+          "collapsed": "./icons/soft/folders/arch.svg",
+          "expanded": "./icons/soft/folders/archOpen.svg"
+        },
+        "arch-linux": {
+          "collapsed": "./icons/soft/folders/arch.svg",
+          "expanded": "./icons/soft/folders/archOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/soft/folders/assembly.svg",
@@ -11793,6 +12673,14 @@
           "collapsed": "./icons/soft/folders/c.svg",
           "expanded": "./icons/soft/folders/cOpen.svg"
         },
+        "cachyos": {
+          "collapsed": "./icons/soft/folders/cachyos.svg",
+          "expanded": "./icons/soft/folders/cachyosOpen.svg"
+        },
+        "cachy": {
+          "collapsed": "./icons/soft/folders/cachyos.svg",
+          "expanded": "./icons/soft/folders/cachyosOpen.svg"
+        },
         "caddy": {
           "collapsed": "./icons/soft/folders/caddy.svg",
           "expanded": "./icons/soft/folders/caddyOpen.svg"
@@ -11832,6 +12720,14 @@
         "thumbnails": {
           "collapsed": "./icons/soft/folders/camera.svg",
           "expanded": "./icons/soft/folders/cameraOpen.svg"
+        },
+        "centos": {
+          "collapsed": "./icons/soft/folders/centos.svg",
+          "expanded": "./icons/soft/folders/centosOpen.svg"
+        },
+        "centos-stream": {
+          "collapsed": "./icons/soft/folders/centos.svg",
+          "expanded": "./icons/soft/folders/centosOpen.svg"
         },
         ".changeset": {
           "collapsed": "./icons/soft/folders/changesets.svg",
@@ -12273,6 +13169,18 @@
           "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
+        "debian": {
+          "collapsed": "./icons/soft/folders/debian.svg",
+          "expanded": "./icons/soft/folders/debianOpen.svg"
+        },
+        "deepin": {
+          "collapsed": "./icons/soft/folders/deepin.svg",
+          "expanded": "./icons/soft/folders/deepinOpen.svg"
+        },
+        "deepinos": {
+          "collapsed": "./icons/soft/folders/deepin.svg",
+          "expanded": "./icons/soft/folders/deepinOpen.svg"
+        },
         "deno": {
           "collapsed": "./icons/soft/folders/deno.svg",
           "expanded": "./icons/soft/folders/denoOpen.svg"
@@ -12397,6 +13305,18 @@
           "collapsed": "./icons/soft/folders/ember.svg",
           "expanded": "./icons/soft/folders/emberOpen.svg"
         },
+        "endeavouros": {
+          "collapsed": "./icons/soft/folders/endeavouros.svg",
+          "expanded": "./icons/soft/folders/endeavourosOpen.svg"
+        },
+        "endeavour-os": {
+          "collapsed": "./icons/soft/folders/endeavouros.svg",
+          "expanded": "./icons/soft/folders/endeavourosOpen.svg"
+        },
+        "endeavour": {
+          "collapsed": "./icons/soft/folders/endeavouros.svg",
+          "expanded": "./icons/soft/folders/endeavourosOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/soft/folders/error.svg",
           "expanded": "./icons/soft/folders/errorOpen.svg"
@@ -12436,6 +13356,10 @@
         "remotes": {
           "collapsed": "./icons/soft/folders/event.svg",
           "expanded": "./icons/soft/folders/eventOpen.svg"
+        },
+        "fedora": {
+          "collapsed": "./icons/soft/folders/fedora.svg",
+          "expanded": "./icons/soft/folders/fedoraOpen.svg"
         },
         "fonts": {
           "collapsed": "./icons/soft/folders/fonts.svg",
@@ -12528,6 +13452,10 @@
         "games": {
           "collapsed": "./icons/soft/folders/game.svg",
           "expanded": "./icons/soft/folders/gameOpen.svg"
+        },
+        "gentoo": {
+          "collapsed": "./icons/soft/folders/gentoo.svg",
+          "expanded": "./icons/soft/folders/gentooOpen.svg"
         },
         "git": {
           "collapsed": "./icons/soft/folders/git.svg",
@@ -12813,6 +13741,18 @@
           "collapsed": "./icons/soft/folders/julia.svg",
           "expanded": "./icons/soft/folders/juliaOpen.svg"
         },
+        "kali": {
+          "collapsed": "./icons/soft/folders/kali.svg",
+          "expanded": "./icons/soft/folders/kaliOpen.svg"
+        },
+        "kalilinux": {
+          "collapsed": "./icons/soft/folders/kali.svg",
+          "expanded": "./icons/soft/folders/kaliOpen.svg"
+        },
+        "kali-linux": {
+          "collapsed": "./icons/soft/folders/kali.svg",
+          "expanded": "./icons/soft/folders/kaliOpen.svg"
+        },
         "kotlin": {
           "collapsed": "./icons/soft/folders/kotlin.svg",
           "expanded": "./icons/soft/folders/kotlinOpen.svg"
@@ -12869,6 +13809,30 @@
           "collapsed": "./icons/soft/folders/lib.svg",
           "expanded": "./icons/soft/folders/libOpen.svg"
         },
+        "linux": {
+          "collapsed": "./icons/soft/folders/linux.svg",
+          "expanded": "./icons/soft/folders/linuxOpen.svg"
+        },
+        "unix": {
+          "collapsed": "./icons/soft/folders/linux.svg",
+          "expanded": "./icons/soft/folders/linuxOpen.svg"
+        },
+        "tux": {
+          "collapsed": "./icons/soft/folders/linux.svg",
+          "expanded": "./icons/soft/folders/linuxOpen.svg"
+        },
+        "linuxmint": {
+          "collapsed": "./icons/soft/folders/linuxmint.svg",
+          "expanded": "./icons/soft/folders/linuxmintOpen.svg"
+        },
+        "mint": {
+          "collapsed": "./icons/soft/folders/linuxmint.svg",
+          "expanded": "./icons/soft/folders/linuxmintOpen.svg"
+        },
+        "linux-mint": {
+          "collapsed": "./icons/soft/folders/linuxmint.svg",
+          "expanded": "./icons/soft/folders/linuxmintOpen.svg"
+        },
         "liquid": {
           "collapsed": "./icons/soft/folders/liquid.svg",
           "expanded": "./icons/soft/folders/liquidOpen.svg"
@@ -12905,9 +13869,37 @@
           "collapsed": "./icons/soft/folders/lune.svg",
           "expanded": "./icons/soft/folders/luneOpen.svg"
         },
+        "macos": {
+          "collapsed": "./icons/soft/folders/macos.svg",
+          "expanded": "./icons/soft/folders/macosOpen.svg"
+        },
+        "mac-os": {
+          "collapsed": "./icons/soft/folders/macos.svg",
+          "expanded": "./icons/soft/folders/macosOpen.svg"
+        },
+        "mac": {
+          "collapsed": "./icons/soft/folders/macos.svg",
+          "expanded": "./icons/soft/folders/macosOpen.svg"
+        },
+        "osx": {
+          "collapsed": "./icons/soft/folders/macos.svg",
+          "expanded": "./icons/soft/folders/macosOpen.svg"
+        },
+        "darwin": {
+          "collapsed": "./icons/soft/folders/macos.svg",
+          "expanded": "./icons/soft/folders/macosOpen.svg"
+        },
+        "apple": {
+          "collapsed": "./icons/soft/folders/macos.svg",
+          "expanded": "./icons/soft/folders/macosOpen.svg"
+        },
         "makefile": {
           "collapsed": "./icons/soft/folders/makefile.svg",
           "expanded": "./icons/soft/folders/makefileOpen.svg"
+        },
+        "manjaro": {
+          "collapsed": "./icons/soft/folders/manjaro.svg",
+          "expanded": "./icons/soft/folders/manjaroOpen.svg"
         },
         "markdown": {
           "collapsed": "./icons/soft/folders/markdown.svg",
@@ -13093,6 +14085,14 @@
           "collapsed": "./icons/soft/folders/module.svg",
           "expanded": "./icons/soft/folders/moduleOpen.svg"
         },
+        "mxlinux": {
+          "collapsed": "./icons/soft/folders/mxlinux.svg",
+          "expanded": "./icons/soft/folders/mxlinuxOpen.svg"
+        },
+        "mx-linux": {
+          "collapsed": "./icons/soft/folders/mxlinux.svg",
+          "expanded": "./icons/soft/folders/mxlinuxOpen.svg"
+        },
         "nginx": {
           "collapsed": "./icons/soft/folders/nginx.svg",
           "expanded": "./icons/soft/folders/nginxOpen.svg"
@@ -13102,6 +14102,14 @@
           "expanded": "./icons/soft/folders/nimOpen.svg"
         },
         "nix": {
+          "collapsed": "./icons/soft/folders/nix.svg",
+          "expanded": "./icons/soft/folders/nixOpen.svg"
+        },
+        "nixos": {
+          "collapsed": "./icons/soft/folders/nix.svg",
+          "expanded": "./icons/soft/folders/nixOpen.svg"
+        },
+        "nix-os": {
           "collapsed": "./icons/soft/folders/nix.svg",
           "expanded": "./icons/soft/folders/nixOpen.svg"
         },
@@ -13120,6 +14128,22 @@
         "odin": {
           "collapsed": "./icons/soft/folders/odin.svg",
           "expanded": "./icons/soft/folders/odinOpen.svg"
+        },
+        "opensuse": {
+          "collapsed": "./icons/soft/folders/opensuse.svg",
+          "expanded": "./icons/soft/folders/opensuseOpen.svg"
+        },
+        "suse": {
+          "collapsed": "./icons/soft/folders/opensuse.svg",
+          "expanded": "./icons/soft/folders/opensuseOpen.svg"
+        },
+        "opensuse-tumbleweed": {
+          "collapsed": "./icons/soft/folders/opensuse.svg",
+          "expanded": "./icons/soft/folders/opensuseOpen.svg"
+        },
+        "opensuse-leap": {
+          "collapsed": "./icons/soft/folders/opensuse.svg",
+          "expanded": "./icons/soft/folders/opensuseOpen.svg"
         },
         "package": {
           "collapsed": "./icons/soft/folders/package.svg",
@@ -13181,6 +14205,22 @@
           "collapsed": "./icons/soft/folders/php.svg",
           "expanded": "./icons/soft/folders/phpOpen.svg"
         },
+        "popos": {
+          "collapsed": "./icons/soft/folders/popos.svg",
+          "expanded": "./icons/soft/folders/poposOpen.svg"
+        },
+        "pop-os": {
+          "collapsed": "./icons/soft/folders/popos.svg",
+          "expanded": "./icons/soft/folders/poposOpen.svg"
+        },
+        "pop_os": {
+          "collapsed": "./icons/soft/folders/popos.svg",
+          "expanded": "./icons/soft/folders/poposOpen.svg"
+        },
+        "pop!_os": {
+          "collapsed": "./icons/soft/folders/popos.svg",
+          "expanded": "./icons/soft/folders/poposOpen.svg"
+        },
         "powershell": {
           "collapsed": "./icons/soft/folders/powershell.svg",
           "expanded": "./icons/soft/folders/powershellOpen.svg"
@@ -13229,6 +14269,18 @@
           "collapsed": "./icons/soft/folders/react.svg",
           "expanded": "./icons/soft/folders/reactOpen.svg"
         },
+        "redhat": {
+          "collapsed": "./icons/soft/folders/redhat.svg",
+          "expanded": "./icons/soft/folders/redhatOpen.svg"
+        },
+        "red-hat": {
+          "collapsed": "./icons/soft/folders/redhat.svg",
+          "expanded": "./icons/soft/folders/redhatOpen.svg"
+        },
+        "rhel": {
+          "collapsed": "./icons/soft/folders/redhat.svg",
+          "expanded": "./icons/soft/folders/redhatOpen.svg"
+        },
         "renovate": {
           "collapsed": "./icons/soft/folders/renovate.svg",
           "expanded": "./icons/soft/folders/renovateOpen.svg"
@@ -13260,6 +14312,18 @@
         "universes": {
           "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
+        },
+        "rocky": {
+          "collapsed": "./icons/soft/folders/rocky.svg",
+          "expanded": "./icons/soft/folders/rockyOpen.svg"
+        },
+        "rockylinux": {
+          "collapsed": "./icons/soft/folders/rocky.svg",
+          "expanded": "./icons/soft/folders/rockyOpen.svg"
+        },
+        "rocky-linux": {
+          "collapsed": "./icons/soft/folders/rocky.svg",
+          "expanded": "./icons/soft/folders/rockyOpen.svg"
         },
         "routes": {
           "collapsed": "./icons/soft/folders/routes.svg",
@@ -13365,9 +14429,17 @@
           "collapsed": "./icons/soft/folders/shell.svg",
           "expanded": "./icons/soft/folders/shellOpen.svg"
         },
+        "slackware": {
+          "collapsed": "./icons/soft/folders/slackware.svg",
+          "expanded": "./icons/soft/folders/slackwareOpen.svg"
+        },
         "solid": {
           "collapsed": "./icons/soft/folders/solid.svg",
           "expanded": "./icons/soft/folders/solidOpen.svg"
+        },
+        "solus": {
+          "collapsed": "./icons/soft/folders/solus.svg",
+          "expanded": "./icons/soft/folders/solusOpen.svg"
         },
         "source": {
           "collapsed": "./icons/soft/folders/source.svg",
@@ -13609,6 +14681,10 @@
           "collapsed": "./icons/soft/folders/typescript.svg",
           "expanded": "./icons/soft/folders/typescriptOpen.svg"
         },
+        "ubuntu": {
+          "collapsed": "./icons/soft/folders/ubuntu.svg",
+          "expanded": "./icons/soft/folders/ubuntuOpen.svg"
+        },
         "util": {
           "collapsed": "./icons/soft/folders/util.svg",
           "expanded": "./icons/soft/folders/utilOpen.svg"
@@ -13656,6 +14732,18 @@
         "movies": {
           "collapsed": "./icons/soft/folders/video.svg",
           "expanded": "./icons/soft/folders/videoOpen.svg"
+        },
+        "void": {
+          "collapsed": "./icons/soft/folders/void.svg",
+          "expanded": "./icons/soft/folders/voidOpen.svg"
+        },
+        "voidlinux": {
+          "collapsed": "./icons/soft/folders/void.svg",
+          "expanded": "./icons/soft/folders/voidOpen.svg"
+        },
+        "void-linux": {
+          "collapsed": "./icons/soft/folders/void.svg",
+          "expanded": "./icons/soft/folders/voidOpen.svg"
         },
         ".vscode": {
           "collapsed": "./icons/soft/folders/vscode.svg",
@@ -13765,6 +14853,34 @@
           "collapsed": "./icons/soft/folders/web.svg",
           "expanded": "./icons/soft/folders/webOpen.svg"
         },
+        ".winc": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        ".wincs": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "windows": {
+          "collapsed": "./icons/soft/folders/windows.svg",
+          "expanded": "./icons/soft/folders/windowsOpen.svg"
+        },
+        "win": {
+          "collapsed": "./icons/soft/folders/windows.svg",
+          "expanded": "./icons/soft/folders/windowsOpen.svg"
+        },
+        "win32": {
+          "collapsed": "./icons/soft/folders/windows.svg",
+          "expanded": "./icons/soft/folders/windowsOpen.svg"
+        },
+        "win64": {
+          "collapsed": "./icons/soft/folders/windows.svg",
+          "expanded": "./icons/soft/folders/windowsOpen.svg"
+        },
         "workflow": {
           "collapsed": "./icons/soft/folders/workflow.svg",
           "expanded": "./icons/soft/folders/workflowOpen.svg"
@@ -13792,6 +14908,18 @@
         "zig": {
           "collapsed": "./icons/soft/folders/zig.svg",
           "expanded": "./icons/soft/folders/zigOpen.svg"
+        },
+        "zorin": {
+          "collapsed": "./icons/soft/folders/zorin.svg",
+          "expanded": "./icons/soft/folders/zorinOpen.svg"
+        },
+        "zorin-os": {
+          "collapsed": "./icons/soft/folders/zorin.svg",
+          "expanded": "./icons/soft/folders/zorinOpen.svg"
+        },
+        "zorinos": {
+          "collapsed": "./icons/soft/folders/zorin.svg",
+          "expanded": "./icons/soft/folders/zorinOpen.svg"
         }
       },
       "file_stems": {
@@ -15988,6 +17116,12 @@
         "folder_admin_open": {
           "path": "./icons/soft/folders/adminOpen.svg"
         },
+        "folder_alma": {
+          "path": "./icons/soft/folders/alma.svg"
+        },
+        "folder_alma_open": {
+          "path": "./icons/soft/folders/almaOpen.svg"
+        },
         "folder_alpine": {
           "path": "./icons/soft/folders/alpine.svg"
         },
@@ -16005,6 +17139,12 @@
         },
         "folder_animation_open": {
           "path": "./icons/soft/folders/animationOpen.svg"
+        },
+        "folder_arch": {
+          "path": "./icons/soft/folders/arch.svg"
+        },
+        "folder_arch_open": {
+          "path": "./icons/soft/folders/archOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/soft/folders/assembly.svg"
@@ -16066,6 +17206,12 @@
         "folder_c_open": {
           "path": "./icons/soft/folders/cOpen.svg"
         },
+        "folder_cachyos": {
+          "path": "./icons/soft/folders/cachyos.svg"
+        },
+        "folder_cachyos_open": {
+          "path": "./icons/soft/folders/cachyosOpen.svg"
+        },
         "folder_caddy": {
           "path": "./icons/soft/folders/caddy.svg"
         },
@@ -16077,6 +17223,12 @@
         },
         "folder_camera_open": {
           "path": "./icons/soft/folders/cameraOpen.svg"
+        },
+        "folder_centos": {
+          "path": "./icons/soft/folders/centos.svg"
+        },
+        "folder_centos_open": {
+          "path": "./icons/soft/folders/centosOpen.svg"
         },
         "folder_changesets": {
           "path": "./icons/soft/folders/changesets.svg"
@@ -16186,6 +17338,18 @@
         "folder_database_open": {
           "path": "./icons/soft/folders/databaseOpen.svg"
         },
+        "folder_debian": {
+          "path": "./icons/soft/folders/debian.svg"
+        },
+        "folder_debian_open": {
+          "path": "./icons/soft/folders/debianOpen.svg"
+        },
+        "folder_deepin": {
+          "path": "./icons/soft/folders/deepin.svg"
+        },
+        "folder_deepin_open": {
+          "path": "./icons/soft/folders/deepinOpen.svg"
+        },
         "folder_deno": {
           "path": "./icons/soft/folders/deno.svg"
         },
@@ -16228,6 +17392,12 @@
         "folder_ember_open": {
           "path": "./icons/soft/folders/emberOpen.svg"
         },
+        "folder_endeavouros": {
+          "path": "./icons/soft/folders/endeavouros.svg"
+        },
+        "folder_endeavouros_open": {
+          "path": "./icons/soft/folders/endeavourosOpen.svg"
+        },
         "folder_error": {
           "path": "./icons/soft/folders/error.svg"
         },
@@ -16239,6 +17409,12 @@
         },
         "folder_event_open": {
           "path": "./icons/soft/folders/eventOpen.svg"
+        },
+        "folder_fedora": {
+          "path": "./icons/soft/folders/fedora.svg"
+        },
+        "folder_fedora_open": {
+          "path": "./icons/soft/folders/fedoraOpen.svg"
         },
         "folder_fonts": {
           "path": "./icons/soft/folders/fonts.svg"
@@ -16269,6 +17445,12 @@
         },
         "folder_game_open": {
           "path": "./icons/soft/folders/gameOpen.svg"
+        },
+        "folder_gentoo": {
+          "path": "./icons/soft/folders/gentoo.svg"
+        },
+        "folder_gentoo_open": {
+          "path": "./icons/soft/folders/gentooOpen.svg"
         },
         "folder_git": {
           "path": "./icons/soft/folders/git.svg"
@@ -16384,6 +17566,12 @@
         "folder_julia_open": {
           "path": "./icons/soft/folders/juliaOpen.svg"
         },
+        "folder_kali": {
+          "path": "./icons/soft/folders/kali.svg"
+        },
+        "folder_kali_open": {
+          "path": "./icons/soft/folders/kaliOpen.svg"
+        },
         "folder_kotlin": {
           "path": "./icons/soft/folders/kotlin.svg"
         },
@@ -16407,6 +17595,18 @@
         },
         "folder_lib_open": {
           "path": "./icons/soft/folders/libOpen.svg"
+        },
+        "folder_linux": {
+          "path": "./icons/soft/folders/linux.svg"
+        },
+        "folder_linux_open": {
+          "path": "./icons/soft/folders/linuxOpen.svg"
+        },
+        "folder_linuxmint": {
+          "path": "./icons/soft/folders/linuxmint.svg"
+        },
+        "folder_linuxmint_open": {
+          "path": "./icons/soft/folders/linuxmintOpen.svg"
         },
         "folder_liquid": {
           "path": "./icons/soft/folders/liquid.svg"
@@ -16438,11 +17638,23 @@
         "folder_lune_open": {
           "path": "./icons/soft/folders/luneOpen.svg"
         },
+        "folder_macos": {
+          "path": "./icons/soft/folders/macos.svg"
+        },
+        "folder_macos_open": {
+          "path": "./icons/soft/folders/macosOpen.svg"
+        },
         "folder_makefile": {
           "path": "./icons/soft/folders/makefile.svg"
         },
         "folder_makefile_open": {
           "path": "./icons/soft/folders/makefileOpen.svg"
+        },
+        "folder_manjaro": {
+          "path": "./icons/soft/folders/manjaro.svg"
+        },
+        "folder_manjaro_open": {
+          "path": "./icons/soft/folders/manjaroOpen.svg"
         },
         "folder_markdown": {
           "path": "./icons/soft/folders/markdown.svg"
@@ -16473,6 +17685,12 @@
         },
         "folder_module_open": {
           "path": "./icons/soft/folders/moduleOpen.svg"
+        },
+        "folder_mxlinux": {
+          "path": "./icons/soft/folders/mxlinux.svg"
+        },
+        "folder_mxlinux_open": {
+          "path": "./icons/soft/folders/mxlinuxOpen.svg"
         },
         "folder_nginx": {
           "path": "./icons/soft/folders/nginx.svg"
@@ -16516,6 +17734,12 @@
         "folder_odin_open": {
           "path": "./icons/soft/folders/odinOpen.svg"
         },
+        "folder_opensuse": {
+          "path": "./icons/soft/folders/opensuse.svg"
+        },
+        "folder_opensuse_open": {
+          "path": "./icons/soft/folders/opensuseOpen.svg"
+        },
         "folder_package": {
           "path": "./icons/soft/folders/package.svg"
         },
@@ -16545,6 +17769,12 @@
         },
         "folder_php_open": {
           "path": "./icons/soft/folders/phpOpen.svg"
+        },
+        "folder_popos": {
+          "path": "./icons/soft/folders/popos.svg"
+        },
+        "folder_popos_open": {
+          "path": "./icons/soft/folders/poposOpen.svg"
         },
         "folder_powershell": {
           "path": "./icons/soft/folders/powershell.svg"
@@ -16594,6 +17824,12 @@
         "folder_react_open": {
           "path": "./icons/soft/folders/reactOpen.svg"
         },
+        "folder_redhat": {
+          "path": "./icons/soft/folders/redhat.svg"
+        },
+        "folder_redhat_open": {
+          "path": "./icons/soft/folders/redhatOpen.svg"
+        },
         "folder_renovate": {
           "path": "./icons/soft/folders/renovate.svg"
         },
@@ -16605,6 +17841,12 @@
         },
         "folder_roblox_open": {
           "path": "./icons/soft/folders/robloxOpen.svg"
+        },
+        "folder_rocky": {
+          "path": "./icons/soft/folders/rocky.svg"
+        },
+        "folder_rocky_open": {
+          "path": "./icons/soft/folders/rockyOpen.svg"
         },
         "folder_routes": {
           "path": "./icons/soft/folders/routes.svg"
@@ -16666,11 +17908,23 @@
         "folder_shell_open": {
           "path": "./icons/soft/folders/shellOpen.svg"
         },
+        "folder_slackware": {
+          "path": "./icons/soft/folders/slackware.svg"
+        },
+        "folder_slackware_open": {
+          "path": "./icons/soft/folders/slackwareOpen.svg"
+        },
         "folder_solid": {
           "path": "./icons/soft/folders/solid.svg"
         },
         "folder_solid_open": {
           "path": "./icons/soft/folders/solidOpen.svg"
+        },
+        "folder_solus": {
+          "path": "./icons/soft/folders/solus.svg"
+        },
+        "folder_solus_open": {
+          "path": "./icons/soft/folders/solusOpen.svg"
         },
         "folder_source": {
           "path": "./icons/soft/folders/source.svg"
@@ -16756,6 +18010,12 @@
         "folder_typescript_open": {
           "path": "./icons/soft/folders/typescriptOpen.svg"
         },
+        "folder_ubuntu": {
+          "path": "./icons/soft/folders/ubuntu.svg"
+        },
+        "folder_ubuntu_open": {
+          "path": "./icons/soft/folders/ubuntuOpen.svg"
+        },
         "folder_util": {
           "path": "./icons/soft/folders/util.svg"
         },
@@ -16767,6 +18027,12 @@
         },
         "folder_video_open": {
           "path": "./icons/soft/folders/videoOpen.svg"
+        },
+        "folder_void": {
+          "path": "./icons/soft/folders/void.svg"
+        },
+        "folder_void_open": {
+          "path": "./icons/soft/folders/voidOpen.svg"
         },
         "folder_vscode": {
           "path": "./icons/soft/folders/vscode.svg"
@@ -16785,6 +18051,18 @@
         },
         "folder_web_open": {
           "path": "./icons/soft/folders/webOpen.svg"
+        },
+        "folder_winc": {
+          "path": "./icons/soft/folders/winc.svg"
+        },
+        "folder_winc_open": {
+          "path": "./icons/soft/folders/wincOpen.svg"
+        },
+        "folder_windows": {
+          "path": "./icons/soft/folders/windows.svg"
+        },
+        "folder_windows_open": {
+          "path": "./icons/soft/folders/windowsOpen.svg"
         },
         "folder_workflow": {
           "path": "./icons/soft/folders/workflow.svg"
@@ -16815,6 +18093,12 @@
         },
         "folder_zig_open": {
           "path": "./icons/soft/folders/zigOpen.svg"
+        },
+        "folder_zorin": {
+          "path": "./icons/soft/folders/zorin.svg"
+        },
+        "folder_zorin_open": {
+          "path": "./icons/soft/folders/zorinOpen.svg"
         },
         "font": {
           "path": "./icons/soft/generic/font.svg"
@@ -17430,6 +18714,18 @@
           "collapsed": "./icons/warm/folders/admin.svg",
           "expanded": "./icons/warm/folders/adminOpen.svg"
         },
+        "alma": {
+          "collapsed": "./icons/warm/folders/alma.svg",
+          "expanded": "./icons/warm/folders/almaOpen.svg"
+        },
+        "almalinux": {
+          "collapsed": "./icons/warm/folders/alma.svg",
+          "expanded": "./icons/warm/folders/almaOpen.svg"
+        },
+        "alma-linux": {
+          "collapsed": "./icons/warm/folders/alma.svg",
+          "expanded": "./icons/warm/folders/almaOpen.svg"
+        },
         "alpine": {
           "collapsed": "./icons/warm/folders/alpine.svg",
           "expanded": "./icons/warm/folders/alpineOpen.svg"
@@ -17457,6 +18753,18 @@
         "animated": {
           "collapsed": "./icons/warm/folders/animation.svg",
           "expanded": "./icons/warm/folders/animationOpen.svg"
+        },
+        "arch": {
+          "collapsed": "./icons/warm/folders/arch.svg",
+          "expanded": "./icons/warm/folders/archOpen.svg"
+        },
+        "archlinux": {
+          "collapsed": "./icons/warm/folders/arch.svg",
+          "expanded": "./icons/warm/folders/archOpen.svg"
+        },
+        "arch-linux": {
+          "collapsed": "./icons/warm/folders/arch.svg",
+          "expanded": "./icons/warm/folders/archOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/warm/folders/assembly.svg",
@@ -17590,6 +18898,14 @@
           "collapsed": "./icons/warm/folders/c.svg",
           "expanded": "./icons/warm/folders/cOpen.svg"
         },
+        "cachyos": {
+          "collapsed": "./icons/warm/folders/cachyos.svg",
+          "expanded": "./icons/warm/folders/cachyosOpen.svg"
+        },
+        "cachy": {
+          "collapsed": "./icons/warm/folders/cachyos.svg",
+          "expanded": "./icons/warm/folders/cachyosOpen.svg"
+        },
         "caddy": {
           "collapsed": "./icons/warm/folders/caddy.svg",
           "expanded": "./icons/warm/folders/caddyOpen.svg"
@@ -17629,6 +18945,14 @@
         "thumbnails": {
           "collapsed": "./icons/warm/folders/camera.svg",
           "expanded": "./icons/warm/folders/cameraOpen.svg"
+        },
+        "centos": {
+          "collapsed": "./icons/warm/folders/centos.svg",
+          "expanded": "./icons/warm/folders/centosOpen.svg"
+        },
+        "centos-stream": {
+          "collapsed": "./icons/warm/folders/centos.svg",
+          "expanded": "./icons/warm/folders/centosOpen.svg"
         },
         ".changeset": {
           "collapsed": "./icons/warm/folders/changesets.svg",
@@ -18070,6 +19394,18 @@
           "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
+        "debian": {
+          "collapsed": "./icons/warm/folders/debian.svg",
+          "expanded": "./icons/warm/folders/debianOpen.svg"
+        },
+        "deepin": {
+          "collapsed": "./icons/warm/folders/deepin.svg",
+          "expanded": "./icons/warm/folders/deepinOpen.svg"
+        },
+        "deepinos": {
+          "collapsed": "./icons/warm/folders/deepin.svg",
+          "expanded": "./icons/warm/folders/deepinOpen.svg"
+        },
         "deno": {
           "collapsed": "./icons/warm/folders/deno.svg",
           "expanded": "./icons/warm/folders/denoOpen.svg"
@@ -18194,6 +19530,18 @@
           "collapsed": "./icons/warm/folders/ember.svg",
           "expanded": "./icons/warm/folders/emberOpen.svg"
         },
+        "endeavouros": {
+          "collapsed": "./icons/warm/folders/endeavouros.svg",
+          "expanded": "./icons/warm/folders/endeavourosOpen.svg"
+        },
+        "endeavour-os": {
+          "collapsed": "./icons/warm/folders/endeavouros.svg",
+          "expanded": "./icons/warm/folders/endeavourosOpen.svg"
+        },
+        "endeavour": {
+          "collapsed": "./icons/warm/folders/endeavouros.svg",
+          "expanded": "./icons/warm/folders/endeavourosOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/warm/folders/error.svg",
           "expanded": "./icons/warm/folders/errorOpen.svg"
@@ -18233,6 +19581,10 @@
         "remotes": {
           "collapsed": "./icons/warm/folders/event.svg",
           "expanded": "./icons/warm/folders/eventOpen.svg"
+        },
+        "fedora": {
+          "collapsed": "./icons/warm/folders/fedora.svg",
+          "expanded": "./icons/warm/folders/fedoraOpen.svg"
         },
         "fonts": {
           "collapsed": "./icons/warm/folders/fonts.svg",
@@ -18325,6 +19677,10 @@
         "games": {
           "collapsed": "./icons/warm/folders/game.svg",
           "expanded": "./icons/warm/folders/gameOpen.svg"
+        },
+        "gentoo": {
+          "collapsed": "./icons/warm/folders/gentoo.svg",
+          "expanded": "./icons/warm/folders/gentooOpen.svg"
         },
         "git": {
           "collapsed": "./icons/warm/folders/git.svg",
@@ -18610,6 +19966,18 @@
           "collapsed": "./icons/warm/folders/julia.svg",
           "expanded": "./icons/warm/folders/juliaOpen.svg"
         },
+        "kali": {
+          "collapsed": "./icons/warm/folders/kali.svg",
+          "expanded": "./icons/warm/folders/kaliOpen.svg"
+        },
+        "kalilinux": {
+          "collapsed": "./icons/warm/folders/kali.svg",
+          "expanded": "./icons/warm/folders/kaliOpen.svg"
+        },
+        "kali-linux": {
+          "collapsed": "./icons/warm/folders/kali.svg",
+          "expanded": "./icons/warm/folders/kaliOpen.svg"
+        },
         "kotlin": {
           "collapsed": "./icons/warm/folders/kotlin.svg",
           "expanded": "./icons/warm/folders/kotlinOpen.svg"
@@ -18666,6 +20034,30 @@
           "collapsed": "./icons/warm/folders/lib.svg",
           "expanded": "./icons/warm/folders/libOpen.svg"
         },
+        "linux": {
+          "collapsed": "./icons/warm/folders/linux.svg",
+          "expanded": "./icons/warm/folders/linuxOpen.svg"
+        },
+        "unix": {
+          "collapsed": "./icons/warm/folders/linux.svg",
+          "expanded": "./icons/warm/folders/linuxOpen.svg"
+        },
+        "tux": {
+          "collapsed": "./icons/warm/folders/linux.svg",
+          "expanded": "./icons/warm/folders/linuxOpen.svg"
+        },
+        "linuxmint": {
+          "collapsed": "./icons/warm/folders/linuxmint.svg",
+          "expanded": "./icons/warm/folders/linuxmintOpen.svg"
+        },
+        "mint": {
+          "collapsed": "./icons/warm/folders/linuxmint.svg",
+          "expanded": "./icons/warm/folders/linuxmintOpen.svg"
+        },
+        "linux-mint": {
+          "collapsed": "./icons/warm/folders/linuxmint.svg",
+          "expanded": "./icons/warm/folders/linuxmintOpen.svg"
+        },
         "liquid": {
           "collapsed": "./icons/warm/folders/liquid.svg",
           "expanded": "./icons/warm/folders/liquidOpen.svg"
@@ -18702,9 +20094,37 @@
           "collapsed": "./icons/warm/folders/lune.svg",
           "expanded": "./icons/warm/folders/luneOpen.svg"
         },
+        "macos": {
+          "collapsed": "./icons/warm/folders/macos.svg",
+          "expanded": "./icons/warm/folders/macosOpen.svg"
+        },
+        "mac-os": {
+          "collapsed": "./icons/warm/folders/macos.svg",
+          "expanded": "./icons/warm/folders/macosOpen.svg"
+        },
+        "mac": {
+          "collapsed": "./icons/warm/folders/macos.svg",
+          "expanded": "./icons/warm/folders/macosOpen.svg"
+        },
+        "osx": {
+          "collapsed": "./icons/warm/folders/macos.svg",
+          "expanded": "./icons/warm/folders/macosOpen.svg"
+        },
+        "darwin": {
+          "collapsed": "./icons/warm/folders/macos.svg",
+          "expanded": "./icons/warm/folders/macosOpen.svg"
+        },
+        "apple": {
+          "collapsed": "./icons/warm/folders/macos.svg",
+          "expanded": "./icons/warm/folders/macosOpen.svg"
+        },
         "makefile": {
           "collapsed": "./icons/warm/folders/makefile.svg",
           "expanded": "./icons/warm/folders/makefileOpen.svg"
+        },
+        "manjaro": {
+          "collapsed": "./icons/warm/folders/manjaro.svg",
+          "expanded": "./icons/warm/folders/manjaroOpen.svg"
         },
         "markdown": {
           "collapsed": "./icons/warm/folders/markdown.svg",
@@ -18890,6 +20310,14 @@
           "collapsed": "./icons/warm/folders/module.svg",
           "expanded": "./icons/warm/folders/moduleOpen.svg"
         },
+        "mxlinux": {
+          "collapsed": "./icons/warm/folders/mxlinux.svg",
+          "expanded": "./icons/warm/folders/mxlinuxOpen.svg"
+        },
+        "mx-linux": {
+          "collapsed": "./icons/warm/folders/mxlinux.svg",
+          "expanded": "./icons/warm/folders/mxlinuxOpen.svg"
+        },
         "nginx": {
           "collapsed": "./icons/warm/folders/nginx.svg",
           "expanded": "./icons/warm/folders/nginxOpen.svg"
@@ -18899,6 +20327,14 @@
           "expanded": "./icons/warm/folders/nimOpen.svg"
         },
         "nix": {
+          "collapsed": "./icons/warm/folders/nix.svg",
+          "expanded": "./icons/warm/folders/nixOpen.svg"
+        },
+        "nixos": {
+          "collapsed": "./icons/warm/folders/nix.svg",
+          "expanded": "./icons/warm/folders/nixOpen.svg"
+        },
+        "nix-os": {
           "collapsed": "./icons/warm/folders/nix.svg",
           "expanded": "./icons/warm/folders/nixOpen.svg"
         },
@@ -18917,6 +20353,22 @@
         "odin": {
           "collapsed": "./icons/warm/folders/odin.svg",
           "expanded": "./icons/warm/folders/odinOpen.svg"
+        },
+        "opensuse": {
+          "collapsed": "./icons/warm/folders/opensuse.svg",
+          "expanded": "./icons/warm/folders/opensuseOpen.svg"
+        },
+        "suse": {
+          "collapsed": "./icons/warm/folders/opensuse.svg",
+          "expanded": "./icons/warm/folders/opensuseOpen.svg"
+        },
+        "opensuse-tumbleweed": {
+          "collapsed": "./icons/warm/folders/opensuse.svg",
+          "expanded": "./icons/warm/folders/opensuseOpen.svg"
+        },
+        "opensuse-leap": {
+          "collapsed": "./icons/warm/folders/opensuse.svg",
+          "expanded": "./icons/warm/folders/opensuseOpen.svg"
         },
         "package": {
           "collapsed": "./icons/warm/folders/package.svg",
@@ -18978,6 +20430,22 @@
           "collapsed": "./icons/warm/folders/php.svg",
           "expanded": "./icons/warm/folders/phpOpen.svg"
         },
+        "popos": {
+          "collapsed": "./icons/warm/folders/popos.svg",
+          "expanded": "./icons/warm/folders/poposOpen.svg"
+        },
+        "pop-os": {
+          "collapsed": "./icons/warm/folders/popos.svg",
+          "expanded": "./icons/warm/folders/poposOpen.svg"
+        },
+        "pop_os": {
+          "collapsed": "./icons/warm/folders/popos.svg",
+          "expanded": "./icons/warm/folders/poposOpen.svg"
+        },
+        "pop!_os": {
+          "collapsed": "./icons/warm/folders/popos.svg",
+          "expanded": "./icons/warm/folders/poposOpen.svg"
+        },
         "powershell": {
           "collapsed": "./icons/warm/folders/powershell.svg",
           "expanded": "./icons/warm/folders/powershellOpen.svg"
@@ -19026,6 +20494,18 @@
           "collapsed": "./icons/warm/folders/react.svg",
           "expanded": "./icons/warm/folders/reactOpen.svg"
         },
+        "redhat": {
+          "collapsed": "./icons/warm/folders/redhat.svg",
+          "expanded": "./icons/warm/folders/redhatOpen.svg"
+        },
+        "red-hat": {
+          "collapsed": "./icons/warm/folders/redhat.svg",
+          "expanded": "./icons/warm/folders/redhatOpen.svg"
+        },
+        "rhel": {
+          "collapsed": "./icons/warm/folders/redhat.svg",
+          "expanded": "./icons/warm/folders/redhatOpen.svg"
+        },
         "renovate": {
           "collapsed": "./icons/warm/folders/renovate.svg",
           "expanded": "./icons/warm/folders/renovateOpen.svg"
@@ -19057,6 +20537,18 @@
         "universes": {
           "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
+        },
+        "rocky": {
+          "collapsed": "./icons/warm/folders/rocky.svg",
+          "expanded": "./icons/warm/folders/rockyOpen.svg"
+        },
+        "rockylinux": {
+          "collapsed": "./icons/warm/folders/rocky.svg",
+          "expanded": "./icons/warm/folders/rockyOpen.svg"
+        },
+        "rocky-linux": {
+          "collapsed": "./icons/warm/folders/rocky.svg",
+          "expanded": "./icons/warm/folders/rockyOpen.svg"
         },
         "routes": {
           "collapsed": "./icons/warm/folders/routes.svg",
@@ -19162,9 +20654,17 @@
           "collapsed": "./icons/warm/folders/shell.svg",
           "expanded": "./icons/warm/folders/shellOpen.svg"
         },
+        "slackware": {
+          "collapsed": "./icons/warm/folders/slackware.svg",
+          "expanded": "./icons/warm/folders/slackwareOpen.svg"
+        },
         "solid": {
           "collapsed": "./icons/warm/folders/solid.svg",
           "expanded": "./icons/warm/folders/solidOpen.svg"
+        },
+        "solus": {
+          "collapsed": "./icons/warm/folders/solus.svg",
+          "expanded": "./icons/warm/folders/solusOpen.svg"
         },
         "source": {
           "collapsed": "./icons/warm/folders/source.svg",
@@ -19406,6 +20906,10 @@
           "collapsed": "./icons/warm/folders/typescript.svg",
           "expanded": "./icons/warm/folders/typescriptOpen.svg"
         },
+        "ubuntu": {
+          "collapsed": "./icons/warm/folders/ubuntu.svg",
+          "expanded": "./icons/warm/folders/ubuntuOpen.svg"
+        },
         "util": {
           "collapsed": "./icons/warm/folders/util.svg",
           "expanded": "./icons/warm/folders/utilOpen.svg"
@@ -19453,6 +20957,18 @@
         "movies": {
           "collapsed": "./icons/warm/folders/video.svg",
           "expanded": "./icons/warm/folders/videoOpen.svg"
+        },
+        "void": {
+          "collapsed": "./icons/warm/folders/void.svg",
+          "expanded": "./icons/warm/folders/voidOpen.svg"
+        },
+        "voidlinux": {
+          "collapsed": "./icons/warm/folders/void.svg",
+          "expanded": "./icons/warm/folders/voidOpen.svg"
+        },
+        "void-linux": {
+          "collapsed": "./icons/warm/folders/void.svg",
+          "expanded": "./icons/warm/folders/voidOpen.svg"
         },
         ".vscode": {
           "collapsed": "./icons/warm/folders/vscode.svg",
@@ -19562,6 +21078,34 @@
           "collapsed": "./icons/warm/folders/web.svg",
           "expanded": "./icons/warm/folders/webOpen.svg"
         },
+        ".winc": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        ".wincs": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "windows": {
+          "collapsed": "./icons/warm/folders/windows.svg",
+          "expanded": "./icons/warm/folders/windowsOpen.svg"
+        },
+        "win": {
+          "collapsed": "./icons/warm/folders/windows.svg",
+          "expanded": "./icons/warm/folders/windowsOpen.svg"
+        },
+        "win32": {
+          "collapsed": "./icons/warm/folders/windows.svg",
+          "expanded": "./icons/warm/folders/windowsOpen.svg"
+        },
+        "win64": {
+          "collapsed": "./icons/warm/folders/windows.svg",
+          "expanded": "./icons/warm/folders/windowsOpen.svg"
+        },
         "workflow": {
           "collapsed": "./icons/warm/folders/workflow.svg",
           "expanded": "./icons/warm/folders/workflowOpen.svg"
@@ -19589,6 +21133,18 @@
         "zig": {
           "collapsed": "./icons/warm/folders/zig.svg",
           "expanded": "./icons/warm/folders/zigOpen.svg"
+        },
+        "zorin": {
+          "collapsed": "./icons/warm/folders/zorin.svg",
+          "expanded": "./icons/warm/folders/zorinOpen.svg"
+        },
+        "zorin-os": {
+          "collapsed": "./icons/warm/folders/zorin.svg",
+          "expanded": "./icons/warm/folders/zorinOpen.svg"
+        },
+        "zorinos": {
+          "collapsed": "./icons/warm/folders/zorin.svg",
+          "expanded": "./icons/warm/folders/zorinOpen.svg"
         }
       },
       "file_stems": {
@@ -21785,6 +23341,12 @@
         "folder_admin_open": {
           "path": "./icons/warm/folders/adminOpen.svg"
         },
+        "folder_alma": {
+          "path": "./icons/warm/folders/alma.svg"
+        },
+        "folder_alma_open": {
+          "path": "./icons/warm/folders/almaOpen.svg"
+        },
         "folder_alpine": {
           "path": "./icons/warm/folders/alpine.svg"
         },
@@ -21802,6 +23364,12 @@
         },
         "folder_animation_open": {
           "path": "./icons/warm/folders/animationOpen.svg"
+        },
+        "folder_arch": {
+          "path": "./icons/warm/folders/arch.svg"
+        },
+        "folder_arch_open": {
+          "path": "./icons/warm/folders/archOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/warm/folders/assembly.svg"
@@ -21863,6 +23431,12 @@
         "folder_c_open": {
           "path": "./icons/warm/folders/cOpen.svg"
         },
+        "folder_cachyos": {
+          "path": "./icons/warm/folders/cachyos.svg"
+        },
+        "folder_cachyos_open": {
+          "path": "./icons/warm/folders/cachyosOpen.svg"
+        },
         "folder_caddy": {
           "path": "./icons/warm/folders/caddy.svg"
         },
@@ -21874,6 +23448,12 @@
         },
         "folder_camera_open": {
           "path": "./icons/warm/folders/cameraOpen.svg"
+        },
+        "folder_centos": {
+          "path": "./icons/warm/folders/centos.svg"
+        },
+        "folder_centos_open": {
+          "path": "./icons/warm/folders/centosOpen.svg"
         },
         "folder_changesets": {
           "path": "./icons/warm/folders/changesets.svg"
@@ -21983,6 +23563,18 @@
         "folder_database_open": {
           "path": "./icons/warm/folders/databaseOpen.svg"
         },
+        "folder_debian": {
+          "path": "./icons/warm/folders/debian.svg"
+        },
+        "folder_debian_open": {
+          "path": "./icons/warm/folders/debianOpen.svg"
+        },
+        "folder_deepin": {
+          "path": "./icons/warm/folders/deepin.svg"
+        },
+        "folder_deepin_open": {
+          "path": "./icons/warm/folders/deepinOpen.svg"
+        },
         "folder_deno": {
           "path": "./icons/warm/folders/deno.svg"
         },
@@ -22025,6 +23617,12 @@
         "folder_ember_open": {
           "path": "./icons/warm/folders/emberOpen.svg"
         },
+        "folder_endeavouros": {
+          "path": "./icons/warm/folders/endeavouros.svg"
+        },
+        "folder_endeavouros_open": {
+          "path": "./icons/warm/folders/endeavourosOpen.svg"
+        },
         "folder_error": {
           "path": "./icons/warm/folders/error.svg"
         },
@@ -22036,6 +23634,12 @@
         },
         "folder_event_open": {
           "path": "./icons/warm/folders/eventOpen.svg"
+        },
+        "folder_fedora": {
+          "path": "./icons/warm/folders/fedora.svg"
+        },
+        "folder_fedora_open": {
+          "path": "./icons/warm/folders/fedoraOpen.svg"
         },
         "folder_fonts": {
           "path": "./icons/warm/folders/fonts.svg"
@@ -22066,6 +23670,12 @@
         },
         "folder_game_open": {
           "path": "./icons/warm/folders/gameOpen.svg"
+        },
+        "folder_gentoo": {
+          "path": "./icons/warm/folders/gentoo.svg"
+        },
+        "folder_gentoo_open": {
+          "path": "./icons/warm/folders/gentooOpen.svg"
         },
         "folder_git": {
           "path": "./icons/warm/folders/git.svg"
@@ -22181,6 +23791,12 @@
         "folder_julia_open": {
           "path": "./icons/warm/folders/juliaOpen.svg"
         },
+        "folder_kali": {
+          "path": "./icons/warm/folders/kali.svg"
+        },
+        "folder_kali_open": {
+          "path": "./icons/warm/folders/kaliOpen.svg"
+        },
         "folder_kotlin": {
           "path": "./icons/warm/folders/kotlin.svg"
         },
@@ -22204,6 +23820,18 @@
         },
         "folder_lib_open": {
           "path": "./icons/warm/folders/libOpen.svg"
+        },
+        "folder_linux": {
+          "path": "./icons/warm/folders/linux.svg"
+        },
+        "folder_linux_open": {
+          "path": "./icons/warm/folders/linuxOpen.svg"
+        },
+        "folder_linuxmint": {
+          "path": "./icons/warm/folders/linuxmint.svg"
+        },
+        "folder_linuxmint_open": {
+          "path": "./icons/warm/folders/linuxmintOpen.svg"
         },
         "folder_liquid": {
           "path": "./icons/warm/folders/liquid.svg"
@@ -22235,11 +23863,23 @@
         "folder_lune_open": {
           "path": "./icons/warm/folders/luneOpen.svg"
         },
+        "folder_macos": {
+          "path": "./icons/warm/folders/macos.svg"
+        },
+        "folder_macos_open": {
+          "path": "./icons/warm/folders/macosOpen.svg"
+        },
         "folder_makefile": {
           "path": "./icons/warm/folders/makefile.svg"
         },
         "folder_makefile_open": {
           "path": "./icons/warm/folders/makefileOpen.svg"
+        },
+        "folder_manjaro": {
+          "path": "./icons/warm/folders/manjaro.svg"
+        },
+        "folder_manjaro_open": {
+          "path": "./icons/warm/folders/manjaroOpen.svg"
         },
         "folder_markdown": {
           "path": "./icons/warm/folders/markdown.svg"
@@ -22270,6 +23910,12 @@
         },
         "folder_module_open": {
           "path": "./icons/warm/folders/moduleOpen.svg"
+        },
+        "folder_mxlinux": {
+          "path": "./icons/warm/folders/mxlinux.svg"
+        },
+        "folder_mxlinux_open": {
+          "path": "./icons/warm/folders/mxlinuxOpen.svg"
         },
         "folder_nginx": {
           "path": "./icons/warm/folders/nginx.svg"
@@ -22313,6 +23959,12 @@
         "folder_odin_open": {
           "path": "./icons/warm/folders/odinOpen.svg"
         },
+        "folder_opensuse": {
+          "path": "./icons/warm/folders/opensuse.svg"
+        },
+        "folder_opensuse_open": {
+          "path": "./icons/warm/folders/opensuseOpen.svg"
+        },
         "folder_package": {
           "path": "./icons/warm/folders/package.svg"
         },
@@ -22342,6 +23994,12 @@
         },
         "folder_php_open": {
           "path": "./icons/warm/folders/phpOpen.svg"
+        },
+        "folder_popos": {
+          "path": "./icons/warm/folders/popos.svg"
+        },
+        "folder_popos_open": {
+          "path": "./icons/warm/folders/poposOpen.svg"
         },
         "folder_powershell": {
           "path": "./icons/warm/folders/powershell.svg"
@@ -22391,6 +24049,12 @@
         "folder_react_open": {
           "path": "./icons/warm/folders/reactOpen.svg"
         },
+        "folder_redhat": {
+          "path": "./icons/warm/folders/redhat.svg"
+        },
+        "folder_redhat_open": {
+          "path": "./icons/warm/folders/redhatOpen.svg"
+        },
         "folder_renovate": {
           "path": "./icons/warm/folders/renovate.svg"
         },
@@ -22402,6 +24066,12 @@
         },
         "folder_roblox_open": {
           "path": "./icons/warm/folders/robloxOpen.svg"
+        },
+        "folder_rocky": {
+          "path": "./icons/warm/folders/rocky.svg"
+        },
+        "folder_rocky_open": {
+          "path": "./icons/warm/folders/rockyOpen.svg"
         },
         "folder_routes": {
           "path": "./icons/warm/folders/routes.svg"
@@ -22463,11 +24133,23 @@
         "folder_shell_open": {
           "path": "./icons/warm/folders/shellOpen.svg"
         },
+        "folder_slackware": {
+          "path": "./icons/warm/folders/slackware.svg"
+        },
+        "folder_slackware_open": {
+          "path": "./icons/warm/folders/slackwareOpen.svg"
+        },
         "folder_solid": {
           "path": "./icons/warm/folders/solid.svg"
         },
         "folder_solid_open": {
           "path": "./icons/warm/folders/solidOpen.svg"
+        },
+        "folder_solus": {
+          "path": "./icons/warm/folders/solus.svg"
+        },
+        "folder_solus_open": {
+          "path": "./icons/warm/folders/solusOpen.svg"
         },
         "folder_source": {
           "path": "./icons/warm/folders/source.svg"
@@ -22553,6 +24235,12 @@
         "folder_typescript_open": {
           "path": "./icons/warm/folders/typescriptOpen.svg"
         },
+        "folder_ubuntu": {
+          "path": "./icons/warm/folders/ubuntu.svg"
+        },
+        "folder_ubuntu_open": {
+          "path": "./icons/warm/folders/ubuntuOpen.svg"
+        },
         "folder_util": {
           "path": "./icons/warm/folders/util.svg"
         },
@@ -22564,6 +24252,12 @@
         },
         "folder_video_open": {
           "path": "./icons/warm/folders/videoOpen.svg"
+        },
+        "folder_void": {
+          "path": "./icons/warm/folders/void.svg"
+        },
+        "folder_void_open": {
+          "path": "./icons/warm/folders/voidOpen.svg"
         },
         "folder_vscode": {
           "path": "./icons/warm/folders/vscode.svg"
@@ -22582,6 +24276,18 @@
         },
         "folder_web_open": {
           "path": "./icons/warm/folders/webOpen.svg"
+        },
+        "folder_winc": {
+          "path": "./icons/warm/folders/winc.svg"
+        },
+        "folder_winc_open": {
+          "path": "./icons/warm/folders/wincOpen.svg"
+        },
+        "folder_windows": {
+          "path": "./icons/warm/folders/windows.svg"
+        },
+        "folder_windows_open": {
+          "path": "./icons/warm/folders/windowsOpen.svg"
         },
         "folder_workflow": {
           "path": "./icons/warm/folders/workflow.svg"
@@ -22612,6 +24318,12 @@
         },
         "folder_zig_open": {
           "path": "./icons/warm/folders/zigOpen.svg"
+        },
+        "folder_zorin": {
+          "path": "./icons/warm/folders/zorin.svg"
+        },
+        "folder_zorin_open": {
+          "path": "./icons/warm/folders/zorinOpen.svg"
         },
         "font": {
           "path": "./icons/warm/generic/font.svg"
