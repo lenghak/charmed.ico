@@ -543,7 +543,8 @@ completion (2026-12-19: Deno/Fresh renewed from IconShelf
 `Gemfile`/`Gemfile.lock` → ruby and `jvm.options`/`.jvmopts`/`lombok.config`
 → java; no held file-icon TODOs remain) · OS/distro + Winc folder pairs
 (39 pairs / 78 SVGs: 36 Linux distros incl. Tux, Alpine Linux, elementary OS,
-Tails, Ubuntu flavors, NixOS + macOS, Windows, Winc) ·
+Tails, Ubuntu flavors, NixOS + macOS, Windows, Winc; rounded 0.9px corner
+fillets, white-belly Tux, normalized line-art weights) ·
 Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
