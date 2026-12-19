@@ -3132,8 +3132,8 @@
         "loki.yaml": "loki",
         "loki.yml": "loki",
         "lombok.config": "java",
-        "lpm.lock": "package-lock",
-        "lpm.toml": "package-config",
+        "lpm.lock": "lpm",
+        "lpm.toml": "lpm",
         "luau-analyze.json": "luau-config",
         "luau-lsp.json": "luau-config",
         "makefile": "makefile",
@@ -3879,8 +3879,8 @@
         "loki.yaml": "loki",
         "loki.yml": "loki",
         "lombok.config": "java",
-        "lpm.lock": "package-lock",
-        "lpm.toml": "package-config",
+        "lpm.lock": "lpm",
+        "lpm.toml": "lpm",
         "luau-analyze.json": "luau-config",
         "luau-lsp.json": "luau-config",
         "makefile": "makefile",
@@ -5967,6 +5967,9 @@
         },
         "loki": {
           "path": "./icons/base/tools/loki.svg"
+        },
+        "lpm": {
+          "path": "./icons/base/tools/lpm.svg"
         },
         "lua": {
           "path": "./icons/base/languages/lua/lua.svg"
@@ -9555,8 +9558,8 @@
         "loki.yaml": "loki",
         "loki.yml": "loki",
         "lombok.config": "java",
-        "lpm.lock": "package-lock",
-        "lpm.toml": "package-config",
+        "lpm.lock": "lpm",
+        "lpm.toml": "lpm",
         "luau-analyze.json": "luau-config",
         "luau-lsp.json": "luau-config",
         "makefile": "makefile",
@@ -10302,8 +10305,8 @@
         "loki.yaml": "loki",
         "loki.yml": "loki",
         "lombok.config": "java",
-        "lpm.lock": "package-lock",
-        "lpm.toml": "package-config",
+        "lpm.lock": "lpm",
+        "lpm.toml": "lpm",
         "luau-analyze.json": "luau-config",
         "luau-lsp.json": "luau-config",
         "makefile": "makefile",
@@ -12390,6 +12393,9 @@
         },
         "loki": {
           "path": "./icons/light/tools/loki.svg"
+        },
+        "lpm": {
+          "path": "./icons/light/tools/lpm.svg"
         },
         "lua": {
           "path": "./icons/light/languages/lua/lua.svg"
@@ -15978,8 +15984,8 @@
         "loki.yaml": "loki",
         "loki.yml": "loki",
         "lombok.config": "java",
-        "lpm.lock": "package-lock",
-        "lpm.toml": "package-config",
+        "lpm.lock": "lpm",
+        "lpm.toml": "lpm",
         "luau-analyze.json": "luau-config",
         "luau-lsp.json": "luau-config",
         "makefile": "makefile",
@@ -16725,8 +16731,8 @@
         "loki.yaml": "loki",
         "loki.yml": "loki",
         "lombok.config": "java",
-        "lpm.lock": "package-lock",
-        "lpm.toml": "package-config",
+        "lpm.lock": "lpm",
+        "lpm.toml": "lpm",
         "luau-analyze.json": "luau-config",
         "luau-lsp.json": "luau-config",
         "makefile": "makefile",
@@ -18813,6 +18819,9 @@
         },
         "loki": {
           "path": "./icons/soft/tools/loki.svg"
+        },
+        "lpm": {
+          "path": "./icons/soft/tools/lpm.svg"
         },
         "lua": {
           "path": "./icons/soft/languages/lua/lua.svg"
@@ -22401,8 +22410,8 @@
         "loki.yaml": "loki",
         "loki.yml": "loki",
         "lombok.config": "java",
-        "lpm.lock": "package-lock",
-        "lpm.toml": "package-config",
+        "lpm.lock": "lpm",
+        "lpm.toml": "lpm",
         "luau-analyze.json": "luau-config",
         "luau-lsp.json": "luau-config",
         "makefile": "makefile",
@@ -23148,8 +23157,8 @@
         "loki.yaml": "loki",
         "loki.yml": "loki",
         "lombok.config": "java",
-        "lpm.lock": "package-lock",
-        "lpm.toml": "package-config",
+        "lpm.lock": "lpm",
+        "lpm.toml": "lpm",
         "luau-analyze.json": "luau-config",
         "luau-lsp.json": "luau-config",
         "makefile": "makefile",
@@ -25236,6 +25245,9 @@
         },
         "loki": {
           "path": "./icons/warm/tools/loki.svg"
+        },
+        "lpm": {
+          "path": "./icons/warm/tools/lpm.svg"
         },
         "lua": {
           "path": "./icons/warm/languages/lua/lua.svg"

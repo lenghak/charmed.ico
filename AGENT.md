@@ -25,9 +25,9 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **593 manifest icons** (356 folder
-  keys = 178 closed/open pairs + 237 other keys, including `_file`,
-  `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.14.0.
+- Verified baseline at time of writing: **594 manifest icons** (356 folder
+  keys = 178 closed/open pairs + 238 other keys, including `_file`,
+  `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.15.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
   _Always re-verify_ (`git status -sb`, `git log --oneline -3`,
