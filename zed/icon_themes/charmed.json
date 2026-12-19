@@ -679,6 +679,14 @@
           "collapsed": "./icons/base/folders/database.svg",
           "expanded": "./icons/base/folders/databaseOpen.svg"
         },
+        "deno": {
+          "collapsed": "./icons/base/folders/deno.svg",
+          "expanded": "./icons/base/folders/denoOpen.svg"
+        },
+        ".deno": {
+          "collapsed": "./icons/base/folders/deno.svg",
+          "expanded": "./icons/base/folders/denoOpen.svg"
+        },
         "bin": {
           "collapsed": "./icons/base/folders/dist.svg",
           "expanded": "./icons/base/folders/distOpen.svg"
@@ -850,6 +858,18 @@
         "fortran": {
           "collapsed": "./icons/base/folders/fortran.svg",
           "expanded": "./icons/base/folders/fortranOpen.svg"
+        },
+        "fresh": {
+          "collapsed": "./icons/base/folders/fresh.svg",
+          "expanded": "./icons/base/folders/freshOpen.svg"
+        },
+        ".fresh": {
+          "collapsed": "./icons/base/folders/fresh.svg",
+          "expanded": "./icons/base/folders/freshOpen.svg"
+        },
+        "islands": {
+          "collapsed": "./icons/base/folders/fresh.svg",
+          "expanded": "./icons/base/folders/freshOpen.svg"
         },
         "function": {
           "collapsed": "./icons/base/folders/function.svg",
@@ -2574,6 +2594,8 @@
         "eslint.config.ts": "eslint",
         "flake.lock": "nix",
         "foreman.toml": "package-config",
+        "fresh.config.ts": "fresh",
+        "fresh.gen.ts": "fresh",
         "funding.yml": "code-of-conduct",
         "fvm_config.json": "flutter",
         "gatsby-config.js": "gatsby",
@@ -2594,6 +2616,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
         "jest.config.cjs": "jest",
@@ -2621,6 +2644,8 @@
         "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
+        "jsr.json": "jsr",
+        "jsr.jsonc": "jsr",
         "justfile": "just",
         "jvm.options": "java",
         "kbuild": "makefile",
@@ -3255,6 +3280,8 @@
         "eslint.config.ts": "eslint",
         "flake.lock": "nix",
         "foreman.toml": "package-config",
+        "fresh.config.ts": "fresh",
+        "fresh.gen.ts": "fresh",
         "funding.yml": "code-of-conduct",
         "fvm_config.json": "flutter",
         "gatsby-config.js": "gatsby",
@@ -3275,6 +3302,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
         "jest.config.cjs": "jest",
@@ -3302,6 +3330,8 @@
         "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
+        "jsr.json": "jsr",
+        "jsr.jsonc": "jsr",
         "justfile": "just",
         "jvm.options": "java",
         "kbuild": "makefile",
@@ -4431,6 +4461,12 @@
         "folder_database_open": {
           "path": "./icons/base/folders/databaseOpen.svg"
         },
+        "folder_deno": {
+          "path": "./icons/base/folders/deno.svg"
+        },
+        "folder_deno_open": {
+          "path": "./icons/base/folders/denoOpen.svg"
+        },
         "folder_dist": {
           "path": "./icons/base/folders/dist.svg"
         },
@@ -4484,6 +4520,12 @@
         },
         "folder_fortran_open": {
           "path": "./icons/base/folders/fortranOpen.svg"
+        },
+        "folder_fresh": {
+          "path": "./icons/base/folders/fresh.svg"
+        },
+        "folder_fresh_open": {
+          "path": "./icons/base/folders/freshOpen.svg"
         },
         "folder_function": {
           "path": "./icons/base/folders/function.svg"
@@ -5052,6 +5094,9 @@
         "fortran-fixed": {
           "path": "./icons/base/languages/fortran/fixed.svg"
         },
+        "fresh": {
+          "path": "./icons/base/frameworks/fresh.svg"
+        },
         "gatsby": {
           "path": "./icons/base/frameworks/gatsby.svg"
         },
@@ -5114,6 +5159,9 @@
         },
         "json": {
           "path": "./icons/base/data/json.svg"
+        },
+        "jsr": {
+          "path": "./icons/base/tools/jsr.svg"
         },
         "julia": {
           "path": "./icons/base/languages/julia.svg"
@@ -6285,6 +6333,14 @@
           "collapsed": "./icons/light/folders/database.svg",
           "expanded": "./icons/light/folders/databaseOpen.svg"
         },
+        "deno": {
+          "collapsed": "./icons/light/folders/deno.svg",
+          "expanded": "./icons/light/folders/denoOpen.svg"
+        },
+        ".deno": {
+          "collapsed": "./icons/light/folders/deno.svg",
+          "expanded": "./icons/light/folders/denoOpen.svg"
+        },
         "bin": {
           "collapsed": "./icons/light/folders/dist.svg",
           "expanded": "./icons/light/folders/distOpen.svg"
@@ -6456,6 +6512,18 @@
         "fortran": {
           "collapsed": "./icons/light/folders/fortran.svg",
           "expanded": "./icons/light/folders/fortranOpen.svg"
+        },
+        "fresh": {
+          "collapsed": "./icons/light/folders/fresh.svg",
+          "expanded": "./icons/light/folders/freshOpen.svg"
+        },
+        ".fresh": {
+          "collapsed": "./icons/light/folders/fresh.svg",
+          "expanded": "./icons/light/folders/freshOpen.svg"
+        },
+        "islands": {
+          "collapsed": "./icons/light/folders/fresh.svg",
+          "expanded": "./icons/light/folders/freshOpen.svg"
         },
         "function": {
           "collapsed": "./icons/light/folders/function.svg",
@@ -8180,6 +8248,8 @@
         "eslint.config.ts": "eslint",
         "flake.lock": "nix",
         "foreman.toml": "package-config",
+        "fresh.config.ts": "fresh",
+        "fresh.gen.ts": "fresh",
         "funding.yml": "code-of-conduct",
         "fvm_config.json": "flutter",
         "gatsby-config.js": "gatsby",
@@ -8200,6 +8270,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
         "jest.config.cjs": "jest",
@@ -8227,6 +8298,8 @@
         "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
+        "jsr.json": "jsr",
+        "jsr.jsonc": "jsr",
         "justfile": "just",
         "jvm.options": "java",
         "kbuild": "makefile",
@@ -8861,6 +8934,8 @@
         "eslint.config.ts": "eslint",
         "flake.lock": "nix",
         "foreman.toml": "package-config",
+        "fresh.config.ts": "fresh",
+        "fresh.gen.ts": "fresh",
         "funding.yml": "code-of-conduct",
         "fvm_config.json": "flutter",
         "gatsby-config.js": "gatsby",
@@ -8881,6 +8956,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
         "jest.config.cjs": "jest",
@@ -8908,6 +8984,8 @@
         "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
+        "jsr.json": "jsr",
+        "jsr.jsonc": "jsr",
         "justfile": "just",
         "jvm.options": "java",
         "kbuild": "makefile",
@@ -10037,6 +10115,12 @@
         "folder_database_open": {
           "path": "./icons/light/folders/databaseOpen.svg"
         },
+        "folder_deno": {
+          "path": "./icons/light/folders/deno.svg"
+        },
+        "folder_deno_open": {
+          "path": "./icons/light/folders/denoOpen.svg"
+        },
         "folder_dist": {
           "path": "./icons/light/folders/dist.svg"
         },
@@ -10090,6 +10174,12 @@
         },
         "folder_fortran_open": {
           "path": "./icons/light/folders/fortranOpen.svg"
+        },
+        "folder_fresh": {
+          "path": "./icons/light/folders/fresh.svg"
+        },
+        "folder_fresh_open": {
+          "path": "./icons/light/folders/freshOpen.svg"
         },
         "folder_function": {
           "path": "./icons/light/folders/function.svg"
@@ -10658,6 +10748,9 @@
         "fortran-fixed": {
           "path": "./icons/light/languages/fortran/fixed.svg"
         },
+        "fresh": {
+          "path": "./icons/light/frameworks/fresh.svg"
+        },
         "gatsby": {
           "path": "./icons/light/frameworks/gatsby.svg"
         },
@@ -10720,6 +10813,9 @@
         },
         "json": {
           "path": "./icons/light/data/json.svg"
+        },
+        "jsr": {
+          "path": "./icons/light/tools/jsr.svg"
         },
         "julia": {
           "path": "./icons/light/languages/julia.svg"
@@ -11891,6 +11987,14 @@
           "collapsed": "./icons/soft/folders/database.svg",
           "expanded": "./icons/soft/folders/databaseOpen.svg"
         },
+        "deno": {
+          "collapsed": "./icons/soft/folders/deno.svg",
+          "expanded": "./icons/soft/folders/denoOpen.svg"
+        },
+        ".deno": {
+          "collapsed": "./icons/soft/folders/deno.svg",
+          "expanded": "./icons/soft/folders/denoOpen.svg"
+        },
         "bin": {
           "collapsed": "./icons/soft/folders/dist.svg",
           "expanded": "./icons/soft/folders/distOpen.svg"
@@ -12062,6 +12166,18 @@
         "fortran": {
           "collapsed": "./icons/soft/folders/fortran.svg",
           "expanded": "./icons/soft/folders/fortranOpen.svg"
+        },
+        "fresh": {
+          "collapsed": "./icons/soft/folders/fresh.svg",
+          "expanded": "./icons/soft/folders/freshOpen.svg"
+        },
+        ".fresh": {
+          "collapsed": "./icons/soft/folders/fresh.svg",
+          "expanded": "./icons/soft/folders/freshOpen.svg"
+        },
+        "islands": {
+          "collapsed": "./icons/soft/folders/fresh.svg",
+          "expanded": "./icons/soft/folders/freshOpen.svg"
         },
         "function": {
           "collapsed": "./icons/soft/folders/function.svg",
@@ -13786,6 +13902,8 @@
         "eslint.config.ts": "eslint",
         "flake.lock": "nix",
         "foreman.toml": "package-config",
+        "fresh.config.ts": "fresh",
+        "fresh.gen.ts": "fresh",
         "funding.yml": "code-of-conduct",
         "fvm_config.json": "flutter",
         "gatsby-config.js": "gatsby",
@@ -13806,6 +13924,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
         "jest.config.cjs": "jest",
@@ -13833,6 +13952,8 @@
         "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
+        "jsr.json": "jsr",
+        "jsr.jsonc": "jsr",
         "justfile": "just",
         "jvm.options": "java",
         "kbuild": "makefile",
@@ -14467,6 +14588,8 @@
         "eslint.config.ts": "eslint",
         "flake.lock": "nix",
         "foreman.toml": "package-config",
+        "fresh.config.ts": "fresh",
+        "fresh.gen.ts": "fresh",
         "funding.yml": "code-of-conduct",
         "fvm_config.json": "flutter",
         "gatsby-config.js": "gatsby",
@@ -14487,6 +14610,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
         "jest.config.cjs": "jest",
@@ -14514,6 +14638,8 @@
         "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
+        "jsr.json": "jsr",
+        "jsr.jsonc": "jsr",
         "justfile": "just",
         "jvm.options": "java",
         "kbuild": "makefile",
@@ -15643,6 +15769,12 @@
         "folder_database_open": {
           "path": "./icons/soft/folders/databaseOpen.svg"
         },
+        "folder_deno": {
+          "path": "./icons/soft/folders/deno.svg"
+        },
+        "folder_deno_open": {
+          "path": "./icons/soft/folders/denoOpen.svg"
+        },
         "folder_dist": {
           "path": "./icons/soft/folders/dist.svg"
         },
@@ -15696,6 +15828,12 @@
         },
         "folder_fortran_open": {
           "path": "./icons/soft/folders/fortranOpen.svg"
+        },
+        "folder_fresh": {
+          "path": "./icons/soft/folders/fresh.svg"
+        },
+        "folder_fresh_open": {
+          "path": "./icons/soft/folders/freshOpen.svg"
         },
         "folder_function": {
           "path": "./icons/soft/folders/function.svg"
@@ -16264,6 +16402,9 @@
         "fortran-fixed": {
           "path": "./icons/soft/languages/fortran/fixed.svg"
         },
+        "fresh": {
+          "path": "./icons/soft/frameworks/fresh.svg"
+        },
         "gatsby": {
           "path": "./icons/soft/frameworks/gatsby.svg"
         },
@@ -16326,6 +16467,9 @@
         },
         "json": {
           "path": "./icons/soft/data/json.svg"
+        },
+        "jsr": {
+          "path": "./icons/soft/tools/jsr.svg"
         },
         "julia": {
           "path": "./icons/soft/languages/julia.svg"
@@ -17497,6 +17641,14 @@
           "collapsed": "./icons/warm/folders/database.svg",
           "expanded": "./icons/warm/folders/databaseOpen.svg"
         },
+        "deno": {
+          "collapsed": "./icons/warm/folders/deno.svg",
+          "expanded": "./icons/warm/folders/denoOpen.svg"
+        },
+        ".deno": {
+          "collapsed": "./icons/warm/folders/deno.svg",
+          "expanded": "./icons/warm/folders/denoOpen.svg"
+        },
         "bin": {
           "collapsed": "./icons/warm/folders/dist.svg",
           "expanded": "./icons/warm/folders/distOpen.svg"
@@ -17668,6 +17820,18 @@
         "fortran": {
           "collapsed": "./icons/warm/folders/fortran.svg",
           "expanded": "./icons/warm/folders/fortranOpen.svg"
+        },
+        "fresh": {
+          "collapsed": "./icons/warm/folders/fresh.svg",
+          "expanded": "./icons/warm/folders/freshOpen.svg"
+        },
+        ".fresh": {
+          "collapsed": "./icons/warm/folders/fresh.svg",
+          "expanded": "./icons/warm/folders/freshOpen.svg"
+        },
+        "islands": {
+          "collapsed": "./icons/warm/folders/fresh.svg",
+          "expanded": "./icons/warm/folders/freshOpen.svg"
         },
         "function": {
           "collapsed": "./icons/warm/folders/function.svg",
@@ -19392,6 +19556,8 @@
         "eslint.config.ts": "eslint",
         "flake.lock": "nix",
         "foreman.toml": "package-config",
+        "fresh.config.ts": "fresh",
+        "fresh.gen.ts": "fresh",
         "funding.yml": "code-of-conduct",
         "fvm_config.json": "flutter",
         "gatsby-config.js": "gatsby",
@@ -19412,6 +19578,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
         "jest.config.cjs": "jest",
@@ -19439,6 +19606,8 @@
         "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
+        "jsr.json": "jsr",
+        "jsr.jsonc": "jsr",
         "justfile": "just",
         "jvm.options": "java",
         "kbuild": "makefile",
@@ -20073,6 +20242,8 @@
         "eslint.config.ts": "eslint",
         "flake.lock": "nix",
         "foreman.toml": "package-config",
+        "fresh.config.ts": "fresh",
+        "fresh.gen.ts": "fresh",
         "funding.yml": "code-of-conduct",
         "fvm_config.json": "flutter",
         "gatsby-config.js": "gatsby",
@@ -20093,6 +20264,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
         "jest.config.cjs": "jest",
@@ -20120,6 +20292,8 @@
         "jest.teardown.tsx": "jest",
         "js-to-lua.config.js": "lua-config",
         "jsconfig.json": "javascript-config",
+        "jsr.json": "jsr",
+        "jsr.jsonc": "jsr",
         "justfile": "just",
         "jvm.options": "java",
         "kbuild": "makefile",
@@ -21249,6 +21423,12 @@
         "folder_database_open": {
           "path": "./icons/warm/folders/databaseOpen.svg"
         },
+        "folder_deno": {
+          "path": "./icons/warm/folders/deno.svg"
+        },
+        "folder_deno_open": {
+          "path": "./icons/warm/folders/denoOpen.svg"
+        },
         "folder_dist": {
           "path": "./icons/warm/folders/dist.svg"
         },
@@ -21302,6 +21482,12 @@
         },
         "folder_fortran_open": {
           "path": "./icons/warm/folders/fortranOpen.svg"
+        },
+        "folder_fresh": {
+          "path": "./icons/warm/folders/fresh.svg"
+        },
+        "folder_fresh_open": {
+          "path": "./icons/warm/folders/freshOpen.svg"
         },
         "folder_function": {
           "path": "./icons/warm/folders/function.svg"
@@ -21870,6 +22056,9 @@
         "fortran-fixed": {
           "path": "./icons/warm/languages/fortran/fixed.svg"
         },
+        "fresh": {
+          "path": "./icons/warm/frameworks/fresh.svg"
+        },
         "gatsby": {
           "path": "./icons/warm/frameworks/gatsby.svg"
         },
@@ -21932,6 +22121,9 @@
         },
         "json": {
           "path": "./icons/warm/data/json.svg"
+        },
+        "jsr": {
+          "path": "./icons/warm/tools/jsr.svg"
         },
         "julia": {
           "path": "./icons/warm/languages/julia.svg"

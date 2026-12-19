@@ -125,6 +125,7 @@ export const folderIcons: FolderIcons = {
     "playerdata",
     "player-data",
   ],
+  deno: ["deno", ".deno"],
   dist: ["bin", "bins", "dist", "dist-newstyle", "out", "build", "release", ".output", "target"],
   docker: ["docker", "dockerfile", "dockercompose"],
   docs: [
@@ -147,6 +148,7 @@ export const folderIcons: FolderIcons = {
   event: ["event", "events", "remote", "remotes"],
   fonts: ["fonts", "font", "typeface", "typefaces"],
   fortran: ["fortran"],
+  fresh: ["fresh", ".fresh", "islands"],
   function: [
     "function",
     "functions",
