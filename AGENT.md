@@ -539,12 +539,13 @@ cleaned; 14 built-in packs total, default `[nest]`) · file-icon TODO
 completion (2026-12-19: Deno/Fresh renewed from IconShelf
 `thesvg-color` + updated `folder_deno`/`folder_fresh`; `jsr`, `pnpm`,
 `gatsby`, `firebase`, `flutter`, `commitlint` (TheSVG mark, `_^` only),
-`commitizen` (VS Code Icons filled mark, rounded corners), `esbuild` (TheSVG chevrons only, rounded 14px), `cspell` (MDI spellcheck, 14.5px), `husky` (Phosphor paw in yellow), `ini` (YAML curly brackets + gray 2px key lines), `spring` (extracted Spring leaf, 0.5px rounding stroke; config/profile filenames + languageIds), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env` (IconOven env-file document glyph, no .ENV wordmark), `properties` (gray cog), `lest` +
+`commitizen` (VS Code Icons filled mark, rounded corners), `esbuild` (TheSVG chevrons only, rounded 14px), `cspell` (MDI spellcheck, 14.5px), `husky` (Phosphor paw in yellow), `ini` (YAML curly brackets + gray 2px key lines), `spring` (extracted Spring leaf, 0.5px rounding stroke; config/profile filenames + languageIds), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env` (Solar password-bold credential field, no .ENV wordmark), `properties` (gray cog), `lest` +
 `Gemfile`/`Gemfile.lock` → ruby and `jvm.options`/`.jvmopts`/`lombok.config`
 → java; no held file-icon TODOs remain) · OS/distro + Winc folder pairs
 (39 pairs / 78 SVGs: 36 Linux distros incl. Tux, Alpine Linux, elementary OS,
 Tails, Ubuntu flavors, NixOS + macOS, Windows, Winc; rounded 0.9px corner
-fillets, white-belly Tux, normalized line-art weights) ·
+fillets except Devuan/Winc restored, theme-adaptive Tux belly, normalized
+line-art weights) ·
 Tier-0 association bundles (JVM,
 Vue/Nuxt, VitePress/stores, OTel/DB/DevOps, Nest/TS) ·
 catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
