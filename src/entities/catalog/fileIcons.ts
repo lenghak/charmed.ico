@@ -486,7 +486,7 @@ export const fileIcons: FileIcons = {
     ],
   },
   deno: {
-    names: ["deno.json", "deno.jsonc", "deno.lock"],
+    names: ["deno.json", "deno.jsonc", "deno.lock", "import_map.json"],
   },
   docker: {
     languages: ["dockerfile", "dockercompose"],
@@ -757,6 +757,9 @@ export const fileIcons: FileIcons = {
   fortran: {
     extensions: ["f90", "f95", "f03", "f08"],
   },
+  fresh: {
+    names: ["fresh.config.ts", "fresh.gen.ts"],
+  },
   gatsby: {
     names: ["gatsby-config.js", "gatsby-config.mjs", "gatsby-config.ts"],
   },
@@ -963,6 +966,9 @@ export const fileIcons: FileIcons = {
       ".lintstagedrc",
       ".whitesource",
     ],
+  },
+  jsr: {
+    names: ["jsr.json", "jsr.jsonc"],
   },
   julia: {
     languages: ["julia", "juliamarkdown"],
