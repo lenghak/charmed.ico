@@ -538,8 +538,8 @@ component extensions + folder scopes; `folder_react` redundant clipPath refs
 cleaned; 14 built-in packs total, default `[nest]`) · file-icon TODO
 partial completion (2026-12-19: Deno/Fresh renewed from IconShelf
 `thesvg-color` + updated `folder_deno`/`folder_fresh`; `jsr`, `pnpm`,
-`gatsby`, `firebase`, `flutter`, `commitlint` (TheSVG mark),
-`commitizen` (VS Code Icons rounded blue stroke outline), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env`, `properties`, `lest` +
+`gatsby`, `firebase`, `flutter`, `commitlint` (TheSVG mark, `_^` only),
+`commitizen` (VS Code Icons filled mark, rounded corners), `editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env`, `properties`, `lest` +
 `Gemfile`/`Gemfile.lock` → ruby and `jvm.options`/`.jvmopts`/`lombok.config`
 → java; `spring`, `esbuild`, `ini`, `cspell`, `husky` held/disapproved under
 `config` TODOs) ·
