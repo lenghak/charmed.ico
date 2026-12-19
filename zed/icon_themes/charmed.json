@@ -2217,7 +2217,7 @@
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "config",
+        ".editorconfig": "editorconfig",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -2903,7 +2903,7 @@
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "config",
+        ".editorconfig": "editorconfig",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -4232,6 +4232,9 @@
         },
         "drizzle-orm": {
           "path": "./icons/base/tools/drizzle-orm.svg"
+        },
+        "editorconfig": {
+          "path": "./icons/base/tools/editorconfig.svg"
         },
         "ember": {
           "path": "./icons/base/frameworks/ember.svg"
@@ -7862,7 +7865,7 @@
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "config",
+        ".editorconfig": "editorconfig",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -8548,7 +8551,7 @@
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "config",
+        ".editorconfig": "editorconfig",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -9877,6 +9880,9 @@
         },
         "drizzle-orm": {
           "path": "./icons/light/tools/drizzle-orm.svg"
+        },
+        "editorconfig": {
+          "path": "./icons/light/tools/editorconfig.svg"
         },
         "ember": {
           "path": "./icons/light/frameworks/ember.svg"
@@ -13507,7 +13513,7 @@
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "config",
+        ".editorconfig": "editorconfig",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -14193,7 +14199,7 @@
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "config",
+        ".editorconfig": "editorconfig",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -15522,6 +15528,9 @@
         },
         "drizzle-orm": {
           "path": "./icons/soft/tools/drizzle-orm.svg"
+        },
+        "editorconfig": {
+          "path": "./icons/soft/tools/editorconfig.svg"
         },
         "ember": {
           "path": "./icons/soft/frameworks/ember.svg"
@@ -19152,7 +19161,7 @@
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "config",
+        ".editorconfig": "editorconfig",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -19838,7 +19847,7 @@
         ".commitlintrc.yml": "config",
         ".cspell.json": "config",
         ".cta.json": "tanstack-create-tsrouter-app",
-        ".editorconfig": "config",
+        ".editorconfig": "editorconfig",
         ".env": "env",
         ".env.alpha": "env",
         ".env.cat": "env",
@@ -21167,6 +21176,9 @@
         },
         "drizzle-orm": {
           "path": "./icons/warm/tools/drizzle-orm.svg"
+        },
+        "editorconfig": {
+          "path": "./icons/warm/tools/editorconfig.svg"
         },
         "ember": {
           "path": "./icons/warm/frameworks/ember.svg"
