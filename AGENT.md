@@ -91,7 +91,7 @@ path. A Chromium-based browser is required for `bun run preview` (set
 
 - **Canvas:** `viewBox="0 0 16 16"`, `width`/`height` 16, root `fill="none"`.
 - **Palette:** every fill/stroke is a `basePalette` hex from
-  `scripts/palettes.ts` (39 tokens, 38 unique values). New hue = new token
+  `scripts/palettes.ts` (40 tokens, 39 unique values). New hue = new token
   first, so all 4 variants remap. Literal `black`/`white` only deliberately
   (checker warns; they don't remap). Sole non-palette exceptions:
   `wally*` (see registry in docs).
@@ -539,7 +539,7 @@ cleaned; 14 built-in packs total, default `[nest]`) · file-icon TODO
 partial completion (2026-12-19: Deno/Fresh renewed from IconShelf
 `thesvg-color` + updated `folder_deno`/`folder_fresh`; `jsr`, `pnpm`,
 `gatsby`, `firebase`, `flutter`, `commitlint` (git-commit glyph),
-`editorconfig` (File Icons + `folder_editorconfig` pair), `env`, `properties`, `lest` +
+`editorconfig` (File Icons filled-only via `paper` token + `folder_editorconfig` pair), `env`, `properties`, `lest` +
 `Gemfile`/`Gemfile.lock` → ruby and `jvm.options`/`.jvmopts`/`lombok.config`
 → java; `spring`, `esbuild`, `ini`, `cspell`, `husky` held/disapproved under
 `config` TODOs) ·

@@ -35,6 +35,7 @@ export const basePalette = {
   orange: "#FF845B",
   orangeFolder: "#FD7334",
   orangeFolderAlt: "#FFA366",
+  paper: "#FEFEFE",
   peach: "#FFDDC8",
   pink: "#EEA8E3",
   pnpmYellow: "#F9AD00",
@@ -70,6 +71,7 @@ export const lightPalette: Partial<Palette> = {
   nodeFolderAlt: "#61BA5E",
   orange: "#EE6B41",
   orangeFolderAlt: "#DA5F0D",
+  paper: "#999999",
   peach: "#E4C1AC",
   pink: "#E990DB",
   purple: "#8e4dff",
@@ -131,5 +133,6 @@ const warmBasePalette = Object.fromEntries(
 export const warmPalette: Partial<Palette> = {
   ...warmBasePalette,
   ink: basePalette.ink,
+  paper: basePalette.paper,
   pnpmYellow: basePalette.pnpmYellow,
 };
