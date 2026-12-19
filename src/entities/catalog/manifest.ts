@@ -521,6 +521,7 @@ export const iconManifest: Record<string, string> = {
   lit: "frameworks/lit.svg",
   lock: "generic/lock.svg",
   loki: "tools/loki.svg",
+  lpm: "tools/lpm.svg",
   lua: "languages/lua/lua.svg",
   luau: "languages/luau/luau.svg",
   makefile: "languages/makefile.svg",

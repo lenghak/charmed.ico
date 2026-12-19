@@ -119,7 +119,6 @@ export const fileIcons: FileIcons = {
       "composer.json",
       "foreman.toml",
       "libs.versions.toml",
-      "lpm.toml",
       "pesde.toml",
       "pixi.toml",
       "rokit.toml",
@@ -131,7 +130,6 @@ export const fileIcons: FileIcons = {
     names: [
       "cargo.lock",
       "composer.lock",
-      "lpm.lock",
       "pesde.lock",
       "pixi.lock",
       "poetry.lock",
@@ -1053,6 +1051,9 @@ export const fileIcons: FileIcons = {
   },
   loki: {
     names: ["loki.yaml", "loki.yml"],
+  },
+  lpm: {
+    names: ["lpm.lock", "lpm.toml"],
   },
   lua: {
     languages: ["lua"],
