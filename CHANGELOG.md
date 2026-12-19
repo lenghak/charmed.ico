@@ -8,6 +8,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.14.0](https://github.com/Lenghak/charmed.ico/compare/9530a2eb47b6d56a9d63775a6e2028f3ce317448..v0.14.0) - 2026-12-19
+#### Features
+- add TheSVG commitlint and rounded stroke Commitizen icons (#79) - ([e8cb5d9](https://github.com/Lenghak/charmed.ico/commit/e8cb5d918043d801bc899883aeff528c9b8e129a)) - [@Lenghak](https://github.com/Lenghak)
+- add dedicated EditorConfig folder pair (#77) - ([5c47e47](https://github.com/Lenghak/charmed.ico/commit/5c47e479dafd0f0abbb27055b536d456b133805c)) - [@Lenghak](https://github.com/Lenghak)
+- complete file icon TODO mappings (#69) - ([2efbb40](https://github.com/Lenghak/charmed.ico/commit/2efbb40fdc1adbed242190838201beb48d3a3516)) - [@Lenghak](https://github.com/Lenghak)
+#### Bug Fixes
+- give commitlint and commitizen bold rounded corners (#84) - ([c8f48d6](https://github.com/Lenghak/charmed.ico/commit/c8f48d63d31821e09a81dae3d18808bb46610944)) - [@Lenghak](https://github.com/Lenghak)
+- lighten commitlint and commitizen icons to 13px, 0.5px round stroke (#81) - ([70721dd](https://github.com/Lenghak/charmed.ico/commit/70721dd4bfd9e12ab62d12bf1d3672c555d56ad2)) - [@Lenghak](https://github.com/Lenghak)
+- extract commitlint _^ glyph and fill rounded Commitizen mark (#80) - ([2cad79a](https://github.com/Lenghak/charmed.ico/commit/2cad79a841d1529e3cef11f72ef54fc232edc8f3)) - [@Lenghak](https://github.com/Lenghak)
+- use filled-only EditorConfig mouse in theme grays (#78) - ([1d344e4](https://github.com/Lenghak/charmed.ico/commit/1d344e4296af67c3e5af5956d0e92f7a16a28116)) - [@Lenghak](https://github.com/Lenghak)
+- color EditorConfig icon with official site grays (#76) - ([f676fcd](https://github.com/Lenghak/charmed.ico/commit/f676fcdd8fb73570de7477ff2b606a5a3fc88929)) - [@Lenghak](https://github.com/Lenghak)
+- renew Deno and Fresh from IconShelf and use commit glyph (#75) - ([f1313a3](https://github.com/Lenghak/charmed.ico/commit/f1313a3679b18c38d0607c8b42d544b0c6f11011)) - [@Lenghak](https://github.com/Lenghak)
+- restore Deno badge folder and add File Icons editorconfig (#74) - ([86c4841](https://github.com/Lenghak/charmed.ico/commit/86c4841d4b51bd80c623580165e3ea3816f48fe1)) - [@Lenghak](https://github.com/Lenghak)
+- use Deno dinosaur glyph only for folder badge (#73) - ([7914141](https://github.com/Lenghak/charmed.ico/commit/791414184fa3161975a9cd4e81d2ea5487f47b21)) - [@Lenghak](https://github.com/Lenghak)
+- unclip Deno/Fresh folder badges and hold rejected icons (#72) - ([6eb77df](https://github.com/Lenghak/charmed.ico/commit/6eb77df024749c90ecdbed32ad06b903399a263f)) - [@Lenghak](https://github.com/Lenghak)
+- refine Deno family and rethink rejected icons (#71) - ([4be27d4](https://github.com/Lenghak/charmed.ico/commit/4be27d450eb2029475c574a2acbc73b63bb7345f)) - [@Lenghak](https://github.com/Lenghak)
+- refine TODO icons and hold unapproved ones (#70) - ([adcde1c](https://github.com/Lenghak/charmed.ico/commit/adcde1c8f1b47a5589abc7883629eb7a517b86c6)) - [@Lenghak](https://github.com/Lenghak)
+- use Solid blue pair across all four themes (#68) - ([d2d28ec](https://github.com/Lenghak/charmed.ico/commit/d2d28ec4c8efb6fbc24694be759281bfa85b9dbd)) - [@Lenghak](https://github.com/Lenghak)
+- map Solid dark white ribbon to Charmed white token (#67) - ([8d4e4f1](https://github.com/Lenghak/charmed.ico/commit/8d4e4f1c32aca8b345bf642714807b9f4454b2e2)) - [@Lenghak](https://github.com/Lenghak)
+- use only official Solid light/dark colors (#66) - ([dc54da3](https://github.com/Lenghak/charmed.ico/commit/dc54da35ed24d2a195ee1e248463a748e5512ff6)) - [@Lenghak](https://github.com/Lenghak)
+- correct Solid dark/light ice color (#65) - ([9530a2e](https://github.com/Lenghak/charmed.ico/commit/9530a2eb47b6d56a9d63775a6e2028f3ce317448)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.13.0](https://github.com/Lenghak/charmed.ico/compare/cfcd79eb54f09dc669a71648f874fa40bd5894fc..v0.13.0) - 2026-12-18
 #### Features
 - refine framework icons and add RxJS variants (#61) - ([e6e754f](https://github.com/Lenghak/charmed.ico/commit/e6e754f0b3794165cc51f9107404ed0ac1984134)) - [@Lenghak](https://github.com/Lenghak)
