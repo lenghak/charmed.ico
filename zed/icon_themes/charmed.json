@@ -1355,6 +1355,18 @@
           "collapsed": "./icons/base/folders/kotlin.svg",
           "expanded": "./icons/base/folders/kotlinOpen.svg"
         },
+        "gen": {
+          "collapsed": "./icons/base/folders/kubb.svg",
+          "expanded": "./icons/base/folders/kubbOpen.svg"
+        },
+        ".kubb": {
+          "collapsed": "./icons/base/folders/kubb.svg",
+          "expanded": "./icons/base/folders/kubbOpen.svg"
+        },
+        "kubb": {
+          "collapsed": "./icons/base/folders/kubb.svg",
+          "expanded": "./icons/base/folders/kubbOpen.svg"
+        },
         "kubuntu": {
           "collapsed": "./icons/base/folders/kubuntu.svg",
           "expanded": "./icons/base/folders/kubuntuOpen.svg"
@@ -5282,6 +5294,12 @@
         "folder_kotlin_open": {
           "path": "./icons/base/folders/kotlinOpen.svg"
         },
+        "folder_kubb": {
+          "path": "./icons/base/folders/kubb.svg"
+        },
+        "folder_kubb_open": {
+          "path": "./icons/base/folders/kubbOpen.svg"
+        },
         "folder_kubuntu": {
           "path": "./icons/base/folders/kubuntu.svg"
         },
@@ -7790,6 +7808,18 @@
         "kotlin": {
           "collapsed": "./icons/light/folders/kotlin.svg",
           "expanded": "./icons/light/folders/kotlinOpen.svg"
+        },
+        "gen": {
+          "collapsed": "./icons/light/folders/kubb.svg",
+          "expanded": "./icons/light/folders/kubbOpen.svg"
+        },
+        ".kubb": {
+          "collapsed": "./icons/light/folders/kubb.svg",
+          "expanded": "./icons/light/folders/kubbOpen.svg"
+        },
+        "kubb": {
+          "collapsed": "./icons/light/folders/kubb.svg",
+          "expanded": "./icons/light/folders/kubbOpen.svg"
         },
         "kubuntu": {
           "collapsed": "./icons/light/folders/kubuntu.svg",
@@ -11718,6 +11748,12 @@
         "folder_kotlin_open": {
           "path": "./icons/light/folders/kotlinOpen.svg"
         },
+        "folder_kubb": {
+          "path": "./icons/light/folders/kubb.svg"
+        },
+        "folder_kubb_open": {
+          "path": "./icons/light/folders/kubbOpen.svg"
+        },
         "folder_kubuntu": {
           "path": "./icons/light/folders/kubuntu.svg"
         },
@@ -14226,6 +14262,18 @@
         "kotlin": {
           "collapsed": "./icons/soft/folders/kotlin.svg",
           "expanded": "./icons/soft/folders/kotlinOpen.svg"
+        },
+        "gen": {
+          "collapsed": "./icons/soft/folders/kubb.svg",
+          "expanded": "./icons/soft/folders/kubbOpen.svg"
+        },
+        ".kubb": {
+          "collapsed": "./icons/soft/folders/kubb.svg",
+          "expanded": "./icons/soft/folders/kubbOpen.svg"
+        },
+        "kubb": {
+          "collapsed": "./icons/soft/folders/kubb.svg",
+          "expanded": "./icons/soft/folders/kubbOpen.svg"
         },
         "kubuntu": {
           "collapsed": "./icons/soft/folders/kubuntu.svg",
@@ -18154,6 +18202,12 @@
         "folder_kotlin_open": {
           "path": "./icons/soft/folders/kotlinOpen.svg"
         },
+        "folder_kubb": {
+          "path": "./icons/soft/folders/kubb.svg"
+        },
+        "folder_kubb_open": {
+          "path": "./icons/soft/folders/kubbOpen.svg"
+        },
         "folder_kubuntu": {
           "path": "./icons/soft/folders/kubuntu.svg"
         },
@@ -20662,6 +20716,18 @@
         "kotlin": {
           "collapsed": "./icons/warm/folders/kotlin.svg",
           "expanded": "./icons/warm/folders/kotlinOpen.svg"
+        },
+        "gen": {
+          "collapsed": "./icons/warm/folders/kubb.svg",
+          "expanded": "./icons/warm/folders/kubbOpen.svg"
+        },
+        ".kubb": {
+          "collapsed": "./icons/warm/folders/kubb.svg",
+          "expanded": "./icons/warm/folders/kubbOpen.svg"
+        },
+        "kubb": {
+          "collapsed": "./icons/warm/folders/kubb.svg",
+          "expanded": "./icons/warm/folders/kubbOpen.svg"
         },
         "kubuntu": {
           "collapsed": "./icons/warm/folders/kubuntu.svg",
@@ -24589,6 +24655,12 @@
         },
         "folder_kotlin_open": {
           "path": "./icons/warm/folders/kotlinOpen.svg"
+        },
+        "folder_kubb": {
+          "path": "./icons/warm/folders/kubb.svg"
+        },
+        "folder_kubb_open": {
+          "path": "./icons/warm/folders/kubbOpen.svg"
         },
         "folder_kubuntu": {
           "path": "./icons/warm/folders/kubuntu.svg"

@@ -240,6 +240,7 @@ export const folderIcons: FolderIcons = {
   julia: ["julia"],
   kali: ["kali", "kalilinux", "kali-linux"],
   kotlin: ["kotlin"],
+  kubb: ["gen", ".kubb", "kubb"],
   kubuntu: ["kubuntu"],
   latex: ["latex"],
   layout: ["layout", "layouts", "_layouts", "ui", "uis", "interface", "screen", "screens"],

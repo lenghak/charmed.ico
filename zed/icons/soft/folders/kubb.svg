@@ -1,0 +1,14 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<mask id="kubb-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+<rect width="16" height="16" fill="white"/>
+<g transform="translate(5.3195 4.9627) scale(0.728814)">
+<path d="M5.4 4.4L2.1 8L5.4 11.6M9.35 3.6L6.65 12.4M10.6 4.4L13.9 8L10.6 11.6" fill="none" stroke="black" stroke-width="3.9698" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</mask>
+</defs>
+<path opacity="0.8" d="M9 2.99998H11C12.4 2.99998 13.1 3.00006 13.6348 3.27245C14.1052 3.51213 14.4879 3.89481 14.7275 4.36522C14.9561 4.81387 14.9911 5.37886 14.9971 6.37596V13H5C3.60002 13 2.89999 12.9999 2.36523 12.7275C1.89483 12.4878 1.51214 12.1052 1.27246 11.6348C1.00008 11.1 1 10.3999 1 8.99998V4.20018C1 3.08007 0.999786 2.51961 1.21777 2.09178C1.40951 1.71553 1.71555 1.40949 2.0918 1.21776C2.51962 0.999771 3.08009 0.999985 4.2002 0.999985H7L9 2.99998Z" fill="#89899F" mask="url(#kubb-cut)"/>
+<g transform="translate(5.3195 4.9627) scale(0.728814)">
+<path d="M5.4 4.4L2.1 8L5.4 11.6M9.35 3.6L6.65 12.4M10.6 4.4L13.9 8L10.6 11.6" fill="none" stroke="#FA834C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
