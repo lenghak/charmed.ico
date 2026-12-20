@@ -943,6 +943,14 @@
           "collapsed": "./icons/base/folders/event.svg",
           "expanded": "./icons/base/folders/eventOpen.svg"
         },
+        "examples": {
+          "collapsed": "./icons/base/folders/examples.svg",
+          "expanded": "./icons/base/folders/examplesOpen.svg"
+        },
+        "example": {
+          "collapsed": "./icons/base/folders/examples.svg",
+          "expanded": "./icons/base/folders/examplesOpen.svg"
+        },
         "fedora": {
           "collapsed": "./icons/base/folders/fedora.svg",
           "expanded": "./icons/base/folders/fedoraOpen.svg"
@@ -1710,6 +1718,10 @@
         "commons": {
           "collapsed": "./icons/base/folders/module.svg",
           "expanded": "./icons/base/folders/moduleOpen.svg"
+        },
+        ".moonwave": {
+          "collapsed": "./icons/base/folders/moonwave.svg",
+          "expanded": "./icons/base/folders/moonwaveOpen.svg"
         },
         "mxlinux": {
           "collapsed": "./icons/base/folders/mxlinux.svg",
@@ -5121,6 +5133,12 @@
         "folder_event_open": {
           "path": "./icons/base/folders/eventOpen.svg"
         },
+        "folder_examples": {
+          "path": "./icons/base/folders/examples.svg"
+        },
+        "folder_examples_open": {
+          "path": "./icons/base/folders/examplesOpen.svg"
+        },
         "folder_fedora": {
           "path": "./icons/base/folders/fedora.svg"
         },
@@ -5426,6 +5444,12 @@
         },
         "folder_module_open": {
           "path": "./icons/base/folders/moduleOpen.svg"
+        },
+        "folder_moonwave": {
+          "path": "./icons/base/folders/moonwave.svg"
+        },
+        "folder_moonwave_open": {
+          "path": "./icons/base/folders/moonwaveOpen.svg"
         },
         "folder_mxlinux": {
           "path": "./icons/base/folders/mxlinux.svg"
@@ -7401,6 +7425,14 @@
           "collapsed": "./icons/light/folders/event.svg",
           "expanded": "./icons/light/folders/eventOpen.svg"
         },
+        "examples": {
+          "collapsed": "./icons/light/folders/examples.svg",
+          "expanded": "./icons/light/folders/examplesOpen.svg"
+        },
+        "example": {
+          "collapsed": "./icons/light/folders/examples.svg",
+          "expanded": "./icons/light/folders/examplesOpen.svg"
+        },
         "fedora": {
           "collapsed": "./icons/light/folders/fedora.svg",
           "expanded": "./icons/light/folders/fedoraOpen.svg"
@@ -8168,6 +8200,10 @@
         "commons": {
           "collapsed": "./icons/light/folders/module.svg",
           "expanded": "./icons/light/folders/moduleOpen.svg"
+        },
+        ".moonwave": {
+          "collapsed": "./icons/light/folders/moonwave.svg",
+          "expanded": "./icons/light/folders/moonwaveOpen.svg"
         },
         "mxlinux": {
           "collapsed": "./icons/light/folders/mxlinux.svg",
@@ -11579,6 +11615,12 @@
         "folder_event_open": {
           "path": "./icons/light/folders/eventOpen.svg"
         },
+        "folder_examples": {
+          "path": "./icons/light/folders/examples.svg"
+        },
+        "folder_examples_open": {
+          "path": "./icons/light/folders/examplesOpen.svg"
+        },
         "folder_fedora": {
           "path": "./icons/light/folders/fedora.svg"
         },
@@ -11884,6 +11926,12 @@
         },
         "folder_module_open": {
           "path": "./icons/light/folders/moduleOpen.svg"
+        },
+        "folder_moonwave": {
+          "path": "./icons/light/folders/moonwave.svg"
+        },
+        "folder_moonwave_open": {
+          "path": "./icons/light/folders/moonwaveOpen.svg"
         },
         "folder_mxlinux": {
           "path": "./icons/light/folders/mxlinux.svg"
@@ -13859,6 +13907,14 @@
           "collapsed": "./icons/soft/folders/event.svg",
           "expanded": "./icons/soft/folders/eventOpen.svg"
         },
+        "examples": {
+          "collapsed": "./icons/soft/folders/examples.svg",
+          "expanded": "./icons/soft/folders/examplesOpen.svg"
+        },
+        "example": {
+          "collapsed": "./icons/soft/folders/examples.svg",
+          "expanded": "./icons/soft/folders/examplesOpen.svg"
+        },
         "fedora": {
           "collapsed": "./icons/soft/folders/fedora.svg",
           "expanded": "./icons/soft/folders/fedoraOpen.svg"
@@ -14626,6 +14682,10 @@
         "commons": {
           "collapsed": "./icons/soft/folders/module.svg",
           "expanded": "./icons/soft/folders/moduleOpen.svg"
+        },
+        ".moonwave": {
+          "collapsed": "./icons/soft/folders/moonwave.svg",
+          "expanded": "./icons/soft/folders/moonwaveOpen.svg"
         },
         "mxlinux": {
           "collapsed": "./icons/soft/folders/mxlinux.svg",
@@ -18037,6 +18097,12 @@
         "folder_event_open": {
           "path": "./icons/soft/folders/eventOpen.svg"
         },
+        "folder_examples": {
+          "path": "./icons/soft/folders/examples.svg"
+        },
+        "folder_examples_open": {
+          "path": "./icons/soft/folders/examplesOpen.svg"
+        },
         "folder_fedora": {
           "path": "./icons/soft/folders/fedora.svg"
         },
@@ -18342,6 +18408,12 @@
         },
         "folder_module_open": {
           "path": "./icons/soft/folders/moduleOpen.svg"
+        },
+        "folder_moonwave": {
+          "path": "./icons/soft/folders/moonwave.svg"
+        },
+        "folder_moonwave_open": {
+          "path": "./icons/soft/folders/moonwaveOpen.svg"
         },
         "folder_mxlinux": {
           "path": "./icons/soft/folders/mxlinux.svg"
@@ -20317,6 +20389,14 @@
           "collapsed": "./icons/warm/folders/event.svg",
           "expanded": "./icons/warm/folders/eventOpen.svg"
         },
+        "examples": {
+          "collapsed": "./icons/warm/folders/examples.svg",
+          "expanded": "./icons/warm/folders/examplesOpen.svg"
+        },
+        "example": {
+          "collapsed": "./icons/warm/folders/examples.svg",
+          "expanded": "./icons/warm/folders/examplesOpen.svg"
+        },
         "fedora": {
           "collapsed": "./icons/warm/folders/fedora.svg",
           "expanded": "./icons/warm/folders/fedoraOpen.svg"
@@ -21084,6 +21164,10 @@
         "commons": {
           "collapsed": "./icons/warm/folders/module.svg",
           "expanded": "./icons/warm/folders/moduleOpen.svg"
+        },
+        ".moonwave": {
+          "collapsed": "./icons/warm/folders/moonwave.svg",
+          "expanded": "./icons/warm/folders/moonwaveOpen.svg"
         },
         "mxlinux": {
           "collapsed": "./icons/warm/folders/mxlinux.svg",
@@ -24495,6 +24579,12 @@
         "folder_event_open": {
           "path": "./icons/warm/folders/eventOpen.svg"
         },
+        "folder_examples": {
+          "path": "./icons/warm/folders/examples.svg"
+        },
+        "folder_examples_open": {
+          "path": "./icons/warm/folders/examplesOpen.svg"
+        },
         "folder_fedora": {
           "path": "./icons/warm/folders/fedora.svg"
         },
@@ -24800,6 +24890,12 @@
         },
         "folder_module_open": {
           "path": "./icons/warm/folders/moduleOpen.svg"
+        },
+        "folder_moonwave": {
+          "path": "./icons/warm/folders/moonwave.svg"
+        },
+        "folder_moonwave_open": {
+          "path": "./icons/warm/folders/moonwaveOpen.svg"
         },
         "folder_mxlinux": {
           "path": "./icons/warm/folders/mxlinux.svg"

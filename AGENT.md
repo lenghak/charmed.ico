@@ -25,8 +25,8 @@ the docs win — flag the drift instead of silently following either.
   `src/features/packs` (built-in/scoped icon packs), `src/features/custom`
   (custom icon materialization), `src/shared` (types, theme, constants).
   Pack/custom-icon priority rules live in `docs/packs.md`.
-- Verified baseline at time of writing: **599 manifest icons** (360 folder
-  keys = 180 closed/open pairs + 239 other keys, including `_file`,
+- Verified baseline at time of writing: **603 manifest icons** (364 folder
+  keys = 182 closed/open pairs + 239 other keys, including `_file`,
   `_folder`, `_folder_open`), extension `lenghakhok.charmedico` v0.15.0.
   This includes the re-approved Jest addition, Protobuf file + folder
   pair, Liquid, Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, and their folder pairs (2026-12-17/18).
@@ -552,7 +552,7 @@ catalog slicing + manifest + scoped icon packs/custom icons · docs/checker
 refresh.
 
 Removed as unapproved/withdrawn: 13 assets remain removed from `ab77cc5`
-(#20: Office suite, Pug, Stylus, example/moonwave folder pairs) and 1 in
+(#20: Office suite, Pug, Stylus; example/moonwave folder pairs restored 2026-12-21) and 1 in
 `5e1e667` (Shader; Clojure restored in `4086418`; Loki, Tempo, TanStack, and
 Ant shipped 2026-12-18). Jest and Protobuf were re-attempted through the
 preview gate and shipped 2026-12-17; Liquid shipped 2026-12-17; Jenkins,
