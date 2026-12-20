@@ -1405,6 +1405,10 @@ export const fileIcons: FileIcons = {
       "storybook.luau",
     ],
   },
+  stylus: {
+    languages: ["stylus"],
+    extensions: ["styl"],
+  },
   svelte: {
     languages: ["svelte"],
     extensions: ["svelte"],
