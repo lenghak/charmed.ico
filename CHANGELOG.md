@@ -8,6 +8,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.16.0](https://github.com/Lenghak/charmed.ico/compare/cf0d1afa8cf02d8c2d76b61d97aa008fa17ba9b0..v0.16.0) - 2026-12-20
+#### Features
+- add Kubb generate folder pair (#103) - ([c9ef4f6](https://github.com/Lenghak/charmed.ico/commit/c9ef4f6e62d804653abd78eff95a96b74b51f9e9)) - [@Lenghak](https://github.com/Lenghak)
+- add dedicated LPM folder pair for .lpm and .ember (#101) - ([89d9f0b](https://github.com/Lenghak/charmed.ico/commit/89d9f0b5636528e587d88b6f20fdb4ee688a8343)) - [@Lenghak](https://github.com/Lenghak)
+- add dedicated LPM icon for lpm.lock and lpm.toml (#99) - ([da9901e](https://github.com/Lenghak/charmed.ico/commit/da9901ec922a9322913ab1370c44d814b15a8a61)) - [@Lenghak](https://github.com/Lenghak)
+#### Bug Fixes
+- reduce Kubb icon to bare code glyph (#102) - ([ea7759d](https://github.com/Lenghak/charmed.ico/commit/ea7759d532aac30401b315a0444e31b532399283)) - [@Lenghak](https://github.com/Lenghak)
+- use official Ember flame-and-crate mark for LPM icon (#100) - ([d90b9b7](https://github.com/Lenghak/charmed.ico/commit/d90b9b70e70879b8e6828ead1577ba0087433663)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.15.0](https://github.com/Lenghak/charmed.ico/compare/1428533073fbcbd094ca41eb013dd5466d5fd849..v0.15.0) - 2026-12-19
 #### Features
 - add more Linux distro folder pairs (#92) - ([058c359](https://github.com/Lenghak/charmed.ico/commit/058c359694ac4f2b9a1695bb0dcafa4691d9621e)) - [@Lenghak](https://github.com/Lenghak)
