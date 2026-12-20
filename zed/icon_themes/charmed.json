@@ -4559,6 +4559,7 @@
         "storybook.tsx": "storybook",
         "strategy.ts": "nest-strategy",
         "sty": "latex",
+        "styl": "stylus",
         "sui": "font",
         "suit": "font",
         "suo": "visual-studio",
@@ -6277,6 +6278,9 @@
         },
         "storybook": {
           "path": "./icons/base/frameworks/storybook.svg"
+        },
+        "stylus": {
+          "path": "./icons/base/languages/stylus.svg"
         },
         "svelte": {
           "path": "./icons/base/frameworks/svelte.svg"
@@ -11013,6 +11017,7 @@
         "storybook.tsx": "storybook",
         "strategy.ts": "nest-strategy",
         "sty": "latex",
+        "styl": "stylus",
         "sui": "font",
         "suit": "font",
         "suo": "visual-studio",
@@ -12731,6 +12736,9 @@
         },
         "storybook": {
           "path": "./icons/light/frameworks/storybook.svg"
+        },
+        "stylus": {
+          "path": "./icons/light/languages/stylus.svg"
         },
         "svelte": {
           "path": "./icons/light/frameworks/svelte.svg"
@@ -17467,6 +17475,7 @@
         "storybook.tsx": "storybook",
         "strategy.ts": "nest-strategy",
         "sty": "latex",
+        "styl": "stylus",
         "sui": "font",
         "suit": "font",
         "suo": "visual-studio",
@@ -19185,6 +19194,9 @@
         },
         "storybook": {
           "path": "./icons/soft/frameworks/storybook.svg"
+        },
+        "stylus": {
+          "path": "./icons/soft/languages/stylus.svg"
         },
         "svelte": {
           "path": "./icons/soft/frameworks/svelte.svg"
@@ -23921,6 +23933,7 @@
         "storybook.tsx": "storybook",
         "strategy.ts": "nest-strategy",
         "sty": "latex",
+        "styl": "stylus",
         "sui": "font",
         "suit": "font",
         "suo": "visual-studio",
@@ -25639,6 +25652,9 @@
         },
         "storybook": {
           "path": "./icons/warm/frameworks/storybook.svg"
+        },
+        "stylus": {
+          "path": "./icons/warm/languages/stylus.svg"
         },
         "svelte": {
           "path": "./icons/warm/frameworks/svelte.svg"

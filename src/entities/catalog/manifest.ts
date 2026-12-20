@@ -576,6 +576,7 @@ export const iconManifest: Record<string, string> = {
   solid: "frameworks/solid.svg",
   spring: "frameworks/spring.svg",
   storybook: "frameworks/storybook.svg",
+  stylus: "languages/stylus.svg",
   svelte: "frameworks/svelte.svg",
   svg: "generic/svg.svg",
   swift: "languages/swift.svg",

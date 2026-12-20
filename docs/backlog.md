@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **598 manifest icons** (360 folder keys = 180 closed/open
-pairs + 238 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **599 manifest icons** (360 folder keys = 180 closed/open
+pairs + 239 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.15.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -79,6 +79,7 @@ Do not re-add; these are already implemented and pushed.
 - **OS/distro + Winc folder pairs (2026-12-19):** 39 new folder pairs (78 SVGs) added on grayFolder mask-cut bodies with Simple Icons CC0 glyphs in palette tokens (all sharp corners filleted at 0.9px radius except Devuan restored pre-rounding, Artix 0.45px and Winc restored pre-rounding; Linux Tux restored to the original outline glyph with its solid outer-silhouette mask cutting the folder body behind hollow belly/face cutouts; Debian/elementary/Raspberry Pi line weights normalized to ~0.65px effective; CentOS uses the bold selfhst circle-snowflake badge; Windows bottom-right square path completed): `linux` (Tux), Ubuntu (also ubuntubudgie/ubuntustudio/edubuntu aliases), Debian, Fedora, Arch, Manjaro, Linux Mint, openSUSE, Gentoo, Kali, CentOS, Red Hat, Rocky, AlmaLinux, Pop!_OS, Deepin, EndeavourOS, CachyOS, Zorin, Void, Slackware, Solus, MX Linux, Alpine Linux, Artix, Devuan, elementary OS, Garuda Linux, Kubuntu, Lubuntu, NixOS, Qubes OS, Raspberry Pi OS, Tails, Ubuntu MATE, Xubuntu, macOS (Apple), Windows, and `.winc` (Winc editor W ribbon from winc.si); folder-name aliases include `archlinux`, `mint`, `suse`, `rhel`, `rockylinux`, `almalinux`, `pop-os`/`pop!_os`, `endeavour`, `cachy`, `zorin-os`, `voidlinux`, `win32`, `.wincs`, `alpinelinux`/`alpine-linux` (`alpine` remains Alpine.js), `artixlinux`, `elementaryos`, `garudalinux`/`garuda`, `nixos`/`nix-os`, `qubesos`/`qubes`, `raspberrypi`/`raspbian`, `tails`, `ubuntumate`/`ubuntu-mate`. Preview-gated 2026-12-19.
 - **File-icon TODO completion (2026-12-19):** approved TODO icons: Deno (IconShelf `thesvg-color` ringless dino glyph in shared `ink` token; `deno.json`/`deno.jsonc`/`deno.lock`/`import_map.json`, `folder_deno` for `deno`/`.deno`); Deno ecosystem products Fresh (IconShelf `thesvg-color` multicolor lemon; `fresh.config.ts`/`fresh.gen.ts`, `folder_fresh` for `fresh`/`.fresh`/`islands`) and JSR (`jsr.json`/`jsr.jsonc`); `pnpm` (official two-colour mark via `pnpmYellow`/`ink`; `pnpm-lock.yaml`/`pnpm-workspace.yaml`/`.pnpmfile.cjs`); `gatsby` (`gatsby-config.{js,mjs,ts}`); `firebase` (`.firebaserc`); `flutter` (`.fvmrc`/`fvm_config.json`); `commitlint` (extracted `_^` portion of TheSVG commitlint mark, 13px box, orange with bold 1.5px round stroke); `commitizen` (VS Code Icons simplified mark, circle removed, filled blue with bold rounded corners, 13px box + 1.5px round stroke; `.czrc`, `.cz.json`/`cz.json`, `.cz.toml`/`cz.toml`, `.cz.yaml`/`cz.yaml`, `.cz.yml`/`cz.yml`); `esbuild` (extracted double chevrons from TheSVG esbuild mark, 14px fit with 0.75px rounded corners, yellow; `esbuild.{cjs,js,mjs,ts}`); `cspell` (MDI spellcheck A✓, 14.5px fit, green; `cspell.json`/`.cspell.json`); `husky` (Phosphor paw-print-fill in yellow; `.huskyrc*`); `ini` (reuses the YAML curly-bracket path in red + gray 2px key lines; `ini` languageId + `.ini`); `spring` (leaf extracted from the Simple Icons Spring logo, refined with a 0.5px rounding stroke preserving leaf detail in green; `spring-boot-properties` + `spring-boot-properties-yaml` languageIds and application/boot/profile config filenames); `editorconfig` (IconShelf/File Icons filled-only mouse via `paper` token — `#FEFEFE` dark themes / `#999999` Light — plus filled-only `folder_editorconfig` pair for `editorconfig` folders); `env` (`.env` + `.env.*` + `env`/`envrc`; same gray cog as properties/generic config, replacing rejected `.ENV` wordmark, document-env and password attempts); `properties` (gray cog glyph reused from generic config); and `lest` (`lest.toml`); reused existing `ruby` for `Gemfile`/`Gemfile.lock` and `java` for `jvm.options`/`.jvmopts`/`lombok.config`. All previously held/disapproved file-icon TODOs are now resolved; `config` retains only generic config associations.
 - **LPM (2026-12-21):** `tools/lpm.svg` uses the official Ember flame + open-crate mark from `emberpm.dev` — current branding of the Luau package manager formerly LPM/luaupm — traced from `ember.png` (flame + left/right crate panels; spark diamonds dropped), fitted 14.5px, mapped to new palette tokens `ember` (`#F23C1B`) + `emberDeep` (`#CC210D`) for the right crate panel; `lpm.lock` moved off the generic `package-lock` icon and `lpm.toml` off `package-config` so LPM files have their own icon; dedicated `folder_lpm` / `folder_lpm_open` pair on grayFolder bodies reuses the same glyph (8.6px tall, 0.9px mask halo) and maps folder names `.lpm` (removed from `config`) and `.ember`. Replaces the 2026-12-19 lpm.dev green box (wrong unrelated lpm.dev registry). Preview-gated 2026-12-21.
+- **Fresh/GraphQL refinement + Stylus (2026-12-21):** `fresh.svg` redrawn as a chunky big-radius rounded lemon (rotated ellipse + leaf bump + round-cap highlight, `yellow`/`yellowFolderAlt`/`peach`) replacing the washed-out 5-path detail; `graphql.svg` replaced with the exact official hexagraph (Simple Icons CC0, single filled path in `magenta`), folder pairs updated to match; new `stylus.svg` (Material S-swoosh in `green`, `stylus` languageId + `.styl`) shipped from the §2 removed subset. Preview-gated 2026-12-21.
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`
@@ -235,7 +236,7 @@ maintainer explicitly approves a re-attempt.
 
 | Removed icon(s)                                                                                 | Triggers                                                                | Notes / recommendation                               |
 | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------- |
-| Pug, Stylus                                                                                     | `.pug`, `.styl`                                                         | Extension languages; lower priority                  |
+| Pug                                                                                             | `.pug`                                                                  | Extension language; lower priority                   |
 | Microsoft Office suite (`access`, `excel`, `onenote`, `powerpoint`, `project`, `visio`, `word`) | `.accdb`, `.xlsx`, `.one`, `.pptx`, `.mpp`, `.vsd`, `.docx` and related | Not developer-focused; stay removed unless requested |
 | Folder pairs (`folder_examples`, `folder_moonwave` + opens)                                     | folder names `examples`, `.moonwave`                                    | 2 SVGs per pair; `moonwave.svg` file icon remains    |
 
@@ -249,7 +250,7 @@ Clojure was also removed in that commit and restored at its new path in
 ### Recommendation (pending maintainer decision)
 
 Rather than re-attempt the whole set, pick a small high-value subset with
-exact triggers. Suggested order if approved: **Pug/Stylus**.
+exact triggers. Suggested order if approved: **Pug** (Stylus shipped 2026-12-21).
 Jenkins, Groovy, Renovate, Caddy, NGINX, Bazel, OpenTelemetry, Helm, Loki,
 Tempo, TanStack, SBT, Ant, and the framework icon/pack batch shipped
 2026-12-18; Liquid shipped 2026-12-17; keep Office,
@@ -271,7 +272,7 @@ false-positive risk). `renovate.*` now maps to `renovate` (shipped
 ## 4. Tier 1 remaining — new brand SVGs (only after approval)
 
 No original Tier-1 brands remain; the removed assets left in §2 are Pug,
-Stylus, Shader, the Office suite, and the two folder pairs. Do not
+Shader, the Office suite, and the two folder pairs (Stylus shipped 2026-12-21). Do not
 re-register any of them until the maintainer chooses a subset; each needs a
 fresh brief (fidelity mode, authoritative source, exact triggers) and the
 §5 preview gate.
