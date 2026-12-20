@@ -295,6 +295,8 @@ export const iconManifest: Record<string, string> = {
   folder_kali_open: "folders/kaliOpen.svg",
   folder_kotlin: "folders/kotlin.svg",
   folder_kotlin_open: "folders/kotlinOpen.svg",
+  folder_kubb: "folders/kubb.svg",
+  folder_kubb_open: "folders/kubbOpen.svg",
   folder_kubuntu: "folders/kubuntu.svg",
   folder_kubuntu_open: "folders/kubuntuOpen.svg",
   folder_latex: "folders/latex.svg",
