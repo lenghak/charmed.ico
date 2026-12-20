@@ -311,6 +311,8 @@ export const iconManifest: Record<string, string> = {
   folder_liquid_open: "folders/liquidOpen.svg",
   folder_lit: "folders/lit.svg",
   folder_lit_open: "folders/litOpen.svg",
+  folder_lpm: "folders/lpm.svg",
+  folder_lpm_open: "folders/lpmOpen.svg",
   folder_lua: "folders/lua.svg",
   folder_lua_open: "folders/luaOpen.svg",
   folder_luau: "folders/luau.svg",

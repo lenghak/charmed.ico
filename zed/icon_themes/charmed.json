@@ -531,10 +531,6 @@
           "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
-        ".lpm": {
-          "collapsed": "./icons/base/folders/config.svg",
-          "expanded": "./icons/base/folders/configOpen.svg"
-        },
         ".next": {
           "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
@@ -1446,6 +1442,14 @@
         "lit": {
           "collapsed": "./icons/base/folders/lit.svg",
           "expanded": "./icons/base/folders/litOpen.svg"
+        },
+        ".lpm": {
+          "collapsed": "./icons/base/folders/lpm.svg",
+          "expanded": "./icons/base/folders/lpmOpen.svg"
+        },
+        ".ember": {
+          "collapsed": "./icons/base/folders/lpm.svg",
+          "expanded": "./icons/base/folders/lpmOpen.svg"
         },
         "lua": {
           "collapsed": "./icons/base/folders/lua.svg",
@@ -5326,6 +5330,12 @@
         "folder_lit_open": {
           "path": "./icons/base/folders/litOpen.svg"
         },
+        "folder_lpm": {
+          "path": "./icons/base/folders/lpm.svg"
+        },
+        "folder_lpm_open": {
+          "path": "./icons/base/folders/lpmOpen.svg"
+        },
         "folder_lua": {
           "path": "./icons/base/folders/lua.svg"
         },
@@ -6957,10 +6967,6 @@
           "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
-        ".lpm": {
-          "collapsed": "./icons/light/folders/config.svg",
-          "expanded": "./icons/light/folders/configOpen.svg"
-        },
         ".next": {
           "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
@@ -7872,6 +7878,14 @@
         "lit": {
           "collapsed": "./icons/light/folders/lit.svg",
           "expanded": "./icons/light/folders/litOpen.svg"
+        },
+        ".lpm": {
+          "collapsed": "./icons/light/folders/lpm.svg",
+          "expanded": "./icons/light/folders/lpmOpen.svg"
+        },
+        ".ember": {
+          "collapsed": "./icons/light/folders/lpm.svg",
+          "expanded": "./icons/light/folders/lpmOpen.svg"
         },
         "lua": {
           "collapsed": "./icons/light/folders/lua.svg",
@@ -11752,6 +11766,12 @@
         "folder_lit_open": {
           "path": "./icons/light/folders/litOpen.svg"
         },
+        "folder_lpm": {
+          "path": "./icons/light/folders/lpm.svg"
+        },
+        "folder_lpm_open": {
+          "path": "./icons/light/folders/lpmOpen.svg"
+        },
         "folder_lua": {
           "path": "./icons/light/folders/lua.svg"
         },
@@ -13383,10 +13403,6 @@
           "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
-        ".lpm": {
-          "collapsed": "./icons/soft/folders/config.svg",
-          "expanded": "./icons/soft/folders/configOpen.svg"
-        },
         ".next": {
           "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
@@ -14298,6 +14314,14 @@
         "lit": {
           "collapsed": "./icons/soft/folders/lit.svg",
           "expanded": "./icons/soft/folders/litOpen.svg"
+        },
+        ".lpm": {
+          "collapsed": "./icons/soft/folders/lpm.svg",
+          "expanded": "./icons/soft/folders/lpmOpen.svg"
+        },
+        ".ember": {
+          "collapsed": "./icons/soft/folders/lpm.svg",
+          "expanded": "./icons/soft/folders/lpmOpen.svg"
         },
         "lua": {
           "collapsed": "./icons/soft/folders/lua.svg",
@@ -18178,6 +18202,12 @@
         "folder_lit_open": {
           "path": "./icons/soft/folders/litOpen.svg"
         },
+        "folder_lpm": {
+          "path": "./icons/soft/folders/lpm.svg"
+        },
+        "folder_lpm_open": {
+          "path": "./icons/soft/folders/lpmOpen.svg"
+        },
         "folder_lua": {
           "path": "./icons/soft/folders/lua.svg"
         },
@@ -19809,10 +19839,6 @@
           "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
-        ".lpm": {
-          "collapsed": "./icons/warm/folders/config.svg",
-          "expanded": "./icons/warm/folders/configOpen.svg"
-        },
         ".next": {
           "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
@@ -20724,6 +20750,14 @@
         "lit": {
           "collapsed": "./icons/warm/folders/lit.svg",
           "expanded": "./icons/warm/folders/litOpen.svg"
+        },
+        ".lpm": {
+          "collapsed": "./icons/warm/folders/lpm.svg",
+          "expanded": "./icons/warm/folders/lpmOpen.svg"
+        },
+        ".ember": {
+          "collapsed": "./icons/warm/folders/lpm.svg",
+          "expanded": "./icons/warm/folders/lpmOpen.svg"
         },
         "lua": {
           "collapsed": "./icons/warm/folders/lua.svg",
@@ -24603,6 +24637,12 @@
         },
         "folder_lit_open": {
           "path": "./icons/warm/folders/litOpen.svg"
+        },
+        "folder_lpm": {
+          "path": "./icons/warm/folders/lpm.svg"
+        },
+        "folder_lpm_open": {
+          "path": "./icons/warm/folders/lpmOpen.svg"
         },
         "folder_lua": {
           "path": "./icons/warm/folders/lua.svg"
