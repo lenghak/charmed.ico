@@ -8,6 +8,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.16.1](https://github.com/Lenghak/charmed.ico/compare/fddcf6da412cdec0f5ffbf0628ed91c8b489d120..v0.16.1) - 2026-12-20
+#### Bug Fixes
+- restore restyled original Fresh artwork and make CentOS folder glyph-only (#107) - ([9b18393](https://github.com/Lenghak/charmed.ico/commit/9b18393e7b53ecc82d400f548464d7ee0a837ea3)) - [@Lenghak](https://github.com/Lenghak)
+- refine Fresh and GraphQL icons, add Stylus (#106) - ([3d303e3](https://github.com/Lenghak/charmed.ico/commit/3d303e3d6029e63a777a39f87a7075fc2c045a56)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.16.0](https://github.com/Lenghak/charmed.ico/compare/cf0d1afa8cf02d8c2d76b61d97aa008fa17ba9b0..v0.16.0) - 2026-12-20
 #### Features
 - add Kubb generate folder pair (#103) - ([c9ef4f6](https://github.com/Lenghak/charmed.ico/commit/c9ef4f6e62d804653abd78eff95a96b74b51f9e9)) - [@Lenghak](https://github.com/Lenghak)
