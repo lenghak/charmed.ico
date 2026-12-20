@@ -23,6 +23,8 @@ export const basePalette = {
   darkRed: "#762F35",
   darkTeal: "#354763",
   deepGreen: "#0F6B4A",
+  ember: "#F23C1B",
+  emberDeep: "#CC210D",
   gray: "#9595AC",
   grayFolder: "#7E7E92",
   grayFolderAlt: "#BEBED1",
