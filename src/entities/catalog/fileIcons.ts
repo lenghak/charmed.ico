@@ -125,6 +125,7 @@ export const fileIcons: FileIcons = {
       "rotriever.toml",
       "uv.toml",
     ],
+    extensions: ["nsi", "spec", "wxs"],
   },
   "package-lock": {
     names: [
@@ -198,6 +199,9 @@ export const fileIcons: FileIcons = {
       "fixture.ts",
       "fixture.cts",
       "fixture.mts",
+      "cases",
+      "rec",
+      "tokens",
     ],
     names: ["spec.lua", "test.lua", "tests.lua"],
   },
@@ -427,6 +431,8 @@ export const fileIcons: FileIcons = {
       "sln.dotsettings",
       "sln.dotsettings.user",
       "cfg",
+      "desktop",
+      "nemo_action",
     ],
   },
   cpp: {
@@ -1320,6 +1326,8 @@ export const fileIcons: FileIcons = {
       "pre-auto-gc",
       "post-rewrite",
       "pre-push",
+      "PKGBUILD",
+      "AppRun",
     ],
   },
   spring: {
@@ -1446,7 +1454,7 @@ export const fileIcons: FileIcons = {
   },
   text: {
     languages: ["plaintext"],
-    extensions: ["txt"],
+    extensions: ["txt", "syntax", "ftl"],
   },
   todo: {
     extensions: ["todo"],
