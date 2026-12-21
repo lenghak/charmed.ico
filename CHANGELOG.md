@@ -8,6 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.18.0](https://github.com/Lenghak/charmed.ico/compare/40766430f8804d26fdf217ad4317c56b464b1819..v0.18.0) - 2026-12-21
+#### Features
+- add Delphi, Elm, and F# language and folder icons (#185) - ([ae570c9](https://github.com/Lenghak/charmed.ico/commit/ae570c93314338c7e69a0702af480e42b3d1519e)) - [@Lenghak](https://github.com/Lenghak)
+#### Bug Fixes
+- use helmet-only Delphi glyph and round Elm/F# corners (#186) - ([435a234](https://github.com/Lenghak/charmed.ico/commit/435a234eed9519e9de4850ca3a7f706077a456cb)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.17.0](https://github.com/Lenghak/charmed.ico/compare/23808c2b94731a2ada8df188e13fe372bd0bb6d6..v0.17.0) - 2026-12-21
 #### Features
 - add CoffeeScript, Crystal, and D language and folder icons (#180) - ([10d83dc](https://github.com/Lenghak/charmed.ico/commit/10d83dcfb6ccf55d48572053cda0eded1d749527)) - [@Lenghak](https://github.com/Lenghak)
