@@ -20,6 +20,7 @@ export const basePalette = {
   blue: "#5D80FF",
   blueFolder: "#4D72F7",
   blueFolderAlt: "#94BAFF",
+  crystal: "#4E4E4E",
   darkRed: "#762F35",
   darkTeal: "#354763",
   deepGreen: "#0F6B4A",
@@ -131,10 +132,12 @@ const warmBasePalette = Object.fromEntries(
   Object.entries(basePalette).map(([key, value]) => [key, mixHex(value, "#ff4400", 7)]),
 ) as Partial<Palette>;
 
-// pnpm/Deno keep their neutral ink + official pnpm yellow across every theme.
+// pnpm/Deno keep their neutral ink + official pnpm yellow across every theme;
+// Crystal keeps its pinned dark-gray gem in every theme (incl. warm).
 export const warmPalette: Partial<Palette> = {
   ...warmBasePalette,
   ink: basePalette.ink,
   paper: basePalette.paper,
   pnpmYellow: basePalette.pnpmYellow,
+  crystal: basePalette.crystal,
 };
