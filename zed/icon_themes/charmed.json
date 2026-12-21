@@ -1187,6 +1187,10 @@
           "collapsed": "./icons/base/folders/groovy.svg",
           "expanded": "./icons/base/folders/groovyOpen.svg"
         },
+        "haskell": {
+          "collapsed": "./icons/base/folders/haskell.svg",
+          "expanded": "./icons/base/folders/haskellOpen.svg"
+        },
         "hcl": {
           "collapsed": "./icons/base/folders/hcl.svg",
           "expanded": "./icons/base/folders/hclOpen.svg"
@@ -1831,6 +1835,10 @@
           "collapsed": "./icons/base/folders/objc.svg",
           "expanded": "./icons/base/folders/objcOpen.svg"
         },
+        "ocaml": {
+          "collapsed": "./icons/base/folders/ocaml.svg",
+          "expanded": "./icons/base/folders/ocamlOpen.svg"
+        },
         "odin": {
           "collapsed": "./icons/base/folders/odin.svg",
           "expanded": "./icons/base/folders/odinOpen.svg"
@@ -1962,6 +1970,10 @@
         "providers": {
           "collapsed": "./icons/base/folders/provider.svg",
           "expanded": "./icons/base/folders/providerOpen.svg"
+        },
+        "purescript": {
+          "collapsed": "./icons/base/folders/purescript.svg",
+          "expanded": "./icons/base/folders/purescriptOpen.svg"
         },
         "python": {
           "collapsed": "./icons/base/folders/python.svg",
@@ -4488,6 +4500,7 @@
         "hp": "cpp-header",
         "hpp": "cpp-header",
         "hrl": "erlang",
+        "hs": "haskell",
         "htm": "html",
         "html": "html",
         "html_vm": "html",
@@ -4535,6 +4548,7 @@
         "ldif": "database",
         "leex": "elixir",
         "less": "css",
+        "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
@@ -4567,6 +4581,10 @@
         "mjs.map": "javascript-config",
         "mk": "makefile",
         "mkv": "video",
+        "ml": "ocaml",
+        "mli": "ocaml",
+        "mll": "ocaml",
+        "mly": "ocaml",
         "mm": "objc",
         "mock.cjs": "test-yellow",
         "mock.cts": "test-blue",
@@ -4668,6 +4686,7 @@
         "pssc": "powershell",
         "psv": "csv",
         "pub": "key",
+        "purs": "purescript",
         "py": "python",
         "pyc": "python",
         "pyd": "python",
@@ -5493,6 +5512,12 @@
         "folder_groovy_open": {
           "path": "./icons/base/folders/groovyOpen.svg"
         },
+        "folder_haskell": {
+          "path": "./icons/base/folders/haskell.svg"
+        },
+        "folder_haskell_open": {
+          "path": "./icons/base/folders/haskellOpen.svg"
+        },
         "folder_hcl": {
           "path": "./icons/base/folders/hcl.svg"
         },
@@ -5763,6 +5788,12 @@
         "folder_objc_open": {
           "path": "./icons/base/folders/objcOpen.svg"
         },
+        "folder_ocaml": {
+          "path": "./icons/base/folders/ocaml.svg"
+        },
+        "folder_ocaml_open": {
+          "path": "./icons/base/folders/ocamlOpen.svg"
+        },
         "folder_odin": {
           "path": "./icons/base/folders/odin.svg"
         },
@@ -5840,6 +5871,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/base/folders/providerOpen.svg"
+        },
+        "folder_purescript": {
+          "path": "./icons/base/folders/purescript.svg"
+        },
+        "folder_purescript_open": {
+          "path": "./icons/base/folders/purescriptOpen.svg"
         },
         "folder_python": {
           "path": "./icons/base/folders/python.svg"
@@ -6213,6 +6250,9 @@
         "groovy": {
           "path": "./icons/base/languages/groovy.svg"
         },
+        "haskell": {
+          "path": "./icons/base/languages/haskell.svg"
+        },
         "hcl": {
           "path": "./icons/base/data/hcl.svg"
         },
@@ -6432,6 +6472,9 @@
         "objc": {
           "path": "./icons/base/languages/objc.svg"
         },
+        "ocaml": {
+          "path": "./icons/base/languages/ocaml.svg"
+        },
         "odin": {
           "path": "./icons/base/languages/odin.svg"
         },
@@ -6482,6 +6525,9 @@
         },
         "proto": {
           "path": "./icons/base/languages/proto.svg"
+        },
+        "purescript": {
+          "path": "./icons/base/languages/purescript.svg"
         },
         "python": {
           "path": "./icons/base/languages/python.svg"
@@ -7936,6 +7982,10 @@
           "collapsed": "./icons/light/folders/groovy.svg",
           "expanded": "./icons/light/folders/groovyOpen.svg"
         },
+        "haskell": {
+          "collapsed": "./icons/light/folders/haskell.svg",
+          "expanded": "./icons/light/folders/haskellOpen.svg"
+        },
         "hcl": {
           "collapsed": "./icons/light/folders/hcl.svg",
           "expanded": "./icons/light/folders/hclOpen.svg"
@@ -8580,6 +8630,10 @@
           "collapsed": "./icons/light/folders/objc.svg",
           "expanded": "./icons/light/folders/objcOpen.svg"
         },
+        "ocaml": {
+          "collapsed": "./icons/light/folders/ocaml.svg",
+          "expanded": "./icons/light/folders/ocamlOpen.svg"
+        },
         "odin": {
           "collapsed": "./icons/light/folders/odin.svg",
           "expanded": "./icons/light/folders/odinOpen.svg"
@@ -8711,6 +8765,10 @@
         "providers": {
           "collapsed": "./icons/light/folders/provider.svg",
           "expanded": "./icons/light/folders/providerOpen.svg"
+        },
+        "purescript": {
+          "collapsed": "./icons/light/folders/purescript.svg",
+          "expanded": "./icons/light/folders/purescriptOpen.svg"
         },
         "python": {
           "collapsed": "./icons/light/folders/python.svg",
@@ -11237,6 +11295,7 @@
         "hp": "cpp-header",
         "hpp": "cpp-header",
         "hrl": "erlang",
+        "hs": "haskell",
         "htm": "html",
         "html": "html",
         "html_vm": "html",
@@ -11284,6 +11343,7 @@
         "ldif": "database",
         "leex": "elixir",
         "less": "css",
+        "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
@@ -11316,6 +11376,10 @@
         "mjs.map": "javascript-config",
         "mk": "makefile",
         "mkv": "video",
+        "ml": "ocaml",
+        "mli": "ocaml",
+        "mll": "ocaml",
+        "mly": "ocaml",
         "mm": "objc",
         "mock.cjs": "test-yellow",
         "mock.cts": "test-blue",
@@ -11417,6 +11481,7 @@
         "pssc": "powershell",
         "psv": "csv",
         "pub": "key",
+        "purs": "purescript",
         "py": "python",
         "pyc": "python",
         "pyd": "python",
@@ -12242,6 +12307,12 @@
         "folder_groovy_open": {
           "path": "./icons/light/folders/groovyOpen.svg"
         },
+        "folder_haskell": {
+          "path": "./icons/light/folders/haskell.svg"
+        },
+        "folder_haskell_open": {
+          "path": "./icons/light/folders/haskellOpen.svg"
+        },
         "folder_hcl": {
           "path": "./icons/light/folders/hcl.svg"
         },
@@ -12512,6 +12583,12 @@
         "folder_objc_open": {
           "path": "./icons/light/folders/objcOpen.svg"
         },
+        "folder_ocaml": {
+          "path": "./icons/light/folders/ocaml.svg"
+        },
+        "folder_ocaml_open": {
+          "path": "./icons/light/folders/ocamlOpen.svg"
+        },
         "folder_odin": {
           "path": "./icons/light/folders/odin.svg"
         },
@@ -12589,6 +12666,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/light/folders/providerOpen.svg"
+        },
+        "folder_purescript": {
+          "path": "./icons/light/folders/purescript.svg"
+        },
+        "folder_purescript_open": {
+          "path": "./icons/light/folders/purescriptOpen.svg"
         },
         "folder_python": {
           "path": "./icons/light/folders/python.svg"
@@ -12962,6 +13045,9 @@
         "groovy": {
           "path": "./icons/light/languages/groovy.svg"
         },
+        "haskell": {
+          "path": "./icons/light/languages/haskell.svg"
+        },
         "hcl": {
           "path": "./icons/light/data/hcl.svg"
         },
@@ -13181,6 +13267,9 @@
         "objc": {
           "path": "./icons/light/languages/objc.svg"
         },
+        "ocaml": {
+          "path": "./icons/light/languages/ocaml.svg"
+        },
         "odin": {
           "path": "./icons/light/languages/odin.svg"
         },
@@ -13231,6 +13320,9 @@
         },
         "proto": {
           "path": "./icons/light/languages/proto.svg"
+        },
+        "purescript": {
+          "path": "./icons/light/languages/purescript.svg"
         },
         "python": {
           "path": "./icons/light/languages/python.svg"
@@ -14685,6 +14777,10 @@
           "collapsed": "./icons/soft/folders/groovy.svg",
           "expanded": "./icons/soft/folders/groovyOpen.svg"
         },
+        "haskell": {
+          "collapsed": "./icons/soft/folders/haskell.svg",
+          "expanded": "./icons/soft/folders/haskellOpen.svg"
+        },
         "hcl": {
           "collapsed": "./icons/soft/folders/hcl.svg",
           "expanded": "./icons/soft/folders/hclOpen.svg"
@@ -15329,6 +15425,10 @@
           "collapsed": "./icons/soft/folders/objc.svg",
           "expanded": "./icons/soft/folders/objcOpen.svg"
         },
+        "ocaml": {
+          "collapsed": "./icons/soft/folders/ocaml.svg",
+          "expanded": "./icons/soft/folders/ocamlOpen.svg"
+        },
         "odin": {
           "collapsed": "./icons/soft/folders/odin.svg",
           "expanded": "./icons/soft/folders/odinOpen.svg"
@@ -15460,6 +15560,10 @@
         "providers": {
           "collapsed": "./icons/soft/folders/provider.svg",
           "expanded": "./icons/soft/folders/providerOpen.svg"
+        },
+        "purescript": {
+          "collapsed": "./icons/soft/folders/purescript.svg",
+          "expanded": "./icons/soft/folders/purescriptOpen.svg"
         },
         "python": {
           "collapsed": "./icons/soft/folders/python.svg",
@@ -17986,6 +18090,7 @@
         "hp": "cpp-header",
         "hpp": "cpp-header",
         "hrl": "erlang",
+        "hs": "haskell",
         "htm": "html",
         "html": "html",
         "html_vm": "html",
@@ -18033,6 +18138,7 @@
         "ldif": "database",
         "leex": "elixir",
         "less": "css",
+        "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
@@ -18065,6 +18171,10 @@
         "mjs.map": "javascript-config",
         "mk": "makefile",
         "mkv": "video",
+        "ml": "ocaml",
+        "mli": "ocaml",
+        "mll": "ocaml",
+        "mly": "ocaml",
         "mm": "objc",
         "mock.cjs": "test-yellow",
         "mock.cts": "test-blue",
@@ -18166,6 +18276,7 @@
         "pssc": "powershell",
         "psv": "csv",
         "pub": "key",
+        "purs": "purescript",
         "py": "python",
         "pyc": "python",
         "pyd": "python",
@@ -18991,6 +19102,12 @@
         "folder_groovy_open": {
           "path": "./icons/soft/folders/groovyOpen.svg"
         },
+        "folder_haskell": {
+          "path": "./icons/soft/folders/haskell.svg"
+        },
+        "folder_haskell_open": {
+          "path": "./icons/soft/folders/haskellOpen.svg"
+        },
         "folder_hcl": {
           "path": "./icons/soft/folders/hcl.svg"
         },
@@ -19261,6 +19378,12 @@
         "folder_objc_open": {
           "path": "./icons/soft/folders/objcOpen.svg"
         },
+        "folder_ocaml": {
+          "path": "./icons/soft/folders/ocaml.svg"
+        },
+        "folder_ocaml_open": {
+          "path": "./icons/soft/folders/ocamlOpen.svg"
+        },
         "folder_odin": {
           "path": "./icons/soft/folders/odin.svg"
         },
@@ -19338,6 +19461,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/soft/folders/providerOpen.svg"
+        },
+        "folder_purescript": {
+          "path": "./icons/soft/folders/purescript.svg"
+        },
+        "folder_purescript_open": {
+          "path": "./icons/soft/folders/purescriptOpen.svg"
         },
         "folder_python": {
           "path": "./icons/soft/folders/python.svg"
@@ -19711,6 +19840,9 @@
         "groovy": {
           "path": "./icons/soft/languages/groovy.svg"
         },
+        "haskell": {
+          "path": "./icons/soft/languages/haskell.svg"
+        },
         "hcl": {
           "path": "./icons/soft/data/hcl.svg"
         },
@@ -19930,6 +20062,9 @@
         "objc": {
           "path": "./icons/soft/languages/objc.svg"
         },
+        "ocaml": {
+          "path": "./icons/soft/languages/ocaml.svg"
+        },
         "odin": {
           "path": "./icons/soft/languages/odin.svg"
         },
@@ -19980,6 +20115,9 @@
         },
         "proto": {
           "path": "./icons/soft/languages/proto.svg"
+        },
+        "purescript": {
+          "path": "./icons/soft/languages/purescript.svg"
         },
         "python": {
           "path": "./icons/soft/languages/python.svg"
@@ -21434,6 +21572,10 @@
           "collapsed": "./icons/warm/folders/groovy.svg",
           "expanded": "./icons/warm/folders/groovyOpen.svg"
         },
+        "haskell": {
+          "collapsed": "./icons/warm/folders/haskell.svg",
+          "expanded": "./icons/warm/folders/haskellOpen.svg"
+        },
         "hcl": {
           "collapsed": "./icons/warm/folders/hcl.svg",
           "expanded": "./icons/warm/folders/hclOpen.svg"
@@ -22078,6 +22220,10 @@
           "collapsed": "./icons/warm/folders/objc.svg",
           "expanded": "./icons/warm/folders/objcOpen.svg"
         },
+        "ocaml": {
+          "collapsed": "./icons/warm/folders/ocaml.svg",
+          "expanded": "./icons/warm/folders/ocamlOpen.svg"
+        },
         "odin": {
           "collapsed": "./icons/warm/folders/odin.svg",
           "expanded": "./icons/warm/folders/odinOpen.svg"
@@ -22209,6 +22355,10 @@
         "providers": {
           "collapsed": "./icons/warm/folders/provider.svg",
           "expanded": "./icons/warm/folders/providerOpen.svg"
+        },
+        "purescript": {
+          "collapsed": "./icons/warm/folders/purescript.svg",
+          "expanded": "./icons/warm/folders/purescriptOpen.svg"
         },
         "python": {
           "collapsed": "./icons/warm/folders/python.svg",
@@ -24735,6 +24885,7 @@
         "hp": "cpp-header",
         "hpp": "cpp-header",
         "hrl": "erlang",
+        "hs": "haskell",
         "htm": "html",
         "html": "html",
         "html_vm": "html",
@@ -24782,6 +24933,7 @@
         "ldif": "database",
         "leex": "elixir",
         "less": "css",
+        "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
@@ -24814,6 +24966,10 @@
         "mjs.map": "javascript-config",
         "mk": "makefile",
         "mkv": "video",
+        "ml": "ocaml",
+        "mli": "ocaml",
+        "mll": "ocaml",
+        "mly": "ocaml",
         "mm": "objc",
         "mock.cjs": "test-yellow",
         "mock.cts": "test-blue",
@@ -24915,6 +25071,7 @@
         "pssc": "powershell",
         "psv": "csv",
         "pub": "key",
+        "purs": "purescript",
         "py": "python",
         "pyc": "python",
         "pyd": "python",
@@ -25740,6 +25897,12 @@
         "folder_groovy_open": {
           "path": "./icons/warm/folders/groovyOpen.svg"
         },
+        "folder_haskell": {
+          "path": "./icons/warm/folders/haskell.svg"
+        },
+        "folder_haskell_open": {
+          "path": "./icons/warm/folders/haskellOpen.svg"
+        },
         "folder_hcl": {
           "path": "./icons/warm/folders/hcl.svg"
         },
@@ -26010,6 +26173,12 @@
         "folder_objc_open": {
           "path": "./icons/warm/folders/objcOpen.svg"
         },
+        "folder_ocaml": {
+          "path": "./icons/warm/folders/ocaml.svg"
+        },
+        "folder_ocaml_open": {
+          "path": "./icons/warm/folders/ocamlOpen.svg"
+        },
         "folder_odin": {
           "path": "./icons/warm/folders/odin.svg"
         },
@@ -26087,6 +26256,12 @@
         },
         "folder_provider_open": {
           "path": "./icons/warm/folders/providerOpen.svg"
+        },
+        "folder_purescript": {
+          "path": "./icons/warm/folders/purescript.svg"
+        },
+        "folder_purescript_open": {
+          "path": "./icons/warm/folders/purescriptOpen.svg"
         },
         "folder_python": {
           "path": "./icons/warm/folders/python.svg"
@@ -26460,6 +26635,9 @@
         "groovy": {
           "path": "./icons/warm/languages/groovy.svg"
         },
+        "haskell": {
+          "path": "./icons/warm/languages/haskell.svg"
+        },
         "hcl": {
           "path": "./icons/warm/data/hcl.svg"
         },
@@ -26679,6 +26857,9 @@
         "objc": {
           "path": "./icons/warm/languages/objc.svg"
         },
+        "ocaml": {
+          "path": "./icons/warm/languages/ocaml.svg"
+        },
         "odin": {
           "path": "./icons/warm/languages/odin.svg"
         },
@@ -26729,6 +26910,9 @@
         },
         "proto": {
           "path": "./icons/warm/languages/proto.svg"
+        },
+        "purescript": {
+          "path": "./icons/warm/languages/purescript.svg"
         },
         "python": {
           "path": "./icons/warm/languages/python.svg"
