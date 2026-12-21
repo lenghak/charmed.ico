@@ -1995,6 +1995,14 @@
           "collapsed": "./icons/base/folders/qwik.svg",
           "expanded": "./icons/base/folders/qwikOpen.svg"
         },
+        "r": {
+          "collapsed": "./icons/base/folders/r.svg",
+          "expanded": "./icons/base/folders/rOpen.svg"
+        },
+        "racket": {
+          "collapsed": "./icons/base/folders/racket.svg",
+          "expanded": "./icons/base/folders/racketOpen.svg"
+        },
         "raspberrypi": {
           "collapsed": "./icons/base/folders/raspberrypi.svg",
           "expanded": "./icons/base/folders/raspberrypiOpen.svg"
@@ -2018,6 +2026,10 @@
         "javascriptreact": {
           "collapsed": "./icons/base/folders/react.svg",
           "expanded": "./icons/base/folders/reactOpen.svg"
+        },
+        "red": {
+          "collapsed": "./icons/base/folders/red.svg",
+          "expanded": "./icons/base/folders/redOpen.svg"
         },
         "redhat": {
           "collapsed": "./icons/base/folders/redhat.svg",
@@ -4692,6 +4704,7 @@
         "pyd": "python",
         "pyo": "python",
         "qt": "video",
+        "r": "r",
         "raku": "perl",
         "rakudoc": "perl",
         "rakumod": "perl",
@@ -4710,13 +4723,20 @@
         "rdb": "database",
         "reb": "image",
         "rec": "test-blue",
+        "red": "red",
+        "reds": "red",
         "repository.ts": "nest-repository",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
+        "rkt": "racket",
+        "rktd": "racket",
+        "rktl": "racket",
         "rm": "video",
+        "rmd": "r",
         "rmvb": "video",
         "ron": "rust",
         "rs": "rust",
+        "rscript": "r",
         "rst": "markdown",
         "ruleset": "visual-studio",
         "s": "assembly",
@@ -4726,6 +4746,7 @@
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
+        "scrbl": "racket",
         "scss": "scss",
         "serializer.ts": "nest-serializer",
         "service.ts": "nest-service",
@@ -5896,6 +5917,18 @@
         "folder_qwik_open": {
           "path": "./icons/base/folders/qwikOpen.svg"
         },
+        "folder_r": {
+          "path": "./icons/base/folders/r.svg"
+        },
+        "folder_r_open": {
+          "path": "./icons/base/folders/rOpen.svg"
+        },
+        "folder_racket": {
+          "path": "./icons/base/folders/racket.svg"
+        },
+        "folder_racket_open": {
+          "path": "./icons/base/folders/racketOpen.svg"
+        },
         "folder_raspberrypi": {
           "path": "./icons/base/folders/raspberrypi.svg"
         },
@@ -5907,6 +5940,12 @@
         },
         "folder_react_open": {
           "path": "./icons/base/folders/reactOpen.svg"
+        },
+        "folder_red": {
+          "path": "./icons/base/folders/red.svg"
+        },
+        "folder_red_open": {
+          "path": "./icons/base/folders/redOpen.svg"
         },
         "folder_redhat": {
           "path": "./icons/base/folders/redhat.svg"
@@ -6535,6 +6574,12 @@
         "qwik": {
           "path": "./icons/base/frameworks/qwik.svg"
         },
+        "r": {
+          "path": "./icons/base/languages/r.svg"
+        },
+        "racket": {
+          "path": "./icons/base/languages/racket.svg"
+        },
         "react": {
           "path": "./icons/base/frameworks/react/react.svg"
         },
@@ -6543,6 +6588,9 @@
         },
         "readme": {
           "path": "./icons/base/meta/readme.svg"
+        },
+        "red": {
+          "path": "./icons/base/languages/red.svg"
         },
         "renovate": {
           "path": "./icons/base/tools/renovate.svg"
@@ -8790,6 +8838,14 @@
           "collapsed": "./icons/light/folders/qwik.svg",
           "expanded": "./icons/light/folders/qwikOpen.svg"
         },
+        "r": {
+          "collapsed": "./icons/light/folders/r.svg",
+          "expanded": "./icons/light/folders/rOpen.svg"
+        },
+        "racket": {
+          "collapsed": "./icons/light/folders/racket.svg",
+          "expanded": "./icons/light/folders/racketOpen.svg"
+        },
         "raspberrypi": {
           "collapsed": "./icons/light/folders/raspberrypi.svg",
           "expanded": "./icons/light/folders/raspberrypiOpen.svg"
@@ -8813,6 +8869,10 @@
         "javascriptreact": {
           "collapsed": "./icons/light/folders/react.svg",
           "expanded": "./icons/light/folders/reactOpen.svg"
+        },
+        "red": {
+          "collapsed": "./icons/light/folders/red.svg",
+          "expanded": "./icons/light/folders/redOpen.svg"
         },
         "redhat": {
           "collapsed": "./icons/light/folders/redhat.svg",
@@ -11487,6 +11547,7 @@
         "pyd": "python",
         "pyo": "python",
         "qt": "video",
+        "r": "r",
         "raku": "perl",
         "rakudoc": "perl",
         "rakumod": "perl",
@@ -11505,13 +11566,20 @@
         "rdb": "database",
         "reb": "image",
         "rec": "test-blue",
+        "red": "red",
+        "reds": "red",
         "repository.ts": "nest-repository",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
+        "rkt": "racket",
+        "rktd": "racket",
+        "rktl": "racket",
         "rm": "video",
+        "rmd": "r",
         "rmvb": "video",
         "ron": "rust",
         "rs": "rust",
+        "rscript": "r",
         "rst": "markdown",
         "ruleset": "visual-studio",
         "s": "assembly",
@@ -11521,6 +11589,7 @@
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
+        "scrbl": "racket",
         "scss": "scss",
         "serializer.ts": "nest-serializer",
         "service.ts": "nest-service",
@@ -12691,6 +12760,18 @@
         "folder_qwik_open": {
           "path": "./icons/light/folders/qwikOpen.svg"
         },
+        "folder_r": {
+          "path": "./icons/light/folders/r.svg"
+        },
+        "folder_r_open": {
+          "path": "./icons/light/folders/rOpen.svg"
+        },
+        "folder_racket": {
+          "path": "./icons/light/folders/racket.svg"
+        },
+        "folder_racket_open": {
+          "path": "./icons/light/folders/racketOpen.svg"
+        },
         "folder_raspberrypi": {
           "path": "./icons/light/folders/raspberrypi.svg"
         },
@@ -12702,6 +12783,12 @@
         },
         "folder_react_open": {
           "path": "./icons/light/folders/reactOpen.svg"
+        },
+        "folder_red": {
+          "path": "./icons/light/folders/red.svg"
+        },
+        "folder_red_open": {
+          "path": "./icons/light/folders/redOpen.svg"
         },
         "folder_redhat": {
           "path": "./icons/light/folders/redhat.svg"
@@ -13330,6 +13417,12 @@
         "qwik": {
           "path": "./icons/light/frameworks/qwik.svg"
         },
+        "r": {
+          "path": "./icons/light/languages/r.svg"
+        },
+        "racket": {
+          "path": "./icons/light/languages/racket.svg"
+        },
         "react": {
           "path": "./icons/light/frameworks/react/react.svg"
         },
@@ -13338,6 +13431,9 @@
         },
         "readme": {
           "path": "./icons/light/meta/readme.svg"
+        },
+        "red": {
+          "path": "./icons/light/languages/red.svg"
         },
         "renovate": {
           "path": "./icons/light/tools/renovate.svg"
@@ -15585,6 +15681,14 @@
           "collapsed": "./icons/soft/folders/qwik.svg",
           "expanded": "./icons/soft/folders/qwikOpen.svg"
         },
+        "r": {
+          "collapsed": "./icons/soft/folders/r.svg",
+          "expanded": "./icons/soft/folders/rOpen.svg"
+        },
+        "racket": {
+          "collapsed": "./icons/soft/folders/racket.svg",
+          "expanded": "./icons/soft/folders/racketOpen.svg"
+        },
         "raspberrypi": {
           "collapsed": "./icons/soft/folders/raspberrypi.svg",
           "expanded": "./icons/soft/folders/raspberrypiOpen.svg"
@@ -15608,6 +15712,10 @@
         "javascriptreact": {
           "collapsed": "./icons/soft/folders/react.svg",
           "expanded": "./icons/soft/folders/reactOpen.svg"
+        },
+        "red": {
+          "collapsed": "./icons/soft/folders/red.svg",
+          "expanded": "./icons/soft/folders/redOpen.svg"
         },
         "redhat": {
           "collapsed": "./icons/soft/folders/redhat.svg",
@@ -18282,6 +18390,7 @@
         "pyd": "python",
         "pyo": "python",
         "qt": "video",
+        "r": "r",
         "raku": "perl",
         "rakudoc": "perl",
         "rakumod": "perl",
@@ -18300,13 +18409,20 @@
         "rdb": "database",
         "reb": "image",
         "rec": "test-blue",
+        "red": "red",
+        "reds": "red",
         "repository.ts": "nest-repository",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
+        "rkt": "racket",
+        "rktd": "racket",
+        "rktl": "racket",
         "rm": "video",
+        "rmd": "r",
         "rmvb": "video",
         "ron": "rust",
         "rs": "rust",
+        "rscript": "r",
         "rst": "markdown",
         "ruleset": "visual-studio",
         "s": "assembly",
@@ -18316,6 +18432,7 @@
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
+        "scrbl": "racket",
         "scss": "scss",
         "serializer.ts": "nest-serializer",
         "service.ts": "nest-service",
@@ -19486,6 +19603,18 @@
         "folder_qwik_open": {
           "path": "./icons/soft/folders/qwikOpen.svg"
         },
+        "folder_r": {
+          "path": "./icons/soft/folders/r.svg"
+        },
+        "folder_r_open": {
+          "path": "./icons/soft/folders/rOpen.svg"
+        },
+        "folder_racket": {
+          "path": "./icons/soft/folders/racket.svg"
+        },
+        "folder_racket_open": {
+          "path": "./icons/soft/folders/racketOpen.svg"
+        },
         "folder_raspberrypi": {
           "path": "./icons/soft/folders/raspberrypi.svg"
         },
@@ -19497,6 +19626,12 @@
         },
         "folder_react_open": {
           "path": "./icons/soft/folders/reactOpen.svg"
+        },
+        "folder_red": {
+          "path": "./icons/soft/folders/red.svg"
+        },
+        "folder_red_open": {
+          "path": "./icons/soft/folders/redOpen.svg"
         },
         "folder_redhat": {
           "path": "./icons/soft/folders/redhat.svg"
@@ -20125,6 +20260,12 @@
         "qwik": {
           "path": "./icons/soft/frameworks/qwik.svg"
         },
+        "r": {
+          "path": "./icons/soft/languages/r.svg"
+        },
+        "racket": {
+          "path": "./icons/soft/languages/racket.svg"
+        },
         "react": {
           "path": "./icons/soft/frameworks/react/react.svg"
         },
@@ -20133,6 +20274,9 @@
         },
         "readme": {
           "path": "./icons/soft/meta/readme.svg"
+        },
+        "red": {
+          "path": "./icons/soft/languages/red.svg"
         },
         "renovate": {
           "path": "./icons/soft/tools/renovate.svg"
@@ -22380,6 +22524,14 @@
           "collapsed": "./icons/warm/folders/qwik.svg",
           "expanded": "./icons/warm/folders/qwikOpen.svg"
         },
+        "r": {
+          "collapsed": "./icons/warm/folders/r.svg",
+          "expanded": "./icons/warm/folders/rOpen.svg"
+        },
+        "racket": {
+          "collapsed": "./icons/warm/folders/racket.svg",
+          "expanded": "./icons/warm/folders/racketOpen.svg"
+        },
         "raspberrypi": {
           "collapsed": "./icons/warm/folders/raspberrypi.svg",
           "expanded": "./icons/warm/folders/raspberrypiOpen.svg"
@@ -22403,6 +22555,10 @@
         "javascriptreact": {
           "collapsed": "./icons/warm/folders/react.svg",
           "expanded": "./icons/warm/folders/reactOpen.svg"
+        },
+        "red": {
+          "collapsed": "./icons/warm/folders/red.svg",
+          "expanded": "./icons/warm/folders/redOpen.svg"
         },
         "redhat": {
           "collapsed": "./icons/warm/folders/redhat.svg",
@@ -25077,6 +25233,7 @@
         "pyd": "python",
         "pyo": "python",
         "qt": "video",
+        "r": "r",
         "raku": "perl",
         "rakudoc": "perl",
         "rakumod": "perl",
@@ -25095,13 +25252,20 @@
         "rdb": "database",
         "reb": "image",
         "rec": "test-blue",
+        "red": "red",
+        "reds": "red",
         "repository.ts": "nest-repository",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
+        "rkt": "racket",
+        "rktd": "racket",
+        "rktl": "racket",
         "rm": "video",
+        "rmd": "r",
         "rmvb": "video",
         "ron": "rust",
         "rs": "rust",
+        "rscript": "r",
         "rst": "markdown",
         "ruleset": "visual-studio",
         "s": "assembly",
@@ -25111,6 +25275,7 @@
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
+        "scrbl": "racket",
         "scss": "scss",
         "serializer.ts": "nest-serializer",
         "service.ts": "nest-service",
@@ -26281,6 +26446,18 @@
         "folder_qwik_open": {
           "path": "./icons/warm/folders/qwikOpen.svg"
         },
+        "folder_r": {
+          "path": "./icons/warm/folders/r.svg"
+        },
+        "folder_r_open": {
+          "path": "./icons/warm/folders/rOpen.svg"
+        },
+        "folder_racket": {
+          "path": "./icons/warm/folders/racket.svg"
+        },
+        "folder_racket_open": {
+          "path": "./icons/warm/folders/racketOpen.svg"
+        },
         "folder_raspberrypi": {
           "path": "./icons/warm/folders/raspberrypi.svg"
         },
@@ -26292,6 +26469,12 @@
         },
         "folder_react_open": {
           "path": "./icons/warm/folders/reactOpen.svg"
+        },
+        "folder_red": {
+          "path": "./icons/warm/folders/red.svg"
+        },
+        "folder_red_open": {
+          "path": "./icons/warm/folders/redOpen.svg"
         },
         "folder_redhat": {
           "path": "./icons/warm/folders/redhat.svg"
@@ -26920,6 +27103,12 @@
         "qwik": {
           "path": "./icons/warm/frameworks/qwik.svg"
         },
+        "r": {
+          "path": "./icons/warm/languages/r.svg"
+        },
+        "racket": {
+          "path": "./icons/warm/languages/racket.svg"
+        },
         "react": {
           "path": "./icons/warm/frameworks/react/react.svg"
         },
@@ -26928,6 +27117,9 @@
         },
         "readme": {
           "path": "./icons/warm/meta/readme.svg"
+        },
+        "red": {
+          "path": "./icons/warm/languages/red.svg"
         },
         "renovate": {
           "path": "./icons/warm/tools/renovate.svg"

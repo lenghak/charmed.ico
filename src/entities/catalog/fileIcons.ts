@@ -1300,12 +1300,24 @@ export const fileIcons: FileIcons = {
       ".python-version",
     ],
   },
+  r: {
+    languages: ["r"],
+    extensions: ["r", "rscript", "rmd"],
+  },
+  racket: {
+    languages: ["racket"],
+    extensions: ["rkt", "rktl", "rktd", "scrbl"],
+  },
   react: {
     languages: ["javascriptreact"],
     extensions: ["jsx"],
   },
   readme: {
     names: ["readme.md", "readme.rst", "readme.txt", "readme"],
+  },
+  red: {
+    languages: ["red"],
+    extensions: ["red", "reds"],
   },
   renovate: {
     names: [
