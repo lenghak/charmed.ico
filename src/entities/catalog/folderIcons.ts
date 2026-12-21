@@ -52,6 +52,7 @@ export const folderIcons: FolderIcons = {
   cmake: ["cmake", "cmake-cache"],
   commands: ["commands", "command", "cli", "clis", "cmd", "cmds", "tasks"],
   component: ["component", "components", "widget", "widgets", "fragments"],
+  coffeescript: ["coffeescript"],
   config: [
     "config",
     "cfg",
@@ -113,9 +114,11 @@ export const folderIcons: FolderIcons = {
     "__integration-tests__",
   ],
   cpp: ["cpp"],
+  crystal: ["crystal"],
   cs: ["cs", "csharp"],
   css: ["css"],
   csv: ["csv", "tsv", "psv"],
+  d: ["d"],
   dart: ["dart"],
   database: [
     "database",

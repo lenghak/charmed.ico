@@ -406,6 +406,10 @@ export const fileIcons: FileIcons = {
       ".commitlintrc.yml",
     ],
   },
+  coffeescript: {
+    languages: ["coffeescript"],
+    extensions: ["coffee", "litcoffee"],
+  },
   config: {
     extensions: [
       "config.json",
@@ -439,6 +443,10 @@ export const fileIcons: FileIcons = {
     languages: ["cpp"],
     extensions: ["cc", "cpp", "cxx", "c++", "cp", "mii", "ii"],
   },
+  crystal: {
+    languages: ["crystal"],
+    extensions: ["cr"],
+  },
   cs: {
     languages: ["csharp"],
     extensions: ["cs", "csx", "csharp"],
@@ -453,6 +461,10 @@ export const fileIcons: FileIcons = {
   csv: {
     languages: ["csv", "tsv", "psv"],
     extensions: ["csv", "tsv", "psv"],
+  },
+  d: {
+    languages: ["d"],
+    extensions: ["d", "di"],
   },
   dart: {
     languages: ["dart"],
