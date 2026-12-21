@@ -935,6 +935,10 @@
           "collapsed": "./icons/base/folders/endeavouros.svg",
           "expanded": "./icons/base/folders/endeavourosOpen.svg"
         },
+        "erlang": {
+          "collapsed": "./icons/base/folders/erlang.svg",
+          "expanded": "./icons/base/folders/erlangOpen.svg"
+        },
         "error": {
           "collapsed": "./icons/base/folders/error.svg",
           "expanded": "./icons/base/folders/errorOpen.svg"
@@ -4372,6 +4376,9 @@
         "eot": "font",
         "eps": "image",
         "erb": "ruby",
+        "erl": "erlang",
+        "es": "erlang",
+        "escript": "erlang",
         "esx": "javascript",
         "ex": "elixir",
         "exception.ts": "nest-exception",
@@ -4443,6 +4450,7 @@
         "hjson": "json",
         "hp": "cpp-header",
         "hpp": "cpp-header",
+        "hrl": "erlang",
         "htm": "html",
         "html": "html",
         "html_vm": "html",
@@ -4795,12 +4803,14 @@
         "xml.dist": "xml",
         "xml.dist.sample": "xml",
         "xquery": "xml",
+        "xrl": "erlang",
         "xsd": "xml",
         "xsl": "xml",
         "xslt": "xml",
         "xz": "zip",
         "yaml": "yaml",
         "yml": "yaml",
+        "yrl": "erlang",
         "yuv": "video",
         "z": "zip",
         "zap": "event",
@@ -4936,6 +4946,9 @@
         },
         "env": {
           "path": "./icons/base/generic/env.svg"
+        },
+        "erlang": {
+          "path": "./icons/base/languages/erlang.svg"
         },
         "esbuild": {
           "path": "./icons/base/tools/esbuild.svg"
@@ -5269,6 +5282,12 @@
         },
         "folder_endeavouros_open": {
           "path": "./icons/base/folders/endeavourosOpen.svg"
+        },
+        "folder_erlang": {
+          "path": "./icons/base/folders/erlang.svg"
+        },
+        "folder_erlang_open": {
+          "path": "./icons/base/folders/erlangOpen.svg"
         },
         "folder_error": {
           "path": "./icons/base/folders/error.svg"
@@ -7571,6 +7590,10 @@
         "endeavour": {
           "collapsed": "./icons/light/folders/endeavouros.svg",
           "expanded": "./icons/light/folders/endeavourosOpen.svg"
+        },
+        "erlang": {
+          "collapsed": "./icons/light/folders/erlang.svg",
+          "expanded": "./icons/light/folders/erlangOpen.svg"
         },
         "error": {
           "collapsed": "./icons/light/folders/error.svg",
@@ -11009,6 +11032,9 @@
         "eot": "font",
         "eps": "image",
         "erb": "ruby",
+        "erl": "erlang",
+        "es": "erlang",
+        "escript": "erlang",
         "esx": "javascript",
         "ex": "elixir",
         "exception.ts": "nest-exception",
@@ -11080,6 +11106,7 @@
         "hjson": "json",
         "hp": "cpp-header",
         "hpp": "cpp-header",
+        "hrl": "erlang",
         "htm": "html",
         "html": "html",
         "html_vm": "html",
@@ -11432,12 +11459,14 @@
         "xml.dist": "xml",
         "xml.dist.sample": "xml",
         "xquery": "xml",
+        "xrl": "erlang",
         "xsd": "xml",
         "xsl": "xml",
         "xslt": "xml",
         "xz": "zip",
         "yaml": "yaml",
         "yml": "yaml",
+        "yrl": "erlang",
         "yuv": "video",
         "z": "zip",
         "zap": "event",
@@ -11573,6 +11602,9 @@
         },
         "env": {
           "path": "./icons/light/generic/env.svg"
+        },
+        "erlang": {
+          "path": "./icons/light/languages/erlang.svg"
         },
         "esbuild": {
           "path": "./icons/light/tools/esbuild.svg"
@@ -11906,6 +11938,12 @@
         },
         "folder_endeavouros_open": {
           "path": "./icons/light/folders/endeavourosOpen.svg"
+        },
+        "folder_erlang": {
+          "path": "./icons/light/folders/erlang.svg"
+        },
+        "folder_erlang_open": {
+          "path": "./icons/light/folders/erlangOpen.svg"
         },
         "folder_error": {
           "path": "./icons/light/folders/error.svg"
@@ -14208,6 +14246,10 @@
         "endeavour": {
           "collapsed": "./icons/soft/folders/endeavouros.svg",
           "expanded": "./icons/soft/folders/endeavourosOpen.svg"
+        },
+        "erlang": {
+          "collapsed": "./icons/soft/folders/erlang.svg",
+          "expanded": "./icons/soft/folders/erlangOpen.svg"
         },
         "error": {
           "collapsed": "./icons/soft/folders/error.svg",
@@ -17646,6 +17688,9 @@
         "eot": "font",
         "eps": "image",
         "erb": "ruby",
+        "erl": "erlang",
+        "es": "erlang",
+        "escript": "erlang",
         "esx": "javascript",
         "ex": "elixir",
         "exception.ts": "nest-exception",
@@ -17717,6 +17762,7 @@
         "hjson": "json",
         "hp": "cpp-header",
         "hpp": "cpp-header",
+        "hrl": "erlang",
         "htm": "html",
         "html": "html",
         "html_vm": "html",
@@ -18069,12 +18115,14 @@
         "xml.dist": "xml",
         "xml.dist.sample": "xml",
         "xquery": "xml",
+        "xrl": "erlang",
         "xsd": "xml",
         "xsl": "xml",
         "xslt": "xml",
         "xz": "zip",
         "yaml": "yaml",
         "yml": "yaml",
+        "yrl": "erlang",
         "yuv": "video",
         "z": "zip",
         "zap": "event",
@@ -18210,6 +18258,9 @@
         },
         "env": {
           "path": "./icons/soft/generic/env.svg"
+        },
+        "erlang": {
+          "path": "./icons/soft/languages/erlang.svg"
         },
         "esbuild": {
           "path": "./icons/soft/tools/esbuild.svg"
@@ -18543,6 +18594,12 @@
         },
         "folder_endeavouros_open": {
           "path": "./icons/soft/folders/endeavourosOpen.svg"
+        },
+        "folder_erlang": {
+          "path": "./icons/soft/folders/erlang.svg"
+        },
+        "folder_erlang_open": {
+          "path": "./icons/soft/folders/erlangOpen.svg"
         },
         "folder_error": {
           "path": "./icons/soft/folders/error.svg"
@@ -20845,6 +20902,10 @@
         "endeavour": {
           "collapsed": "./icons/warm/folders/endeavouros.svg",
           "expanded": "./icons/warm/folders/endeavourosOpen.svg"
+        },
+        "erlang": {
+          "collapsed": "./icons/warm/folders/erlang.svg",
+          "expanded": "./icons/warm/folders/erlangOpen.svg"
         },
         "error": {
           "collapsed": "./icons/warm/folders/error.svg",
@@ -24283,6 +24344,9 @@
         "eot": "font",
         "eps": "image",
         "erb": "ruby",
+        "erl": "erlang",
+        "es": "erlang",
+        "escript": "erlang",
         "esx": "javascript",
         "ex": "elixir",
         "exception.ts": "nest-exception",
@@ -24354,6 +24418,7 @@
         "hjson": "json",
         "hp": "cpp-header",
         "hpp": "cpp-header",
+        "hrl": "erlang",
         "htm": "html",
         "html": "html",
         "html_vm": "html",
@@ -24706,12 +24771,14 @@
         "xml.dist": "xml",
         "xml.dist.sample": "xml",
         "xquery": "xml",
+        "xrl": "erlang",
         "xsd": "xml",
         "xsl": "xml",
         "xslt": "xml",
         "xz": "zip",
         "yaml": "yaml",
         "yml": "yaml",
+        "yrl": "erlang",
         "yuv": "video",
         "z": "zip",
         "zap": "event",
@@ -24847,6 +24914,9 @@
         },
         "env": {
           "path": "./icons/warm/generic/env.svg"
+        },
+        "erlang": {
+          "path": "./icons/warm/languages/erlang.svg"
         },
         "esbuild": {
           "path": "./icons/warm/tools/esbuild.svg"
@@ -25180,6 +25250,12 @@
         },
         "folder_endeavouros_open": {
           "path": "./icons/warm/folders/endeavourosOpen.svg"
+        },
+        "folder_erlang": {
+          "path": "./icons/warm/folders/erlang.svg"
+        },
+        "folder_erlang_open": {
+          "path": "./icons/warm/folders/erlangOpen.svg"
         },
         "folder_error": {
           "path": "./icons/warm/folders/error.svg"
