@@ -359,6 +359,10 @@
           "collapsed": "./icons/base/folders/cmake.svg",
           "expanded": "./icons/base/folders/cmakeOpen.svg"
         },
+        "coffeescript": {
+          "collapsed": "./icons/base/folders/coffeescript.svg",
+          "expanded": "./icons/base/folders/coffeescriptOpen.svg"
+        },
         "commands": {
           "collapsed": "./icons/base/folders/commands.svg",
           "expanded": "./icons/base/folders/commandsOpen.svg"
@@ -683,6 +687,10 @@
           "collapsed": "./icons/base/folders/cpp.svg",
           "expanded": "./icons/base/folders/cppOpen.svg"
         },
+        "crystal": {
+          "collapsed": "./icons/base/folders/crystal.svg",
+          "expanded": "./icons/base/folders/crystalOpen.svg"
+        },
         "cs": {
           "collapsed": "./icons/base/folders/cs.svg",
           "expanded": "./icons/base/folders/csOpen.svg"
@@ -706,6 +714,10 @@
         "psv": {
           "collapsed": "./icons/base/folders/csv.svg",
           "expanded": "./icons/base/folders/csvOpen.svg"
+        },
+        "d": {
+          "collapsed": "./icons/base/folders/d.svg",
+          "expanded": "./icons/base/folders/dOpen.svg"
         },
         "dart": {
           "collapsed": "./icons/base/folders/dart.svg",
@@ -4300,6 +4312,7 @@
         "code-snippets": "vscode",
         "code-workplace": "vscode",
         "code-workspace": "vscode",
+        "coffee": "coffeescript",
         "conf": "config",
         "config": "config",
         "config.cjs": "config",
@@ -4322,6 +4335,7 @@
         "cpp": "cpp",
         "cpt": "image",
         "cql": "database",
+        "cr": "crystal",
         "crt": "license",
         "cs": "cs",
         "csh": "shell",
@@ -4339,6 +4353,7 @@
         "cy.ts": "test-blue",
         "cy.tsx": "test-blue",
         "cypher": "database",
+        "d": "d",
         "d.cts": "typescript-def",
         "d.luau": "luau-def",
         "d.mts": "typescript-def",
@@ -4350,6 +4365,7 @@
         "dds": "image",
         "decorator.ts": "nest-decorator",
         "desktop": "config",
+        "di": "d",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
@@ -4501,6 +4517,7 @@
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
+        "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
         "ltx": "latex",
@@ -4890,6 +4907,9 @@
         "codeowners": {
           "path": "./icons/base/meta/codeowners.svg"
         },
+        "coffeescript": {
+          "path": "./icons/base/languages/coffeescript.svg"
+        },
         "commitizen": {
           "path": "./icons/base/tools/commitizen.svg"
         },
@@ -4905,6 +4925,9 @@
         "cpp-header": {
           "path": "./icons/base/languages/cpp/header.svg"
         },
+        "crystal": {
+          "path": "./icons/base/languages/crystal.svg"
+        },
         "cs": {
           "path": "./icons/base/languages/cs.svg"
         },
@@ -4919,6 +4942,9 @@
         },
         "csv": {
           "path": "./icons/base/data/csv.svg"
+        },
+        "d": {
+          "path": "./icons/base/languages/d.svg"
         },
         "dart": {
           "path": "./icons/base/languages/dart.svg"
@@ -5121,6 +5147,12 @@
         "folder_cmake_open": {
           "path": "./icons/base/folders/cmakeOpen.svg"
         },
+        "folder_coffeescript": {
+          "path": "./icons/base/folders/coffeescript.svg"
+        },
+        "folder_coffeescript_open": {
+          "path": "./icons/base/folders/coffeescriptOpen.svg"
+        },
         "folder_commands": {
           "path": "./icons/base/folders/commands.svg"
         },
@@ -5175,6 +5207,12 @@
         "folder_cpp_open": {
           "path": "./icons/base/folders/cppOpen.svg"
         },
+        "folder_crystal": {
+          "path": "./icons/base/folders/crystal.svg"
+        },
+        "folder_crystal_open": {
+          "path": "./icons/base/folders/crystalOpen.svg"
+        },
         "folder_cs": {
           "path": "./icons/base/folders/cs.svg"
         },
@@ -5192,6 +5230,12 @@
         },
         "folder_csv_open": {
           "path": "./icons/base/folders/csvOpen.svg"
+        },
+        "folder_d": {
+          "path": "./icons/base/folders/d.svg"
+        },
+        "folder_d_open": {
+          "path": "./icons/base/folders/dOpen.svg"
         },
         "folder_dart": {
           "path": "./icons/base/folders/dart.svg"
@@ -7015,6 +7059,10 @@
           "collapsed": "./icons/light/folders/cmake.svg",
           "expanded": "./icons/light/folders/cmakeOpen.svg"
         },
+        "coffeescript": {
+          "collapsed": "./icons/light/folders/coffeescript.svg",
+          "expanded": "./icons/light/folders/coffeescriptOpen.svg"
+        },
         "commands": {
           "collapsed": "./icons/light/folders/commands.svg",
           "expanded": "./icons/light/folders/commandsOpen.svg"
@@ -7339,6 +7387,10 @@
           "collapsed": "./icons/light/folders/cpp.svg",
           "expanded": "./icons/light/folders/cppOpen.svg"
         },
+        "crystal": {
+          "collapsed": "./icons/light/folders/crystal.svg",
+          "expanded": "./icons/light/folders/crystalOpen.svg"
+        },
         "cs": {
           "collapsed": "./icons/light/folders/cs.svg",
           "expanded": "./icons/light/folders/csOpen.svg"
@@ -7362,6 +7414,10 @@
         "psv": {
           "collapsed": "./icons/light/folders/csv.svg",
           "expanded": "./icons/light/folders/csvOpen.svg"
+        },
+        "d": {
+          "collapsed": "./icons/light/folders/d.svg",
+          "expanded": "./icons/light/folders/dOpen.svg"
         },
         "dart": {
           "collapsed": "./icons/light/folders/dart.svg",
@@ -10956,6 +11012,7 @@
         "code-snippets": "vscode",
         "code-workplace": "vscode",
         "code-workspace": "vscode",
+        "coffee": "coffeescript",
         "conf": "config",
         "config": "config",
         "config.cjs": "config",
@@ -10978,6 +11035,7 @@
         "cpp": "cpp",
         "cpt": "image",
         "cql": "database",
+        "cr": "crystal",
         "crt": "license",
         "cs": "cs",
         "csh": "shell",
@@ -10995,6 +11053,7 @@
         "cy.ts": "test-blue",
         "cy.tsx": "test-blue",
         "cypher": "database",
+        "d": "d",
         "d.cts": "typescript-def",
         "d.luau": "luau-def",
         "d.mts": "typescript-def",
@@ -11006,6 +11065,7 @@
         "dds": "image",
         "decorator.ts": "nest-decorator",
         "desktop": "config",
+        "di": "d",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
@@ -11157,6 +11217,7 @@
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
+        "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
         "ltx": "latex",
@@ -11546,6 +11607,9 @@
         "codeowners": {
           "path": "./icons/light/meta/codeowners.svg"
         },
+        "coffeescript": {
+          "path": "./icons/light/languages/coffeescript.svg"
+        },
         "commitizen": {
           "path": "./icons/light/tools/commitizen.svg"
         },
@@ -11561,6 +11625,9 @@
         "cpp-header": {
           "path": "./icons/light/languages/cpp/header.svg"
         },
+        "crystal": {
+          "path": "./icons/light/languages/crystal.svg"
+        },
         "cs": {
           "path": "./icons/light/languages/cs.svg"
         },
@@ -11575,6 +11642,9 @@
         },
         "csv": {
           "path": "./icons/light/data/csv.svg"
+        },
+        "d": {
+          "path": "./icons/light/languages/d.svg"
         },
         "dart": {
           "path": "./icons/light/languages/dart.svg"
@@ -11777,6 +11847,12 @@
         "folder_cmake_open": {
           "path": "./icons/light/folders/cmakeOpen.svg"
         },
+        "folder_coffeescript": {
+          "path": "./icons/light/folders/coffeescript.svg"
+        },
+        "folder_coffeescript_open": {
+          "path": "./icons/light/folders/coffeescriptOpen.svg"
+        },
         "folder_commands": {
           "path": "./icons/light/folders/commands.svg"
         },
@@ -11831,6 +11907,12 @@
         "folder_cpp_open": {
           "path": "./icons/light/folders/cppOpen.svg"
         },
+        "folder_crystal": {
+          "path": "./icons/light/folders/crystal.svg"
+        },
+        "folder_crystal_open": {
+          "path": "./icons/light/folders/crystalOpen.svg"
+        },
         "folder_cs": {
           "path": "./icons/light/folders/cs.svg"
         },
@@ -11848,6 +11930,12 @@
         },
         "folder_csv_open": {
           "path": "./icons/light/folders/csvOpen.svg"
+        },
+        "folder_d": {
+          "path": "./icons/light/folders/d.svg"
+        },
+        "folder_d_open": {
+          "path": "./icons/light/folders/dOpen.svg"
         },
         "folder_dart": {
           "path": "./icons/light/folders/dart.svg"
@@ -13671,6 +13759,10 @@
           "collapsed": "./icons/soft/folders/cmake.svg",
           "expanded": "./icons/soft/folders/cmakeOpen.svg"
         },
+        "coffeescript": {
+          "collapsed": "./icons/soft/folders/coffeescript.svg",
+          "expanded": "./icons/soft/folders/coffeescriptOpen.svg"
+        },
         "commands": {
           "collapsed": "./icons/soft/folders/commands.svg",
           "expanded": "./icons/soft/folders/commandsOpen.svg"
@@ -13995,6 +14087,10 @@
           "collapsed": "./icons/soft/folders/cpp.svg",
           "expanded": "./icons/soft/folders/cppOpen.svg"
         },
+        "crystal": {
+          "collapsed": "./icons/soft/folders/crystal.svg",
+          "expanded": "./icons/soft/folders/crystalOpen.svg"
+        },
         "cs": {
           "collapsed": "./icons/soft/folders/cs.svg",
           "expanded": "./icons/soft/folders/csOpen.svg"
@@ -14018,6 +14114,10 @@
         "psv": {
           "collapsed": "./icons/soft/folders/csv.svg",
           "expanded": "./icons/soft/folders/csvOpen.svg"
+        },
+        "d": {
+          "collapsed": "./icons/soft/folders/d.svg",
+          "expanded": "./icons/soft/folders/dOpen.svg"
         },
         "dart": {
           "collapsed": "./icons/soft/folders/dart.svg",
@@ -17612,6 +17712,7 @@
         "code-snippets": "vscode",
         "code-workplace": "vscode",
         "code-workspace": "vscode",
+        "coffee": "coffeescript",
         "conf": "config",
         "config": "config",
         "config.cjs": "config",
@@ -17634,6 +17735,7 @@
         "cpp": "cpp",
         "cpt": "image",
         "cql": "database",
+        "cr": "crystal",
         "crt": "license",
         "cs": "cs",
         "csh": "shell",
@@ -17651,6 +17753,7 @@
         "cy.ts": "test-blue",
         "cy.tsx": "test-blue",
         "cypher": "database",
+        "d": "d",
         "d.cts": "typescript-def",
         "d.luau": "luau-def",
         "d.mts": "typescript-def",
@@ -17662,6 +17765,7 @@
         "dds": "image",
         "decorator.ts": "nest-decorator",
         "desktop": "config",
+        "di": "d",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
@@ -17813,6 +17917,7 @@
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
+        "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
         "ltx": "latex",
@@ -18202,6 +18307,9 @@
         "codeowners": {
           "path": "./icons/soft/meta/codeowners.svg"
         },
+        "coffeescript": {
+          "path": "./icons/soft/languages/coffeescript.svg"
+        },
         "commitizen": {
           "path": "./icons/soft/tools/commitizen.svg"
         },
@@ -18217,6 +18325,9 @@
         "cpp-header": {
           "path": "./icons/soft/languages/cpp/header.svg"
         },
+        "crystal": {
+          "path": "./icons/soft/languages/crystal.svg"
+        },
         "cs": {
           "path": "./icons/soft/languages/cs.svg"
         },
@@ -18231,6 +18342,9 @@
         },
         "csv": {
           "path": "./icons/soft/data/csv.svg"
+        },
+        "d": {
+          "path": "./icons/soft/languages/d.svg"
         },
         "dart": {
           "path": "./icons/soft/languages/dart.svg"
@@ -18433,6 +18547,12 @@
         "folder_cmake_open": {
           "path": "./icons/soft/folders/cmakeOpen.svg"
         },
+        "folder_coffeescript": {
+          "path": "./icons/soft/folders/coffeescript.svg"
+        },
+        "folder_coffeescript_open": {
+          "path": "./icons/soft/folders/coffeescriptOpen.svg"
+        },
         "folder_commands": {
           "path": "./icons/soft/folders/commands.svg"
         },
@@ -18487,6 +18607,12 @@
         "folder_cpp_open": {
           "path": "./icons/soft/folders/cppOpen.svg"
         },
+        "folder_crystal": {
+          "path": "./icons/soft/folders/crystal.svg"
+        },
+        "folder_crystal_open": {
+          "path": "./icons/soft/folders/crystalOpen.svg"
+        },
         "folder_cs": {
           "path": "./icons/soft/folders/cs.svg"
         },
@@ -18504,6 +18630,12 @@
         },
         "folder_csv_open": {
           "path": "./icons/soft/folders/csvOpen.svg"
+        },
+        "folder_d": {
+          "path": "./icons/soft/folders/d.svg"
+        },
+        "folder_d_open": {
+          "path": "./icons/soft/folders/dOpen.svg"
         },
         "folder_dart": {
           "path": "./icons/soft/folders/dart.svg"
@@ -20327,6 +20459,10 @@
           "collapsed": "./icons/warm/folders/cmake.svg",
           "expanded": "./icons/warm/folders/cmakeOpen.svg"
         },
+        "coffeescript": {
+          "collapsed": "./icons/warm/folders/coffeescript.svg",
+          "expanded": "./icons/warm/folders/coffeescriptOpen.svg"
+        },
         "commands": {
           "collapsed": "./icons/warm/folders/commands.svg",
           "expanded": "./icons/warm/folders/commandsOpen.svg"
@@ -20651,6 +20787,10 @@
           "collapsed": "./icons/warm/folders/cpp.svg",
           "expanded": "./icons/warm/folders/cppOpen.svg"
         },
+        "crystal": {
+          "collapsed": "./icons/warm/folders/crystal.svg",
+          "expanded": "./icons/warm/folders/crystalOpen.svg"
+        },
         "cs": {
           "collapsed": "./icons/warm/folders/cs.svg",
           "expanded": "./icons/warm/folders/csOpen.svg"
@@ -20674,6 +20814,10 @@
         "psv": {
           "collapsed": "./icons/warm/folders/csv.svg",
           "expanded": "./icons/warm/folders/csvOpen.svg"
+        },
+        "d": {
+          "collapsed": "./icons/warm/folders/d.svg",
+          "expanded": "./icons/warm/folders/dOpen.svg"
         },
         "dart": {
           "collapsed": "./icons/warm/folders/dart.svg",
@@ -24268,6 +24412,7 @@
         "code-snippets": "vscode",
         "code-workplace": "vscode",
         "code-workspace": "vscode",
+        "coffee": "coffeescript",
         "conf": "config",
         "config": "config",
         "config.cjs": "config",
@@ -24290,6 +24435,7 @@
         "cpp": "cpp",
         "cpt": "image",
         "cql": "database",
+        "cr": "crystal",
         "crt": "license",
         "cs": "cs",
         "csh": "shell",
@@ -24307,6 +24453,7 @@
         "cy.ts": "test-blue",
         "cy.tsx": "test-blue",
         "cypher": "database",
+        "d": "d",
         "d.cts": "typescript-def",
         "d.luau": "luau-def",
         "d.mts": "typescript-def",
@@ -24318,6 +24465,7 @@
         "dds": "image",
         "decorator.ts": "nest-decorator",
         "desktop": "config",
+        "di": "d",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
@@ -24469,6 +24617,7 @@
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
+        "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
         "ltx": "latex",
@@ -24858,6 +25007,9 @@
         "codeowners": {
           "path": "./icons/warm/meta/codeowners.svg"
         },
+        "coffeescript": {
+          "path": "./icons/warm/languages/coffeescript.svg"
+        },
         "commitizen": {
           "path": "./icons/warm/tools/commitizen.svg"
         },
@@ -24873,6 +25025,9 @@
         "cpp-header": {
           "path": "./icons/warm/languages/cpp/header.svg"
         },
+        "crystal": {
+          "path": "./icons/warm/languages/crystal.svg"
+        },
         "cs": {
           "path": "./icons/warm/languages/cs.svg"
         },
@@ -24887,6 +25042,9 @@
         },
         "csv": {
           "path": "./icons/warm/data/csv.svg"
+        },
+        "d": {
+          "path": "./icons/warm/languages/d.svg"
         },
         "dart": {
           "path": "./icons/warm/languages/dart.svg"
@@ -25089,6 +25247,12 @@
         "folder_cmake_open": {
           "path": "./icons/warm/folders/cmakeOpen.svg"
         },
+        "folder_coffeescript": {
+          "path": "./icons/warm/folders/coffeescript.svg"
+        },
+        "folder_coffeescript_open": {
+          "path": "./icons/warm/folders/coffeescriptOpen.svg"
+        },
         "folder_commands": {
           "path": "./icons/warm/folders/commands.svg"
         },
@@ -25143,6 +25307,12 @@
         "folder_cpp_open": {
           "path": "./icons/warm/folders/cppOpen.svg"
         },
+        "folder_crystal": {
+          "path": "./icons/warm/folders/crystal.svg"
+        },
+        "folder_crystal_open": {
+          "path": "./icons/warm/folders/crystalOpen.svg"
+        },
         "folder_cs": {
           "path": "./icons/warm/folders/cs.svg"
         },
@@ -25160,6 +25330,12 @@
         },
         "folder_csv_open": {
           "path": "./icons/warm/folders/csvOpen.svg"
+        },
+        "folder_d": {
+          "path": "./icons/warm/folders/d.svg"
+        },
+        "folder_d_open": {
+          "path": "./icons/warm/folders/dOpen.svg"
         },
         "folder_dart": {
           "path": "./icons/warm/folders/dart.svg"
