@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **603 manifest icons** (364 folder keys = 182 closed/open
+current repository: **605 manifest icons** (366 folder keys = 183 closed/open
 pairs + 239 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.15.0.
 
@@ -81,6 +81,7 @@ Do not re-add; these are already implemented and pushed.
 - **LPM (2026-12-21):** `tools/lpm.svg` uses the official Ember flame + open-crate mark from `emberpm.dev` — current branding of the Luau package manager formerly LPM/luaupm — traced from `ember.png` (flame + left/right crate panels; spark diamonds dropped), fitted 14.5px, mapped to new palette tokens `ember` (`#F23C1B`) + `emberDeep` (`#CC210D`) for the right crate panel; `lpm.lock` moved off the generic `package-lock` icon and `lpm.toml` off `package-config` so LPM files have their own icon; dedicated `folder_lpm` / `folder_lpm_open` pair on grayFolder bodies reuses the same glyph (8.6px tall, 0.9px mask halo) and maps folder names `.lpm` (removed from `config`) and `.ember`. Replaces the 2026-12-19 lpm.dev green box (wrong unrelated lpm.dev registry). Preview-gated 2026-12-21.
 - **Fresh/GraphQL refinement + Stylus (2026-12-21):** `fresh.svg` and `folder_fresh*` restored to the original `thesvg-color:fresh` 5-path lemon artwork, restyled in Charmed palette (`yellow` rind, `yellowFolder` pulp, `peach` pith/highlight) with same-colour round stroke-width 6 in the 256-grid (~0.34px effective file, ~0.19px folder) to round joins and deepen contrast (F4 ellipse redraw reverted per maintainer); `graphql.svg` replaced with the exact official hexagraph (Simple Icons CC0, single filled path in `magenta`), folder pairs updated to match; new `stylus.svg` (Material S-swoosh in `green`, `stylus` languageId + `.styl`) shipped from the §2 removed subset; `folder_centos*` simplified to the purple snowflake glyph only (background circle removed, refitted 8.6px tall). Preview-gated 2026-12-21.
 - **Examples + Moonwave folders restored (2026-12-21):** re-added modern Charmed mask-cut folder pairs from §2 — `folder_examples` / `folder_examples_open` on orangeFolder bodies with MDI lightbulb glyph in orangeFolderAlt (folder names `examples`, `example`; lightbulb switched in per maintainer review) and `folder_moonwave` / `folder_moonwave_open` on tealFolder bodies with existing `tools/moonwave.svg` wave-M glyph in tealFolderAlt (folder name `.moonwave` only). Preview-gated 2026-12-21.
+- **Exercism folder (2026-12-21, #118):** `folder_exercism` / `folder_exercism_open` on purpleFolder bodies with official curly-brace face glyph (Simple Icons CC0) in `purpleFolderAlt`; exact folder name `exercism` only. Preview-gated 2026-12-21.
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`

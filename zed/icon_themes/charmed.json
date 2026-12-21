@@ -959,6 +959,10 @@
           "collapsed": "./icons/base/folders/examples.svg",
           "expanded": "./icons/base/folders/examplesOpen.svg"
         },
+        "exercism": {
+          "collapsed": "./icons/base/folders/exercism.svg",
+          "expanded": "./icons/base/folders/exercismOpen.svg"
+        },
         "fedora": {
           "collapsed": "./icons/base/folders/fedora.svg",
           "expanded": "./icons/base/folders/fedoraOpen.svg"
@@ -5229,6 +5233,12 @@
         "folder_examples_open": {
           "path": "./icons/base/folders/examplesOpen.svg"
         },
+        "folder_exercism": {
+          "path": "./icons/base/folders/exercism.svg"
+        },
+        "folder_exercism_open": {
+          "path": "./icons/base/folders/exercismOpen.svg"
+        },
         "folder_fedora": {
           "path": "./icons/base/folders/fedora.svg"
         },
@@ -7530,6 +7540,10 @@
         "example": {
           "collapsed": "./icons/light/folders/examples.svg",
           "expanded": "./icons/light/folders/examplesOpen.svg"
+        },
+        "exercism": {
+          "collapsed": "./icons/light/folders/exercism.svg",
+          "expanded": "./icons/light/folders/exercismOpen.svg"
         },
         "fedora": {
           "collapsed": "./icons/light/folders/fedora.svg",
@@ -11801,6 +11815,12 @@
         "folder_examples_open": {
           "path": "./icons/light/folders/examplesOpen.svg"
         },
+        "folder_exercism": {
+          "path": "./icons/light/folders/exercism.svg"
+        },
+        "folder_exercism_open": {
+          "path": "./icons/light/folders/exercismOpen.svg"
+        },
         "folder_fedora": {
           "path": "./icons/light/folders/fedora.svg"
         },
@@ -14102,6 +14122,10 @@
         "example": {
           "collapsed": "./icons/soft/folders/examples.svg",
           "expanded": "./icons/soft/folders/examplesOpen.svg"
+        },
+        "exercism": {
+          "collapsed": "./icons/soft/folders/exercism.svg",
+          "expanded": "./icons/soft/folders/exercismOpen.svg"
         },
         "fedora": {
           "collapsed": "./icons/soft/folders/fedora.svg",
@@ -18373,6 +18397,12 @@
         "folder_examples_open": {
           "path": "./icons/soft/folders/examplesOpen.svg"
         },
+        "folder_exercism": {
+          "path": "./icons/soft/folders/exercism.svg"
+        },
+        "folder_exercism_open": {
+          "path": "./icons/soft/folders/exercismOpen.svg"
+        },
         "folder_fedora": {
           "path": "./icons/soft/folders/fedora.svg"
         },
@@ -20674,6 +20704,10 @@
         "example": {
           "collapsed": "./icons/warm/folders/examples.svg",
           "expanded": "./icons/warm/folders/examplesOpen.svg"
+        },
+        "exercism": {
+          "collapsed": "./icons/warm/folders/exercism.svg",
+          "expanded": "./icons/warm/folders/exercismOpen.svg"
         },
         "fedora": {
           "collapsed": "./icons/warm/folders/fedora.svg",
@@ -24944,6 +24978,12 @@
         },
         "folder_examples_open": {
           "path": "./icons/warm/folders/examplesOpen.svg"
+        },
+        "folder_exercism": {
+          "path": "./icons/warm/folders/exercism.svg"
+        },
+        "folder_exercism_open": {
+          "path": "./icons/warm/folders/exercismOpen.svg"
         },
         "folder_fedora": {
           "path": "./icons/warm/folders/fedora.svg"

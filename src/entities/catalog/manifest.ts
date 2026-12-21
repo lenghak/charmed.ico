@@ -239,6 +239,8 @@ export const iconManifest: Record<string, string> = {
   folder_event_open: "folders/eventOpen.svg",
   folder_examples: "folders/examples.svg",
   folder_examples_open: "folders/examplesOpen.svg",
+  folder_exercism: "folders/exercism.svg",
+  folder_exercism_open: "folders/exercismOpen.svg",
   folder_fedora: "folders/fedora.svg",
   folder_fedora_open: "folders/fedoraOpen.svg",
   folder_fonts: "folders/fonts.svg",
