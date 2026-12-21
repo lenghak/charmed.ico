@@ -155,6 +155,7 @@ export const folderIcons: FolderIcons = {
   editorconfig: ["editorconfig"],
   effects: ["effects", "vfx", "particles"],
   elementary: ["elementary", "elementaryos", "elementary-os"],
+  elixir: ["elixir"],
   ember: ["ember"],
   endeavouros: ["endeavouros", "endeavour-os", "endeavour"],
   error: ["error", "errors", "exception", "exceptions", "issue", "issues"],

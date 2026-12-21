@@ -674,6 +674,10 @@ export const fileIcons: FileIcons = {
     languages: ["editorconfig"],
     names: [".editorconfig"],
   },
+  elixir: {
+    languages: ["elixir"],
+    extensions: ["ex", "exs", "eex", "heex", "leex", "livemd"],
+  },
   env: {
     extensions: ["env", "envrc"],
     names: [

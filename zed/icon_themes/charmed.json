@@ -915,6 +915,10 @@
           "collapsed": "./icons/base/folders/elementary.svg",
           "expanded": "./icons/base/folders/elementaryOpen.svg"
         },
+        "elixir": {
+          "collapsed": "./icons/base/folders/elixir.svg",
+          "expanded": "./icons/base/folders/elixirOpen.svg"
+        },
         "ember": {
           "collapsed": "./icons/base/folders/ember.svg",
           "expanded": "./icons/base/folders/emberOpen.svg"
@@ -4360,6 +4364,7 @@
         "e2e-spec.ts": "test-blue",
         "ear": "java",
         "edn": "clojure",
+        "eex": "elixir",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
         "env": "env",
@@ -4368,9 +4373,11 @@
         "eps": "image",
         "erb": "ruby",
         "esx": "javascript",
+        "ex": "elixir",
         "exception.ts": "nest-exception",
         "exe": "binary",
         "exr": "image",
+        "exs": "elixir",
         "f": "fortran-fixed",
         "f03": "fortran",
         "f08": "fortran",
@@ -4429,6 +4436,7 @@
         "h++": "cpp-header",
         "h.luau": "luau-def",
         "hcl": "hcl",
+        "heex": "elixir",
         "heic": "image",
         "heif": "image",
         "hh": "cpp-header",
@@ -4480,10 +4488,12 @@
         "kt": "kotlin",
         "kts": "kotlin",
         "ldif": "database",
+        "leex": "elixir",
         "less": "css",
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
+        "livemd": "elixir",
         "lock": "lock",
         "ltx": "latex",
         "lua": "lua",
@@ -4918,6 +4928,9 @@
         "editorconfig": {
           "path": "./icons/base/tools/editorconfig.svg"
         },
+        "elixir": {
+          "path": "./icons/base/languages/elixir.svg"
+        },
         "ember": {
           "path": "./icons/base/frameworks/ember.svg"
         },
@@ -5238,6 +5251,12 @@
         },
         "folder_elementary_open": {
           "path": "./icons/base/folders/elementaryOpen.svg"
+        },
+        "folder_elixir": {
+          "path": "./icons/base/folders/elixir.svg"
+        },
+        "folder_elixir_open": {
+          "path": "./icons/base/folders/elixirOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/base/folders/ember.svg"
@@ -7532,6 +7551,10 @@
         "elementary-os": {
           "collapsed": "./icons/light/folders/elementary.svg",
           "expanded": "./icons/light/folders/elementaryOpen.svg"
+        },
+        "elixir": {
+          "collapsed": "./icons/light/folders/elixir.svg",
+          "expanded": "./icons/light/folders/elixirOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/light/folders/ember.svg",
@@ -10978,6 +11001,7 @@
         "e2e-spec.ts": "test-blue",
         "ear": "java",
         "edn": "clojure",
+        "eex": "elixir",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
         "env": "env",
@@ -10986,9 +11010,11 @@
         "eps": "image",
         "erb": "ruby",
         "esx": "javascript",
+        "ex": "elixir",
         "exception.ts": "nest-exception",
         "exe": "binary",
         "exr": "image",
+        "exs": "elixir",
         "f": "fortran-fixed",
         "f03": "fortran",
         "f08": "fortran",
@@ -11047,6 +11073,7 @@
         "h++": "cpp-header",
         "h.luau": "luau-def",
         "hcl": "hcl",
+        "heex": "elixir",
         "heic": "image",
         "heif": "image",
         "hh": "cpp-header",
@@ -11098,10 +11125,12 @@
         "kt": "kotlin",
         "kts": "kotlin",
         "ldif": "database",
+        "leex": "elixir",
         "less": "css",
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
+        "livemd": "elixir",
         "lock": "lock",
         "ltx": "latex",
         "lua": "lua",
@@ -11536,6 +11565,9 @@
         "editorconfig": {
           "path": "./icons/light/tools/editorconfig.svg"
         },
+        "elixir": {
+          "path": "./icons/light/languages/elixir.svg"
+        },
         "ember": {
           "path": "./icons/light/frameworks/ember.svg"
         },
@@ -11856,6 +11888,12 @@
         },
         "folder_elementary_open": {
           "path": "./icons/light/folders/elementaryOpen.svg"
+        },
+        "folder_elixir": {
+          "path": "./icons/light/folders/elixir.svg"
+        },
+        "folder_elixir_open": {
+          "path": "./icons/light/folders/elixirOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/light/folders/ember.svg"
@@ -14150,6 +14188,10 @@
         "elementary-os": {
           "collapsed": "./icons/soft/folders/elementary.svg",
           "expanded": "./icons/soft/folders/elementaryOpen.svg"
+        },
+        "elixir": {
+          "collapsed": "./icons/soft/folders/elixir.svg",
+          "expanded": "./icons/soft/folders/elixirOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/soft/folders/ember.svg",
@@ -17596,6 +17638,7 @@
         "e2e-spec.ts": "test-blue",
         "ear": "java",
         "edn": "clojure",
+        "eex": "elixir",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
         "env": "env",
@@ -17604,9 +17647,11 @@
         "eps": "image",
         "erb": "ruby",
         "esx": "javascript",
+        "ex": "elixir",
         "exception.ts": "nest-exception",
         "exe": "binary",
         "exr": "image",
+        "exs": "elixir",
         "f": "fortran-fixed",
         "f03": "fortran",
         "f08": "fortran",
@@ -17665,6 +17710,7 @@
         "h++": "cpp-header",
         "h.luau": "luau-def",
         "hcl": "hcl",
+        "heex": "elixir",
         "heic": "image",
         "heif": "image",
         "hh": "cpp-header",
@@ -17716,10 +17762,12 @@
         "kt": "kotlin",
         "kts": "kotlin",
         "ldif": "database",
+        "leex": "elixir",
         "less": "css",
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
+        "livemd": "elixir",
         "lock": "lock",
         "ltx": "latex",
         "lua": "lua",
@@ -18154,6 +18202,9 @@
         "editorconfig": {
           "path": "./icons/soft/tools/editorconfig.svg"
         },
+        "elixir": {
+          "path": "./icons/soft/languages/elixir.svg"
+        },
         "ember": {
           "path": "./icons/soft/frameworks/ember.svg"
         },
@@ -18474,6 +18525,12 @@
         },
         "folder_elementary_open": {
           "path": "./icons/soft/folders/elementaryOpen.svg"
+        },
+        "folder_elixir": {
+          "path": "./icons/soft/folders/elixir.svg"
+        },
+        "folder_elixir_open": {
+          "path": "./icons/soft/folders/elixirOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/soft/folders/ember.svg"
@@ -20768,6 +20825,10 @@
         "elementary-os": {
           "collapsed": "./icons/warm/folders/elementary.svg",
           "expanded": "./icons/warm/folders/elementaryOpen.svg"
+        },
+        "elixir": {
+          "collapsed": "./icons/warm/folders/elixir.svg",
+          "expanded": "./icons/warm/folders/elixirOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/warm/folders/ember.svg",
@@ -24214,6 +24275,7 @@
         "e2e-spec.ts": "test-blue",
         "ear": "java",
         "edn": "clojure",
+        "eex": "elixir",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
         "env": "env",
@@ -24222,9 +24284,11 @@
         "eps": "image",
         "erb": "ruby",
         "esx": "javascript",
+        "ex": "elixir",
         "exception.ts": "nest-exception",
         "exe": "binary",
         "exr": "image",
+        "exs": "elixir",
         "f": "fortran-fixed",
         "f03": "fortran",
         "f08": "fortran",
@@ -24283,6 +24347,7 @@
         "h++": "cpp-header",
         "h.luau": "luau-def",
         "hcl": "hcl",
+        "heex": "elixir",
         "heic": "image",
         "heif": "image",
         "hh": "cpp-header",
@@ -24334,10 +24399,12 @@
         "kt": "kotlin",
         "kts": "kotlin",
         "ldif": "database",
+        "leex": "elixir",
         "less": "css",
         "lib": "binary",
         "liquid": "liquid",
         "listener.ts": "nest-listener",
+        "livemd": "elixir",
         "lock": "lock",
         "ltx": "latex",
         "lua": "lua",
@@ -24772,6 +24839,9 @@
         "editorconfig": {
           "path": "./icons/warm/tools/editorconfig.svg"
         },
+        "elixir": {
+          "path": "./icons/warm/languages/elixir.svg"
+        },
         "ember": {
           "path": "./icons/warm/frameworks/ember.svg"
         },
@@ -25092,6 +25162,12 @@
         },
         "folder_elementary_open": {
           "path": "./icons/warm/folders/elementaryOpen.svg"
+        },
+        "folder_elixir": {
+          "path": "./icons/warm/folders/elixir.svg"
+        },
+        "folder_elixir_open": {
+          "path": "./icons/warm/folders/elixirOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/warm/folders/ember.svg"
