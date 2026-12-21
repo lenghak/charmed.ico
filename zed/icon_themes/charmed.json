@@ -1951,6 +1951,10 @@
           "collapsed": "./icons/base/folders/prisma.svg",
           "expanded": "./icons/base/folders/prismaOpen.svg"
         },
+        "prolog": {
+          "collapsed": "./icons/base/folders/prolog.svg",
+          "expanded": "./icons/base/folders/prologOpen.svg"
+        },
         "proto": {
           "collapsed": "./icons/base/folders/proto.svg",
           "expanded": "./icons/base/folders/protoOpen.svg"
@@ -2051,6 +2055,10 @@
           "collapsed": "./icons/base/folders/renovate.svg",
           "expanded": "./icons/base/folders/renovateOpen.svg"
         },
+        "rescript": {
+          "collapsed": "./icons/base/folders/rescript.svg",
+          "expanded": "./icons/base/folders/rescriptOpen.svg"
+        },
         "roblox": {
           "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
@@ -2122,6 +2130,10 @@
         "scala": {
           "collapsed": "./icons/base/folders/scala.svg",
           "expanded": "./icons/base/folders/scalaOpen.svg"
+        },
+        "scheme": {
+          "collapsed": "./icons/base/folders/scheme.svg",
+          "expanded": "./icons/base/folders/schemeOpen.svg"
         },
         "script": {
           "collapsed": "./icons/base/folders/script.svg",
@@ -4679,9 +4691,11 @@
         "ppm": "image",
         "prefs": "config",
         "prisma": "prisma",
+        "pro": "prolog",
         "processor.ts": "nest-processor",
         "project": "xml",
         "project.json": "roblox-config",
+        "prolog": "prolog",
         "prop": "config",
         "properties": "properties",
         "props": "config",
@@ -4726,6 +4740,8 @@
         "red": "red",
         "reds": "red",
         "repository.ts": "nest-repository",
+        "res": "rescript",
+        "resi": "rescript",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
         "rkt": "racket",
@@ -4746,16 +4762,19 @@
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
+        "scm": "scheme",
         "scrbl": "racket",
         "scss": "scss",
         "serializer.ts": "nest-serializer",
         "service.ts": "nest-service",
         "settings": "config",
         "sh": "shell",
+        "sld": "scheme",
         "sln": "visual-studio",
         "sln.dotsettings": "config",
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
+        "sls": "scheme",
         "so": "binary",
         "spec": "package-config",
         "spec-d.ts": "test-blue",
@@ -4767,9 +4786,11 @@
         "spec.mts": "test-blue",
         "spec.ts": "test-blue",
         "spec.tsx": "test-blue",
+        "sps": "scheme",
         "sql": "database",
         "sqlite": "database",
         "sqlite3": "database",
+        "ss": "scheme",
         "sss": "pcss",
         "stories.js": "storybook",
         "stories.jsx": "storybook",
@@ -4888,6 +4909,7 @@
         "xslt": "xml",
         "xz": "zip",
         "yaml": "yaml",
+        "yap": "prolog",
         "yml": "yaml",
         "yrl": "erlang",
         "yuv": "video",
@@ -5881,6 +5903,12 @@
         "folder_prisma_open": {
           "path": "./icons/base/folders/prismaOpen.svg"
         },
+        "folder_prolog": {
+          "path": "./icons/base/folders/prolog.svg"
+        },
+        "folder_prolog_open": {
+          "path": "./icons/base/folders/prologOpen.svg"
+        },
         "folder_proto": {
           "path": "./icons/base/folders/proto.svg"
         },
@@ -5959,6 +5987,12 @@
         "folder_renovate_open": {
           "path": "./icons/base/folders/renovateOpen.svg"
         },
+        "folder_rescript": {
+          "path": "./icons/base/folders/rescript.svg"
+        },
+        "folder_rescript_open": {
+          "path": "./icons/base/folders/rescriptOpen.svg"
+        },
         "folder_roblox": {
           "path": "./icons/base/folders/roblox.svg"
         },
@@ -6000,6 +6034,12 @@
         },
         "folder_scala_open": {
           "path": "./icons/base/folders/scalaOpen.svg"
+        },
+        "folder_scheme": {
+          "path": "./icons/base/folders/scheme.svg"
+        },
+        "folder_scheme_open": {
+          "path": "./icons/base/folders/schemeOpen.svg"
         },
         "folder_script": {
           "path": "./icons/base/folders/script.svg"
@@ -6556,6 +6596,9 @@
         "prisma": {
           "path": "./icons/base/tools/prisma.svg"
         },
+        "prolog": {
+          "path": "./icons/base/languages/prolog.svg"
+        },
         "prometheus": {
           "path": "./icons/base/tools/prometheus.svg"
         },
@@ -6594,6 +6637,9 @@
         },
         "renovate": {
           "path": "./icons/base/tools/renovate.svg"
+        },
+        "rescript": {
+          "path": "./icons/base/languages/rescript.svg"
         },
         "roblox": {
           "path": "./icons/base/platforms/roblox/roblox.svg"
@@ -6642,6 +6688,9 @@
         },
         "scala": {
           "path": "./icons/base/languages/scala.svg"
+        },
+        "scheme": {
+          "path": "./icons/base/languages/scheme.svg"
         },
         "scss": {
           "path": "./icons/base/languages/scss.svg"
@@ -8794,6 +8843,10 @@
           "collapsed": "./icons/light/folders/prisma.svg",
           "expanded": "./icons/light/folders/prismaOpen.svg"
         },
+        "prolog": {
+          "collapsed": "./icons/light/folders/prolog.svg",
+          "expanded": "./icons/light/folders/prologOpen.svg"
+        },
         "proto": {
           "collapsed": "./icons/light/folders/proto.svg",
           "expanded": "./icons/light/folders/protoOpen.svg"
@@ -8894,6 +8947,10 @@
           "collapsed": "./icons/light/folders/renovate.svg",
           "expanded": "./icons/light/folders/renovateOpen.svg"
         },
+        "rescript": {
+          "collapsed": "./icons/light/folders/rescript.svg",
+          "expanded": "./icons/light/folders/rescriptOpen.svg"
+        },
         "roblox": {
           "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
@@ -8965,6 +9022,10 @@
         "scala": {
           "collapsed": "./icons/light/folders/scala.svg",
           "expanded": "./icons/light/folders/scalaOpen.svg"
+        },
+        "scheme": {
+          "collapsed": "./icons/light/folders/scheme.svg",
+          "expanded": "./icons/light/folders/schemeOpen.svg"
         },
         "script": {
           "collapsed": "./icons/light/folders/script.svg",
@@ -11522,9 +11583,11 @@
         "ppm": "image",
         "prefs": "config",
         "prisma": "prisma",
+        "pro": "prolog",
         "processor.ts": "nest-processor",
         "project": "xml",
         "project.json": "roblox-config",
+        "prolog": "prolog",
         "prop": "config",
         "properties": "properties",
         "props": "config",
@@ -11569,6 +11632,8 @@
         "red": "red",
         "reds": "red",
         "repository.ts": "nest-repository",
+        "res": "rescript",
+        "resi": "rescript",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
         "rkt": "racket",
@@ -11589,16 +11654,19 @@
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
+        "scm": "scheme",
         "scrbl": "racket",
         "scss": "scss",
         "serializer.ts": "nest-serializer",
         "service.ts": "nest-service",
         "settings": "config",
         "sh": "shell",
+        "sld": "scheme",
         "sln": "visual-studio",
         "sln.dotsettings": "config",
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
+        "sls": "scheme",
         "so": "binary",
         "spec": "package-config",
         "spec-d.ts": "test-blue",
@@ -11610,9 +11678,11 @@
         "spec.mts": "test-blue",
         "spec.ts": "test-blue",
         "spec.tsx": "test-blue",
+        "sps": "scheme",
         "sql": "database",
         "sqlite": "database",
         "sqlite3": "database",
+        "ss": "scheme",
         "sss": "pcss",
         "stories.js": "storybook",
         "stories.jsx": "storybook",
@@ -11731,6 +11801,7 @@
         "xslt": "xml",
         "xz": "zip",
         "yaml": "yaml",
+        "yap": "prolog",
         "yml": "yaml",
         "yrl": "erlang",
         "yuv": "video",
@@ -12724,6 +12795,12 @@
         "folder_prisma_open": {
           "path": "./icons/light/folders/prismaOpen.svg"
         },
+        "folder_prolog": {
+          "path": "./icons/light/folders/prolog.svg"
+        },
+        "folder_prolog_open": {
+          "path": "./icons/light/folders/prologOpen.svg"
+        },
         "folder_proto": {
           "path": "./icons/light/folders/proto.svg"
         },
@@ -12802,6 +12879,12 @@
         "folder_renovate_open": {
           "path": "./icons/light/folders/renovateOpen.svg"
         },
+        "folder_rescript": {
+          "path": "./icons/light/folders/rescript.svg"
+        },
+        "folder_rescript_open": {
+          "path": "./icons/light/folders/rescriptOpen.svg"
+        },
         "folder_roblox": {
           "path": "./icons/light/folders/roblox.svg"
         },
@@ -12843,6 +12926,12 @@
         },
         "folder_scala_open": {
           "path": "./icons/light/folders/scalaOpen.svg"
+        },
+        "folder_scheme": {
+          "path": "./icons/light/folders/scheme.svg"
+        },
+        "folder_scheme_open": {
+          "path": "./icons/light/folders/schemeOpen.svg"
         },
         "folder_script": {
           "path": "./icons/light/folders/script.svg"
@@ -13399,6 +13488,9 @@
         "prisma": {
           "path": "./icons/light/tools/prisma.svg"
         },
+        "prolog": {
+          "path": "./icons/light/languages/prolog.svg"
+        },
         "prometheus": {
           "path": "./icons/light/tools/prometheus.svg"
         },
@@ -13437,6 +13529,9 @@
         },
         "renovate": {
           "path": "./icons/light/tools/renovate.svg"
+        },
+        "rescript": {
+          "path": "./icons/light/languages/rescript.svg"
         },
         "roblox": {
           "path": "./icons/light/platforms/roblox/roblox.svg"
@@ -13485,6 +13580,9 @@
         },
         "scala": {
           "path": "./icons/light/languages/scala.svg"
+        },
+        "scheme": {
+          "path": "./icons/light/languages/scheme.svg"
         },
         "scss": {
           "path": "./icons/light/languages/scss.svg"
@@ -15637,6 +15735,10 @@
           "collapsed": "./icons/soft/folders/prisma.svg",
           "expanded": "./icons/soft/folders/prismaOpen.svg"
         },
+        "prolog": {
+          "collapsed": "./icons/soft/folders/prolog.svg",
+          "expanded": "./icons/soft/folders/prologOpen.svg"
+        },
         "proto": {
           "collapsed": "./icons/soft/folders/proto.svg",
           "expanded": "./icons/soft/folders/protoOpen.svg"
@@ -15737,6 +15839,10 @@
           "collapsed": "./icons/soft/folders/renovate.svg",
           "expanded": "./icons/soft/folders/renovateOpen.svg"
         },
+        "rescript": {
+          "collapsed": "./icons/soft/folders/rescript.svg",
+          "expanded": "./icons/soft/folders/rescriptOpen.svg"
+        },
         "roblox": {
           "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
@@ -15808,6 +15914,10 @@
         "scala": {
           "collapsed": "./icons/soft/folders/scala.svg",
           "expanded": "./icons/soft/folders/scalaOpen.svg"
+        },
+        "scheme": {
+          "collapsed": "./icons/soft/folders/scheme.svg",
+          "expanded": "./icons/soft/folders/schemeOpen.svg"
         },
         "script": {
           "collapsed": "./icons/soft/folders/script.svg",
@@ -18365,9 +18475,11 @@
         "ppm": "image",
         "prefs": "config",
         "prisma": "prisma",
+        "pro": "prolog",
         "processor.ts": "nest-processor",
         "project": "xml",
         "project.json": "roblox-config",
+        "prolog": "prolog",
         "prop": "config",
         "properties": "properties",
         "props": "config",
@@ -18412,6 +18524,8 @@
         "red": "red",
         "reds": "red",
         "repository.ts": "nest-repository",
+        "res": "rescript",
+        "resi": "rescript",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
         "rkt": "racket",
@@ -18432,16 +18546,19 @@
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
+        "scm": "scheme",
         "scrbl": "racket",
         "scss": "scss",
         "serializer.ts": "nest-serializer",
         "service.ts": "nest-service",
         "settings": "config",
         "sh": "shell",
+        "sld": "scheme",
         "sln": "visual-studio",
         "sln.dotsettings": "config",
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
+        "sls": "scheme",
         "so": "binary",
         "spec": "package-config",
         "spec-d.ts": "test-blue",
@@ -18453,9 +18570,11 @@
         "spec.mts": "test-blue",
         "spec.ts": "test-blue",
         "spec.tsx": "test-blue",
+        "sps": "scheme",
         "sql": "database",
         "sqlite": "database",
         "sqlite3": "database",
+        "ss": "scheme",
         "sss": "pcss",
         "stories.js": "storybook",
         "stories.jsx": "storybook",
@@ -18574,6 +18693,7 @@
         "xslt": "xml",
         "xz": "zip",
         "yaml": "yaml",
+        "yap": "prolog",
         "yml": "yaml",
         "yrl": "erlang",
         "yuv": "video",
@@ -19567,6 +19687,12 @@
         "folder_prisma_open": {
           "path": "./icons/soft/folders/prismaOpen.svg"
         },
+        "folder_prolog": {
+          "path": "./icons/soft/folders/prolog.svg"
+        },
+        "folder_prolog_open": {
+          "path": "./icons/soft/folders/prologOpen.svg"
+        },
         "folder_proto": {
           "path": "./icons/soft/folders/proto.svg"
         },
@@ -19645,6 +19771,12 @@
         "folder_renovate_open": {
           "path": "./icons/soft/folders/renovateOpen.svg"
         },
+        "folder_rescript": {
+          "path": "./icons/soft/folders/rescript.svg"
+        },
+        "folder_rescript_open": {
+          "path": "./icons/soft/folders/rescriptOpen.svg"
+        },
         "folder_roblox": {
           "path": "./icons/soft/folders/roblox.svg"
         },
@@ -19686,6 +19818,12 @@
         },
         "folder_scala_open": {
           "path": "./icons/soft/folders/scalaOpen.svg"
+        },
+        "folder_scheme": {
+          "path": "./icons/soft/folders/scheme.svg"
+        },
+        "folder_scheme_open": {
+          "path": "./icons/soft/folders/schemeOpen.svg"
         },
         "folder_script": {
           "path": "./icons/soft/folders/script.svg"
@@ -20242,6 +20380,9 @@
         "prisma": {
           "path": "./icons/soft/tools/prisma.svg"
         },
+        "prolog": {
+          "path": "./icons/soft/languages/prolog.svg"
+        },
         "prometheus": {
           "path": "./icons/soft/tools/prometheus.svg"
         },
@@ -20280,6 +20421,9 @@
         },
         "renovate": {
           "path": "./icons/soft/tools/renovate.svg"
+        },
+        "rescript": {
+          "path": "./icons/soft/languages/rescript.svg"
         },
         "roblox": {
           "path": "./icons/soft/platforms/roblox/roblox.svg"
@@ -20328,6 +20472,9 @@
         },
         "scala": {
           "path": "./icons/soft/languages/scala.svg"
+        },
+        "scheme": {
+          "path": "./icons/soft/languages/scheme.svg"
         },
         "scss": {
           "path": "./icons/soft/languages/scss.svg"
@@ -22480,6 +22627,10 @@
           "collapsed": "./icons/warm/folders/prisma.svg",
           "expanded": "./icons/warm/folders/prismaOpen.svg"
         },
+        "prolog": {
+          "collapsed": "./icons/warm/folders/prolog.svg",
+          "expanded": "./icons/warm/folders/prologOpen.svg"
+        },
         "proto": {
           "collapsed": "./icons/warm/folders/proto.svg",
           "expanded": "./icons/warm/folders/protoOpen.svg"
@@ -22580,6 +22731,10 @@
           "collapsed": "./icons/warm/folders/renovate.svg",
           "expanded": "./icons/warm/folders/renovateOpen.svg"
         },
+        "rescript": {
+          "collapsed": "./icons/warm/folders/rescript.svg",
+          "expanded": "./icons/warm/folders/rescriptOpen.svg"
+        },
         "roblox": {
           "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
@@ -22651,6 +22806,10 @@
         "scala": {
           "collapsed": "./icons/warm/folders/scala.svg",
           "expanded": "./icons/warm/folders/scalaOpen.svg"
+        },
+        "scheme": {
+          "collapsed": "./icons/warm/folders/scheme.svg",
+          "expanded": "./icons/warm/folders/schemeOpen.svg"
         },
         "script": {
           "collapsed": "./icons/warm/folders/script.svg",
@@ -25208,9 +25367,11 @@
         "ppm": "image",
         "prefs": "config",
         "prisma": "prisma",
+        "pro": "prolog",
         "processor.ts": "nest-processor",
         "project": "xml",
         "project.json": "roblox-config",
+        "prolog": "prolog",
         "prop": "config",
         "properties": "properties",
         "props": "config",
@@ -25255,6 +25416,8 @@
         "red": "red",
         "reds": "red",
         "repository.ts": "nest-repository",
+        "res": "rescript",
+        "resi": "rescript",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
         "rkt": "racket",
@@ -25275,16 +25438,19 @@
         "sc": "scala",
         "scala": "scala",
         "scheduler.ts": "nest-scheduler",
+        "scm": "scheme",
         "scrbl": "racket",
         "scss": "scss",
         "serializer.ts": "nest-serializer",
         "service.ts": "nest-service",
         "settings": "config",
         "sh": "shell",
+        "sld": "scheme",
         "sln": "visual-studio",
         "sln.dotsettings": "config",
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
+        "sls": "scheme",
         "so": "binary",
         "spec": "package-config",
         "spec-d.ts": "test-blue",
@@ -25296,9 +25462,11 @@
         "spec.mts": "test-blue",
         "spec.ts": "test-blue",
         "spec.tsx": "test-blue",
+        "sps": "scheme",
         "sql": "database",
         "sqlite": "database",
         "sqlite3": "database",
+        "ss": "scheme",
         "sss": "pcss",
         "stories.js": "storybook",
         "stories.jsx": "storybook",
@@ -25417,6 +25585,7 @@
         "xslt": "xml",
         "xz": "zip",
         "yaml": "yaml",
+        "yap": "prolog",
         "yml": "yaml",
         "yrl": "erlang",
         "yuv": "video",
@@ -26410,6 +26579,12 @@
         "folder_prisma_open": {
           "path": "./icons/warm/folders/prismaOpen.svg"
         },
+        "folder_prolog": {
+          "path": "./icons/warm/folders/prolog.svg"
+        },
+        "folder_prolog_open": {
+          "path": "./icons/warm/folders/prologOpen.svg"
+        },
         "folder_proto": {
           "path": "./icons/warm/folders/proto.svg"
         },
@@ -26488,6 +26663,12 @@
         "folder_renovate_open": {
           "path": "./icons/warm/folders/renovateOpen.svg"
         },
+        "folder_rescript": {
+          "path": "./icons/warm/folders/rescript.svg"
+        },
+        "folder_rescript_open": {
+          "path": "./icons/warm/folders/rescriptOpen.svg"
+        },
         "folder_roblox": {
           "path": "./icons/warm/folders/roblox.svg"
         },
@@ -26529,6 +26710,12 @@
         },
         "folder_scala_open": {
           "path": "./icons/warm/folders/scalaOpen.svg"
+        },
+        "folder_scheme": {
+          "path": "./icons/warm/folders/scheme.svg"
+        },
+        "folder_scheme_open": {
+          "path": "./icons/warm/folders/schemeOpen.svg"
         },
         "folder_script": {
           "path": "./icons/warm/folders/script.svg"
@@ -27085,6 +27272,9 @@
         "prisma": {
           "path": "./icons/warm/tools/prisma.svg"
         },
+        "prolog": {
+          "path": "./icons/warm/languages/prolog.svg"
+        },
         "prometheus": {
           "path": "./icons/warm/tools/prometheus.svg"
         },
@@ -27123,6 +27313,9 @@
         },
         "renovate": {
           "path": "./icons/warm/tools/renovate.svg"
+        },
+        "rescript": {
+          "path": "./icons/warm/languages/rescript.svg"
         },
         "roblox": {
           "path": "./icons/warm/platforms/roblox/roblox.svg"
@@ -27171,6 +27364,9 @@
         },
         "scala": {
           "path": "./icons/warm/languages/scala.svg"
+        },
+        "scheme": {
+          "path": "./icons/warm/languages/scheme.svg"
         },
         "scss": {
           "path": "./icons/warm/languages/scss.svg"

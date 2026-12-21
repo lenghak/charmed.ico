@@ -1274,6 +1274,10 @@ export const fileIcons: FileIcons = {
     extensions: ["prisma"],
     names: ["schema.prisma", "prisma.config.ts"],
   },
+  prolog: {
+    languages: ["prolog"],
+    extensions: ["prolog", "pro", "yap"],
+  },
   prometheus: {
     names: ["prometheus.yml", "prometheus.yaml"],
   },
@@ -1331,6 +1335,10 @@ export const fileIcons: FileIcons = {
       "renovate.config.cjs",
     ],
   },
+  rescript: {
+    languages: ["rescript"],
+    extensions: ["res", "resi"],
+  },
   roblox: {
     extensions: ["rbxl", "rbxlx"],
   },
@@ -1350,6 +1358,10 @@ export const fileIcons: FileIcons = {
   scala: {
     languages: ["scala"],
     extensions: ["scala", "sc"],
+  },
+  scheme: {
+    languages: ["scheme"],
+    extensions: ["scm", "ss", "sld", "sps", "sls"],
   },
   scss: {
     languages: ["scss", "sass"],
