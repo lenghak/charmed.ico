@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **620 manifest icons** (376 folder keys = 188 closed/open
-pairs + 242 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **629 manifest icons** (382 folder keys = 191 closed/open
+pairs + 247 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.15.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -84,6 +84,7 @@ Do not re-add; these are already implemented and pushed.
 - **Exercism folder (2026-12-21, #118):** `folder_exercism` / `folder_exercism_open` on purpleFolder bodies with official curly-brace face glyph (Simple Icons CC0) in `purpleFolderAlt`; exact folder name `exercism` only. Preview-gated 2026-12-21.
 - **Exercism track icons (2026-12-21, #137):** `elixir.svg` (Simple Icons droplet in `purple`) + `folder_elixir*` pair (grayFolder + `purpleFolderAlt`); `elixir` languageId + `.ex`/`.exs`/`.eex`/`.heex`/`.leex`/`.livemd`. Erlang (#140) shipped as normal C-hex badge + normal E knockout in `red` (official bracket-e and lowercase prototypes fragment/read as target mush at 16px).
 - **Exercism track icons batch 2 (2026-12-21, #131/#133/#134):** `coffeescript.svg` (Simple Icons cup in `orangeFolder`) + folder pair, `crystal.svg` (Simple Icons faceted gem in pinned `crystal` #4E4E4E + `paper` facet) + folder pair, `d.svg` (Simple Icons D in `red`) + folder pair; languageIds + `.coffee`/`.litcoffee`, `.cr`, `.d`/`.di`. Preview-gated 2026-12-21.
+- **Exercism track icons batch 3 (2026-12-21, #135/#138/#144):** `delphi.svg` (Simple Icons Delphi helmet in `red`) + folder pair, `elm.svg` (Simple Icons Elm grid in `tealFolder`) + folder pair, `fsharp.svg` (Simple Icons F# mark in `blue`) + folder pair; languageIds + `.pas`/`.dpr`/`.dpk`/`.dfm`/`.fmx`, `.elm`, `.fs`/`.fsi`/`.fsx`/`.fsscript`. Preview-gated 2026-12-21.
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`

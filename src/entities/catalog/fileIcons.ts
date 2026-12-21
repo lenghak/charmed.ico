@@ -497,6 +497,10 @@ export const fileIcons: FileIcons = {
       "ldif",
     ],
   },
+  delphi: {
+    languages: ["delphi", "pascal"],
+    extensions: ["pas", "dpr", "dpk", "dfm", "fmx"],
+  },
   deno: {
     names: ["deno.json", "deno.jsonc", "deno.lock", "import_map.json"],
   },
@@ -694,6 +698,10 @@ export const fileIcons: FileIcons = {
     languages: ["erlang"],
     extensions: ["erl", "hrl", "es", "escript", "xrl", "yrl"],
   },
+  elm: {
+    languages: ["elm"],
+    extensions: ["elm"],
+  },
   env: {
     extensions: ["env", "envrc"],
     names: [
@@ -779,6 +787,10 @@ export const fileIcons: FileIcons = {
   },
   fortran: {
     extensions: ["f90", "f95", "f03", "f08"],
+  },
+  fsharp: {
+    languages: ["fsharp"],
+    extensions: ["fs", "fsi", "fsx", "fsscript"],
   },
   fresh: {
     names: ["fresh.config.ts", "fresh.gen.ts"],

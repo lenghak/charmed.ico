@@ -787,6 +787,10 @@
           "collapsed": "./icons/base/folders/deepin.svg",
           "expanded": "./icons/base/folders/deepinOpen.svg"
         },
+        "delphi": {
+          "collapsed": "./icons/base/folders/delphi.svg",
+          "expanded": "./icons/base/folders/delphiOpen.svg"
+        },
         "deno": {
           "collapsed": "./icons/base/folders/deno.svg",
           "expanded": "./icons/base/folders/denoOpen.svg"
@@ -931,6 +935,10 @@
           "collapsed": "./icons/base/folders/elixir.svg",
           "expanded": "./icons/base/folders/elixirOpen.svg"
         },
+        "elm": {
+          "collapsed": "./icons/base/folders/elm.svg",
+          "expanded": "./icons/base/folders/elmOpen.svg"
+        },
         "ember": {
           "collapsed": "./icons/base/folders/ember.svg",
           "expanded": "./icons/base/folders/emberOpen.svg"
@@ -1038,6 +1046,10 @@
         "islands": {
           "collapsed": "./icons/base/folders/fresh.svg",
           "expanded": "./icons/base/folders/freshOpen.svg"
+        },
+        "fsharp": {
+          "collapsed": "./icons/base/folders/fsharp.svg",
+          "expanded": "./icons/base/folders/fsharpOpen.svg"
         },
         "function": {
           "collapsed": "./icons/base/folders/function.svg",
@@ -4365,12 +4377,15 @@
         "dds": "image",
         "decorator.ts": "nest-decorator",
         "desktop": "config",
+        "dfm": "delphi",
         "di": "d",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
         "dng": "image",
         "dockerignore": "docker",
+        "dpk": "delphi",
+        "dpr": "delphi",
         "dtd": "xml",
         "dto.ts": "nest-dto",
         "dtx": "latex",
@@ -4385,6 +4400,7 @@
         "ear": "java",
         "edn": "clojure",
         "eex": "elixir",
+        "elm": "elm",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
         "env": "env",
@@ -4418,12 +4434,17 @@
         "fixture.ts": "test-blue",
         "flac": "audio",
         "flv": "video",
+        "fmx": "delphi",
         "fnt": "font",
         "font": "font",
         "fonts": "font",
         "for": "fortran-fixed",
         "fpx": "image",
         "freezed.dart": "dart",
+        "fs": "fsharp",
+        "fsi": "fsharp",
+        "fsscript": "fsharp",
+        "fsx": "fsharp",
         "ftl": "text",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
@@ -4593,6 +4614,7 @@
         "p6": "perl",
         "paq8n": "zip",
         "paq8o": "zip",
+        "pas": "delphi",
         "passwd": "key",
         "patch": "git",
         "paths": "nim",
@@ -4952,6 +4974,9 @@
         "database": {
           "path": "./icons/base/generic/database.svg"
         },
+        "delphi": {
+          "path": "./icons/base/languages/delphi.svg"
+        },
         "deno": {
           "path": "./icons/base/tools/deno.svg"
         },
@@ -4966,6 +4991,9 @@
         },
         "elixir": {
           "path": "./icons/base/languages/elixir.svg"
+        },
+        "elm": {
+          "path": "./icons/base/languages/elm.svg"
         },
         "ember": {
           "path": "./icons/base/frameworks/ember.svg"
@@ -5261,6 +5289,12 @@
         "folder_deepin_open": {
           "path": "./icons/base/folders/deepinOpen.svg"
         },
+        "folder_delphi": {
+          "path": "./icons/base/folders/delphi.svg"
+        },
+        "folder_delphi_open": {
+          "path": "./icons/base/folders/delphiOpen.svg"
+        },
         "folder_deno": {
           "path": "./icons/base/folders/deno.svg"
         },
@@ -5314,6 +5348,12 @@
         },
         "folder_elixir_open": {
           "path": "./icons/base/folders/elixirOpen.svg"
+        },
+        "folder_elm": {
+          "path": "./icons/base/folders/elm.svg"
+        },
+        "folder_elm_open": {
+          "path": "./icons/base/folders/elmOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/base/folders/ember.svg"
@@ -5380,6 +5420,12 @@
         },
         "folder_fresh_open": {
           "path": "./icons/base/folders/freshOpen.svg"
+        },
+        "folder_fsharp": {
+          "path": "./icons/base/folders/fsharp.svg"
+        },
+        "folder_fsharp_open": {
+          "path": "./icons/base/folders/fsharpOpen.svg"
         },
         "folder_function": {
           "path": "./icons/base/folders/function.svg"
@@ -6130,6 +6176,9 @@
         },
         "fresh": {
           "path": "./icons/base/frameworks/fresh.svg"
+        },
+        "fsharp": {
+          "path": "./icons/base/languages/fsharp.svg"
         },
         "gatsby": {
           "path": "./icons/base/frameworks/gatsby.svg"
@@ -7487,6 +7536,10 @@
           "collapsed": "./icons/light/folders/deepin.svg",
           "expanded": "./icons/light/folders/deepinOpen.svg"
         },
+        "delphi": {
+          "collapsed": "./icons/light/folders/delphi.svg",
+          "expanded": "./icons/light/folders/delphiOpen.svg"
+        },
         "deno": {
           "collapsed": "./icons/light/folders/deno.svg",
           "expanded": "./icons/light/folders/denoOpen.svg"
@@ -7631,6 +7684,10 @@
           "collapsed": "./icons/light/folders/elixir.svg",
           "expanded": "./icons/light/folders/elixirOpen.svg"
         },
+        "elm": {
+          "collapsed": "./icons/light/folders/elm.svg",
+          "expanded": "./icons/light/folders/elmOpen.svg"
+        },
         "ember": {
           "collapsed": "./icons/light/folders/ember.svg",
           "expanded": "./icons/light/folders/emberOpen.svg"
@@ -7738,6 +7795,10 @@
         "islands": {
           "collapsed": "./icons/light/folders/fresh.svg",
           "expanded": "./icons/light/folders/freshOpen.svg"
+        },
+        "fsharp": {
+          "collapsed": "./icons/light/folders/fsharp.svg",
+          "expanded": "./icons/light/folders/fsharpOpen.svg"
         },
         "function": {
           "collapsed": "./icons/light/folders/function.svg",
@@ -11065,12 +11126,15 @@
         "dds": "image",
         "decorator.ts": "nest-decorator",
         "desktop": "config",
+        "dfm": "delphi",
         "di": "d",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
         "dng": "image",
         "dockerignore": "docker",
+        "dpk": "delphi",
+        "dpr": "delphi",
         "dtd": "xml",
         "dto.ts": "nest-dto",
         "dtx": "latex",
@@ -11085,6 +11149,7 @@
         "ear": "java",
         "edn": "clojure",
         "eex": "elixir",
+        "elm": "elm",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
         "env": "env",
@@ -11118,12 +11183,17 @@
         "fixture.ts": "test-blue",
         "flac": "audio",
         "flv": "video",
+        "fmx": "delphi",
         "fnt": "font",
         "font": "font",
         "fonts": "font",
         "for": "fortran-fixed",
         "fpx": "image",
         "freezed.dart": "dart",
+        "fs": "fsharp",
+        "fsi": "fsharp",
+        "fsscript": "fsharp",
+        "fsx": "fsharp",
         "ftl": "text",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
@@ -11293,6 +11363,7 @@
         "p6": "perl",
         "paq8n": "zip",
         "paq8o": "zip",
+        "pas": "delphi",
         "passwd": "key",
         "patch": "git",
         "paths": "nim",
@@ -11652,6 +11723,9 @@
         "database": {
           "path": "./icons/light/generic/database.svg"
         },
+        "delphi": {
+          "path": "./icons/light/languages/delphi.svg"
+        },
         "deno": {
           "path": "./icons/light/tools/deno.svg"
         },
@@ -11666,6 +11740,9 @@
         },
         "elixir": {
           "path": "./icons/light/languages/elixir.svg"
+        },
+        "elm": {
+          "path": "./icons/light/languages/elm.svg"
         },
         "ember": {
           "path": "./icons/light/frameworks/ember.svg"
@@ -11961,6 +12038,12 @@
         "folder_deepin_open": {
           "path": "./icons/light/folders/deepinOpen.svg"
         },
+        "folder_delphi": {
+          "path": "./icons/light/folders/delphi.svg"
+        },
+        "folder_delphi_open": {
+          "path": "./icons/light/folders/delphiOpen.svg"
+        },
         "folder_deno": {
           "path": "./icons/light/folders/deno.svg"
         },
@@ -12014,6 +12097,12 @@
         },
         "folder_elixir_open": {
           "path": "./icons/light/folders/elixirOpen.svg"
+        },
+        "folder_elm": {
+          "path": "./icons/light/folders/elm.svg"
+        },
+        "folder_elm_open": {
+          "path": "./icons/light/folders/elmOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/light/folders/ember.svg"
@@ -12080,6 +12169,12 @@
         },
         "folder_fresh_open": {
           "path": "./icons/light/folders/freshOpen.svg"
+        },
+        "folder_fsharp": {
+          "path": "./icons/light/folders/fsharp.svg"
+        },
+        "folder_fsharp_open": {
+          "path": "./icons/light/folders/fsharpOpen.svg"
         },
         "folder_function": {
           "path": "./icons/light/folders/function.svg"
@@ -12830,6 +12925,9 @@
         },
         "fresh": {
           "path": "./icons/light/frameworks/fresh.svg"
+        },
+        "fsharp": {
+          "path": "./icons/light/languages/fsharp.svg"
         },
         "gatsby": {
           "path": "./icons/light/frameworks/gatsby.svg"
@@ -14187,6 +14285,10 @@
           "collapsed": "./icons/soft/folders/deepin.svg",
           "expanded": "./icons/soft/folders/deepinOpen.svg"
         },
+        "delphi": {
+          "collapsed": "./icons/soft/folders/delphi.svg",
+          "expanded": "./icons/soft/folders/delphiOpen.svg"
+        },
         "deno": {
           "collapsed": "./icons/soft/folders/deno.svg",
           "expanded": "./icons/soft/folders/denoOpen.svg"
@@ -14331,6 +14433,10 @@
           "collapsed": "./icons/soft/folders/elixir.svg",
           "expanded": "./icons/soft/folders/elixirOpen.svg"
         },
+        "elm": {
+          "collapsed": "./icons/soft/folders/elm.svg",
+          "expanded": "./icons/soft/folders/elmOpen.svg"
+        },
         "ember": {
           "collapsed": "./icons/soft/folders/ember.svg",
           "expanded": "./icons/soft/folders/emberOpen.svg"
@@ -14438,6 +14544,10 @@
         "islands": {
           "collapsed": "./icons/soft/folders/fresh.svg",
           "expanded": "./icons/soft/folders/freshOpen.svg"
+        },
+        "fsharp": {
+          "collapsed": "./icons/soft/folders/fsharp.svg",
+          "expanded": "./icons/soft/folders/fsharpOpen.svg"
         },
         "function": {
           "collapsed": "./icons/soft/folders/function.svg",
@@ -17765,12 +17875,15 @@
         "dds": "image",
         "decorator.ts": "nest-decorator",
         "desktop": "config",
+        "dfm": "delphi",
         "di": "d",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
         "dng": "image",
         "dockerignore": "docker",
+        "dpk": "delphi",
+        "dpr": "delphi",
         "dtd": "xml",
         "dto.ts": "nest-dto",
         "dtx": "latex",
@@ -17785,6 +17898,7 @@
         "ear": "java",
         "edn": "clojure",
         "eex": "elixir",
+        "elm": "elm",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
         "env": "env",
@@ -17818,12 +17932,17 @@
         "fixture.ts": "test-blue",
         "flac": "audio",
         "flv": "video",
+        "fmx": "delphi",
         "fnt": "font",
         "font": "font",
         "fonts": "font",
         "for": "fortran-fixed",
         "fpx": "image",
         "freezed.dart": "dart",
+        "fs": "fsharp",
+        "fsi": "fsharp",
+        "fsscript": "fsharp",
+        "fsx": "fsharp",
         "ftl": "text",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
@@ -17993,6 +18112,7 @@
         "p6": "perl",
         "paq8n": "zip",
         "paq8o": "zip",
+        "pas": "delphi",
         "passwd": "key",
         "patch": "git",
         "paths": "nim",
@@ -18352,6 +18472,9 @@
         "database": {
           "path": "./icons/soft/generic/database.svg"
         },
+        "delphi": {
+          "path": "./icons/soft/languages/delphi.svg"
+        },
         "deno": {
           "path": "./icons/soft/tools/deno.svg"
         },
@@ -18366,6 +18489,9 @@
         },
         "elixir": {
           "path": "./icons/soft/languages/elixir.svg"
+        },
+        "elm": {
+          "path": "./icons/soft/languages/elm.svg"
         },
         "ember": {
           "path": "./icons/soft/frameworks/ember.svg"
@@ -18661,6 +18787,12 @@
         "folder_deepin_open": {
           "path": "./icons/soft/folders/deepinOpen.svg"
         },
+        "folder_delphi": {
+          "path": "./icons/soft/folders/delphi.svg"
+        },
+        "folder_delphi_open": {
+          "path": "./icons/soft/folders/delphiOpen.svg"
+        },
         "folder_deno": {
           "path": "./icons/soft/folders/deno.svg"
         },
@@ -18714,6 +18846,12 @@
         },
         "folder_elixir_open": {
           "path": "./icons/soft/folders/elixirOpen.svg"
+        },
+        "folder_elm": {
+          "path": "./icons/soft/folders/elm.svg"
+        },
+        "folder_elm_open": {
+          "path": "./icons/soft/folders/elmOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/soft/folders/ember.svg"
@@ -18780,6 +18918,12 @@
         },
         "folder_fresh_open": {
           "path": "./icons/soft/folders/freshOpen.svg"
+        },
+        "folder_fsharp": {
+          "path": "./icons/soft/folders/fsharp.svg"
+        },
+        "folder_fsharp_open": {
+          "path": "./icons/soft/folders/fsharpOpen.svg"
         },
         "folder_function": {
           "path": "./icons/soft/folders/function.svg"
@@ -19530,6 +19674,9 @@
         },
         "fresh": {
           "path": "./icons/soft/frameworks/fresh.svg"
+        },
+        "fsharp": {
+          "path": "./icons/soft/languages/fsharp.svg"
         },
         "gatsby": {
           "path": "./icons/soft/frameworks/gatsby.svg"
@@ -20887,6 +21034,10 @@
           "collapsed": "./icons/warm/folders/deepin.svg",
           "expanded": "./icons/warm/folders/deepinOpen.svg"
         },
+        "delphi": {
+          "collapsed": "./icons/warm/folders/delphi.svg",
+          "expanded": "./icons/warm/folders/delphiOpen.svg"
+        },
         "deno": {
           "collapsed": "./icons/warm/folders/deno.svg",
           "expanded": "./icons/warm/folders/denoOpen.svg"
@@ -21031,6 +21182,10 @@
           "collapsed": "./icons/warm/folders/elixir.svg",
           "expanded": "./icons/warm/folders/elixirOpen.svg"
         },
+        "elm": {
+          "collapsed": "./icons/warm/folders/elm.svg",
+          "expanded": "./icons/warm/folders/elmOpen.svg"
+        },
         "ember": {
           "collapsed": "./icons/warm/folders/ember.svg",
           "expanded": "./icons/warm/folders/emberOpen.svg"
@@ -21138,6 +21293,10 @@
         "islands": {
           "collapsed": "./icons/warm/folders/fresh.svg",
           "expanded": "./icons/warm/folders/freshOpen.svg"
+        },
+        "fsharp": {
+          "collapsed": "./icons/warm/folders/fsharp.svg",
+          "expanded": "./icons/warm/folders/fsharpOpen.svg"
         },
         "function": {
           "collapsed": "./icons/warm/folders/function.svg",
@@ -24465,12 +24624,15 @@
         "dds": "image",
         "decorator.ts": "nest-decorator",
         "desktop": "config",
+        "dfm": "delphi",
         "di": "d",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
         "dng": "image",
         "dockerignore": "docker",
+        "dpk": "delphi",
+        "dpr": "delphi",
         "dtd": "xml",
         "dto.ts": "nest-dto",
         "dtx": "latex",
@@ -24485,6 +24647,7 @@
         "ear": "java",
         "edn": "clojure",
         "eex": "elixir",
+        "elm": "elm",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
         "env": "env",
@@ -24518,12 +24681,17 @@
         "fixture.ts": "test-blue",
         "flac": "audio",
         "flv": "video",
+        "fmx": "delphi",
         "fnt": "font",
         "font": "font",
         "fonts": "font",
         "for": "fortran-fixed",
         "fpx": "image",
         "freezed.dart": "dart",
+        "fs": "fsharp",
+        "fsi": "fsharp",
+        "fsscript": "fsharp",
+        "fsx": "fsharp",
         "ftl": "text",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
@@ -24693,6 +24861,7 @@
         "p6": "perl",
         "paq8n": "zip",
         "paq8o": "zip",
+        "pas": "delphi",
         "passwd": "key",
         "patch": "git",
         "paths": "nim",
@@ -25052,6 +25221,9 @@
         "database": {
           "path": "./icons/warm/generic/database.svg"
         },
+        "delphi": {
+          "path": "./icons/warm/languages/delphi.svg"
+        },
         "deno": {
           "path": "./icons/warm/tools/deno.svg"
         },
@@ -25066,6 +25238,9 @@
         },
         "elixir": {
           "path": "./icons/warm/languages/elixir.svg"
+        },
+        "elm": {
+          "path": "./icons/warm/languages/elm.svg"
         },
         "ember": {
           "path": "./icons/warm/frameworks/ember.svg"
@@ -25361,6 +25536,12 @@
         "folder_deepin_open": {
           "path": "./icons/warm/folders/deepinOpen.svg"
         },
+        "folder_delphi": {
+          "path": "./icons/warm/folders/delphi.svg"
+        },
+        "folder_delphi_open": {
+          "path": "./icons/warm/folders/delphiOpen.svg"
+        },
         "folder_deno": {
           "path": "./icons/warm/folders/deno.svg"
         },
@@ -25414,6 +25595,12 @@
         },
         "folder_elixir_open": {
           "path": "./icons/warm/folders/elixirOpen.svg"
+        },
+        "folder_elm": {
+          "path": "./icons/warm/folders/elm.svg"
+        },
+        "folder_elm_open": {
+          "path": "./icons/warm/folders/elmOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/warm/folders/ember.svg"
@@ -25480,6 +25667,12 @@
         },
         "folder_fresh_open": {
           "path": "./icons/warm/folders/freshOpen.svg"
+        },
+        "folder_fsharp": {
+          "path": "./icons/warm/folders/fsharp.svg"
+        },
+        "folder_fsharp_open": {
+          "path": "./icons/warm/folders/fsharpOpen.svg"
         },
         "folder_function": {
           "path": "./icons/warm/folders/function.svg"
@@ -26230,6 +26423,9 @@
         },
         "fresh": {
           "path": "./icons/warm/frameworks/fresh.svg"
+        },
+        "fsharp": {
+          "path": "./icons/warm/languages/fsharp.svg"
         },
         "gatsby": {
           "path": "./icons/warm/frameworks/gatsby.svg"

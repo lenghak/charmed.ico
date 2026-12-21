@@ -137,6 +137,7 @@ export const folderIcons: FolderIcons = {
   ],
   debian: ["debian"],
   deepin: ["deepin", "deepinos"],
+  delphi: ["delphi"],
   deno: ["deno", ".deno"],
   devuan: ["devuan", "devuan-linux"],
   dist: ["bin", "bins", "dist", "dist-newstyle", "out", "build", "release", ".output", "target"],
@@ -159,6 +160,7 @@ export const folderIcons: FolderIcons = {
   effects: ["effects", "vfx", "particles"],
   elementary: ["elementary", "elementaryos", "elementary-os"],
   elixir: ["elixir"],
+  elm: ["elm"],
   ember: ["ember"],
   endeavouros: ["endeavouros", "endeavour-os", "endeavour"],
   erlang: ["erlang"],
@@ -170,6 +172,7 @@ export const folderIcons: FolderIcons = {
   fonts: ["fonts", "font", "typeface", "typefaces"],
   fortran: ["fortran"],
   fresh: ["fresh", ".fresh", "islands"],
+  fsharp: ["fsharp"],
   function: [
     "function",
     "functions",
