@@ -371,6 +371,10 @@
           "collapsed": "./icons/base/folders/commands.svg",
           "expanded": "./icons/base/folders/commandsOpen.svg"
         },
+        "tasks": {
+          "collapsed": "./icons/base/folders/commands.svg",
+          "expanded": "./icons/base/folders/commandsOpen.svg"
+        },
         "component": {
           "collapsed": "./icons/base/folders/component.svg",
           "expanded": "./icons/base/folders/componentOpen.svg"
@@ -504,6 +508,10 @@
           "expanded": "./icons/base/folders/configOpen.svg"
         },
         ".mvn": {
+          "collapsed": "./icons/base/folders/config.svg",
+          "expanded": "./icons/base/folders/configOpen.svg"
+        },
+        ".moon": {
           "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
@@ -2559,6 +2567,74 @@
           "collapsed": "./icons/base/folders/winc.svg",
           "expanded": "./icons/base/folders/wincOpen.svg"
         },
+        "winc-app": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-backend": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-config": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-core": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-editor": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-emoji": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-i18n": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-lsp": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-preview": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-pty": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-search": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-server": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-syntax": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-typeset": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-version": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-vim": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
+        "winc-watch": {
+          "collapsed": "./icons/base/folders/winc.svg",
+          "expanded": "./icons/base/folders/wincOpen.svg"
+        },
         "windows": {
           "collapsed": "./icons/base/folders/windows.svg",
           "expanded": "./icons/base/folders/windowsOpen.svg"
@@ -2776,6 +2852,7 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "AppRun": "shell",
         "BUILD": "bazel",
         "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
@@ -2784,6 +2861,7 @@
         "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
+        "PKGBUILD": "shell",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
         "__root.tsx": "tanstack-router",
@@ -3523,6 +3601,7 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "AppRun": "shell",
         "BUILD": "bazel",
         "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
@@ -3531,6 +3610,7 @@
         "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
+        "PKGBUILD": "shell",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
         "__root.tsx": "tanstack-router",
@@ -4154,6 +4234,7 @@
         "bz2": "zip",
         "c": "c",
         "c++": "cpp",
+        "cases": "test-blue",
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
@@ -4220,6 +4301,7 @@
         "db3": "database",
         "dds": "image",
         "decorator.ts": "nest-decorator",
+        "desktop": "config",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
@@ -4272,6 +4354,7 @@
         "for": "fortran-fixed",
         "fpx": "image",
         "freezed.dart": "dart",
+        "ftl": "text",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
         "gbr": "image",
@@ -4413,11 +4496,13 @@
         "mts": "typescript",
         "nasm": "assembly",
         "ndjson": "json",
+        "nemo_action": "config",
         "nim": "nim",
         "nimble": "nim",
         "nims": "nim",
         "nix": "nix",
         "nqp": "perl",
+        "nsi": "package-config",
         "ntf": "font",
         "o": "binary",
         "obj": "binary",
@@ -4508,6 +4593,7 @@
         "rbxp": "roblox-config",
         "rdb": "database",
         "reb": "image",
+        "rec": "test-blue",
         "repository.ts": "nest-repository",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
@@ -4534,6 +4620,7 @@
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
         "so": "binary",
+        "spec": "package-config",
         "spec-d.ts": "test-blue",
         "spec.cjs": "test-yellow",
         "spec.cts": "test-blue",
@@ -4578,6 +4665,7 @@
         "svelte": "svelte",
         "svg": "svg",
         "swift": "swift",
+        "syntax": "text",
         "t": "perl",
         "tar": "zip",
         "tbz": "zip",
@@ -4608,6 +4696,7 @@
         "tmpl": "go",
         "tofu": "terraform",
         "tofuvars": "terraform",
+        "tokens": "test-blue",
         "toml": "toml",
         "tres": "godot-assets",
         "ts": "typescript",
@@ -4648,6 +4737,7 @@
         "workflows/yaml": "workflow",
         "workflows/yml": "workflow",
         "wv": "audio",
+        "wxs": "package-config",
         "xaml": "xml",
         "xcf": "image",
         "xhtml": "html",
@@ -6853,6 +6943,10 @@
           "collapsed": "./icons/light/folders/commands.svg",
           "expanded": "./icons/light/folders/commandsOpen.svg"
         },
+        "tasks": {
+          "collapsed": "./icons/light/folders/commands.svg",
+          "expanded": "./icons/light/folders/commandsOpen.svg"
+        },
         "component": {
           "collapsed": "./icons/light/folders/component.svg",
           "expanded": "./icons/light/folders/componentOpen.svg"
@@ -6986,6 +7080,10 @@
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".mvn": {
+          "collapsed": "./icons/light/folders/config.svg",
+          "expanded": "./icons/light/folders/configOpen.svg"
+        },
+        ".moon": {
           "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
@@ -9041,6 +9139,74 @@
           "collapsed": "./icons/light/folders/winc.svg",
           "expanded": "./icons/light/folders/wincOpen.svg"
         },
+        "winc-app": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-backend": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-config": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-core": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-editor": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-emoji": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-i18n": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-lsp": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-preview": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-pty": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-search": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-server": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-syntax": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-typeset": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-version": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-vim": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
+        "winc-watch": {
+          "collapsed": "./icons/light/folders/winc.svg",
+          "expanded": "./icons/light/folders/wincOpen.svg"
+        },
         "windows": {
           "collapsed": "./icons/light/folders/windows.svg",
           "expanded": "./icons/light/folders/windowsOpen.svg"
@@ -9258,6 +9424,7 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "AppRun": "shell",
         "BUILD": "bazel",
         "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
@@ -9266,6 +9433,7 @@
         "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
+        "PKGBUILD": "shell",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
         "__root.tsx": "tanstack-router",
@@ -10005,6 +10173,7 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "AppRun": "shell",
         "BUILD": "bazel",
         "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
@@ -10013,6 +10182,7 @@
         "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
+        "PKGBUILD": "shell",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
         "__root.tsx": "tanstack-router",
@@ -10636,6 +10806,7 @@
         "bz2": "zip",
         "c": "c",
         "c++": "cpp",
+        "cases": "test-blue",
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
@@ -10702,6 +10873,7 @@
         "db3": "database",
         "dds": "image",
         "decorator.ts": "nest-decorator",
+        "desktop": "config",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
@@ -10754,6 +10926,7 @@
         "for": "fortran-fixed",
         "fpx": "image",
         "freezed.dart": "dart",
+        "ftl": "text",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
         "gbr": "image",
@@ -10895,11 +11068,13 @@
         "mts": "typescript",
         "nasm": "assembly",
         "ndjson": "json",
+        "nemo_action": "config",
         "nim": "nim",
         "nimble": "nim",
         "nims": "nim",
         "nix": "nix",
         "nqp": "perl",
+        "nsi": "package-config",
         "ntf": "font",
         "o": "binary",
         "obj": "binary",
@@ -10990,6 +11165,7 @@
         "rbxp": "roblox-config",
         "rdb": "database",
         "reb": "image",
+        "rec": "test-blue",
         "repository.ts": "nest-repository",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
@@ -11016,6 +11192,7 @@
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
         "so": "binary",
+        "spec": "package-config",
         "spec-d.ts": "test-blue",
         "spec.cjs": "test-yellow",
         "spec.cts": "test-blue",
@@ -11060,6 +11237,7 @@
         "svelte": "svelte",
         "svg": "svg",
         "swift": "swift",
+        "syntax": "text",
         "t": "perl",
         "tar": "zip",
         "tbz": "zip",
@@ -11090,6 +11268,7 @@
         "tmpl": "go",
         "tofu": "terraform",
         "tofuvars": "terraform",
+        "tokens": "test-blue",
         "toml": "toml",
         "tres": "godot-assets",
         "ts": "typescript",
@@ -11130,6 +11309,7 @@
         "workflows/yaml": "workflow",
         "workflows/yml": "workflow",
         "wv": "audio",
+        "wxs": "package-config",
         "xaml": "xml",
         "xcf": "image",
         "xhtml": "html",
@@ -13335,6 +13515,10 @@
           "collapsed": "./icons/soft/folders/commands.svg",
           "expanded": "./icons/soft/folders/commandsOpen.svg"
         },
+        "tasks": {
+          "collapsed": "./icons/soft/folders/commands.svg",
+          "expanded": "./icons/soft/folders/commandsOpen.svg"
+        },
         "component": {
           "collapsed": "./icons/soft/folders/component.svg",
           "expanded": "./icons/soft/folders/componentOpen.svg"
@@ -13468,6 +13652,10 @@
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".mvn": {
+          "collapsed": "./icons/soft/folders/config.svg",
+          "expanded": "./icons/soft/folders/configOpen.svg"
+        },
+        ".moon": {
           "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
@@ -15523,6 +15711,74 @@
           "collapsed": "./icons/soft/folders/winc.svg",
           "expanded": "./icons/soft/folders/wincOpen.svg"
         },
+        "winc-app": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-backend": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-config": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-core": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-editor": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-emoji": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-i18n": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-lsp": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-preview": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-pty": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-search": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-server": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-syntax": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-typeset": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-version": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-vim": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
+        "winc-watch": {
+          "collapsed": "./icons/soft/folders/winc.svg",
+          "expanded": "./icons/soft/folders/wincOpen.svg"
+        },
         "windows": {
           "collapsed": "./icons/soft/folders/windows.svg",
           "expanded": "./icons/soft/folders/windowsOpen.svg"
@@ -15740,6 +15996,7 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "AppRun": "shell",
         "BUILD": "bazel",
         "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
@@ -15748,6 +16005,7 @@
         "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
+        "PKGBUILD": "shell",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
         "__root.tsx": "tanstack-router",
@@ -16487,6 +16745,7 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "AppRun": "shell",
         "BUILD": "bazel",
         "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
@@ -16495,6 +16754,7 @@
         "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
+        "PKGBUILD": "shell",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
         "__root.tsx": "tanstack-router",
@@ -17118,6 +17378,7 @@
         "bz2": "zip",
         "c": "c",
         "c++": "cpp",
+        "cases": "test-blue",
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
@@ -17184,6 +17445,7 @@
         "db3": "database",
         "dds": "image",
         "decorator.ts": "nest-decorator",
+        "desktop": "config",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
@@ -17236,6 +17498,7 @@
         "for": "fortran-fixed",
         "fpx": "image",
         "freezed.dart": "dart",
+        "ftl": "text",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
         "gbr": "image",
@@ -17377,11 +17640,13 @@
         "mts": "typescript",
         "nasm": "assembly",
         "ndjson": "json",
+        "nemo_action": "config",
         "nim": "nim",
         "nimble": "nim",
         "nims": "nim",
         "nix": "nix",
         "nqp": "perl",
+        "nsi": "package-config",
         "ntf": "font",
         "o": "binary",
         "obj": "binary",
@@ -17472,6 +17737,7 @@
         "rbxp": "roblox-config",
         "rdb": "database",
         "reb": "image",
+        "rec": "test-blue",
         "repository.ts": "nest-repository",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
@@ -17498,6 +17764,7 @@
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
         "so": "binary",
+        "spec": "package-config",
         "spec-d.ts": "test-blue",
         "spec.cjs": "test-yellow",
         "spec.cts": "test-blue",
@@ -17542,6 +17809,7 @@
         "svelte": "svelte",
         "svg": "svg",
         "swift": "swift",
+        "syntax": "text",
         "t": "perl",
         "tar": "zip",
         "tbz": "zip",
@@ -17572,6 +17840,7 @@
         "tmpl": "go",
         "tofu": "terraform",
         "tofuvars": "terraform",
+        "tokens": "test-blue",
         "toml": "toml",
         "tres": "godot-assets",
         "ts": "typescript",
@@ -17612,6 +17881,7 @@
         "workflows/yaml": "workflow",
         "workflows/yml": "workflow",
         "wv": "audio",
+        "wxs": "package-config",
         "xaml": "xml",
         "xcf": "image",
         "xhtml": "html",
@@ -19817,6 +20087,10 @@
           "collapsed": "./icons/warm/folders/commands.svg",
           "expanded": "./icons/warm/folders/commandsOpen.svg"
         },
+        "tasks": {
+          "collapsed": "./icons/warm/folders/commands.svg",
+          "expanded": "./icons/warm/folders/commandsOpen.svg"
+        },
         "component": {
           "collapsed": "./icons/warm/folders/component.svg",
           "expanded": "./icons/warm/folders/componentOpen.svg"
@@ -19950,6 +20224,10 @@
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".mvn": {
+          "collapsed": "./icons/warm/folders/config.svg",
+          "expanded": "./icons/warm/folders/configOpen.svg"
+        },
+        ".moon": {
           "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
@@ -22005,6 +22283,74 @@
           "collapsed": "./icons/warm/folders/winc.svg",
           "expanded": "./icons/warm/folders/wincOpen.svg"
         },
+        "winc-app": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-backend": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-config": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-core": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-editor": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-emoji": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-i18n": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-lsp": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-preview": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-pty": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-search": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-server": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-syntax": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-typeset": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-version": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-vim": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
+        "winc-watch": {
+          "collapsed": "./icons/warm/folders/winc.svg",
+          "expanded": "./icons/warm/folders/wincOpen.svg"
+        },
         "windows": {
           "collapsed": "./icons/warm/folders/windows.svg",
           "expanded": "./icons/warm/folders/windowsOpen.svg"
@@ -22222,6 +22568,7 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "AppRun": "shell",
         "BUILD": "bazel",
         "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
@@ -22230,6 +22577,7 @@
         "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
+        "PKGBUILD": "shell",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
         "__root.tsx": "tanstack-router",
@@ -22969,6 +23317,7 @@
         ".yarnrc": "yarn",
         ".yarnrc.yaml": "yarn",
         ".yarnrc.yml": "yarn",
+        "AppRun": "shell",
         "BUILD": "bazel",
         "BUILD.bazel": "bazel",
         "CMakeCache.txt": "cmake",
@@ -22977,6 +23326,7 @@
         "Chart.yaml": "helm",
         "Jenkinsfile": "jenkins",
         "MODULE.bazel": "bazel",
+        "PKGBUILD": "shell",
         "WORKSPACE": "bazel",
         "WORKSPACE.bazel": "bazel",
         "__root.tsx": "tanstack-router",
@@ -23600,6 +23950,7 @@
         "bz2": "zip",
         "c": "c",
         "c++": "cpp",
+        "cases": "test-blue",
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
@@ -23666,6 +24017,7 @@
         "db3": "database",
         "dds": "image",
         "decorator.ts": "nest-decorator",
+        "desktop": "config",
         "dlc": "config",
         "dll": "binary",
         "dmn": "xml",
@@ -23718,6 +24070,7 @@
         "for": "fortran-fixed",
         "fpx": "image",
         "freezed.dart": "dart",
+        "ftl": "text",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
         "gbr": "image",
@@ -23859,11 +24212,13 @@
         "mts": "typescript",
         "nasm": "assembly",
         "ndjson": "json",
+        "nemo_action": "config",
         "nim": "nim",
         "nimble": "nim",
         "nims": "nim",
         "nix": "nix",
         "nqp": "perl",
+        "nsi": "package-config",
         "ntf": "font",
         "o": "binary",
         "obj": "binary",
@@ -23954,6 +24309,7 @@
         "rbxp": "roblox-config",
         "rdb": "database",
         "reb": "image",
+        "rec": "test-blue",
         "repository.ts": "nest-repository",
         "resolver.ts": "nest-resolver",
         "resx": "xml",
@@ -23980,6 +24336,7 @@
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
         "so": "binary",
+        "spec": "package-config",
         "spec-d.ts": "test-blue",
         "spec.cjs": "test-yellow",
         "spec.cts": "test-blue",
@@ -24024,6 +24381,7 @@
         "svelte": "svelte",
         "svg": "svg",
         "swift": "swift",
+        "syntax": "text",
         "t": "perl",
         "tar": "zip",
         "tbz": "zip",
@@ -24054,6 +24412,7 @@
         "tmpl": "go",
         "tofu": "terraform",
         "tofuvars": "terraform",
+        "tokens": "test-blue",
         "toml": "toml",
         "tres": "godot-assets",
         "ts": "typescript",
@@ -24094,6 +24453,7 @@
         "workflows/yaml": "workflow",
         "workflows/yml": "workflow",
         "wv": "audio",
+        "wxs": "package-config",
         "xaml": "xml",
         "xcf": "image",
         "xhtml": "html",
