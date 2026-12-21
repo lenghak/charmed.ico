@@ -871,6 +871,10 @@ export const fileIcons: FileIcons = {
     languages: ["groovy"],
     extensions: ["groovy", "gvy", "gy", "gsh"],
   },
+  haskell: {
+    languages: ["haskell"],
+    extensions: ["hs", "lhs"],
+  },
   hcl: {
     languages: ["hcl"],
     extensions: ["hcl"],
@@ -1166,6 +1170,10 @@ export const fileIcons: FileIcons = {
       "error.vue",
     ],
   },
+  ocaml: {
+    languages: ["ocaml"],
+    extensions: ["ml", "mli", "mll", "mly"],
+  },
   objc: {
     languages: ["objective-c", "objective-cpp"],
     extensions: ["m", "mm"],
@@ -1276,6 +1284,10 @@ export const fileIcons: FileIcons = {
   proto: {
     languages: ["proto", "proto3", "protobuf"],
     extensions: ["proto"],
+  },
+  purescript: {
+    languages: ["purescript"],
+    extensions: ["purs"],
   },
   python: {
     languages: ["python"],
