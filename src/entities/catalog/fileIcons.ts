@@ -678,6 +678,10 @@ export const fileIcons: FileIcons = {
     languages: ["elixir"],
     extensions: ["ex", "exs", "eex", "heex", "leex", "livemd"],
   },
+  erlang: {
+    languages: ["erlang"],
+    extensions: ["erl", "hrl", "es", "escript", "xrl", "yrl"],
+  },
   env: {
     extensions: ["env", "envrc"],
     names: [

@@ -158,6 +158,7 @@ export const folderIcons: FolderIcons = {
   elixir: ["elixir"],
   ember: ["ember"],
   endeavouros: ["endeavouros", "endeavour-os", "endeavour"],
+  erlang: ["erlang"],
   error: ["error", "errors", "exception", "exceptions", "issue", "issues"],
   event: ["event", "events", "remote", "remotes"],
   examples: ["examples", "example"],

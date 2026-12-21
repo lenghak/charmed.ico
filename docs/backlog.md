@@ -2,7 +2,7 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **608 manifest icons** (368 folder keys = 184 closed/open
+current repository: **611 manifest icons** (370 folder keys = 185 closed/open
 pairs + 239 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.15.0.
 
@@ -82,7 +82,7 @@ Do not re-add; these are already implemented and pushed.
 - **Fresh/GraphQL refinement + Stylus (2026-12-21):** `fresh.svg` and `folder_fresh*` restored to the original `thesvg-color:fresh` 5-path lemon artwork, restyled in Charmed palette (`yellow` rind, `yellowFolder` pulp, `peach` pith/highlight) with same-colour round stroke-width 6 in the 256-grid (~0.34px effective file, ~0.19px folder) to round joins and deepen contrast (F4 ellipse redraw reverted per maintainer); `graphql.svg` replaced with the exact official hexagraph (Simple Icons CC0, single filled path in `magenta`), folder pairs updated to match; new `stylus.svg` (Material S-swoosh in `green`, `stylus` languageId + `.styl`) shipped from the §2 removed subset; `folder_centos*` simplified to the purple snowflake glyph only (background circle removed, refitted 8.6px tall). Preview-gated 2026-12-21.
 - **Examples + Moonwave folders restored (2026-12-21):** re-added modern Charmed mask-cut folder pairs from §2 — `folder_examples` / `folder_examples_open` on orangeFolder bodies with MDI lightbulb glyph in orangeFolderAlt (folder names `examples`, `example`; lightbulb switched in per maintainer review) and `folder_moonwave` / `folder_moonwave_open` on tealFolder bodies with existing `tools/moonwave.svg` wave-M glyph in tealFolderAlt (folder name `.moonwave` only). Preview-gated 2026-12-21.
 - **Exercism folder (2026-12-21, #118):** `folder_exercism` / `folder_exercism_open` on purpleFolder bodies with official curly-brace face glyph (Simple Icons CC0) in `purpleFolderAlt`; exact folder name `exercism` only. Preview-gated 2026-12-21.
-- **Exercism track icons (2026-12-21, #137):** `elixir.svg` (Simple Icons droplet in `purple`) + `folder_elixir*` pair (grayFolder + `purpleFolderAlt`); `elixir` languageId + `.ex`/`.exs`/`.eex`/`.heex`/`.leex`/`.livemd`. Erlang (#140) deferred: wide bracket-e mark fragments at 16px, needs bold-redraw pass.
+- **Exercism track icons (2026-12-21, #137):** `elixir.svg` (Simple Icons droplet in `purple`) + `folder_elixir*` pair (grayFolder + `purpleFolderAlt`); `elixir` languageId + `.ex`/`.exs`/`.eex`/`.heex`/`.leex`/`.livemd`. Erlang (#140) shipped as normal C-hex badge + normal E knockout in `red` (official bracket-e and lowercase prototypes fragment/read as target mush at 16px).
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`
