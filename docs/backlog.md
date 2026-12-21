@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **638 manifest icons** (388 folder keys = 194 closed/open
-pairs + 250 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **647 manifest icons** (394 folder keys = 197 closed/open
+pairs + 253 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.15.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -86,6 +86,7 @@ Do not re-add; these are already implemented and pushed.
 - **Exercism track icons batch 2 (2026-12-21, #131/#133/#134):** `coffeescript.svg` (Simple Icons cup in `orangeFolder`) + folder pair, `crystal.svg` (Simple Icons faceted gem in pinned `crystal` #4E4E4E + `paper` facet) + folder pair, `d.svg` (Simple Icons D in `red`) + folder pair; languageIds + `.coffee`/`.litcoffee`, `.cr`, `.d`/`.di`. Preview-gated 2026-12-21.
 - **Exercism track icons batch 3 (2026-12-21, #135/#138/#144):** `delphi.svg` (VSCode Icons helmet-only extraction in `red`, circle disc removed) + folder pair, `elm.svg` (Simple Icons Elm grid in `tealFolder`, every corner quadratic-filleted trim 1.4 ≈0.85px) + folder pair, `fsharp.svg` (Simple Icons F# mark in `blue`, every corner quadratic-filleted trim 1.4) + folder pair; languageIds + `.pas`/`.dpr`/`.dpk`/`.dfm`/`.fmx`, `.elm`, `.fs`/`.fsi`/`.fsx`/`.fsscript`. Preview-gated 2026-12-21.
 - **Exercism track icons batch 4 (2026-12-21, #146/#153/#156):** `haskell.svg` (Simple Icons lambda in `purple`, every polygon corner quadratic-filleted trim 1.4 ≈0.85px) + folder pair, `ocaml.svg` (Game Icons `camel` silhouette, CC BY 3.0, recoloured to `orangeFolder` — standalone camel-only glyph with badge tile removed per maintainer request) + folder pair, `purescript.svg` (Simple Icons mark in `ink`, every polygon corner quadratic-filleted trim 1.4, arcs preserved as cubics) + folder pair; languageIds + `.hs`/`.lhs`, `.ml`/`.mli`/`.mll`/`.mly`, `.purs`. Preview-gated 2026-12-21.
+- **Exercism track icons batch 5 (2026-12-21, #158/#159/#162):** `r.svg` (Simple Icons R mark in `blue`, line corners quadratic-filleted trim 1.4 ≈0.85px preserving oval curves) + folder pair, `racket.svg` (Simple Icons curved Racket mark in `redFolder`) + folder pair, `red.svg` (Simple Icons Red all-polygon mark in `red`, every vertex quadratic-filleted trim 1.4 ≈0.85px) + folder pair; languageIds + `.r`/`.rscript`/`.rmd`, `.rkt`/`.rktl`/`.rktd`/`.scrbl`, `.red`/`.reds`. Preview-gated 2026-12-21.
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`
