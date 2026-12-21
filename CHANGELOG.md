@@ -8,6 +8,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.17.0](https://github.com/Lenghak/charmed.ico/compare/23808c2b94731a2ada8df188e13fe372bd0bb6d6..v0.17.0) - 2026-12-21
+#### Features
+- add CoffeeScript, Crystal, and D language and folder icons (#180) - ([10d83dc](https://github.com/Lenghak/charmed.ico/commit/10d83dcfb6ccf55d48572053cda0eded1d749527)) - [@Lenghak](https://github.com/Lenghak)
+- add Erlang language and folder icons (#179) - ([fc8c185](https://github.com/Lenghak/charmed.ico/commit/fc8c18573d865f0ea1b5226b3c2abf8bbfd4dd68)) - [@Lenghak](https://github.com/Lenghak)
+- add Elixir language and folder icons (#178) - ([c1a59d0](https://github.com/Lenghak/charmed.ico/commit/c1a59d05cb855b512699cc4009f8dc7183ed24e4)) - [@Lenghak](https://github.com/Lenghak)
+- alias Exercism track folders to existing language folders (#122) - ([bdccf83](https://github.com/Lenghak/charmed.ico/commit/bdccf836305e5de76de2d67119fbe1a1012caa7c)) - [@Lenghak](https://github.com/Lenghak)
+- add Exercism folder pair (#121) - ([c3ec869](https://github.com/Lenghak/charmed.ico/commit/c3ec869f904fd446e5b41c996c577c3a08edf053)) - [@Lenghak](https://github.com/Lenghak)
+- add issue-requested file and folder associations (#120) - ([900bc0c](https://github.com/Lenghak/charmed.ico/commit/900bc0ccea22be12c8430e7fa1aae99affc6a60e)) - [@Lenghak](https://github.com/Lenghak)
+- restore examples and moonwave folder pairs (#110) - ([13ad6c8](https://github.com/Lenghak/charmed.ico/commit/13ad6c8a54ed26f43a4a26c4366105a3425dae9c)) - [@Lenghak](https://github.com/Lenghak)
+#### Bug Fixes
+- restore Crystal facet as paper-filled triangle (#182) - ([ec298d8](https://github.com/Lenghak/charmed.ico/commit/ec298d8661f18d5e6d2e3b46468498cfa9b08892)) - [@Lenghak](https://github.com/Lenghak)
+- pin Crystal gem to dark gray and remove transparent facet (#181) - ([71df207](https://github.com/Lenghak/charmed.ico/commit/71df207c7226fd5784d9d888336d8e8e9d609f07)) - [@Lenghak](https://github.com/Lenghak)
+- use lightbulb glyph for examples folder pair (#119) - ([0616166](https://github.com/Lenghak/charmed.ico/commit/0616166dd8219b959a6d7435f310b0eb77be5437)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.16.1](https://github.com/Lenghak/charmed.ico/compare/fddcf6da412cdec0f5ffbf0628ed91c8b489d120..v0.16.1) - 2026-12-20
 #### Bug Fixes
 - restore restyled original Fresh artwork and make CentOS folder glyph-only (#107) - ([9b18393](https://github.com/Lenghak/charmed.ico/commit/9b18393e7b53ecc82d400f548464d7ee0a837ea3)) - [@Lenghak](https://github.com/Lenghak)
