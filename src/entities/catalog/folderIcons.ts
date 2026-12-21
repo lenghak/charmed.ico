@@ -159,6 +159,7 @@ export const folderIcons: FolderIcons = {
   error: ["error", "errors", "exception", "exceptions", "issue", "issues"],
   event: ["event", "events", "remote", "remotes"],
   examples: ["examples", "example"],
+  exercism: ["exercism"],
   fedora: ["fedora"],
   fonts: ["fonts", "font", "typeface", "typefaces"],
   fortran: ["fortran"],
