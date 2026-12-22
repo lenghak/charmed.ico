@@ -54,6 +54,7 @@ export const folderIcons: FolderIcons = {
   commands: ["commands", "command", "cli", "clis", "cmd", "cmds", "tasks"],
   component: ["component", "components", "widget", "widgets", "fragments"],
   coffeescript: ["coffeescript"],
+  commonlisp: ["common-lisp", "commonlisp"],
   config: [
     "config",
     "cfg",
@@ -419,6 +420,8 @@ export const folderIcons: FolderIcons = {
   ubuntumate: ["ubuntumate", "ubuntu-mate"],
   util: ["util", "utils", "utility", "utilities", "helper", "helpers"],
   video: ["video", "videos", "vid", "vids", "movie", "movies"],
+  vimscript: ["vimscript"],
+  vlang: ["vlang"],
   void: ["void", "voidlinux", "void-linux"],
   vscode: [".vscode", ".vscode-test"],
   vue: ["vue"],

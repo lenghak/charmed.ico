@@ -395,6 +395,14 @@
           "collapsed": "./icons/base/folders/commands.svg",
           "expanded": "./icons/base/folders/commandsOpen.svg"
         },
+        "common-lisp": {
+          "collapsed": "./icons/base/folders/commonlisp.svg",
+          "expanded": "./icons/base/folders/commonlispOpen.svg"
+        },
+        "commonlisp": {
+          "collapsed": "./icons/base/folders/commonlisp.svg",
+          "expanded": "./icons/base/folders/commonlispOpen.svg"
+        },
         "component": {
           "collapsed": "./icons/base/folders/component.svg",
           "expanded": "./icons/base/folders/componentOpen.svg"
@@ -2555,6 +2563,14 @@
           "collapsed": "./icons/base/folders/video.svg",
           "expanded": "./icons/base/folders/videoOpen.svg"
         },
+        "vimscript": {
+          "collapsed": "./icons/base/folders/vimscript.svg",
+          "expanded": "./icons/base/folders/vimscriptOpen.svg"
+        },
+        "vlang": {
+          "collapsed": "./icons/base/folders/vlang.svg",
+          "expanded": "./icons/base/folders/vlangOpen.svg"
+        },
         "void": {
           "collapsed": "./icons/base/folders/void.svg",
           "expanded": "./icons/base/folders/voidOpen.svg"
@@ -2911,6 +2927,7 @@
         ".graphqlrc.ts": "graphql",
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
+        ".gvimrc": "vimscript",
         ".htaccess": "xml",
         ".htpasswd": "key",
         ".huskyrc": "husky",
@@ -2970,6 +2987,7 @@
         ".rustfmt.toml": "rust-config",
         ".stylua.toml": "lua-config",
         ".styluaignore": "lua-config",
+        ".vimrc": "vimscript",
         ".vscodeignore": "vscode",
         ".vuerc": "vue",
         ".whitesource": "json",
@@ -3300,6 +3318,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "gvimrc": "vimscript",
         "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
@@ -3546,6 +3565,7 @@
         "update": "shell",
         "uv.lock": "package-lock",
         "uv.toml": "package-config",
+        "vimrc": "vimscript",
         "vite.config.cjs": "vite",
         "vite.config.cts": "vite",
         "vite.config.js": "vite",
@@ -3664,6 +3684,7 @@
         ".graphqlrc.ts": "graphql",
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
+        ".gvimrc": "vimscript",
         ".htaccess": "xml",
         ".htpasswd": "key",
         ".huskyrc": "husky",
@@ -3723,6 +3744,7 @@
         ".rustfmt.toml": "rust-config",
         ".stylua.toml": "lua-config",
         ".styluaignore": "lua-config",
+        ".vimrc": "vimscript",
         ".vscodeignore": "vscode",
         ".vuerc": "vue",
         ".whitesource": "json",
@@ -4053,6 +4075,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "gvimrc": "vimscript",
         "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
@@ -4299,6 +4322,7 @@
         "update": "shell",
         "uv.lock": "package-lock",
         "uv.toml": "package-config",
+        "vimrc": "vimscript",
         "vite.config.cjs": "vite",
         "vite.config.cts": "vite",
         "vite.config.js": "vite",
@@ -4342,6 +4366,7 @@
         "argus": "assembly",
         "arj": "zip",
         "asc": "key",
+        "asd": "commonlisp",
         "ase": "image",
         "aseprite": "image",
         "aseprite-extension": "zip",
@@ -4374,6 +4399,7 @@
         "cfg": "config",
         "cjs": "javascript",
         "cjs.map": "javascript-config",
+        "cl": "commonlisp",
         "class": "java",
         "clip": "image",
         "clj": "clojure",
@@ -4488,6 +4514,7 @@
         "f90": "fortran",
         "f95": "fortran",
         "factory.ts": "nest-factory",
+        "fasl": "commonlisp",
         "filter.ts": "nest-filter",
         "fish": "shell",
         "fixture.cjs": "test-yellow",
@@ -4603,10 +4630,12 @@
         "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
+        "lisp": "commonlisp",
         "listener.ts": "nest-listener",
         "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
+        "lsp": "commonlisp",
         "ltx": "latex",
         "lua": "lua",
         "luau": "luau",
@@ -4901,6 +4930,7 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "v": "vlang",
         "validator.ts": "nest-validator",
         "vb": "visual-studio",
         "vbs": "visual-studio",
@@ -4908,7 +4938,9 @@
         "vcxitems.filters": "visual-studio",
         "vcxproj": "visual-studio",
         "vcxproj.filters": "visual-studio",
+        "vim": "vimscript",
         "vob": "video",
+        "vsh": "vlang",
         "vsix": "vscode",
         "vsixmanifest": "vscode",
         "vue": "vue",
@@ -5033,6 +5065,9 @@
         },
         "commitlint": {
           "path": "./icons/base/tools/commitlint.svg"
+        },
+        "commonlisp": {
+          "path": "./icons/base/languages/commonlisp.svg"
         },
         "config": {
           "path": "./icons/base/generic/config.svg"
@@ -5288,6 +5323,12 @@
         },
         "folder_commands_open": {
           "path": "./icons/base/folders/commandsOpen.svg"
+        },
+        "folder_commonlisp": {
+          "path": "./icons/base/folders/commonlisp.svg"
+        },
+        "folder_commonlisp_open": {
+          "path": "./icons/base/folders/commonlispOpen.svg"
         },
         "folder_component": {
           "path": "./icons/base/folders/component.svg"
@@ -6261,6 +6302,18 @@
         "folder_video_open": {
           "path": "./icons/base/folders/videoOpen.svg"
         },
+        "folder_vimscript": {
+          "path": "./icons/base/folders/vimscript.svg"
+        },
+        "folder_vimscript_open": {
+          "path": "./icons/base/folders/vimscriptOpen.svg"
+        },
+        "folder_vlang": {
+          "path": "./icons/base/folders/vlang.svg"
+        },
+        "folder_vlang_open": {
+          "path": "./icons/base/folders/vlangOpen.svg"
+        },
         "folder_void": {
           "path": "./icons/base/folders/void.svg"
         },
@@ -6918,6 +6971,9 @@
         "video": {
           "path": "./icons/base/generic/video.svg"
         },
+        "vimscript": {
+          "path": "./icons/base/languages/vimscript.svg"
+        },
         "visual-studio": {
           "path": "./icons/base/platforms/visual-studio.svg"
         },
@@ -6926,6 +6982,9 @@
         },
         "vitest": {
           "path": "./icons/base/tools/vitest.svg"
+        },
+        "vlang": {
+          "path": "./icons/base/languages/vlang.svg"
         },
         "vscode": {
           "path": "./icons/base/platforms/vscode.svg"
@@ -7359,6 +7418,14 @@
         "tasks": {
           "collapsed": "./icons/light/folders/commands.svg",
           "expanded": "./icons/light/folders/commandsOpen.svg"
+        },
+        "common-lisp": {
+          "collapsed": "./icons/light/folders/commonlisp.svg",
+          "expanded": "./icons/light/folders/commonlispOpen.svg"
+        },
+        "commonlisp": {
+          "collapsed": "./icons/light/folders/commonlisp.svg",
+          "expanded": "./icons/light/folders/commonlispOpen.svg"
         },
         "component": {
           "collapsed": "./icons/light/folders/component.svg",
@@ -9520,6 +9587,14 @@
           "collapsed": "./icons/light/folders/video.svg",
           "expanded": "./icons/light/folders/videoOpen.svg"
         },
+        "vimscript": {
+          "collapsed": "./icons/light/folders/vimscript.svg",
+          "expanded": "./icons/light/folders/vimscriptOpen.svg"
+        },
+        "vlang": {
+          "collapsed": "./icons/light/folders/vlang.svg",
+          "expanded": "./icons/light/folders/vlangOpen.svg"
+        },
         "void": {
           "collapsed": "./icons/light/folders/void.svg",
           "expanded": "./icons/light/folders/voidOpen.svg"
@@ -9876,6 +9951,7 @@
         ".graphqlrc.ts": "graphql",
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
+        ".gvimrc": "vimscript",
         ".htaccess": "xml",
         ".htpasswd": "key",
         ".huskyrc": "husky",
@@ -9935,6 +10011,7 @@
         ".rustfmt.toml": "rust-config",
         ".stylua.toml": "lua-config",
         ".styluaignore": "lua-config",
+        ".vimrc": "vimscript",
         ".vscodeignore": "vscode",
         ".vuerc": "vue",
         ".whitesource": "json",
@@ -10265,6 +10342,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "gvimrc": "vimscript",
         "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
@@ -10511,6 +10589,7 @@
         "update": "shell",
         "uv.lock": "package-lock",
         "uv.toml": "package-config",
+        "vimrc": "vimscript",
         "vite.config.cjs": "vite",
         "vite.config.cts": "vite",
         "vite.config.js": "vite",
@@ -10629,6 +10708,7 @@
         ".graphqlrc.ts": "graphql",
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
+        ".gvimrc": "vimscript",
         ".htaccess": "xml",
         ".htpasswd": "key",
         ".huskyrc": "husky",
@@ -10688,6 +10768,7 @@
         ".rustfmt.toml": "rust-config",
         ".stylua.toml": "lua-config",
         ".styluaignore": "lua-config",
+        ".vimrc": "vimscript",
         ".vscodeignore": "vscode",
         ".vuerc": "vue",
         ".whitesource": "json",
@@ -11018,6 +11099,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "gvimrc": "vimscript",
         "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
@@ -11264,6 +11346,7 @@
         "update": "shell",
         "uv.lock": "package-lock",
         "uv.toml": "package-config",
+        "vimrc": "vimscript",
         "vite.config.cjs": "vite",
         "vite.config.cts": "vite",
         "vite.config.js": "vite",
@@ -11307,6 +11390,7 @@
         "argus": "assembly",
         "arj": "zip",
         "asc": "key",
+        "asd": "commonlisp",
         "ase": "image",
         "aseprite": "image",
         "aseprite-extension": "zip",
@@ -11339,6 +11423,7 @@
         "cfg": "config",
         "cjs": "javascript",
         "cjs.map": "javascript-config",
+        "cl": "commonlisp",
         "class": "java",
         "clip": "image",
         "clj": "clojure",
@@ -11453,6 +11538,7 @@
         "f90": "fortran",
         "f95": "fortran",
         "factory.ts": "nest-factory",
+        "fasl": "commonlisp",
         "filter.ts": "nest-filter",
         "fish": "shell",
         "fixture.cjs": "test-yellow",
@@ -11568,10 +11654,12 @@
         "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
+        "lisp": "commonlisp",
         "listener.ts": "nest-listener",
         "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
+        "lsp": "commonlisp",
         "ltx": "latex",
         "lua": "lua",
         "luau": "luau",
@@ -11866,6 +11954,7 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "v": "vlang",
         "validator.ts": "nest-validator",
         "vb": "visual-studio",
         "vbs": "visual-studio",
@@ -11873,7 +11962,9 @@
         "vcxitems.filters": "visual-studio",
         "vcxproj": "visual-studio",
         "vcxproj.filters": "visual-studio",
+        "vim": "vimscript",
         "vob": "video",
+        "vsh": "vlang",
         "vsix": "vscode",
         "vsixmanifest": "vscode",
         "vue": "vue",
@@ -11998,6 +12089,9 @@
         },
         "commitlint": {
           "path": "./icons/light/tools/commitlint.svg"
+        },
+        "commonlisp": {
+          "path": "./icons/light/languages/commonlisp.svg"
         },
         "config": {
           "path": "./icons/light/generic/config.svg"
@@ -12253,6 +12347,12 @@
         },
         "folder_commands_open": {
           "path": "./icons/light/folders/commandsOpen.svg"
+        },
+        "folder_commonlisp": {
+          "path": "./icons/light/folders/commonlisp.svg"
+        },
+        "folder_commonlisp_open": {
+          "path": "./icons/light/folders/commonlispOpen.svg"
         },
         "folder_component": {
           "path": "./icons/light/folders/component.svg"
@@ -13226,6 +13326,18 @@
         "folder_video_open": {
           "path": "./icons/light/folders/videoOpen.svg"
         },
+        "folder_vimscript": {
+          "path": "./icons/light/folders/vimscript.svg"
+        },
+        "folder_vimscript_open": {
+          "path": "./icons/light/folders/vimscriptOpen.svg"
+        },
+        "folder_vlang": {
+          "path": "./icons/light/folders/vlang.svg"
+        },
+        "folder_vlang_open": {
+          "path": "./icons/light/folders/vlangOpen.svg"
+        },
         "folder_void": {
           "path": "./icons/light/folders/void.svg"
         },
@@ -13883,6 +13995,9 @@
         "video": {
           "path": "./icons/light/generic/video.svg"
         },
+        "vimscript": {
+          "path": "./icons/light/languages/vimscript.svg"
+        },
         "visual-studio": {
           "path": "./icons/light/platforms/visual-studio.svg"
         },
@@ -13891,6 +14006,9 @@
         },
         "vitest": {
           "path": "./icons/light/tools/vitest.svg"
+        },
+        "vlang": {
+          "path": "./icons/light/languages/vlang.svg"
         },
         "vscode": {
           "path": "./icons/light/platforms/vscode.svg"
@@ -14324,6 +14442,14 @@
         "tasks": {
           "collapsed": "./icons/soft/folders/commands.svg",
           "expanded": "./icons/soft/folders/commandsOpen.svg"
+        },
+        "common-lisp": {
+          "collapsed": "./icons/soft/folders/commonlisp.svg",
+          "expanded": "./icons/soft/folders/commonlispOpen.svg"
+        },
+        "commonlisp": {
+          "collapsed": "./icons/soft/folders/commonlisp.svg",
+          "expanded": "./icons/soft/folders/commonlispOpen.svg"
         },
         "component": {
           "collapsed": "./icons/soft/folders/component.svg",
@@ -16485,6 +16611,14 @@
           "collapsed": "./icons/soft/folders/video.svg",
           "expanded": "./icons/soft/folders/videoOpen.svg"
         },
+        "vimscript": {
+          "collapsed": "./icons/soft/folders/vimscript.svg",
+          "expanded": "./icons/soft/folders/vimscriptOpen.svg"
+        },
+        "vlang": {
+          "collapsed": "./icons/soft/folders/vlang.svg",
+          "expanded": "./icons/soft/folders/vlangOpen.svg"
+        },
         "void": {
           "collapsed": "./icons/soft/folders/void.svg",
           "expanded": "./icons/soft/folders/voidOpen.svg"
@@ -16841,6 +16975,7 @@
         ".graphqlrc.ts": "graphql",
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
+        ".gvimrc": "vimscript",
         ".htaccess": "xml",
         ".htpasswd": "key",
         ".huskyrc": "husky",
@@ -16900,6 +17035,7 @@
         ".rustfmt.toml": "rust-config",
         ".stylua.toml": "lua-config",
         ".styluaignore": "lua-config",
+        ".vimrc": "vimscript",
         ".vscodeignore": "vscode",
         ".vuerc": "vue",
         ".whitesource": "json",
@@ -17230,6 +17366,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "gvimrc": "vimscript",
         "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
@@ -17476,6 +17613,7 @@
         "update": "shell",
         "uv.lock": "package-lock",
         "uv.toml": "package-config",
+        "vimrc": "vimscript",
         "vite.config.cjs": "vite",
         "vite.config.cts": "vite",
         "vite.config.js": "vite",
@@ -17594,6 +17732,7 @@
         ".graphqlrc.ts": "graphql",
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
+        ".gvimrc": "vimscript",
         ".htaccess": "xml",
         ".htpasswd": "key",
         ".huskyrc": "husky",
@@ -17653,6 +17792,7 @@
         ".rustfmt.toml": "rust-config",
         ".stylua.toml": "lua-config",
         ".styluaignore": "lua-config",
+        ".vimrc": "vimscript",
         ".vscodeignore": "vscode",
         ".vuerc": "vue",
         ".whitesource": "json",
@@ -17983,6 +18123,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "gvimrc": "vimscript",
         "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
@@ -18229,6 +18370,7 @@
         "update": "shell",
         "uv.lock": "package-lock",
         "uv.toml": "package-config",
+        "vimrc": "vimscript",
         "vite.config.cjs": "vite",
         "vite.config.cts": "vite",
         "vite.config.js": "vite",
@@ -18272,6 +18414,7 @@
         "argus": "assembly",
         "arj": "zip",
         "asc": "key",
+        "asd": "commonlisp",
         "ase": "image",
         "aseprite": "image",
         "aseprite-extension": "zip",
@@ -18304,6 +18447,7 @@
         "cfg": "config",
         "cjs": "javascript",
         "cjs.map": "javascript-config",
+        "cl": "commonlisp",
         "class": "java",
         "clip": "image",
         "clj": "clojure",
@@ -18418,6 +18562,7 @@
         "f90": "fortran",
         "f95": "fortran",
         "factory.ts": "nest-factory",
+        "fasl": "commonlisp",
         "filter.ts": "nest-filter",
         "fish": "shell",
         "fixture.cjs": "test-yellow",
@@ -18533,10 +18678,12 @@
         "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
+        "lisp": "commonlisp",
         "listener.ts": "nest-listener",
         "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
+        "lsp": "commonlisp",
         "ltx": "latex",
         "lua": "lua",
         "luau": "luau",
@@ -18831,6 +18978,7 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "v": "vlang",
         "validator.ts": "nest-validator",
         "vb": "visual-studio",
         "vbs": "visual-studio",
@@ -18838,7 +18986,9 @@
         "vcxitems.filters": "visual-studio",
         "vcxproj": "visual-studio",
         "vcxproj.filters": "visual-studio",
+        "vim": "vimscript",
         "vob": "video",
+        "vsh": "vlang",
         "vsix": "vscode",
         "vsixmanifest": "vscode",
         "vue": "vue",
@@ -18963,6 +19113,9 @@
         },
         "commitlint": {
           "path": "./icons/soft/tools/commitlint.svg"
+        },
+        "commonlisp": {
+          "path": "./icons/soft/languages/commonlisp.svg"
         },
         "config": {
           "path": "./icons/soft/generic/config.svg"
@@ -19218,6 +19371,12 @@
         },
         "folder_commands_open": {
           "path": "./icons/soft/folders/commandsOpen.svg"
+        },
+        "folder_commonlisp": {
+          "path": "./icons/soft/folders/commonlisp.svg"
+        },
+        "folder_commonlisp_open": {
+          "path": "./icons/soft/folders/commonlispOpen.svg"
         },
         "folder_component": {
           "path": "./icons/soft/folders/component.svg"
@@ -20191,6 +20350,18 @@
         "folder_video_open": {
           "path": "./icons/soft/folders/videoOpen.svg"
         },
+        "folder_vimscript": {
+          "path": "./icons/soft/folders/vimscript.svg"
+        },
+        "folder_vimscript_open": {
+          "path": "./icons/soft/folders/vimscriptOpen.svg"
+        },
+        "folder_vlang": {
+          "path": "./icons/soft/folders/vlang.svg"
+        },
+        "folder_vlang_open": {
+          "path": "./icons/soft/folders/vlangOpen.svg"
+        },
         "folder_void": {
           "path": "./icons/soft/folders/void.svg"
         },
@@ -20848,6 +21019,9 @@
         "video": {
           "path": "./icons/soft/generic/video.svg"
         },
+        "vimscript": {
+          "path": "./icons/soft/languages/vimscript.svg"
+        },
         "visual-studio": {
           "path": "./icons/soft/platforms/visual-studio.svg"
         },
@@ -20856,6 +21030,9 @@
         },
         "vitest": {
           "path": "./icons/soft/tools/vitest.svg"
+        },
+        "vlang": {
+          "path": "./icons/soft/languages/vlang.svg"
         },
         "vscode": {
           "path": "./icons/soft/platforms/vscode.svg"
@@ -21289,6 +21466,14 @@
         "tasks": {
           "collapsed": "./icons/warm/folders/commands.svg",
           "expanded": "./icons/warm/folders/commandsOpen.svg"
+        },
+        "common-lisp": {
+          "collapsed": "./icons/warm/folders/commonlisp.svg",
+          "expanded": "./icons/warm/folders/commonlispOpen.svg"
+        },
+        "commonlisp": {
+          "collapsed": "./icons/warm/folders/commonlisp.svg",
+          "expanded": "./icons/warm/folders/commonlispOpen.svg"
         },
         "component": {
           "collapsed": "./icons/warm/folders/component.svg",
@@ -23450,6 +23635,14 @@
           "collapsed": "./icons/warm/folders/video.svg",
           "expanded": "./icons/warm/folders/videoOpen.svg"
         },
+        "vimscript": {
+          "collapsed": "./icons/warm/folders/vimscript.svg",
+          "expanded": "./icons/warm/folders/vimscriptOpen.svg"
+        },
+        "vlang": {
+          "collapsed": "./icons/warm/folders/vlang.svg",
+          "expanded": "./icons/warm/folders/vlangOpen.svg"
+        },
         "void": {
           "collapsed": "./icons/warm/folders/void.svg",
           "expanded": "./icons/warm/folders/voidOpen.svg"
@@ -23806,6 +23999,7 @@
         ".graphqlrc.ts": "graphql",
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
+        ".gvimrc": "vimscript",
         ".htaccess": "xml",
         ".htpasswd": "key",
         ".huskyrc": "husky",
@@ -23865,6 +24059,7 @@
         ".rustfmt.toml": "rust-config",
         ".stylua.toml": "lua-config",
         ".styluaignore": "lua-config",
+        ".vimrc": "vimscript",
         ".vscodeignore": "vscode",
         ".vuerc": "vue",
         ".whitesource": "json",
@@ -24195,6 +24390,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "gvimrc": "vimscript",
         "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
@@ -24441,6 +24637,7 @@
         "update": "shell",
         "uv.lock": "package-lock",
         "uv.toml": "package-config",
+        "vimrc": "vimscript",
         "vite.config.cjs": "vite",
         "vite.config.cts": "vite",
         "vite.config.js": "vite",
@@ -24559,6 +24756,7 @@
         ".graphqlrc.ts": "graphql",
         ".graphqlrc.yaml": "graphql",
         ".graphqlrc.yml": "graphql",
+        ".gvimrc": "vimscript",
         ".htaccess": "xml",
         ".htpasswd": "key",
         ".huskyrc": "husky",
@@ -24618,6 +24816,7 @@
         ".rustfmt.toml": "rust-config",
         ".stylua.toml": "lua-config",
         ".styluaignore": "lua-config",
+        ".vimrc": "vimscript",
         ".vscodeignore": "vscode",
         ".vuerc": "vue",
         ".whitesource": "json",
@@ -24948,6 +25147,7 @@
         "grafana.ini": "grafana",
         "grafana.yaml": "grafana",
         "grafana.yml": "grafana",
+        "gvimrc": "vimscript",
         "import_map.json": "deno",
         "init.gradle": "gradle",
         "init.gradle.kts": "gradle",
@@ -25194,6 +25394,7 @@
         "update": "shell",
         "uv.lock": "package-lock",
         "uv.toml": "package-config",
+        "vimrc": "vimscript",
         "vite.config.cjs": "vite",
         "vite.config.cts": "vite",
         "vite.config.js": "vite",
@@ -25237,6 +25438,7 @@
         "argus": "assembly",
         "arj": "zip",
         "asc": "key",
+        "asd": "commonlisp",
         "ase": "image",
         "aseprite": "image",
         "aseprite-extension": "zip",
@@ -25269,6 +25471,7 @@
         "cfg": "config",
         "cjs": "javascript",
         "cjs.map": "javascript-config",
+        "cl": "commonlisp",
         "class": "java",
         "clip": "image",
         "clj": "clojure",
@@ -25383,6 +25586,7 @@
         "f90": "fortran",
         "f95": "fortran",
         "factory.ts": "nest-factory",
+        "fasl": "commonlisp",
         "filter.ts": "nest-filter",
         "fish": "shell",
         "fixture.cjs": "test-yellow",
@@ -25498,10 +25702,12 @@
         "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
+        "lisp": "commonlisp",
         "listener.ts": "nest-listener",
         "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
+        "lsp": "commonlisp",
         "ltx": "latex",
         "lua": "lua",
         "luau": "luau",
@@ -25796,6 +26002,7 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "v": "vlang",
         "validator.ts": "nest-validator",
         "vb": "visual-studio",
         "vbs": "visual-studio",
@@ -25803,7 +26010,9 @@
         "vcxitems.filters": "visual-studio",
         "vcxproj": "visual-studio",
         "vcxproj.filters": "visual-studio",
+        "vim": "vimscript",
         "vob": "video",
+        "vsh": "vlang",
         "vsix": "vscode",
         "vsixmanifest": "vscode",
         "vue": "vue",
@@ -25928,6 +26137,9 @@
         },
         "commitlint": {
           "path": "./icons/warm/tools/commitlint.svg"
+        },
+        "commonlisp": {
+          "path": "./icons/warm/languages/commonlisp.svg"
         },
         "config": {
           "path": "./icons/warm/generic/config.svg"
@@ -26183,6 +26395,12 @@
         },
         "folder_commands_open": {
           "path": "./icons/warm/folders/commandsOpen.svg"
+        },
+        "folder_commonlisp": {
+          "path": "./icons/warm/folders/commonlisp.svg"
+        },
+        "folder_commonlisp_open": {
+          "path": "./icons/warm/folders/commonlispOpen.svg"
         },
         "folder_component": {
           "path": "./icons/warm/folders/component.svg"
@@ -27156,6 +27374,18 @@
         "folder_video_open": {
           "path": "./icons/warm/folders/videoOpen.svg"
         },
+        "folder_vimscript": {
+          "path": "./icons/warm/folders/vimscript.svg"
+        },
+        "folder_vimscript_open": {
+          "path": "./icons/warm/folders/vimscriptOpen.svg"
+        },
+        "folder_vlang": {
+          "path": "./icons/warm/folders/vlang.svg"
+        },
+        "folder_vlang_open": {
+          "path": "./icons/warm/folders/vlangOpen.svg"
+        },
         "folder_void": {
           "path": "./icons/warm/folders/void.svg"
         },
@@ -27813,6 +28043,9 @@
         "video": {
           "path": "./icons/warm/generic/video.svg"
         },
+        "vimscript": {
+          "path": "./icons/warm/languages/vimscript.svg"
+        },
         "visual-studio": {
           "path": "./icons/warm/platforms/visual-studio.svg"
         },
@@ -27821,6 +28054,9 @@
         },
         "vitest": {
           "path": "./icons/warm/tools/vitest.svg"
+        },
+        "vlang": {
+          "path": "./icons/warm/languages/vlang.svg"
         },
         "vscode": {
           "path": "./icons/warm/platforms/vscode.svg"
