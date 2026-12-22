@@ -11,6 +11,14 @@
         "expanded": "./icons/base/_folder_open.svg"
       },
       "named_directory_icons": {
+        "8th": {
+          "collapsed": "./icons/base/folders/8th.svg",
+          "expanded": "./icons/base/folders/8thOpen.svg"
+        },
+        "abap": {
+          "collapsed": "./icons/base/folders/abap.svg",
+          "expanded": "./icons/base/folders/abapOpen.svg"
+        },
         "admin": {
           "collapsed": "./icons/base/folders/admin.svg",
           "expanded": "./icons/base/folders/adminOpen.svg"
@@ -110,6 +118,10 @@
         "artix-linux": {
           "collapsed": "./icons/base/folders/artix.svg",
           "expanded": "./icons/base/folders/artixOpen.svg"
+        },
+        "arturo": {
+          "collapsed": "./icons/base/folders/arturo.svg",
+          "expanded": "./icons/base/folders/arturoOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/base/folders/assembly.svg",
@@ -4387,9 +4399,11 @@
         "yarn.lock": "yarn-lock",
         ".vscode/json": "vscode",
         "7z": "zip",
+        "8th": "8th",
         "a": "binary",
         "a51": "assembly",
         "aac": "audio",
+        "abap": "abap",
         "aea": "assembly",
         "afphoto": "image",
         "agc": "assembly",
@@ -4401,6 +4415,7 @@
         "aql": "database",
         "argus": "assembly",
         "arj": "zip",
+        "art": "arturo",
         "asc": "key",
         "asd": "commonlisp",
         "ase": "image",
@@ -5044,6 +5059,12 @@
         "_folder_open": {
           "path": "./icons/base/_folder_open.svg"
         },
+        "8th": {
+          "path": "./icons/base/languages/8th.svg"
+        },
+        "abap": {
+          "path": "./icons/base/languages/abap.svg"
+        },
         "alpine": {
           "path": "./icons/base/frameworks/alpine.svg"
         },
@@ -5052,6 +5073,9 @@
         },
         "ant": {
           "path": "./icons/base/tools/ant.svg"
+        },
+        "arturo": {
+          "path": "./icons/base/languages/arturo.svg"
         },
         "assembly": {
           "path": "./icons/base/languages/assembly.svg"
@@ -5209,6 +5233,18 @@
         "flutter": {
           "path": "./icons/base/frameworks/flutter.svg"
         },
+        "folder_8th": {
+          "path": "./icons/base/folders/8th.svg"
+        },
+        "folder_8th_open": {
+          "path": "./icons/base/folders/8thOpen.svg"
+        },
+        "folder_abap": {
+          "path": "./icons/base/folders/abap.svg"
+        },
+        "folder_abap_open": {
+          "path": "./icons/base/folders/abapOpen.svg"
+        },
         "folder_admin": {
           "path": "./icons/base/folders/admin.svg"
         },
@@ -5256,6 +5292,12 @@
         },
         "folder_artix_open": {
           "path": "./icons/base/folders/artixOpen.svg"
+        },
+        "folder_arturo": {
+          "path": "./icons/base/folders/arturo.svg"
+        },
+        "folder_arturo_open": {
+          "path": "./icons/base/folders/arturoOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/base/folders/assembly.svg"
@@ -7139,6 +7181,14 @@
         "expanded": "./icons/light/_folder_open.svg"
       },
       "named_directory_icons": {
+        "8th": {
+          "collapsed": "./icons/light/folders/8th.svg",
+          "expanded": "./icons/light/folders/8thOpen.svg"
+        },
+        "abap": {
+          "collapsed": "./icons/light/folders/abap.svg",
+          "expanded": "./icons/light/folders/abapOpen.svg"
+        },
         "admin": {
           "collapsed": "./icons/light/folders/admin.svg",
           "expanded": "./icons/light/folders/adminOpen.svg"
@@ -7238,6 +7288,10 @@
         "artix-linux": {
           "collapsed": "./icons/light/folders/artix.svg",
           "expanded": "./icons/light/folders/artixOpen.svg"
+        },
+        "arturo": {
+          "collapsed": "./icons/light/folders/arturo.svg",
+          "expanded": "./icons/light/folders/arturoOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/light/folders/assembly.svg",
@@ -11515,9 +11569,11 @@
         "yarn.lock": "yarn-lock",
         ".vscode/json": "vscode",
         "7z": "zip",
+        "8th": "8th",
         "a": "binary",
         "a51": "assembly",
         "aac": "audio",
+        "abap": "abap",
         "aea": "assembly",
         "afphoto": "image",
         "agc": "assembly",
@@ -11529,6 +11585,7 @@
         "aql": "database",
         "argus": "assembly",
         "arj": "zip",
+        "art": "arturo",
         "asc": "key",
         "asd": "commonlisp",
         "ase": "image",
@@ -12172,6 +12229,12 @@
         "_folder_open": {
           "path": "./icons/light/_folder_open.svg"
         },
+        "8th": {
+          "path": "./icons/light/languages/8th.svg"
+        },
+        "abap": {
+          "path": "./icons/light/languages/abap.svg"
+        },
         "alpine": {
           "path": "./icons/light/frameworks/alpine.svg"
         },
@@ -12180,6 +12243,9 @@
         },
         "ant": {
           "path": "./icons/light/tools/ant.svg"
+        },
+        "arturo": {
+          "path": "./icons/light/languages/arturo.svg"
         },
         "assembly": {
           "path": "./icons/light/languages/assembly.svg"
@@ -12337,6 +12403,18 @@
         "flutter": {
           "path": "./icons/light/frameworks/flutter.svg"
         },
+        "folder_8th": {
+          "path": "./icons/light/folders/8th.svg"
+        },
+        "folder_8th_open": {
+          "path": "./icons/light/folders/8thOpen.svg"
+        },
+        "folder_abap": {
+          "path": "./icons/light/folders/abap.svg"
+        },
+        "folder_abap_open": {
+          "path": "./icons/light/folders/abapOpen.svg"
+        },
         "folder_admin": {
           "path": "./icons/light/folders/admin.svg"
         },
@@ -12384,6 +12462,12 @@
         },
         "folder_artix_open": {
           "path": "./icons/light/folders/artixOpen.svg"
+        },
+        "folder_arturo": {
+          "path": "./icons/light/folders/arturo.svg"
+        },
+        "folder_arturo_open": {
+          "path": "./icons/light/folders/arturoOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/light/folders/assembly.svg"
@@ -14267,6 +14351,14 @@
         "expanded": "./icons/soft/_folder_open.svg"
       },
       "named_directory_icons": {
+        "8th": {
+          "collapsed": "./icons/soft/folders/8th.svg",
+          "expanded": "./icons/soft/folders/8thOpen.svg"
+        },
+        "abap": {
+          "collapsed": "./icons/soft/folders/abap.svg",
+          "expanded": "./icons/soft/folders/abapOpen.svg"
+        },
         "admin": {
           "collapsed": "./icons/soft/folders/admin.svg",
           "expanded": "./icons/soft/folders/adminOpen.svg"
@@ -14366,6 +14458,10 @@
         "artix-linux": {
           "collapsed": "./icons/soft/folders/artix.svg",
           "expanded": "./icons/soft/folders/artixOpen.svg"
+        },
+        "arturo": {
+          "collapsed": "./icons/soft/folders/arturo.svg",
+          "expanded": "./icons/soft/folders/arturoOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/soft/folders/assembly.svg",
@@ -18643,9 +18739,11 @@
         "yarn.lock": "yarn-lock",
         ".vscode/json": "vscode",
         "7z": "zip",
+        "8th": "8th",
         "a": "binary",
         "a51": "assembly",
         "aac": "audio",
+        "abap": "abap",
         "aea": "assembly",
         "afphoto": "image",
         "agc": "assembly",
@@ -18657,6 +18755,7 @@
         "aql": "database",
         "argus": "assembly",
         "arj": "zip",
+        "art": "arturo",
         "asc": "key",
         "asd": "commonlisp",
         "ase": "image",
@@ -19300,6 +19399,12 @@
         "_folder_open": {
           "path": "./icons/soft/_folder_open.svg"
         },
+        "8th": {
+          "path": "./icons/soft/languages/8th.svg"
+        },
+        "abap": {
+          "path": "./icons/soft/languages/abap.svg"
+        },
         "alpine": {
           "path": "./icons/soft/frameworks/alpine.svg"
         },
@@ -19308,6 +19413,9 @@
         },
         "ant": {
           "path": "./icons/soft/tools/ant.svg"
+        },
+        "arturo": {
+          "path": "./icons/soft/languages/arturo.svg"
         },
         "assembly": {
           "path": "./icons/soft/languages/assembly.svg"
@@ -19465,6 +19573,18 @@
         "flutter": {
           "path": "./icons/soft/frameworks/flutter.svg"
         },
+        "folder_8th": {
+          "path": "./icons/soft/folders/8th.svg"
+        },
+        "folder_8th_open": {
+          "path": "./icons/soft/folders/8thOpen.svg"
+        },
+        "folder_abap": {
+          "path": "./icons/soft/folders/abap.svg"
+        },
+        "folder_abap_open": {
+          "path": "./icons/soft/folders/abapOpen.svg"
+        },
         "folder_admin": {
           "path": "./icons/soft/folders/admin.svg"
         },
@@ -19512,6 +19632,12 @@
         },
         "folder_artix_open": {
           "path": "./icons/soft/folders/artixOpen.svg"
+        },
+        "folder_arturo": {
+          "path": "./icons/soft/folders/arturo.svg"
+        },
+        "folder_arturo_open": {
+          "path": "./icons/soft/folders/arturoOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/soft/folders/assembly.svg"
@@ -21395,6 +21521,14 @@
         "expanded": "./icons/warm/_folder_open.svg"
       },
       "named_directory_icons": {
+        "8th": {
+          "collapsed": "./icons/warm/folders/8th.svg",
+          "expanded": "./icons/warm/folders/8thOpen.svg"
+        },
+        "abap": {
+          "collapsed": "./icons/warm/folders/abap.svg",
+          "expanded": "./icons/warm/folders/abapOpen.svg"
+        },
         "admin": {
           "collapsed": "./icons/warm/folders/admin.svg",
           "expanded": "./icons/warm/folders/adminOpen.svg"
@@ -21494,6 +21628,10 @@
         "artix-linux": {
           "collapsed": "./icons/warm/folders/artix.svg",
           "expanded": "./icons/warm/folders/artixOpen.svg"
+        },
+        "arturo": {
+          "collapsed": "./icons/warm/folders/arturo.svg",
+          "expanded": "./icons/warm/folders/arturoOpen.svg"
         },
         "assembly": {
           "collapsed": "./icons/warm/folders/assembly.svg",
@@ -25771,9 +25909,11 @@
         "yarn.lock": "yarn-lock",
         ".vscode/json": "vscode",
         "7z": "zip",
+        "8th": "8th",
         "a": "binary",
         "a51": "assembly",
         "aac": "audio",
+        "abap": "abap",
         "aea": "assembly",
         "afphoto": "image",
         "agc": "assembly",
@@ -25785,6 +25925,7 @@
         "aql": "database",
         "argus": "assembly",
         "arj": "zip",
+        "art": "arturo",
         "asc": "key",
         "asd": "commonlisp",
         "ase": "image",
@@ -26428,6 +26569,12 @@
         "_folder_open": {
           "path": "./icons/warm/_folder_open.svg"
         },
+        "8th": {
+          "path": "./icons/warm/languages/8th.svg"
+        },
+        "abap": {
+          "path": "./icons/warm/languages/abap.svg"
+        },
         "alpine": {
           "path": "./icons/warm/frameworks/alpine.svg"
         },
@@ -26436,6 +26583,9 @@
         },
         "ant": {
           "path": "./icons/warm/tools/ant.svg"
+        },
+        "arturo": {
+          "path": "./icons/warm/languages/arturo.svg"
         },
         "assembly": {
           "path": "./icons/warm/languages/assembly.svg"
@@ -26593,6 +26743,18 @@
         "flutter": {
           "path": "./icons/warm/frameworks/flutter.svg"
         },
+        "folder_8th": {
+          "path": "./icons/warm/folders/8th.svg"
+        },
+        "folder_8th_open": {
+          "path": "./icons/warm/folders/8thOpen.svg"
+        },
+        "folder_abap": {
+          "path": "./icons/warm/folders/abap.svg"
+        },
+        "folder_abap_open": {
+          "path": "./icons/warm/folders/abapOpen.svg"
+        },
         "folder_admin": {
           "path": "./icons/warm/folders/admin.svg"
         },
@@ -26640,6 +26802,12 @@
         },
         "folder_artix_open": {
           "path": "./icons/warm/folders/artixOpen.svg"
+        },
+        "folder_arturo": {
+          "path": "./icons/warm/folders/arturo.svg"
+        },
+        "folder_arturo_open": {
+          "path": "./icons/warm/folders/arturoOpen.svg"
         },
         "folder_assembly": {
           "path": "./icons/warm/folders/assembly.svg"

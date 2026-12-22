@@ -8,6 +8,18 @@ interface FileIcons {
 
 /// keep-sorted
 export const fileIcons: FileIcons = {
+  "8th": {
+    languages: ["8th"],
+    extensions: ["8th"],
+  },
+  abap: {
+    languages: ["abap"],
+    extensions: ["abap"],
+  },
+  arturo: {
+    languages: ["arturo"],
+    extensions: ["art"],
+  },
   "astro-config": {
     names: [
       "astro.config.js",
