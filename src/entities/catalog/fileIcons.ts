@@ -414,6 +414,10 @@ export const fileIcons: FileIcons = {
     languages: ["coffeescript"],
     extensions: ["coffee", "litcoffee"],
   },
+  commonlisp: {
+    languages: ["commonlisp", "lisp"],
+    extensions: ["lisp", "lsp", "cl", "asd", "fasl"],
+  },
   config: {
     extensions: [
       "config.json",
@@ -1610,6 +1614,15 @@ export const fileIcons: FileIcons = {
       "code-snippets",
       ".vscode/json",
     ],
+  },
+  vimscript: {
+    languages: ["vimscript", "vim"],
+    extensions: ["vim"],
+    names: [".vimrc", "vimrc", ".gvimrc", "gvimrc"],
+  },
+  vlang: {
+    languages: ["v", "vlang"],
+    extensions: ["v", "vsh"],
   },
   vue: {
     languages: ["vue"],
