@@ -47,6 +47,7 @@ export const folderIcons: FolderIcons = {
     "thumbnails",
   ],
   centos: ["centos", "centos-stream"],
+  cfml: ["cfml"],
   changesets: [".changeset", ".changesets"],
   client: ["client", "clients", "frontend", "frontends", "pwa", "app", "apps"],
   clojure: ["clojure"],
@@ -174,6 +175,7 @@ export const folderIcons: FolderIcons = {
   fedora: ["fedora"],
   fonts: ["fonts", "font", "typeface", "typefaces"],
   fortran: ["fortran"],
+  freepascal: ["free-pascal", "freepascal"],
   fresh: ["fresh", ".fresh", "islands"],
   fsharp: ["fsharp"],
   function: [
@@ -259,6 +261,7 @@ export const folderIcons: FolderIcons = {
   kubb: ["gen", ".kubb", "kubb"],
   kubuntu: ["kubuntu"],
   latex: ["latex"],
+  lean: ["lean"],
   layout: ["layout", "layouts", "_layouts", "ui", "uis", "interface", "screen", "screens"],
   lib: ["lib", "libs", "library", "libraries"],
   linux: ["linux", "unix", "tux"],
