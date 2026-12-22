@@ -1120,6 +1120,13 @@ export const fileIcons: FileIcons = {
   maven: {
     names: ["pom.xml", "mvnw", "mvnw.cmd"],
   },
+  moonrepo: {
+    names: ["moon.yml", "moon.yaml", ".moon.yml", ".moon.yaml"],
+  },
+  moonscript: {
+    languages: ["moonscript"],
+    extensions: ["moon"],
+  },
   moonwave: {
     names: ["moonwave.toml"],
   },
