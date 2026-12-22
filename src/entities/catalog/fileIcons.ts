@@ -292,7 +292,7 @@ export const fileIcons: FileIcons = {
     names: ["wally.lock"],
   },
   "web-assembly": {
-    languages: ["wasm"],
+    languages: ["wasm", "webassembly"],
     extensions: ["wasm", "wat"],
   },
   "yarn-lock": {
@@ -405,6 +405,10 @@ export const fileIcons: FileIcons = {
       ".commitlintrc.yaml",
       ".commitlintrc.yml",
     ],
+  },
+  cobol: {
+    languages: ["cobol"],
+    extensions: ["cob", "cbl", "cpy", "cobol"],
   },
   coffeescript: {
     languages: ["coffeescript"],
@@ -1519,6 +1523,10 @@ export const fileIcons: FileIcons = {
   },
   tanstack: {
     names: ["routeTree.gen.ts", "routeTree.gen.js"],
+  },
+  tcl: {
+    languages: ["tcl"],
+    extensions: ["tcl", "tm"],
   },
   tempo: {
     names: ["tempo.yaml", "tempo.yml"],

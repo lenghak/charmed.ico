@@ -50,6 +50,7 @@ export const folderIcons: FolderIcons = {
   client: ["client", "clients", "frontend", "frontends", "pwa", "app", "apps"],
   clojure: ["clojure"],
   cmake: ["cmake", "cmake-cache"],
+  cobol: ["cobol"],
   commands: ["commands", "command", "cli", "clis", "cmd", "cmds", "tasks"],
   component: ["component", "components", "widget", "widgets", "fragments"],
   coffeescript: ["coffeescript"],
@@ -384,6 +385,7 @@ export const folderIcons: FolderIcons = {
   svg: ["svg", "svgs"],
   swift: ["swift"],
   tails: ["tails", "tails-os"],
+  tcl: ["tcl"],
   temp: ["temp", ".temp", "tmp", ".tmp", "cached", "cache", ".cache"],
   template: ["template", "templates"],
   terraform: ["terraform", "tf"],
@@ -420,6 +422,7 @@ export const folderIcons: FolderIcons = {
   void: ["void", "voidlinux", "void-linux"],
   vscode: [".vscode", ".vscode-test"],
   vue: ["vue"],
+  wasm: ["wasm"],
   web: [
     "web",
     "i18n",

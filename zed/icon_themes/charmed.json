@@ -359,6 +359,10 @@
           "collapsed": "./icons/base/folders/cmake.svg",
           "expanded": "./icons/base/folders/cmakeOpen.svg"
         },
+        "cobol": {
+          "collapsed": "./icons/base/folders/cobol.svg",
+          "expanded": "./icons/base/folders/cobolOpen.svg"
+        },
         "coffeescript": {
           "collapsed": "./icons/base/folders/coffeescript.svg",
           "expanded": "./icons/base/folders/coffeescriptOpen.svg"
@@ -2331,6 +2335,10 @@
           "collapsed": "./icons/base/folders/tails.svg",
           "expanded": "./icons/base/folders/tailsOpen.svg"
         },
+        "tcl": {
+          "collapsed": "./icons/base/folders/tcl.svg",
+          "expanded": "./icons/base/folders/tclOpen.svg"
+        },
         "temp": {
           "collapsed": "./icons/base/folders/temp.svg",
           "expanded": "./icons/base/folders/tempOpen.svg"
@@ -2570,6 +2578,10 @@
         "vue": {
           "collapsed": "./icons/base/folders/vue.svg",
           "expanded": "./icons/base/folders/vueOpen.svg"
+        },
+        "wasm": {
+          "collapsed": "./icons/base/folders/wasm.svg",
+          "expanded": "./icons/base/folders/wasmOpen.svg"
         },
         "web": {
           "collapsed": "./icons/base/folders/web.svg",
@@ -4355,6 +4367,7 @@
         "c": "c",
         "c++": "cpp",
         "cases": "test-blue",
+        "cbl": "cobol",
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
@@ -4368,6 +4381,8 @@
         "cljs": "clojure",
         "cmake": "cmake",
         "cmd": "powershell",
+        "cob": "cobol",
+        "cobol": "cobol",
         "code-profile": "vscode",
         "code-snippets": "vscode",
         "code-workplace": "vscode",
@@ -4394,6 +4409,7 @@
         "cp": "cpp",
         "cpp": "cpp",
         "cpt": "image",
+        "cpy": "cobol",
         "cql": "database",
         "cr": "crystal",
         "crt": "license",
@@ -4842,6 +4858,7 @@
         "tbz": "zip",
         "tbz2": "zip",
         "tcc": "cpp-header",
+        "tcl": "tcl",
         "tcsh": "shell",
         "templ": "go",
         "test-d.ts": "test-blue",
@@ -4863,6 +4880,7 @@
         "tgz": "zip",
         "tif": "image",
         "tiff": "image",
+        "tm": "tcl",
         "tmLanguage": "xml",
         "tmpl": "go",
         "tofu": "terraform",
@@ -4997,6 +5015,9 @@
         },
         "cmake": {
           "path": "./icons/base/tools/cmake.svg"
+        },
+        "cobol": {
+          "path": "./icons/base/languages/cobol.svg"
         },
         "code-of-conduct": {
           "path": "./icons/base/meta/code-of-conduct.svg"
@@ -5249,6 +5270,12 @@
         },
         "folder_cmake_open": {
           "path": "./icons/base/folders/cmakeOpen.svg"
+        },
+        "folder_cobol": {
+          "path": "./icons/base/folders/cobol.svg"
+        },
+        "folder_cobol_open": {
+          "path": "./icons/base/folders/cobolOpen.svg"
         },
         "folder_coffeescript": {
           "path": "./icons/base/folders/coffeescript.svg"
@@ -6156,6 +6183,12 @@
         "folder_tails_open": {
           "path": "./icons/base/folders/tailsOpen.svg"
         },
+        "folder_tcl": {
+          "path": "./icons/base/folders/tcl.svg"
+        },
+        "folder_tcl_open": {
+          "path": "./icons/base/folders/tclOpen.svg"
+        },
         "folder_temp": {
           "path": "./icons/base/folders/temp.svg"
         },
@@ -6245,6 +6278,12 @@
         },
         "folder_vue_open": {
           "path": "./icons/base/folders/vueOpen.svg"
+        },
+        "folder_wasm": {
+          "path": "./icons/base/folders/wasm.svg"
+        },
+        "folder_wasm_open": {
+          "path": "./icons/base/folders/wasmOpen.svg"
         },
         "folder_web": {
           "path": "./icons/base/folders/web.svg"
@@ -6837,6 +6876,9 @@
         "tanstack-workflow": {
           "path": "./icons/base/frameworks/tanstack/workflow.svg"
         },
+        "tcl": {
+          "path": "./icons/base/languages/tcl.svg"
+        },
         "tempo": {
           "path": "./icons/base/tools/tempo.svg"
         },
@@ -7281,6 +7323,10 @@
         "cmake-cache": {
           "collapsed": "./icons/light/folders/cmake.svg",
           "expanded": "./icons/light/folders/cmakeOpen.svg"
+        },
+        "cobol": {
+          "collapsed": "./icons/light/folders/cobol.svg",
+          "expanded": "./icons/light/folders/cobolOpen.svg"
         },
         "coffeescript": {
           "collapsed": "./icons/light/folders/coffeescript.svg",
@@ -9254,6 +9300,10 @@
           "collapsed": "./icons/light/folders/tails.svg",
           "expanded": "./icons/light/folders/tailsOpen.svg"
         },
+        "tcl": {
+          "collapsed": "./icons/light/folders/tcl.svg",
+          "expanded": "./icons/light/folders/tclOpen.svg"
+        },
         "temp": {
           "collapsed": "./icons/light/folders/temp.svg",
           "expanded": "./icons/light/folders/tempOpen.svg"
@@ -9493,6 +9543,10 @@
         "vue": {
           "collapsed": "./icons/light/folders/vue.svg",
           "expanded": "./icons/light/folders/vueOpen.svg"
+        },
+        "wasm": {
+          "collapsed": "./icons/light/folders/wasm.svg",
+          "expanded": "./icons/light/folders/wasmOpen.svg"
         },
         "web": {
           "collapsed": "./icons/light/folders/web.svg",
@@ -11278,6 +11332,7 @@
         "c": "c",
         "c++": "cpp",
         "cases": "test-blue",
+        "cbl": "cobol",
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
@@ -11291,6 +11346,8 @@
         "cljs": "clojure",
         "cmake": "cmake",
         "cmd": "powershell",
+        "cob": "cobol",
+        "cobol": "cobol",
         "code-profile": "vscode",
         "code-snippets": "vscode",
         "code-workplace": "vscode",
@@ -11317,6 +11374,7 @@
         "cp": "cpp",
         "cpp": "cpp",
         "cpt": "image",
+        "cpy": "cobol",
         "cql": "database",
         "cr": "crystal",
         "crt": "license",
@@ -11765,6 +11823,7 @@
         "tbz": "zip",
         "tbz2": "zip",
         "tcc": "cpp-header",
+        "tcl": "tcl",
         "tcsh": "shell",
         "templ": "go",
         "test-d.ts": "test-blue",
@@ -11786,6 +11845,7 @@
         "tgz": "zip",
         "tif": "image",
         "tiff": "image",
+        "tm": "tcl",
         "tmLanguage": "xml",
         "tmpl": "go",
         "tofu": "terraform",
@@ -11920,6 +11980,9 @@
         },
         "cmake": {
           "path": "./icons/light/tools/cmake.svg"
+        },
+        "cobol": {
+          "path": "./icons/light/languages/cobol.svg"
         },
         "code-of-conduct": {
           "path": "./icons/light/meta/code-of-conduct.svg"
@@ -12172,6 +12235,12 @@
         },
         "folder_cmake_open": {
           "path": "./icons/light/folders/cmakeOpen.svg"
+        },
+        "folder_cobol": {
+          "path": "./icons/light/folders/cobol.svg"
+        },
+        "folder_cobol_open": {
+          "path": "./icons/light/folders/cobolOpen.svg"
         },
         "folder_coffeescript": {
           "path": "./icons/light/folders/coffeescript.svg"
@@ -13079,6 +13148,12 @@
         "folder_tails_open": {
           "path": "./icons/light/folders/tailsOpen.svg"
         },
+        "folder_tcl": {
+          "path": "./icons/light/folders/tcl.svg"
+        },
+        "folder_tcl_open": {
+          "path": "./icons/light/folders/tclOpen.svg"
+        },
         "folder_temp": {
           "path": "./icons/light/folders/temp.svg"
         },
@@ -13168,6 +13243,12 @@
         },
         "folder_vue_open": {
           "path": "./icons/light/folders/vueOpen.svg"
+        },
+        "folder_wasm": {
+          "path": "./icons/light/folders/wasm.svg"
+        },
+        "folder_wasm_open": {
+          "path": "./icons/light/folders/wasmOpen.svg"
         },
         "folder_web": {
           "path": "./icons/light/folders/web.svg"
@@ -13760,6 +13841,9 @@
         "tanstack-workflow": {
           "path": "./icons/light/frameworks/tanstack/workflow.svg"
         },
+        "tcl": {
+          "path": "./icons/light/languages/tcl.svg"
+        },
         "tempo": {
           "path": "./icons/light/tools/tempo.svg"
         },
@@ -14204,6 +14288,10 @@
         "cmake-cache": {
           "collapsed": "./icons/soft/folders/cmake.svg",
           "expanded": "./icons/soft/folders/cmakeOpen.svg"
+        },
+        "cobol": {
+          "collapsed": "./icons/soft/folders/cobol.svg",
+          "expanded": "./icons/soft/folders/cobolOpen.svg"
         },
         "coffeescript": {
           "collapsed": "./icons/soft/folders/coffeescript.svg",
@@ -16177,6 +16265,10 @@
           "collapsed": "./icons/soft/folders/tails.svg",
           "expanded": "./icons/soft/folders/tailsOpen.svg"
         },
+        "tcl": {
+          "collapsed": "./icons/soft/folders/tcl.svg",
+          "expanded": "./icons/soft/folders/tclOpen.svg"
+        },
         "temp": {
           "collapsed": "./icons/soft/folders/temp.svg",
           "expanded": "./icons/soft/folders/tempOpen.svg"
@@ -16416,6 +16508,10 @@
         "vue": {
           "collapsed": "./icons/soft/folders/vue.svg",
           "expanded": "./icons/soft/folders/vueOpen.svg"
+        },
+        "wasm": {
+          "collapsed": "./icons/soft/folders/wasm.svg",
+          "expanded": "./icons/soft/folders/wasmOpen.svg"
         },
         "web": {
           "collapsed": "./icons/soft/folders/web.svg",
@@ -18201,6 +18297,7 @@
         "c": "c",
         "c++": "cpp",
         "cases": "test-blue",
+        "cbl": "cobol",
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
@@ -18214,6 +18311,8 @@
         "cljs": "clojure",
         "cmake": "cmake",
         "cmd": "powershell",
+        "cob": "cobol",
+        "cobol": "cobol",
         "code-profile": "vscode",
         "code-snippets": "vscode",
         "code-workplace": "vscode",
@@ -18240,6 +18339,7 @@
         "cp": "cpp",
         "cpp": "cpp",
         "cpt": "image",
+        "cpy": "cobol",
         "cql": "database",
         "cr": "crystal",
         "crt": "license",
@@ -18688,6 +18788,7 @@
         "tbz": "zip",
         "tbz2": "zip",
         "tcc": "cpp-header",
+        "tcl": "tcl",
         "tcsh": "shell",
         "templ": "go",
         "test-d.ts": "test-blue",
@@ -18709,6 +18810,7 @@
         "tgz": "zip",
         "tif": "image",
         "tiff": "image",
+        "tm": "tcl",
         "tmLanguage": "xml",
         "tmpl": "go",
         "tofu": "terraform",
@@ -18843,6 +18945,9 @@
         },
         "cmake": {
           "path": "./icons/soft/tools/cmake.svg"
+        },
+        "cobol": {
+          "path": "./icons/soft/languages/cobol.svg"
         },
         "code-of-conduct": {
           "path": "./icons/soft/meta/code-of-conduct.svg"
@@ -19095,6 +19200,12 @@
         },
         "folder_cmake_open": {
           "path": "./icons/soft/folders/cmakeOpen.svg"
+        },
+        "folder_cobol": {
+          "path": "./icons/soft/folders/cobol.svg"
+        },
+        "folder_cobol_open": {
+          "path": "./icons/soft/folders/cobolOpen.svg"
         },
         "folder_coffeescript": {
           "path": "./icons/soft/folders/coffeescript.svg"
@@ -20002,6 +20113,12 @@
         "folder_tails_open": {
           "path": "./icons/soft/folders/tailsOpen.svg"
         },
+        "folder_tcl": {
+          "path": "./icons/soft/folders/tcl.svg"
+        },
+        "folder_tcl_open": {
+          "path": "./icons/soft/folders/tclOpen.svg"
+        },
         "folder_temp": {
           "path": "./icons/soft/folders/temp.svg"
         },
@@ -20091,6 +20208,12 @@
         },
         "folder_vue_open": {
           "path": "./icons/soft/folders/vueOpen.svg"
+        },
+        "folder_wasm": {
+          "path": "./icons/soft/folders/wasm.svg"
+        },
+        "folder_wasm_open": {
+          "path": "./icons/soft/folders/wasmOpen.svg"
         },
         "folder_web": {
           "path": "./icons/soft/folders/web.svg"
@@ -20683,6 +20806,9 @@
         "tanstack-workflow": {
           "path": "./icons/soft/frameworks/tanstack/workflow.svg"
         },
+        "tcl": {
+          "path": "./icons/soft/languages/tcl.svg"
+        },
         "tempo": {
           "path": "./icons/soft/tools/tempo.svg"
         },
@@ -21127,6 +21253,10 @@
         "cmake-cache": {
           "collapsed": "./icons/warm/folders/cmake.svg",
           "expanded": "./icons/warm/folders/cmakeOpen.svg"
+        },
+        "cobol": {
+          "collapsed": "./icons/warm/folders/cobol.svg",
+          "expanded": "./icons/warm/folders/cobolOpen.svg"
         },
         "coffeescript": {
           "collapsed": "./icons/warm/folders/coffeescript.svg",
@@ -23100,6 +23230,10 @@
           "collapsed": "./icons/warm/folders/tails.svg",
           "expanded": "./icons/warm/folders/tailsOpen.svg"
         },
+        "tcl": {
+          "collapsed": "./icons/warm/folders/tcl.svg",
+          "expanded": "./icons/warm/folders/tclOpen.svg"
+        },
         "temp": {
           "collapsed": "./icons/warm/folders/temp.svg",
           "expanded": "./icons/warm/folders/tempOpen.svg"
@@ -23339,6 +23473,10 @@
         "vue": {
           "collapsed": "./icons/warm/folders/vue.svg",
           "expanded": "./icons/warm/folders/vueOpen.svg"
+        },
+        "wasm": {
+          "collapsed": "./icons/warm/folders/wasm.svg",
+          "expanded": "./icons/warm/folders/wasmOpen.svg"
         },
         "web": {
           "collapsed": "./icons/warm/folders/web.svg",
@@ -25124,6 +25262,7 @@
         "c": "c",
         "c++": "cpp",
         "cases": "test-blue",
+        "cbl": "cobol",
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
@@ -25137,6 +25276,8 @@
         "cljs": "clojure",
         "cmake": "cmake",
         "cmd": "powershell",
+        "cob": "cobol",
+        "cobol": "cobol",
         "code-profile": "vscode",
         "code-snippets": "vscode",
         "code-workplace": "vscode",
@@ -25163,6 +25304,7 @@
         "cp": "cpp",
         "cpp": "cpp",
         "cpt": "image",
+        "cpy": "cobol",
         "cql": "database",
         "cr": "crystal",
         "crt": "license",
@@ -25611,6 +25753,7 @@
         "tbz": "zip",
         "tbz2": "zip",
         "tcc": "cpp-header",
+        "tcl": "tcl",
         "tcsh": "shell",
         "templ": "go",
         "test-d.ts": "test-blue",
@@ -25632,6 +25775,7 @@
         "tgz": "zip",
         "tif": "image",
         "tiff": "image",
+        "tm": "tcl",
         "tmLanguage": "xml",
         "tmpl": "go",
         "tofu": "terraform",
@@ -25766,6 +25910,9 @@
         },
         "cmake": {
           "path": "./icons/warm/tools/cmake.svg"
+        },
+        "cobol": {
+          "path": "./icons/warm/languages/cobol.svg"
         },
         "code-of-conduct": {
           "path": "./icons/warm/meta/code-of-conduct.svg"
@@ -26018,6 +26165,12 @@
         },
         "folder_cmake_open": {
           "path": "./icons/warm/folders/cmakeOpen.svg"
+        },
+        "folder_cobol": {
+          "path": "./icons/warm/folders/cobol.svg"
+        },
+        "folder_cobol_open": {
+          "path": "./icons/warm/folders/cobolOpen.svg"
         },
         "folder_coffeescript": {
           "path": "./icons/warm/folders/coffeescript.svg"
@@ -26925,6 +27078,12 @@
         "folder_tails_open": {
           "path": "./icons/warm/folders/tailsOpen.svg"
         },
+        "folder_tcl": {
+          "path": "./icons/warm/folders/tcl.svg"
+        },
+        "folder_tcl_open": {
+          "path": "./icons/warm/folders/tclOpen.svg"
+        },
         "folder_temp": {
           "path": "./icons/warm/folders/temp.svg"
         },
@@ -27014,6 +27173,12 @@
         },
         "folder_vue_open": {
           "path": "./icons/warm/folders/vueOpen.svg"
+        },
+        "folder_wasm": {
+          "path": "./icons/warm/folders/wasm.svg"
+        },
+        "folder_wasm_open": {
+          "path": "./icons/warm/folders/wasmOpen.svg"
         },
         "folder_web": {
           "path": "./icons/warm/folders/web.svg"
@@ -27605,6 +27770,9 @@
         },
         "tanstack-workflow": {
           "path": "./icons/warm/frameworks/tanstack/workflow.svg"
+        },
+        "tcl": {
+          "path": "./icons/warm/languages/tcl.svg"
         },
         "tempo": {
           "path": "./icons/warm/tools/tempo.svg"
