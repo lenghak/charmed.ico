@@ -359,6 +359,10 @@ export const fileIcons: FileIcons = {
     languages: ["c"],
     extensions: ["c", "i", "mi"],
   },
+  cfml: {
+    languages: ["cfml", "coldfusion"],
+    extensions: ["cfm", "cfc", "cfml"],
+  },
   changelog: {
     names: [
       "changelog",
@@ -804,6 +808,10 @@ export const fileIcons: FileIcons = {
   fortran: {
     extensions: ["f90", "f95", "f03", "f08"],
   },
+  freepascal: {
+    languages: ["free-pascal", "freepascal"],
+    extensions: ["pp", "p", "lpr", "lfm", "lpi"],
+  },
   fsharp: {
     languages: ["fsharp"],
     extensions: ["fs", "fsi", "fsx", "fsscript"],
@@ -1061,6 +1069,10 @@ export const fileIcons: FileIcons = {
   latex: {
     languages: ["tex", "doctex", "latex", "latex-expl3"],
     extensions: ["tex", "sty", "dtx", "ltx"],
+  },
+  lean: {
+    languages: ["lean"],
+    extensions: ["lean"],
   },
   lest: {
     names: ["lest.toml"],

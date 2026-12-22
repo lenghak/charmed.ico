@@ -315,6 +315,10 @@
           "collapsed": "./icons/base/folders/centos.svg",
           "expanded": "./icons/base/folders/centosOpen.svg"
         },
+        "cfml": {
+          "collapsed": "./icons/base/folders/cfml.svg",
+          "expanded": "./icons/base/folders/cfmlOpen.svg"
+        },
         ".changeset": {
           "collapsed": "./icons/base/folders/changesets.svg",
           "expanded": "./icons/base/folders/changesetsOpen.svg"
@@ -1055,6 +1059,14 @@
           "collapsed": "./icons/base/folders/fortran.svg",
           "expanded": "./icons/base/folders/fortranOpen.svg"
         },
+        "free-pascal": {
+          "collapsed": "./icons/base/folders/freepascal.svg",
+          "expanded": "./icons/base/folders/freepascalOpen.svg"
+        },
+        "freepascal": {
+          "collapsed": "./icons/base/folders/freepascal.svg",
+          "expanded": "./icons/base/folders/freepascalOpen.svg"
+        },
         "fresh": {
           "collapsed": "./icons/base/folders/fresh.svg",
           "expanded": "./icons/base/folders/freshOpen.svg"
@@ -1502,6 +1514,10 @@
         "screens": {
           "collapsed": "./icons/base/folders/layout.svg",
           "expanded": "./icons/base/folders/layoutOpen.svg"
+        },
+        "lean": {
+          "collapsed": "./icons/base/folders/lean.svg",
+          "expanded": "./icons/base/folders/leanOpen.svg"
         },
         "lib": {
           "collapsed": "./icons/base/folders/lib.svg",
@@ -4417,7 +4433,10 @@
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
+        "cfc": "cfml",
         "cfg": "config",
+        "cfm": "cfml",
+        "cfml": "cfml",
         "cjs": "javascript",
         "cjs.map": "javascript-config",
         "cl": "commonlisp",
@@ -4648,8 +4667,10 @@
         "kt": "kotlin",
         "kts": "kotlin",
         "ldif": "database",
+        "lean": "lean",
         "leex": "elixir",
         "less": "css",
+        "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
@@ -4658,6 +4679,8 @@
         "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
+        "lpi": "freepascal",
+        "lpr": "freepascal",
         "lsp": "commonlisp",
         "ltx": "latex",
         "lua": "lua",
@@ -4734,6 +4757,7 @@
         "opus": "audio",
         "ora": "image",
         "otf": "font",
+        "p": "freepascal",
         "p6": "perl",
         "paq8n": "zip",
         "paq8o": "zip",
@@ -4769,6 +4793,7 @@
         "pnm": "image",
         "pod": "perl",
         "postgres": "database",
+        "pp": "freepascal",
         "ppm": "image",
         "prefs": "config",
         "prisma": "prisma",
@@ -5067,6 +5092,9 @@
         "caddy": {
           "path": "./icons/base/tools/caddy.svg"
         },
+        "cfml": {
+          "path": "./icons/base/languages/cfml.svg"
+        },
         "changelog": {
           "path": "./icons/base/meta/changelog.svg"
         },
@@ -5318,6 +5346,12 @@
         },
         "folder_centos_open": {
           "path": "./icons/base/folders/centosOpen.svg"
+        },
+        "folder_cfml": {
+          "path": "./icons/base/folders/cfml.svg"
+        },
+        "folder_cfml_open": {
+          "path": "./icons/base/folders/cfmlOpen.svg"
         },
         "folder_changesets": {
           "path": "./icons/base/folders/changesets.svg"
@@ -5601,6 +5635,12 @@
         "folder_fortran_open": {
           "path": "./icons/base/folders/fortranOpen.svg"
         },
+        "folder_freepascal": {
+          "path": "./icons/base/folders/freepascal.svg"
+        },
+        "folder_freepascal_open": {
+          "path": "./icons/base/folders/freepascalOpen.svg"
+        },
         "folder_fresh": {
           "path": "./icons/base/folders/fresh.svg"
         },
@@ -5792,6 +5832,12 @@
         },
         "folder_layout_open": {
           "path": "./icons/base/folders/layoutOpen.svg"
+        },
+        "folder_lean": {
+          "path": "./icons/base/folders/lean.svg"
+        },
+        "folder_lean_open": {
+          "path": "./icons/base/folders/leanOpen.svg"
         },
         "folder_lib": {
           "path": "./icons/base/folders/lib.svg"
@@ -6456,6 +6502,9 @@
         "fortran-fixed": {
           "path": "./icons/base/languages/fortran/fixed.svg"
         },
+        "freepascal": {
+          "path": "./icons/base/languages/freepascal.svg"
+        },
         "fresh": {
           "path": "./icons/base/frameworks/fresh.svg"
         },
@@ -6554,6 +6603,9 @@
         },
         "latex": {
           "path": "./icons/base/languages/latex.svg"
+        },
+        "lean": {
+          "path": "./icons/base/languages/lean.svg"
         },
         "lest": {
           "path": "./icons/base/tools/lest.svg"
@@ -7391,6 +7443,10 @@
           "collapsed": "./icons/light/folders/centos.svg",
           "expanded": "./icons/light/folders/centosOpen.svg"
         },
+        "cfml": {
+          "collapsed": "./icons/light/folders/cfml.svg",
+          "expanded": "./icons/light/folders/cfmlOpen.svg"
+        },
         ".changeset": {
           "collapsed": "./icons/light/folders/changesets.svg",
           "expanded": "./icons/light/folders/changesetsOpen.svg"
@@ -8131,6 +8187,14 @@
           "collapsed": "./icons/light/folders/fortran.svg",
           "expanded": "./icons/light/folders/fortranOpen.svg"
         },
+        "free-pascal": {
+          "collapsed": "./icons/light/folders/freepascal.svg",
+          "expanded": "./icons/light/folders/freepascalOpen.svg"
+        },
+        "freepascal": {
+          "collapsed": "./icons/light/folders/freepascal.svg",
+          "expanded": "./icons/light/folders/freepascalOpen.svg"
+        },
         "fresh": {
           "collapsed": "./icons/light/folders/fresh.svg",
           "expanded": "./icons/light/folders/freshOpen.svg"
@@ -8578,6 +8642,10 @@
         "screens": {
           "collapsed": "./icons/light/folders/layout.svg",
           "expanded": "./icons/light/folders/layoutOpen.svg"
+        },
+        "lean": {
+          "collapsed": "./icons/light/folders/lean.svg",
+          "expanded": "./icons/light/folders/leanOpen.svg"
         },
         "lib": {
           "collapsed": "./icons/light/folders/lib.svg",
@@ -11493,7 +11561,10 @@
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
+        "cfc": "cfml",
         "cfg": "config",
+        "cfm": "cfml",
+        "cfml": "cfml",
         "cjs": "javascript",
         "cjs.map": "javascript-config",
         "cl": "commonlisp",
@@ -11724,8 +11795,10 @@
         "kt": "kotlin",
         "kts": "kotlin",
         "ldif": "database",
+        "lean": "lean",
         "leex": "elixir",
         "less": "css",
+        "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
@@ -11734,6 +11807,8 @@
         "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
+        "lpi": "freepascal",
+        "lpr": "freepascal",
         "lsp": "commonlisp",
         "ltx": "latex",
         "lua": "lua",
@@ -11810,6 +11885,7 @@
         "opus": "audio",
         "ora": "image",
         "otf": "font",
+        "p": "freepascal",
         "p6": "perl",
         "paq8n": "zip",
         "paq8o": "zip",
@@ -11845,6 +11921,7 @@
         "pnm": "image",
         "pod": "perl",
         "postgres": "database",
+        "pp": "freepascal",
         "ppm": "image",
         "prefs": "config",
         "prisma": "prisma",
@@ -12143,6 +12220,9 @@
         "caddy": {
           "path": "./icons/light/tools/caddy.svg"
         },
+        "cfml": {
+          "path": "./icons/light/languages/cfml.svg"
+        },
         "changelog": {
           "path": "./icons/light/meta/changelog.svg"
         },
@@ -12394,6 +12474,12 @@
         },
         "folder_centos_open": {
           "path": "./icons/light/folders/centosOpen.svg"
+        },
+        "folder_cfml": {
+          "path": "./icons/light/folders/cfml.svg"
+        },
+        "folder_cfml_open": {
+          "path": "./icons/light/folders/cfmlOpen.svg"
         },
         "folder_changesets": {
           "path": "./icons/light/folders/changesets.svg"
@@ -12677,6 +12763,12 @@
         "folder_fortran_open": {
           "path": "./icons/light/folders/fortranOpen.svg"
         },
+        "folder_freepascal": {
+          "path": "./icons/light/folders/freepascal.svg"
+        },
+        "folder_freepascal_open": {
+          "path": "./icons/light/folders/freepascalOpen.svg"
+        },
         "folder_fresh": {
           "path": "./icons/light/folders/fresh.svg"
         },
@@ -12868,6 +12960,12 @@
         },
         "folder_layout_open": {
           "path": "./icons/light/folders/layoutOpen.svg"
+        },
+        "folder_lean": {
+          "path": "./icons/light/folders/lean.svg"
+        },
+        "folder_lean_open": {
+          "path": "./icons/light/folders/leanOpen.svg"
         },
         "folder_lib": {
           "path": "./icons/light/folders/lib.svg"
@@ -13532,6 +13630,9 @@
         "fortran-fixed": {
           "path": "./icons/light/languages/fortran/fixed.svg"
         },
+        "freepascal": {
+          "path": "./icons/light/languages/freepascal.svg"
+        },
         "fresh": {
           "path": "./icons/light/frameworks/fresh.svg"
         },
@@ -13630,6 +13731,9 @@
         },
         "latex": {
           "path": "./icons/light/languages/latex.svg"
+        },
+        "lean": {
+          "path": "./icons/light/languages/lean.svg"
         },
         "lest": {
           "path": "./icons/light/tools/lest.svg"
@@ -14467,6 +14571,10 @@
           "collapsed": "./icons/soft/folders/centos.svg",
           "expanded": "./icons/soft/folders/centosOpen.svg"
         },
+        "cfml": {
+          "collapsed": "./icons/soft/folders/cfml.svg",
+          "expanded": "./icons/soft/folders/cfmlOpen.svg"
+        },
         ".changeset": {
           "collapsed": "./icons/soft/folders/changesets.svg",
           "expanded": "./icons/soft/folders/changesetsOpen.svg"
@@ -15207,6 +15315,14 @@
           "collapsed": "./icons/soft/folders/fortran.svg",
           "expanded": "./icons/soft/folders/fortranOpen.svg"
         },
+        "free-pascal": {
+          "collapsed": "./icons/soft/folders/freepascal.svg",
+          "expanded": "./icons/soft/folders/freepascalOpen.svg"
+        },
+        "freepascal": {
+          "collapsed": "./icons/soft/folders/freepascal.svg",
+          "expanded": "./icons/soft/folders/freepascalOpen.svg"
+        },
         "fresh": {
           "collapsed": "./icons/soft/folders/fresh.svg",
           "expanded": "./icons/soft/folders/freshOpen.svg"
@@ -15654,6 +15770,10 @@
         "screens": {
           "collapsed": "./icons/soft/folders/layout.svg",
           "expanded": "./icons/soft/folders/layoutOpen.svg"
+        },
+        "lean": {
+          "collapsed": "./icons/soft/folders/lean.svg",
+          "expanded": "./icons/soft/folders/leanOpen.svg"
         },
         "lib": {
           "collapsed": "./icons/soft/folders/lib.svg",
@@ -18569,7 +18689,10 @@
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
+        "cfc": "cfml",
         "cfg": "config",
+        "cfm": "cfml",
+        "cfml": "cfml",
         "cjs": "javascript",
         "cjs.map": "javascript-config",
         "cl": "commonlisp",
@@ -18800,8 +18923,10 @@
         "kt": "kotlin",
         "kts": "kotlin",
         "ldif": "database",
+        "lean": "lean",
         "leex": "elixir",
         "less": "css",
+        "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
@@ -18810,6 +18935,8 @@
         "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
+        "lpi": "freepascal",
+        "lpr": "freepascal",
         "lsp": "commonlisp",
         "ltx": "latex",
         "lua": "lua",
@@ -18886,6 +19013,7 @@
         "opus": "audio",
         "ora": "image",
         "otf": "font",
+        "p": "freepascal",
         "p6": "perl",
         "paq8n": "zip",
         "paq8o": "zip",
@@ -18921,6 +19049,7 @@
         "pnm": "image",
         "pod": "perl",
         "postgres": "database",
+        "pp": "freepascal",
         "ppm": "image",
         "prefs": "config",
         "prisma": "prisma",
@@ -19219,6 +19348,9 @@
         "caddy": {
           "path": "./icons/soft/tools/caddy.svg"
         },
+        "cfml": {
+          "path": "./icons/soft/languages/cfml.svg"
+        },
         "changelog": {
           "path": "./icons/soft/meta/changelog.svg"
         },
@@ -19470,6 +19602,12 @@
         },
         "folder_centos_open": {
           "path": "./icons/soft/folders/centosOpen.svg"
+        },
+        "folder_cfml": {
+          "path": "./icons/soft/folders/cfml.svg"
+        },
+        "folder_cfml_open": {
+          "path": "./icons/soft/folders/cfmlOpen.svg"
         },
         "folder_changesets": {
           "path": "./icons/soft/folders/changesets.svg"
@@ -19753,6 +19891,12 @@
         "folder_fortran_open": {
           "path": "./icons/soft/folders/fortranOpen.svg"
         },
+        "folder_freepascal": {
+          "path": "./icons/soft/folders/freepascal.svg"
+        },
+        "folder_freepascal_open": {
+          "path": "./icons/soft/folders/freepascalOpen.svg"
+        },
         "folder_fresh": {
           "path": "./icons/soft/folders/fresh.svg"
         },
@@ -19944,6 +20088,12 @@
         },
         "folder_layout_open": {
           "path": "./icons/soft/folders/layoutOpen.svg"
+        },
+        "folder_lean": {
+          "path": "./icons/soft/folders/lean.svg"
+        },
+        "folder_lean_open": {
+          "path": "./icons/soft/folders/leanOpen.svg"
         },
         "folder_lib": {
           "path": "./icons/soft/folders/lib.svg"
@@ -20608,6 +20758,9 @@
         "fortran-fixed": {
           "path": "./icons/soft/languages/fortran/fixed.svg"
         },
+        "freepascal": {
+          "path": "./icons/soft/languages/freepascal.svg"
+        },
         "fresh": {
           "path": "./icons/soft/frameworks/fresh.svg"
         },
@@ -20706,6 +20859,9 @@
         },
         "latex": {
           "path": "./icons/soft/languages/latex.svg"
+        },
+        "lean": {
+          "path": "./icons/soft/languages/lean.svg"
         },
         "lest": {
           "path": "./icons/soft/tools/lest.svg"
@@ -21543,6 +21699,10 @@
           "collapsed": "./icons/warm/folders/centos.svg",
           "expanded": "./icons/warm/folders/centosOpen.svg"
         },
+        "cfml": {
+          "collapsed": "./icons/warm/folders/cfml.svg",
+          "expanded": "./icons/warm/folders/cfmlOpen.svg"
+        },
         ".changeset": {
           "collapsed": "./icons/warm/folders/changesets.svg",
           "expanded": "./icons/warm/folders/changesetsOpen.svg"
@@ -22283,6 +22443,14 @@
           "collapsed": "./icons/warm/folders/fortran.svg",
           "expanded": "./icons/warm/folders/fortranOpen.svg"
         },
+        "free-pascal": {
+          "collapsed": "./icons/warm/folders/freepascal.svg",
+          "expanded": "./icons/warm/folders/freepascalOpen.svg"
+        },
+        "freepascal": {
+          "collapsed": "./icons/warm/folders/freepascal.svg",
+          "expanded": "./icons/warm/folders/freepascalOpen.svg"
+        },
         "fresh": {
           "collapsed": "./icons/warm/folders/fresh.svg",
           "expanded": "./icons/warm/folders/freshOpen.svg"
@@ -22730,6 +22898,10 @@
         "screens": {
           "collapsed": "./icons/warm/folders/layout.svg",
           "expanded": "./icons/warm/folders/layoutOpen.svg"
+        },
+        "lean": {
+          "collapsed": "./icons/warm/folders/lean.svg",
+          "expanded": "./icons/warm/folders/leanOpen.svg"
         },
         "lib": {
           "collapsed": "./icons/warm/folders/lib.svg",
@@ -25645,7 +25817,10 @@
         "cc": "cpp",
         "cer": "license",
         "cert": "license",
+        "cfc": "cfml",
         "cfg": "config",
+        "cfm": "cfml",
+        "cfml": "cfml",
         "cjs": "javascript",
         "cjs.map": "javascript-config",
         "cl": "commonlisp",
@@ -25876,8 +26051,10 @@
         "kt": "kotlin",
         "kts": "kotlin",
         "ldif": "database",
+        "lean": "lean",
         "leex": "elixir",
         "less": "css",
+        "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
         "liquid": "liquid",
@@ -25886,6 +26063,8 @@
         "litcoffee": "coffeescript",
         "livemd": "elixir",
         "lock": "lock",
+        "lpi": "freepascal",
+        "lpr": "freepascal",
         "lsp": "commonlisp",
         "ltx": "latex",
         "lua": "lua",
@@ -25962,6 +26141,7 @@
         "opus": "audio",
         "ora": "image",
         "otf": "font",
+        "p": "freepascal",
         "p6": "perl",
         "paq8n": "zip",
         "paq8o": "zip",
@@ -25997,6 +26177,7 @@
         "pnm": "image",
         "pod": "perl",
         "postgres": "database",
+        "pp": "freepascal",
         "ppm": "image",
         "prefs": "config",
         "prisma": "prisma",
@@ -26295,6 +26476,9 @@
         "caddy": {
           "path": "./icons/warm/tools/caddy.svg"
         },
+        "cfml": {
+          "path": "./icons/warm/languages/cfml.svg"
+        },
         "changelog": {
           "path": "./icons/warm/meta/changelog.svg"
         },
@@ -26546,6 +26730,12 @@
         },
         "folder_centos_open": {
           "path": "./icons/warm/folders/centosOpen.svg"
+        },
+        "folder_cfml": {
+          "path": "./icons/warm/folders/cfml.svg"
+        },
+        "folder_cfml_open": {
+          "path": "./icons/warm/folders/cfmlOpen.svg"
         },
         "folder_changesets": {
           "path": "./icons/warm/folders/changesets.svg"
@@ -26829,6 +27019,12 @@
         "folder_fortran_open": {
           "path": "./icons/warm/folders/fortranOpen.svg"
         },
+        "folder_freepascal": {
+          "path": "./icons/warm/folders/freepascal.svg"
+        },
+        "folder_freepascal_open": {
+          "path": "./icons/warm/folders/freepascalOpen.svg"
+        },
         "folder_fresh": {
           "path": "./icons/warm/folders/fresh.svg"
         },
@@ -27020,6 +27216,12 @@
         },
         "folder_layout_open": {
           "path": "./icons/warm/folders/layoutOpen.svg"
+        },
+        "folder_lean": {
+          "path": "./icons/warm/folders/lean.svg"
+        },
+        "folder_lean_open": {
+          "path": "./icons/warm/folders/leanOpen.svg"
         },
         "folder_lib": {
           "path": "./icons/warm/folders/lib.svg"
@@ -27684,6 +27886,9 @@
         "fortran-fixed": {
           "path": "./icons/warm/languages/fortran/fixed.svg"
         },
+        "freepascal": {
+          "path": "./icons/warm/languages/freepascal.svg"
+        },
         "fresh": {
           "path": "./icons/warm/frameworks/fresh.svg"
         },
@@ -27782,6 +27987,9 @@
         },
         "latex": {
           "path": "./icons/warm/languages/latex.svg"
+        },
+        "lean": {
+          "path": "./icons/warm/languages/lean.svg"
         },
         "lest": {
           "path": "./icons/warm/tools/lest.svg"
