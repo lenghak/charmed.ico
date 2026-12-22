@@ -4,6 +4,8 @@ interface FolderIcons {
 
 /// keep-sorted
 export const folderIcons: FolderIcons = {
+  "8th": ["8th"],
+  abap: ["abap"],
   admin: ["admin", "admins", "manager", "managers", "moderator", "moderators", "moderation"],
   alma: ["alma", "almalinux", "alma-linux"],
   alpine: ["alpine"],
@@ -12,6 +14,7 @@ export const folderIcons: FolderIcons = {
   animation: ["animation", "animations", "anim", "anims", "animated"],
   arch: ["arch", "archlinux", "arch-linux"],
   artix: ["artix", "artixlinux", "artix-linux"],
+  arturo: ["arturo"],
   assembly: ["assembly", "arm64-assembly", "x86-64-assembly", "mips"],
   assets: [],
   astro: ["astro"],
