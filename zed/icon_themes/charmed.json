@@ -183,6 +183,10 @@
           "collapsed": "./icons/base/folders/auth.svg",
           "expanded": "./icons/base/folders/authOpen.svg"
         },
+        "ballerina": {
+          "collapsed": "./icons/base/folders/ballerina.svg",
+          "expanded": "./icons/base/folders/ballerinaOpen.svg"
+        },
         "benchmark": {
           "collapsed": "./icons/base/folders/benchmark.svg",
           "expanded": "./icons/base/folders/benchmarkOpen.svg"
@@ -946,6 +950,14 @@
         "elm": {
           "collapsed": "./icons/base/folders/elm.svg",
           "expanded": "./icons/base/folders/elmOpen.svg"
+        },
+        "emacs-lisp": {
+          "collapsed": "./icons/base/folders/emacslisp.svg",
+          "expanded": "./icons/base/folders/emacslispOpen.svg"
+        },
+        "emacslisp": {
+          "collapsed": "./icons/base/folders/emacslisp.svg",
+          "expanded": "./icons/base/folders/emacslispOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/base/folders/ember.svg",
@@ -2046,6 +2058,14 @@
         "javascriptreact": {
           "collapsed": "./icons/base/folders/react.svg",
           "expanded": "./icons/base/folders/reactOpen.svg"
+        },
+        "reasonml": {
+          "collapsed": "./icons/base/folders/reasonml.svg",
+          "expanded": "./icons/base/folders/reasonmlOpen.svg"
+        },
+        "reason": {
+          "collapsed": "./icons/base/folders/reasonml.svg",
+          "expanded": "./icons/base/folders/reasonmlOpen.svg"
         },
         "red": {
           "collapsed": "./icons/base/folders/red.svg",
@@ -4377,6 +4397,7 @@
         "avif": "image",
         "awk": "shell",
         "axaml": "xml",
+        "bal": "ballerina",
         "bash": "shell",
         "bat": "powershell",
         "bin": "binary",
@@ -4490,6 +4511,8 @@
         "ear": "java",
         "edn": "clojure",
         "eex": "elixir",
+        "el": "emacslisp",
+        "elc": "emacslisp",
         "elm": "elm",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
@@ -4793,10 +4816,12 @@
         "rbxmx": "roblox-model",
         "rbxp": "roblox-config",
         "rdb": "database",
+        "re": "reasonml",
         "reb": "image",
         "rec": "test-blue",
         "red": "red",
         "reds": "red",
+        "rei": "reasonml",
         "repository.ts": "nest-repository",
         "res": "rescript",
         "resi": "rescript",
@@ -5015,6 +5040,9 @@
         "audio": {
           "path": "./icons/base/generic/audio.svg"
         },
+        "ballerina": {
+          "path": "./icons/base/languages/ballerina.svg"
+        },
         "bazel": {
           "path": "./icons/base/tools/bazel.svg"
         },
@@ -5126,6 +5154,9 @@
         "elm": {
           "path": "./icons/base/languages/elm.svg"
         },
+        "emacslisp": {
+          "path": "./icons/base/languages/emacslisp.svg"
+        },
         "ember": {
           "path": "./icons/base/frameworks/ember.svg"
         },
@@ -5227,6 +5258,12 @@
         },
         "folder_auth_open": {
           "path": "./icons/base/folders/authOpen.svg"
+        },
+        "folder_ballerina": {
+          "path": "./icons/base/folders/ballerina.svg"
+        },
+        "folder_ballerina_open": {
+          "path": "./icons/base/folders/ballerinaOpen.svg"
         },
         "folder_benchmark": {
           "path": "./icons/base/folders/benchmark.svg"
@@ -5497,6 +5534,12 @@
         },
         "folder_elm_open": {
           "path": "./icons/base/folders/elmOpen.svg"
+        },
+        "folder_emacslisp": {
+          "path": "./icons/base/folders/emacslisp.svg"
+        },
+        "folder_emacslisp_open": {
+          "path": "./icons/base/folders/emacslispOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/base/folders/ember.svg"
@@ -6061,6 +6104,12 @@
         },
         "folder_react_open": {
           "path": "./icons/base/folders/reactOpen.svg"
+        },
+        "folder_reasonml": {
+          "path": "./icons/base/folders/reasonml.svg"
+        },
+        "folder_reasonml_open": {
+          "path": "./icons/base/folders/reasonmlOpen.svg"
         },
         "folder_red": {
           "path": "./icons/base/folders/red.svg"
@@ -6755,6 +6804,9 @@
         "readme": {
           "path": "./icons/base/meta/readme.svg"
         },
+        "reasonml": {
+          "path": "./icons/base/languages/reasonml.svg"
+        },
         "red": {
           "path": "./icons/base/languages/red.svg"
         },
@@ -7206,6 +7258,10 @@
         "security": {
           "collapsed": "./icons/light/folders/auth.svg",
           "expanded": "./icons/light/folders/authOpen.svg"
+        },
+        "ballerina": {
+          "collapsed": "./icons/light/folders/ballerina.svg",
+          "expanded": "./icons/light/folders/ballerinaOpen.svg"
         },
         "benchmark": {
           "collapsed": "./icons/light/folders/benchmark.svg",
@@ -7970,6 +8026,14 @@
         "elm": {
           "collapsed": "./icons/light/folders/elm.svg",
           "expanded": "./icons/light/folders/elmOpen.svg"
+        },
+        "emacs-lisp": {
+          "collapsed": "./icons/light/folders/emacslisp.svg",
+          "expanded": "./icons/light/folders/emacslispOpen.svg"
+        },
+        "emacslisp": {
+          "collapsed": "./icons/light/folders/emacslisp.svg",
+          "expanded": "./icons/light/folders/emacslispOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/light/folders/ember.svg",
@@ -9070,6 +9134,14 @@
         "javascriptreact": {
           "collapsed": "./icons/light/folders/react.svg",
           "expanded": "./icons/light/folders/reactOpen.svg"
+        },
+        "reasonml": {
+          "collapsed": "./icons/light/folders/reasonml.svg",
+          "expanded": "./icons/light/folders/reasonmlOpen.svg"
+        },
+        "reason": {
+          "collapsed": "./icons/light/folders/reasonml.svg",
+          "expanded": "./icons/light/folders/reasonmlOpen.svg"
         },
         "red": {
           "collapsed": "./icons/light/folders/red.svg",
@@ -11401,6 +11473,7 @@
         "avif": "image",
         "awk": "shell",
         "axaml": "xml",
+        "bal": "ballerina",
         "bash": "shell",
         "bat": "powershell",
         "bin": "binary",
@@ -11514,6 +11587,8 @@
         "ear": "java",
         "edn": "clojure",
         "eex": "elixir",
+        "el": "emacslisp",
+        "elc": "emacslisp",
         "elm": "elm",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
@@ -11817,10 +11892,12 @@
         "rbxmx": "roblox-model",
         "rbxp": "roblox-config",
         "rdb": "database",
+        "re": "reasonml",
         "reb": "image",
         "rec": "test-blue",
         "red": "red",
         "reds": "red",
+        "rei": "reasonml",
         "repository.ts": "nest-repository",
         "res": "rescript",
         "resi": "rescript",
@@ -12039,6 +12116,9 @@
         "audio": {
           "path": "./icons/light/generic/audio.svg"
         },
+        "ballerina": {
+          "path": "./icons/light/languages/ballerina.svg"
+        },
         "bazel": {
           "path": "./icons/light/tools/bazel.svg"
         },
@@ -12150,6 +12230,9 @@
         "elm": {
           "path": "./icons/light/languages/elm.svg"
         },
+        "emacslisp": {
+          "path": "./icons/light/languages/emacslisp.svg"
+        },
         "ember": {
           "path": "./icons/light/frameworks/ember.svg"
         },
@@ -12251,6 +12334,12 @@
         },
         "folder_auth_open": {
           "path": "./icons/light/folders/authOpen.svg"
+        },
+        "folder_ballerina": {
+          "path": "./icons/light/folders/ballerina.svg"
+        },
+        "folder_ballerina_open": {
+          "path": "./icons/light/folders/ballerinaOpen.svg"
         },
         "folder_benchmark": {
           "path": "./icons/light/folders/benchmark.svg"
@@ -12521,6 +12610,12 @@
         },
         "folder_elm_open": {
           "path": "./icons/light/folders/elmOpen.svg"
+        },
+        "folder_emacslisp": {
+          "path": "./icons/light/folders/emacslisp.svg"
+        },
+        "folder_emacslisp_open": {
+          "path": "./icons/light/folders/emacslispOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/light/folders/ember.svg"
@@ -13085,6 +13180,12 @@
         },
         "folder_react_open": {
           "path": "./icons/light/folders/reactOpen.svg"
+        },
+        "folder_reasonml": {
+          "path": "./icons/light/folders/reasonml.svg"
+        },
+        "folder_reasonml_open": {
+          "path": "./icons/light/folders/reasonmlOpen.svg"
         },
         "folder_red": {
           "path": "./icons/light/folders/red.svg"
@@ -13779,6 +13880,9 @@
         "readme": {
           "path": "./icons/light/meta/readme.svg"
         },
+        "reasonml": {
+          "path": "./icons/light/languages/reasonml.svg"
+        },
         "red": {
           "path": "./icons/light/languages/red.svg"
         },
@@ -14230,6 +14334,10 @@
         "security": {
           "collapsed": "./icons/soft/folders/auth.svg",
           "expanded": "./icons/soft/folders/authOpen.svg"
+        },
+        "ballerina": {
+          "collapsed": "./icons/soft/folders/ballerina.svg",
+          "expanded": "./icons/soft/folders/ballerinaOpen.svg"
         },
         "benchmark": {
           "collapsed": "./icons/soft/folders/benchmark.svg",
@@ -14994,6 +15102,14 @@
         "elm": {
           "collapsed": "./icons/soft/folders/elm.svg",
           "expanded": "./icons/soft/folders/elmOpen.svg"
+        },
+        "emacs-lisp": {
+          "collapsed": "./icons/soft/folders/emacslisp.svg",
+          "expanded": "./icons/soft/folders/emacslispOpen.svg"
+        },
+        "emacslisp": {
+          "collapsed": "./icons/soft/folders/emacslisp.svg",
+          "expanded": "./icons/soft/folders/emacslispOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/soft/folders/ember.svg",
@@ -16094,6 +16210,14 @@
         "javascriptreact": {
           "collapsed": "./icons/soft/folders/react.svg",
           "expanded": "./icons/soft/folders/reactOpen.svg"
+        },
+        "reasonml": {
+          "collapsed": "./icons/soft/folders/reasonml.svg",
+          "expanded": "./icons/soft/folders/reasonmlOpen.svg"
+        },
+        "reason": {
+          "collapsed": "./icons/soft/folders/reasonml.svg",
+          "expanded": "./icons/soft/folders/reasonmlOpen.svg"
         },
         "red": {
           "collapsed": "./icons/soft/folders/red.svg",
@@ -18425,6 +18549,7 @@
         "avif": "image",
         "awk": "shell",
         "axaml": "xml",
+        "bal": "ballerina",
         "bash": "shell",
         "bat": "powershell",
         "bin": "binary",
@@ -18538,6 +18663,8 @@
         "ear": "java",
         "edn": "clojure",
         "eex": "elixir",
+        "el": "emacslisp",
+        "elc": "emacslisp",
         "elm": "elm",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
@@ -18841,10 +18968,12 @@
         "rbxmx": "roblox-model",
         "rbxp": "roblox-config",
         "rdb": "database",
+        "re": "reasonml",
         "reb": "image",
         "rec": "test-blue",
         "red": "red",
         "reds": "red",
+        "rei": "reasonml",
         "repository.ts": "nest-repository",
         "res": "rescript",
         "resi": "rescript",
@@ -19063,6 +19192,9 @@
         "audio": {
           "path": "./icons/soft/generic/audio.svg"
         },
+        "ballerina": {
+          "path": "./icons/soft/languages/ballerina.svg"
+        },
         "bazel": {
           "path": "./icons/soft/tools/bazel.svg"
         },
@@ -19174,6 +19306,9 @@
         "elm": {
           "path": "./icons/soft/languages/elm.svg"
         },
+        "emacslisp": {
+          "path": "./icons/soft/languages/emacslisp.svg"
+        },
         "ember": {
           "path": "./icons/soft/frameworks/ember.svg"
         },
@@ -19275,6 +19410,12 @@
         },
         "folder_auth_open": {
           "path": "./icons/soft/folders/authOpen.svg"
+        },
+        "folder_ballerina": {
+          "path": "./icons/soft/folders/ballerina.svg"
+        },
+        "folder_ballerina_open": {
+          "path": "./icons/soft/folders/ballerinaOpen.svg"
         },
         "folder_benchmark": {
           "path": "./icons/soft/folders/benchmark.svg"
@@ -19545,6 +19686,12 @@
         },
         "folder_elm_open": {
           "path": "./icons/soft/folders/elmOpen.svg"
+        },
+        "folder_emacslisp": {
+          "path": "./icons/soft/folders/emacslisp.svg"
+        },
+        "folder_emacslisp_open": {
+          "path": "./icons/soft/folders/emacslispOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/soft/folders/ember.svg"
@@ -20109,6 +20256,12 @@
         },
         "folder_react_open": {
           "path": "./icons/soft/folders/reactOpen.svg"
+        },
+        "folder_reasonml": {
+          "path": "./icons/soft/folders/reasonml.svg"
+        },
+        "folder_reasonml_open": {
+          "path": "./icons/soft/folders/reasonmlOpen.svg"
         },
         "folder_red": {
           "path": "./icons/soft/folders/red.svg"
@@ -20803,6 +20956,9 @@
         "readme": {
           "path": "./icons/soft/meta/readme.svg"
         },
+        "reasonml": {
+          "path": "./icons/soft/languages/reasonml.svg"
+        },
         "red": {
           "path": "./icons/soft/languages/red.svg"
         },
@@ -21254,6 +21410,10 @@
         "security": {
           "collapsed": "./icons/warm/folders/auth.svg",
           "expanded": "./icons/warm/folders/authOpen.svg"
+        },
+        "ballerina": {
+          "collapsed": "./icons/warm/folders/ballerina.svg",
+          "expanded": "./icons/warm/folders/ballerinaOpen.svg"
         },
         "benchmark": {
           "collapsed": "./icons/warm/folders/benchmark.svg",
@@ -22018,6 +22178,14 @@
         "elm": {
           "collapsed": "./icons/warm/folders/elm.svg",
           "expanded": "./icons/warm/folders/elmOpen.svg"
+        },
+        "emacs-lisp": {
+          "collapsed": "./icons/warm/folders/emacslisp.svg",
+          "expanded": "./icons/warm/folders/emacslispOpen.svg"
+        },
+        "emacslisp": {
+          "collapsed": "./icons/warm/folders/emacslisp.svg",
+          "expanded": "./icons/warm/folders/emacslispOpen.svg"
         },
         "ember": {
           "collapsed": "./icons/warm/folders/ember.svg",
@@ -23118,6 +23286,14 @@
         "javascriptreact": {
           "collapsed": "./icons/warm/folders/react.svg",
           "expanded": "./icons/warm/folders/reactOpen.svg"
+        },
+        "reasonml": {
+          "collapsed": "./icons/warm/folders/reasonml.svg",
+          "expanded": "./icons/warm/folders/reasonmlOpen.svg"
+        },
+        "reason": {
+          "collapsed": "./icons/warm/folders/reasonml.svg",
+          "expanded": "./icons/warm/folders/reasonmlOpen.svg"
         },
         "red": {
           "collapsed": "./icons/warm/folders/red.svg",
@@ -25449,6 +25625,7 @@
         "avif": "image",
         "awk": "shell",
         "axaml": "xml",
+        "bal": "ballerina",
         "bash": "shell",
         "bat": "powershell",
         "bin": "binary",
@@ -25562,6 +25739,8 @@
         "ear": "java",
         "edn": "clojure",
         "eex": "elixir",
+        "el": "emacslisp",
+        "elc": "emacslisp",
         "elm": "elm",
         "entity.ts": "nest-entity",
         "enum.ts": "nest-enum",
@@ -25865,10 +26044,12 @@
         "rbxmx": "roblox-model",
         "rbxp": "roblox-config",
         "rdb": "database",
+        "re": "reasonml",
         "reb": "image",
         "rec": "test-blue",
         "red": "red",
         "reds": "red",
+        "rei": "reasonml",
         "repository.ts": "nest-repository",
         "res": "rescript",
         "resi": "rescript",
@@ -26087,6 +26268,9 @@
         "audio": {
           "path": "./icons/warm/generic/audio.svg"
         },
+        "ballerina": {
+          "path": "./icons/warm/languages/ballerina.svg"
+        },
         "bazel": {
           "path": "./icons/warm/tools/bazel.svg"
         },
@@ -26198,6 +26382,9 @@
         "elm": {
           "path": "./icons/warm/languages/elm.svg"
         },
+        "emacslisp": {
+          "path": "./icons/warm/languages/emacslisp.svg"
+        },
         "ember": {
           "path": "./icons/warm/frameworks/ember.svg"
         },
@@ -26299,6 +26486,12 @@
         },
         "folder_auth_open": {
           "path": "./icons/warm/folders/authOpen.svg"
+        },
+        "folder_ballerina": {
+          "path": "./icons/warm/folders/ballerina.svg"
+        },
+        "folder_ballerina_open": {
+          "path": "./icons/warm/folders/ballerinaOpen.svg"
         },
         "folder_benchmark": {
           "path": "./icons/warm/folders/benchmark.svg"
@@ -26569,6 +26762,12 @@
         },
         "folder_elm_open": {
           "path": "./icons/warm/folders/elmOpen.svg"
+        },
+        "folder_emacslisp": {
+          "path": "./icons/warm/folders/emacslisp.svg"
+        },
+        "folder_emacslisp_open": {
+          "path": "./icons/warm/folders/emacslispOpen.svg"
         },
         "folder_ember": {
           "path": "./icons/warm/folders/ember.svg"
@@ -27133,6 +27332,12 @@
         },
         "folder_react_open": {
           "path": "./icons/warm/folders/reactOpen.svg"
+        },
+        "folder_reasonml": {
+          "path": "./icons/warm/folders/reasonml.svg"
+        },
+        "folder_reasonml_open": {
+          "path": "./icons/warm/folders/reasonmlOpen.svg"
         },
         "folder_red": {
           "path": "./icons/warm/folders/red.svg"
@@ -27826,6 +28031,9 @@
         },
         "readme": {
           "path": "./icons/warm/meta/readme.svg"
+        },
+        "reasonml": {
+          "path": "./icons/warm/languages/reasonml.svg"
         },
         "red": {
           "path": "./icons/warm/languages/red.svg"
