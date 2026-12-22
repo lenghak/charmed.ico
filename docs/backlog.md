@@ -2,8 +2,8 @@
 
 Audit of the proposed expansion (NestJS, Kubb, Spring/JVM, Vue/Nuxt,
 TanStack, shadcn, observability, databases, DevOps, enterprise) against the
-current repository: **656 manifest icons** (400 folder keys = 200 closed/open
-pairs + 256 other keys including `_file`, `_folder`, `_folder_open`),
+current repository: **662 manifest icons** (404 folder keys = 202 closed/open
+pairs + 258 other keys including `_file`, `_folder`, `_folder_open`),
 extension `lenghakhok.charmedico` v0.15.0.
 
 Provenance: this repository is `Lenghak/charmed.ico`, a fork of
@@ -88,6 +88,7 @@ Do not re-add; these are already implemented and pushed.
 - **Exercism track icons batch 4 (2026-12-21, #146/#153/#156):** `haskell.svg` (Simple Icons lambda in `purple`, every polygon corner quadratic-filleted trim 1.4 ≈0.85px) + folder pair, `ocaml.svg` (Game Icons `camel` silhouette, CC BY 3.0, recoloured to `orangeFolder` — standalone camel-only glyph with badge tile removed per maintainer request) + folder pair, `purescript.svg` (Simple Icons mark in `ink`, every polygon corner quadratic-filleted trim 1.4, arcs preserved as cubics) + folder pair; languageIds + `.hs`/`.lhs`, `.ml`/`.mli`/`.mll`/`.mly`, `.purs`. Preview-gated 2026-12-21.
 - **Exercism track icons batch 5 (2026-12-21, #158/#159/#162):** `r.svg` (Simple Icons R mark in `blue`, line corners quadratic-filleted trim 1.4 ≈0.85px preserving oval curves) + folder pair, `racket.svg` (Simple Icons curved Racket mark in `redFolder`) + folder pair, `red.svg` (Simple Icons Red all-polygon mark in `red`, every vertex quadratic-filleted trim 1.4 ≈0.85px) + folder pair; languageIds + `.r`/`.rscript`/`.rmd`, `.rkt`/`.rktl`/`.rktd`/`.scrbl`, `.red`/`.reds`. Preview-gated 2026-12-21.
 - **Exercism track icons batch 6 (2026-12-21, #163/#155/#166):** `rescript.svg` (Simple Icons ReScript mark in `redFolder`, line corners quadratic-filleted trim 1.4 ≈0.85px) + folder pair, `prolog.svg` (Material Icon Theme MIT owl glyph in `orange`, line corners quadratic-filleted trim 1.4) + folder pair, `scheme.svg` (Material Icon Theme MIT lambda in `purple`, line corners quadratic-filleted trim 1.4) + folder pair; languageIds + `.res`/`.resi`, `.prolog`/`.pro`/`.yap` (`.pl` kept with Perl); `.scm`/`.ss`/`.sld`/`.sps`/`.sls`. Preview-gated 2026-12-21.
+- **MoonScript + Moonrepo (2026-12-22, #152 + extra):** `moonscript.svg` (Material Icon Theme MIT moon+stars glyph in `yellow`, line corners quadratic-filleted trim 1.4 ≈0.85px) + folder pair `folder_moonscript*` in `yellowFolderAlt`; languageId `moonscript` + `.moon` extension; `tools/moonrepo.svg` (Simple Icons CC0 Moonrepo mark in `purple`) + folder pair `folder_moonrepo*` in `purpleFolderAlt` matching `.moon/` (moved out of generic `config` folder aliases) plus `moon.yml`/`moon.yaml`/`.moon.yml`/`.moon.yaml` file names. Preview-gated 2026-12-22.
 - **Jest (re-approved 2026-12-17 from #102):** `tools/jest.svg` (filled
   jester hat in `red`) + full-glyph `folder_jest` / `folder_jest_open`
   pair; exact names `jest.config.*`, `jest.setup.*`, `jest.teardown.*`
