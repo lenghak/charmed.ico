@@ -527,10 +527,6 @@
           "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
         },
-        ".moon": {
-          "collapsed": "./icons/base/folders/config.svg",
-          "expanded": "./icons/base/folders/configOpen.svg"
-        },
         "gradle": {
           "collapsed": "./icons/base/folders/config.svg",
           "expanded": "./icons/base/folders/configOpen.svg"
@@ -1787,6 +1783,14 @@
           "collapsed": "./icons/base/folders/module.svg",
           "expanded": "./icons/base/folders/moduleOpen.svg"
         },
+        ".moon": {
+          "collapsed": "./icons/base/folders/moonrepo.svg",
+          "expanded": "./icons/base/folders/moonrepoOpen.svg"
+        },
+        "moonscript": {
+          "collapsed": "./icons/base/folders/moonscript.svg",
+          "expanded": "./icons/base/folders/moonscriptOpen.svg"
+        },
         ".moonwave": {
           "collapsed": "./icons/base/folders/moonwave.svg",
           "expanded": "./icons/base/folders/moonwaveOpen.svg"
@@ -2916,6 +2920,8 @@
         ".luau-analyze.json": "luau-config",
         ".luau-lsp.json": "luau-config",
         ".luaurc": "luau-config",
+        ".moon.yaml": "moonrepo",
+        ".moon.yml": "moonrepo",
         ".nest-cli.json": "nest",
         ".nestconfig.json": "nest",
         ".node-version": "node",
@@ -3353,6 +3359,8 @@
         "makefile": "makefile",
         "mantle.yaml": "roblox-config",
         "mantle.yml": "roblox-config",
+        "moon.yaml": "moonrepo",
+        "moon.yml": "moonrepo",
         "moonwave.toml": "moonwave",
         "mvnw": "maven",
         "mvnw.cmd": "maven",
@@ -3665,6 +3673,8 @@
         ".luau-analyze.json": "luau-config",
         ".luau-lsp.json": "luau-config",
         ".luaurc": "luau-config",
+        ".moon.yaml": "moonrepo",
+        ".moon.yml": "moonrepo",
         ".nest-cli.json": "nest",
         ".nestconfig.json": "nest",
         ".node-version": "node",
@@ -4102,6 +4112,8 @@
         "makefile": "makefile",
         "mantle.yaml": "roblox-config",
         "mantle.yml": "roblox-config",
+        "moon.yaml": "moonrepo",
+        "moon.yml": "moonrepo",
         "moonwave.toml": "moonwave",
         "mvnw": "maven",
         "mvnw.cmd": "maven",
@@ -4620,6 +4632,7 @@
         "model.ts": "nest-model",
         "module.ts": "nest",
         "mogg": "audio",
+        "moon": "moonscript",
         "mov": "video",
         "mp2": "video",
         "mp3": "audio",
@@ -5777,6 +5790,18 @@
         "folder_module_open": {
           "path": "./icons/base/folders/moduleOpen.svg"
         },
+        "folder_moonrepo": {
+          "path": "./icons/base/folders/moonrepo.svg"
+        },
+        "folder_moonrepo_open": {
+          "path": "./icons/base/folders/moonrepoOpen.svg"
+        },
+        "folder_moonscript": {
+          "path": "./icons/base/folders/moonscript.svg"
+        },
+        "folder_moonscript_open": {
+          "path": "./icons/base/folders/moonscriptOpen.svg"
+        },
         "folder_moonwave": {
           "path": "./icons/base/folders/moonwave.svg"
         },
@@ -6436,6 +6461,12 @@
         },
         "maven": {
           "path": "./icons/base/tools/maven.svg"
+        },
+        "moonrepo": {
+          "path": "./icons/base/tools/moonrepo.svg"
+        },
+        "moonscript": {
+          "path": "./icons/base/languages/moonscript.svg"
         },
         "moonwave": {
           "path": "./icons/base/tools/moonwave.svg"
@@ -7416,10 +7447,6 @@
           "expanded": "./icons/light/folders/configOpen.svg"
         },
         ".mvn": {
-          "collapsed": "./icons/light/folders/config.svg",
-          "expanded": "./icons/light/folders/configOpen.svg"
-        },
-        ".moon": {
           "collapsed": "./icons/light/folders/config.svg",
           "expanded": "./icons/light/folders/configOpen.svg"
         },
@@ -8679,6 +8706,14 @@
           "collapsed": "./icons/light/folders/module.svg",
           "expanded": "./icons/light/folders/moduleOpen.svg"
         },
+        ".moon": {
+          "collapsed": "./icons/light/folders/moonrepo.svg",
+          "expanded": "./icons/light/folders/moonrepoOpen.svg"
+        },
+        "moonscript": {
+          "collapsed": "./icons/light/folders/moonscript.svg",
+          "expanded": "./icons/light/folders/moonscriptOpen.svg"
+        },
         ".moonwave": {
           "collapsed": "./icons/light/folders/moonwave.svg",
           "expanded": "./icons/light/folders/moonwaveOpen.svg"
@@ -9808,6 +9843,8 @@
         ".luau-analyze.json": "luau-config",
         ".luau-lsp.json": "luau-config",
         ".luaurc": "luau-config",
+        ".moon.yaml": "moonrepo",
+        ".moon.yml": "moonrepo",
         ".nest-cli.json": "nest",
         ".nestconfig.json": "nest",
         ".node-version": "node",
@@ -10245,6 +10282,8 @@
         "makefile": "makefile",
         "mantle.yaml": "roblox-config",
         "mantle.yml": "roblox-config",
+        "moon.yaml": "moonrepo",
+        "moon.yml": "moonrepo",
         "moonwave.toml": "moonwave",
         "mvnw": "maven",
         "mvnw.cmd": "maven",
@@ -10557,6 +10596,8 @@
         ".luau-analyze.json": "luau-config",
         ".luau-lsp.json": "luau-config",
         ".luaurc": "luau-config",
+        ".moon.yaml": "moonrepo",
+        ".moon.yml": "moonrepo",
         ".nest-cli.json": "nest",
         ".nestconfig.json": "nest",
         ".node-version": "node",
@@ -10994,6 +11035,8 @@
         "makefile": "makefile",
         "mantle.yaml": "roblox-config",
         "mantle.yml": "roblox-config",
+        "moon.yaml": "moonrepo",
+        "moon.yml": "moonrepo",
         "moonwave.toml": "moonwave",
         "mvnw": "maven",
         "mvnw.cmd": "maven",
@@ -11512,6 +11555,7 @@
         "model.ts": "nest-model",
         "module.ts": "nest",
         "mogg": "audio",
+        "moon": "moonscript",
         "mov": "video",
         "mp2": "video",
         "mp3": "audio",
@@ -12669,6 +12713,18 @@
         "folder_module_open": {
           "path": "./icons/light/folders/moduleOpen.svg"
         },
+        "folder_moonrepo": {
+          "path": "./icons/light/folders/moonrepo.svg"
+        },
+        "folder_moonrepo_open": {
+          "path": "./icons/light/folders/moonrepoOpen.svg"
+        },
+        "folder_moonscript": {
+          "path": "./icons/light/folders/moonscript.svg"
+        },
+        "folder_moonscript_open": {
+          "path": "./icons/light/folders/moonscriptOpen.svg"
+        },
         "folder_moonwave": {
           "path": "./icons/light/folders/moonwave.svg"
         },
@@ -13328,6 +13384,12 @@
         },
         "maven": {
           "path": "./icons/light/tools/maven.svg"
+        },
+        "moonrepo": {
+          "path": "./icons/light/tools/moonrepo.svg"
+        },
+        "moonscript": {
+          "path": "./icons/light/languages/moonscript.svg"
         },
         "moonwave": {
           "path": "./icons/light/tools/moonwave.svg"
@@ -14308,10 +14370,6 @@
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
         ".mvn": {
-          "collapsed": "./icons/soft/folders/config.svg",
-          "expanded": "./icons/soft/folders/configOpen.svg"
-        },
-        ".moon": {
           "collapsed": "./icons/soft/folders/config.svg",
           "expanded": "./icons/soft/folders/configOpen.svg"
         },
@@ -15571,6 +15629,14 @@
           "collapsed": "./icons/soft/folders/module.svg",
           "expanded": "./icons/soft/folders/moduleOpen.svg"
         },
+        ".moon": {
+          "collapsed": "./icons/soft/folders/moonrepo.svg",
+          "expanded": "./icons/soft/folders/moonrepoOpen.svg"
+        },
+        "moonscript": {
+          "collapsed": "./icons/soft/folders/moonscript.svg",
+          "expanded": "./icons/soft/folders/moonscriptOpen.svg"
+        },
         ".moonwave": {
           "collapsed": "./icons/soft/folders/moonwave.svg",
           "expanded": "./icons/soft/folders/moonwaveOpen.svg"
@@ -16700,6 +16766,8 @@
         ".luau-analyze.json": "luau-config",
         ".luau-lsp.json": "luau-config",
         ".luaurc": "luau-config",
+        ".moon.yaml": "moonrepo",
+        ".moon.yml": "moonrepo",
         ".nest-cli.json": "nest",
         ".nestconfig.json": "nest",
         ".node-version": "node",
@@ -17137,6 +17205,8 @@
         "makefile": "makefile",
         "mantle.yaml": "roblox-config",
         "mantle.yml": "roblox-config",
+        "moon.yaml": "moonrepo",
+        "moon.yml": "moonrepo",
         "moonwave.toml": "moonwave",
         "mvnw": "maven",
         "mvnw.cmd": "maven",
@@ -17449,6 +17519,8 @@
         ".luau-analyze.json": "luau-config",
         ".luau-lsp.json": "luau-config",
         ".luaurc": "luau-config",
+        ".moon.yaml": "moonrepo",
+        ".moon.yml": "moonrepo",
         ".nest-cli.json": "nest",
         ".nestconfig.json": "nest",
         ".node-version": "node",
@@ -17886,6 +17958,8 @@
         "makefile": "makefile",
         "mantle.yaml": "roblox-config",
         "mantle.yml": "roblox-config",
+        "moon.yaml": "moonrepo",
+        "moon.yml": "moonrepo",
         "moonwave.toml": "moonwave",
         "mvnw": "maven",
         "mvnw.cmd": "maven",
@@ -18404,6 +18478,7 @@
         "model.ts": "nest-model",
         "module.ts": "nest",
         "mogg": "audio",
+        "moon": "moonscript",
         "mov": "video",
         "mp2": "video",
         "mp3": "audio",
@@ -19561,6 +19636,18 @@
         "folder_module_open": {
           "path": "./icons/soft/folders/moduleOpen.svg"
         },
+        "folder_moonrepo": {
+          "path": "./icons/soft/folders/moonrepo.svg"
+        },
+        "folder_moonrepo_open": {
+          "path": "./icons/soft/folders/moonrepoOpen.svg"
+        },
+        "folder_moonscript": {
+          "path": "./icons/soft/folders/moonscript.svg"
+        },
+        "folder_moonscript_open": {
+          "path": "./icons/soft/folders/moonscriptOpen.svg"
+        },
         "folder_moonwave": {
           "path": "./icons/soft/folders/moonwave.svg"
         },
@@ -20220,6 +20307,12 @@
         },
         "maven": {
           "path": "./icons/soft/tools/maven.svg"
+        },
+        "moonrepo": {
+          "path": "./icons/soft/tools/moonrepo.svg"
+        },
+        "moonscript": {
+          "path": "./icons/soft/languages/moonscript.svg"
         },
         "moonwave": {
           "path": "./icons/soft/tools/moonwave.svg"
@@ -21200,10 +21293,6 @@
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
         ".mvn": {
-          "collapsed": "./icons/warm/folders/config.svg",
-          "expanded": "./icons/warm/folders/configOpen.svg"
-        },
-        ".moon": {
           "collapsed": "./icons/warm/folders/config.svg",
           "expanded": "./icons/warm/folders/configOpen.svg"
         },
@@ -22463,6 +22552,14 @@
           "collapsed": "./icons/warm/folders/module.svg",
           "expanded": "./icons/warm/folders/moduleOpen.svg"
         },
+        ".moon": {
+          "collapsed": "./icons/warm/folders/moonrepo.svg",
+          "expanded": "./icons/warm/folders/moonrepoOpen.svg"
+        },
+        "moonscript": {
+          "collapsed": "./icons/warm/folders/moonscript.svg",
+          "expanded": "./icons/warm/folders/moonscriptOpen.svg"
+        },
         ".moonwave": {
           "collapsed": "./icons/warm/folders/moonwave.svg",
           "expanded": "./icons/warm/folders/moonwaveOpen.svg"
@@ -23592,6 +23689,8 @@
         ".luau-analyze.json": "luau-config",
         ".luau-lsp.json": "luau-config",
         ".luaurc": "luau-config",
+        ".moon.yaml": "moonrepo",
+        ".moon.yml": "moonrepo",
         ".nest-cli.json": "nest",
         ".nestconfig.json": "nest",
         ".node-version": "node",
@@ -24029,6 +24128,8 @@
         "makefile": "makefile",
         "mantle.yaml": "roblox-config",
         "mantle.yml": "roblox-config",
+        "moon.yaml": "moonrepo",
+        "moon.yml": "moonrepo",
         "moonwave.toml": "moonwave",
         "mvnw": "maven",
         "mvnw.cmd": "maven",
@@ -24341,6 +24442,8 @@
         ".luau-analyze.json": "luau-config",
         ".luau-lsp.json": "luau-config",
         ".luaurc": "luau-config",
+        ".moon.yaml": "moonrepo",
+        ".moon.yml": "moonrepo",
         ".nest-cli.json": "nest",
         ".nestconfig.json": "nest",
         ".node-version": "node",
@@ -24778,6 +24881,8 @@
         "makefile": "makefile",
         "mantle.yaml": "roblox-config",
         "mantle.yml": "roblox-config",
+        "moon.yaml": "moonrepo",
+        "moon.yml": "moonrepo",
         "moonwave.toml": "moonwave",
         "mvnw": "maven",
         "mvnw.cmd": "maven",
@@ -25296,6 +25401,7 @@
         "model.ts": "nest-model",
         "module.ts": "nest",
         "mogg": "audio",
+        "moon": "moonscript",
         "mov": "video",
         "mp2": "video",
         "mp3": "audio",
@@ -26453,6 +26559,18 @@
         "folder_module_open": {
           "path": "./icons/warm/folders/moduleOpen.svg"
         },
+        "folder_moonrepo": {
+          "path": "./icons/warm/folders/moonrepo.svg"
+        },
+        "folder_moonrepo_open": {
+          "path": "./icons/warm/folders/moonrepoOpen.svg"
+        },
+        "folder_moonscript": {
+          "path": "./icons/warm/folders/moonscript.svg"
+        },
+        "folder_moonscript_open": {
+          "path": "./icons/warm/folders/moonscriptOpen.svg"
+        },
         "folder_moonwave": {
           "path": "./icons/warm/folders/moonwave.svg"
         },
@@ -27112,6 +27230,12 @@
         },
         "maven": {
           "path": "./icons/warm/tools/maven.svg"
+        },
+        "moonrepo": {
+          "path": "./icons/warm/tools/moonrepo.svg"
+        },
+        "moonscript": {
+          "path": "./icons/warm/languages/moonscript.svg"
         },
         "moonwave": {
           "path": "./icons/warm/tools/moonwave.svg"
