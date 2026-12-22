@@ -17,6 +17,7 @@ export const folderIcons: FolderIcons = {
   astro: ["astro"],
   audio: ["audio", "audios", "sound", "sounds", "music", "aud", "auds"],
   auth: ["auth", "authentication", "auths", "authenticator", "authenticators", "security"],
+  ballerina: ["ballerina"],
   benchmark: [
     "benchmark",
     "benchmarks",
@@ -162,6 +163,7 @@ export const folderIcons: FolderIcons = {
   elementary: ["elementary", "elementaryos", "elementary-os"],
   elixir: ["elixir"],
   elm: ["elm"],
+  emacslisp: ["emacs-lisp", "emacslisp"],
   ember: ["ember"],
   endeavouros: ["endeavouros", "endeavour-os", "endeavour"],
   erlang: ["erlang"],
@@ -339,6 +341,7 @@ export const folderIcons: FolderIcons = {
   racket: ["racket"],
   raspberrypi: ["raspberrypi", "raspbian", "raspberry-pi", "raspberry-pi-os"],
   react: ["react", "javascriptreact"],
+  reasonml: ["reasonml", "reason"],
   red: ["red"],
   redhat: ["redhat", "red-hat", "rhel"],
   renovate: ["renovate", ".renovate"],

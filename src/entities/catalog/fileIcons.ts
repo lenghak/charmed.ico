@@ -18,6 +18,10 @@ export const fileIcons: FileIcons = {
       "astro.config.mts",
     ],
   },
+  ballerina: {
+    languages: ["ballerina"],
+    extensions: ["bal"],
+  },
   bazel: {
     names: ["BUILD", "BUILD.bazel", "MODULE.bazel", "WORKSPACE", "WORKSPACE.bazel", ".bazelrc"],
   },
@@ -702,6 +706,10 @@ export const fileIcons: FileIcons = {
     languages: ["elixir"],
     extensions: ["ex", "exs", "eex", "heex", "leex", "livemd"],
   },
+  emacslisp: {
+    languages: ["emacs-lisp", "elisp"],
+    extensions: ["el", "elc"],
+  },
   erlang: {
     languages: ["erlang"],
     extensions: ["erl", "hrl", "es", "escript", "xrl", "yrl"],
@@ -1333,6 +1341,10 @@ export const fileIcons: FileIcons = {
   },
   readme: {
     names: ["readme.md", "readme.rst", "readme.txt", "readme"],
+  },
+  reasonml: {
+    languages: ["reason", "reasonml"],
+    extensions: ["re", "rei"],
   },
   red: {
     languages: ["red"],
