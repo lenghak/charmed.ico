@@ -95,6 +95,18 @@
           "collapsed": "./icons/base/folders/animation.svg",
           "expanded": "./icons/base/folders/animationOpen.svg"
         },
+        "dyalog-apl": {
+          "collapsed": "./icons/base/folders/apl.svg",
+          "expanded": "./icons/base/folders/aplOpen.svg"
+        },
+        "apl": {
+          "collapsed": "./icons/base/folders/apl.svg",
+          "expanded": "./icons/base/folders/aplOpen.svg"
+        },
+        "dyalog": {
+          "collapsed": "./icons/base/folders/apl.svg",
+          "expanded": "./icons/base/folders/aplOpen.svg"
+        },
         "arch": {
           "collapsed": "./icons/base/folders/arch.svg",
           "expanded": "./icons/base/folders/archOpen.svg"
@@ -199,6 +211,10 @@
           "collapsed": "./icons/base/folders/ballerina.svg",
           "expanded": "./icons/base/folders/ballerinaOpen.svg"
         },
+        "batch": {
+          "collapsed": "./icons/base/folders/batch.svg",
+          "expanded": "./icons/base/folders/batchOpen.svg"
+        },
         "benchmark": {
           "collapsed": "./icons/base/folders/benchmark.svg",
           "expanded": "./icons/base/folders/benchmarkOpen.svg"
@@ -282,6 +298,10 @@
         "caddy": {
           "collapsed": "./icons/base/folders/caddy.svg",
           "expanded": "./icons/base/folders/caddyOpen.svg"
+        },
+        "cairo": {
+          "collapsed": "./icons/base/folders/cairo.svg",
+          "expanded": "./icons/base/folders/cairoOpen.svg"
         },
         "camera": {
           "collapsed": "./icons/base/folders/camera.svg",
@@ -4411,6 +4431,9 @@
         "aiff": "audio",
         "alac": "audio",
         "ami": "image",
+        "apl": "apl",
+        "apln": "apl",
+        "apls": "apl",
         "apx": "image",
         "aql": "database",
         "argus": "assembly",
@@ -4430,7 +4453,7 @@
         "axaml": "xml",
         "bal": "ballerina",
         "bash": "shell",
-        "bat": "powershell",
+        "bat": "batch",
         "bin": "binary",
         "binsource": "assembly",
         "blink": "event",
@@ -4443,6 +4466,7 @@
         "bz2": "zip",
         "c": "c",
         "c++": "cpp",
+        "cairo": "cairo",
         "cases": "test-blue",
         "cbl": "cobol",
         "cc": "cpp",
@@ -4461,7 +4485,7 @@
         "cljc": "clojure",
         "cljs": "clojure",
         "cmake": "cmake",
-        "cmd": "powershell",
+        "cmd": "batch",
         "cob": "cobol",
         "cobol": "cobol",
         "code-profile": "vscode",
@@ -4535,6 +4559,7 @@
         "dto.ts": "nest-dto",
         "dtx": "latex",
         "duckdb": "database",
+        "dyalog": "apl",
         "dylib": "binary",
         "e2e-spec.cjs": "test-yellow",
         "e2e-spec.cts": "test-blue",
@@ -5074,6 +5099,9 @@
         "ant": {
           "path": "./icons/base/tools/ant.svg"
         },
+        "apl": {
+          "path": "./icons/base/languages/apl.svg"
+        },
         "arturo": {
           "path": "./icons/base/languages/arturo.svg"
         },
@@ -5091,6 +5119,9 @@
         },
         "ballerina": {
           "path": "./icons/base/languages/ballerina.svg"
+        },
+        "batch": {
+          "path": "./icons/base/languages/batch.svg"
         },
         "bazel": {
           "path": "./icons/base/tools/bazel.svg"
@@ -5115,6 +5146,9 @@
         },
         "caddy": {
           "path": "./icons/base/tools/caddy.svg"
+        },
+        "cairo": {
+          "path": "./icons/base/languages/cairo.svg"
         },
         "cfml": {
           "path": "./icons/base/languages/cfml.svg"
@@ -5281,6 +5315,12 @@
         "folder_animation_open": {
           "path": "./icons/base/folders/animationOpen.svg"
         },
+        "folder_apl": {
+          "path": "./icons/base/folders/apl.svg"
+        },
+        "folder_apl_open": {
+          "path": "./icons/base/folders/aplOpen.svg"
+        },
         "folder_arch": {
           "path": "./icons/base/folders/arch.svg"
         },
@@ -5335,6 +5375,12 @@
         "folder_ballerina_open": {
           "path": "./icons/base/folders/ballerinaOpen.svg"
         },
+        "folder_batch": {
+          "path": "./icons/base/folders/batch.svg"
+        },
+        "folder_batch_open": {
+          "path": "./icons/base/folders/batchOpen.svg"
+        },
         "folder_benchmark": {
           "path": "./icons/base/folders/benchmark.svg"
         },
@@ -5376,6 +5422,12 @@
         },
         "folder_caddy_open": {
           "path": "./icons/base/folders/caddyOpen.svg"
+        },
+        "folder_cairo": {
+          "path": "./icons/base/folders/cairo.svg"
+        },
+        "folder_cairo_open": {
+          "path": "./icons/base/folders/cairoOpen.svg"
         },
         "folder_camera": {
           "path": "./icons/base/folders/camera.svg"
@@ -7265,6 +7317,18 @@
           "collapsed": "./icons/light/folders/animation.svg",
           "expanded": "./icons/light/folders/animationOpen.svg"
         },
+        "dyalog-apl": {
+          "collapsed": "./icons/light/folders/apl.svg",
+          "expanded": "./icons/light/folders/aplOpen.svg"
+        },
+        "apl": {
+          "collapsed": "./icons/light/folders/apl.svg",
+          "expanded": "./icons/light/folders/aplOpen.svg"
+        },
+        "dyalog": {
+          "collapsed": "./icons/light/folders/apl.svg",
+          "expanded": "./icons/light/folders/aplOpen.svg"
+        },
         "arch": {
           "collapsed": "./icons/light/folders/arch.svg",
           "expanded": "./icons/light/folders/archOpen.svg"
@@ -7369,6 +7433,10 @@
           "collapsed": "./icons/light/folders/ballerina.svg",
           "expanded": "./icons/light/folders/ballerinaOpen.svg"
         },
+        "batch": {
+          "collapsed": "./icons/light/folders/batch.svg",
+          "expanded": "./icons/light/folders/batchOpen.svg"
+        },
         "benchmark": {
           "collapsed": "./icons/light/folders/benchmark.svg",
           "expanded": "./icons/light/folders/benchmarkOpen.svg"
@@ -7452,6 +7520,10 @@
         "caddy": {
           "collapsed": "./icons/light/folders/caddy.svg",
           "expanded": "./icons/light/folders/caddyOpen.svg"
+        },
+        "cairo": {
+          "collapsed": "./icons/light/folders/cairo.svg",
+          "expanded": "./icons/light/folders/cairoOpen.svg"
         },
         "camera": {
           "collapsed": "./icons/light/folders/camera.svg",
@@ -11581,6 +11653,9 @@
         "aiff": "audio",
         "alac": "audio",
         "ami": "image",
+        "apl": "apl",
+        "apln": "apl",
+        "apls": "apl",
         "apx": "image",
         "aql": "database",
         "argus": "assembly",
@@ -11600,7 +11675,7 @@
         "axaml": "xml",
         "bal": "ballerina",
         "bash": "shell",
-        "bat": "powershell",
+        "bat": "batch",
         "bin": "binary",
         "binsource": "assembly",
         "blink": "event",
@@ -11613,6 +11688,7 @@
         "bz2": "zip",
         "c": "c",
         "c++": "cpp",
+        "cairo": "cairo",
         "cases": "test-blue",
         "cbl": "cobol",
         "cc": "cpp",
@@ -11631,7 +11707,7 @@
         "cljc": "clojure",
         "cljs": "clojure",
         "cmake": "cmake",
-        "cmd": "powershell",
+        "cmd": "batch",
         "cob": "cobol",
         "cobol": "cobol",
         "code-profile": "vscode",
@@ -11705,6 +11781,7 @@
         "dto.ts": "nest-dto",
         "dtx": "latex",
         "duckdb": "database",
+        "dyalog": "apl",
         "dylib": "binary",
         "e2e-spec.cjs": "test-yellow",
         "e2e-spec.cts": "test-blue",
@@ -12244,6 +12321,9 @@
         "ant": {
           "path": "./icons/light/tools/ant.svg"
         },
+        "apl": {
+          "path": "./icons/light/languages/apl.svg"
+        },
         "arturo": {
           "path": "./icons/light/languages/arturo.svg"
         },
@@ -12261,6 +12341,9 @@
         },
         "ballerina": {
           "path": "./icons/light/languages/ballerina.svg"
+        },
+        "batch": {
+          "path": "./icons/light/languages/batch.svg"
         },
         "bazel": {
           "path": "./icons/light/tools/bazel.svg"
@@ -12285,6 +12368,9 @@
         },
         "caddy": {
           "path": "./icons/light/tools/caddy.svg"
+        },
+        "cairo": {
+          "path": "./icons/light/languages/cairo.svg"
         },
         "cfml": {
           "path": "./icons/light/languages/cfml.svg"
@@ -12451,6 +12537,12 @@
         "folder_animation_open": {
           "path": "./icons/light/folders/animationOpen.svg"
         },
+        "folder_apl": {
+          "path": "./icons/light/folders/apl.svg"
+        },
+        "folder_apl_open": {
+          "path": "./icons/light/folders/aplOpen.svg"
+        },
         "folder_arch": {
           "path": "./icons/light/folders/arch.svg"
         },
@@ -12505,6 +12597,12 @@
         "folder_ballerina_open": {
           "path": "./icons/light/folders/ballerinaOpen.svg"
         },
+        "folder_batch": {
+          "path": "./icons/light/folders/batch.svg"
+        },
+        "folder_batch_open": {
+          "path": "./icons/light/folders/batchOpen.svg"
+        },
         "folder_benchmark": {
           "path": "./icons/light/folders/benchmark.svg"
         },
@@ -12546,6 +12644,12 @@
         },
         "folder_caddy_open": {
           "path": "./icons/light/folders/caddyOpen.svg"
+        },
+        "folder_cairo": {
+          "path": "./icons/light/folders/cairo.svg"
+        },
+        "folder_cairo_open": {
+          "path": "./icons/light/folders/cairoOpen.svg"
         },
         "folder_camera": {
           "path": "./icons/light/folders/camera.svg"
@@ -14435,6 +14539,18 @@
           "collapsed": "./icons/soft/folders/animation.svg",
           "expanded": "./icons/soft/folders/animationOpen.svg"
         },
+        "dyalog-apl": {
+          "collapsed": "./icons/soft/folders/apl.svg",
+          "expanded": "./icons/soft/folders/aplOpen.svg"
+        },
+        "apl": {
+          "collapsed": "./icons/soft/folders/apl.svg",
+          "expanded": "./icons/soft/folders/aplOpen.svg"
+        },
+        "dyalog": {
+          "collapsed": "./icons/soft/folders/apl.svg",
+          "expanded": "./icons/soft/folders/aplOpen.svg"
+        },
         "arch": {
           "collapsed": "./icons/soft/folders/arch.svg",
           "expanded": "./icons/soft/folders/archOpen.svg"
@@ -14539,6 +14655,10 @@
           "collapsed": "./icons/soft/folders/ballerina.svg",
           "expanded": "./icons/soft/folders/ballerinaOpen.svg"
         },
+        "batch": {
+          "collapsed": "./icons/soft/folders/batch.svg",
+          "expanded": "./icons/soft/folders/batchOpen.svg"
+        },
         "benchmark": {
           "collapsed": "./icons/soft/folders/benchmark.svg",
           "expanded": "./icons/soft/folders/benchmarkOpen.svg"
@@ -14622,6 +14742,10 @@
         "caddy": {
           "collapsed": "./icons/soft/folders/caddy.svg",
           "expanded": "./icons/soft/folders/caddyOpen.svg"
+        },
+        "cairo": {
+          "collapsed": "./icons/soft/folders/cairo.svg",
+          "expanded": "./icons/soft/folders/cairoOpen.svg"
         },
         "camera": {
           "collapsed": "./icons/soft/folders/camera.svg",
@@ -18751,6 +18875,9 @@
         "aiff": "audio",
         "alac": "audio",
         "ami": "image",
+        "apl": "apl",
+        "apln": "apl",
+        "apls": "apl",
         "apx": "image",
         "aql": "database",
         "argus": "assembly",
@@ -18770,7 +18897,7 @@
         "axaml": "xml",
         "bal": "ballerina",
         "bash": "shell",
-        "bat": "powershell",
+        "bat": "batch",
         "bin": "binary",
         "binsource": "assembly",
         "blink": "event",
@@ -18783,6 +18910,7 @@
         "bz2": "zip",
         "c": "c",
         "c++": "cpp",
+        "cairo": "cairo",
         "cases": "test-blue",
         "cbl": "cobol",
         "cc": "cpp",
@@ -18801,7 +18929,7 @@
         "cljc": "clojure",
         "cljs": "clojure",
         "cmake": "cmake",
-        "cmd": "powershell",
+        "cmd": "batch",
         "cob": "cobol",
         "cobol": "cobol",
         "code-profile": "vscode",
@@ -18875,6 +19003,7 @@
         "dto.ts": "nest-dto",
         "dtx": "latex",
         "duckdb": "database",
+        "dyalog": "apl",
         "dylib": "binary",
         "e2e-spec.cjs": "test-yellow",
         "e2e-spec.cts": "test-blue",
@@ -19414,6 +19543,9 @@
         "ant": {
           "path": "./icons/soft/tools/ant.svg"
         },
+        "apl": {
+          "path": "./icons/soft/languages/apl.svg"
+        },
         "arturo": {
           "path": "./icons/soft/languages/arturo.svg"
         },
@@ -19431,6 +19563,9 @@
         },
         "ballerina": {
           "path": "./icons/soft/languages/ballerina.svg"
+        },
+        "batch": {
+          "path": "./icons/soft/languages/batch.svg"
         },
         "bazel": {
           "path": "./icons/soft/tools/bazel.svg"
@@ -19455,6 +19590,9 @@
         },
         "caddy": {
           "path": "./icons/soft/tools/caddy.svg"
+        },
+        "cairo": {
+          "path": "./icons/soft/languages/cairo.svg"
         },
         "cfml": {
           "path": "./icons/soft/languages/cfml.svg"
@@ -19621,6 +19759,12 @@
         "folder_animation_open": {
           "path": "./icons/soft/folders/animationOpen.svg"
         },
+        "folder_apl": {
+          "path": "./icons/soft/folders/apl.svg"
+        },
+        "folder_apl_open": {
+          "path": "./icons/soft/folders/aplOpen.svg"
+        },
         "folder_arch": {
           "path": "./icons/soft/folders/arch.svg"
         },
@@ -19675,6 +19819,12 @@
         "folder_ballerina_open": {
           "path": "./icons/soft/folders/ballerinaOpen.svg"
         },
+        "folder_batch": {
+          "path": "./icons/soft/folders/batch.svg"
+        },
+        "folder_batch_open": {
+          "path": "./icons/soft/folders/batchOpen.svg"
+        },
         "folder_benchmark": {
           "path": "./icons/soft/folders/benchmark.svg"
         },
@@ -19716,6 +19866,12 @@
         },
         "folder_caddy_open": {
           "path": "./icons/soft/folders/caddyOpen.svg"
+        },
+        "folder_cairo": {
+          "path": "./icons/soft/folders/cairo.svg"
+        },
+        "folder_cairo_open": {
+          "path": "./icons/soft/folders/cairoOpen.svg"
         },
         "folder_camera": {
           "path": "./icons/soft/folders/camera.svg"
@@ -21605,6 +21761,18 @@
           "collapsed": "./icons/warm/folders/animation.svg",
           "expanded": "./icons/warm/folders/animationOpen.svg"
         },
+        "dyalog-apl": {
+          "collapsed": "./icons/warm/folders/apl.svg",
+          "expanded": "./icons/warm/folders/aplOpen.svg"
+        },
+        "apl": {
+          "collapsed": "./icons/warm/folders/apl.svg",
+          "expanded": "./icons/warm/folders/aplOpen.svg"
+        },
+        "dyalog": {
+          "collapsed": "./icons/warm/folders/apl.svg",
+          "expanded": "./icons/warm/folders/aplOpen.svg"
+        },
         "arch": {
           "collapsed": "./icons/warm/folders/arch.svg",
           "expanded": "./icons/warm/folders/archOpen.svg"
@@ -21709,6 +21877,10 @@
           "collapsed": "./icons/warm/folders/ballerina.svg",
           "expanded": "./icons/warm/folders/ballerinaOpen.svg"
         },
+        "batch": {
+          "collapsed": "./icons/warm/folders/batch.svg",
+          "expanded": "./icons/warm/folders/batchOpen.svg"
+        },
         "benchmark": {
           "collapsed": "./icons/warm/folders/benchmark.svg",
           "expanded": "./icons/warm/folders/benchmarkOpen.svg"
@@ -21792,6 +21964,10 @@
         "caddy": {
           "collapsed": "./icons/warm/folders/caddy.svg",
           "expanded": "./icons/warm/folders/caddyOpen.svg"
+        },
+        "cairo": {
+          "collapsed": "./icons/warm/folders/cairo.svg",
+          "expanded": "./icons/warm/folders/cairoOpen.svg"
         },
         "camera": {
           "collapsed": "./icons/warm/folders/camera.svg",
@@ -25921,6 +26097,9 @@
         "aiff": "audio",
         "alac": "audio",
         "ami": "image",
+        "apl": "apl",
+        "apln": "apl",
+        "apls": "apl",
         "apx": "image",
         "aql": "database",
         "argus": "assembly",
@@ -25940,7 +26119,7 @@
         "axaml": "xml",
         "bal": "ballerina",
         "bash": "shell",
-        "bat": "powershell",
+        "bat": "batch",
         "bin": "binary",
         "binsource": "assembly",
         "blink": "event",
@@ -25953,6 +26132,7 @@
         "bz2": "zip",
         "c": "c",
         "c++": "cpp",
+        "cairo": "cairo",
         "cases": "test-blue",
         "cbl": "cobol",
         "cc": "cpp",
@@ -25971,7 +26151,7 @@
         "cljc": "clojure",
         "cljs": "clojure",
         "cmake": "cmake",
-        "cmd": "powershell",
+        "cmd": "batch",
         "cob": "cobol",
         "cobol": "cobol",
         "code-profile": "vscode",
@@ -26045,6 +26225,7 @@
         "dto.ts": "nest-dto",
         "dtx": "latex",
         "duckdb": "database",
+        "dyalog": "apl",
         "dylib": "binary",
         "e2e-spec.cjs": "test-yellow",
         "e2e-spec.cts": "test-blue",
@@ -26584,6 +26765,9 @@
         "ant": {
           "path": "./icons/warm/tools/ant.svg"
         },
+        "apl": {
+          "path": "./icons/warm/languages/apl.svg"
+        },
         "arturo": {
           "path": "./icons/warm/languages/arturo.svg"
         },
@@ -26601,6 +26785,9 @@
         },
         "ballerina": {
           "path": "./icons/warm/languages/ballerina.svg"
+        },
+        "batch": {
+          "path": "./icons/warm/languages/batch.svg"
         },
         "bazel": {
           "path": "./icons/warm/tools/bazel.svg"
@@ -26625,6 +26812,9 @@
         },
         "caddy": {
           "path": "./icons/warm/tools/caddy.svg"
+        },
+        "cairo": {
+          "path": "./icons/warm/languages/cairo.svg"
         },
         "cfml": {
           "path": "./icons/warm/languages/cfml.svg"
@@ -26791,6 +26981,12 @@
         "folder_animation_open": {
           "path": "./icons/warm/folders/animationOpen.svg"
         },
+        "folder_apl": {
+          "path": "./icons/warm/folders/apl.svg"
+        },
+        "folder_apl_open": {
+          "path": "./icons/warm/folders/aplOpen.svg"
+        },
         "folder_arch": {
           "path": "./icons/warm/folders/arch.svg"
         },
@@ -26845,6 +27041,12 @@
         "folder_ballerina_open": {
           "path": "./icons/warm/folders/ballerinaOpen.svg"
         },
+        "folder_batch": {
+          "path": "./icons/warm/folders/batch.svg"
+        },
+        "folder_batch_open": {
+          "path": "./icons/warm/folders/batchOpen.svg"
+        },
         "folder_benchmark": {
           "path": "./icons/warm/folders/benchmark.svg"
         },
@@ -26886,6 +27088,12 @@
         },
         "folder_caddy_open": {
           "path": "./icons/warm/folders/caddyOpen.svg"
+        },
+        "folder_cairo": {
+          "path": "./icons/warm/folders/cairo.svg"
+        },
+        "folder_cairo_open": {
+          "path": "./icons/warm/folders/cairoOpen.svg"
         },
         "folder_camera": {
           "path": "./icons/warm/folders/camera.svg"

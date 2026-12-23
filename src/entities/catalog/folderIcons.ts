@@ -12,6 +12,7 @@ export const folderIcons: FolderIcons = {
   alpinelinux: ["alpinelinux", "alpine-linux"],
   angular: ["angular"],
   animation: ["animation", "animations", "anim", "anims", "animated"],
+  apl: ["dyalog-apl", "apl", "dyalog"],
   arch: ["arch", "archlinux", "arch-linux"],
   artix: ["artix", "artixlinux", "artix-linux"],
   arturo: ["arturo"],
@@ -21,6 +22,7 @@ export const folderIcons: FolderIcons = {
   audio: ["audio", "audios", "sound", "sounds", "music", "aud", "auds"],
   auth: ["auth", "authentication", "auths", "authenticator", "authenticators", "security"],
   ballerina: ["ballerina"],
+  batch: ["batch"],
   benchmark: [
     "benchmark",
     "benchmarks",
@@ -38,6 +40,7 @@ export const folderIcons: FolderIcons = {
   c: ["c"],
   cachyos: ["cachyos", "cachy"],
   caddy: ["caddy"],
+  cairo: ["cairo"],
   camera: [
     "camera",
     "cameras",
