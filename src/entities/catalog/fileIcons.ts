@@ -16,6 +16,10 @@ export const fileIcons: FileIcons = {
     languages: ["abap"],
     extensions: ["abap"],
   },
+  apl: {
+    languages: ["apl", "dyalog-apl"],
+    extensions: ["apl", "apln", "apls", "dyalog"],
+  },
   arturo: {
     languages: ["arturo"],
     extensions: ["art"],
@@ -34,6 +38,10 @@ export const fileIcons: FileIcons = {
     languages: ["ballerina"],
     extensions: ["bal"],
   },
+  batch: {
+    languages: ["bat", "batch"],
+    extensions: ["bat", "cmd"],
+  },
   bazel: {
     names: ["BUILD", "BUILD.bazel", "MODULE.bazel", "WORKSPACE", "WORKSPACE.bazel", ".bazelrc"],
   },
@@ -45,6 +53,10 @@ export const fileIcons: FileIcons = {
   },
   caddy: {
     names: ["Caddyfile"],
+  },
+  cairo: {
+    languages: ["cairo"],
+    extensions: ["cairo"],
   },
   "code-of-conduct": {
     names: [
@@ -1290,8 +1302,8 @@ export const fileIcons: FileIcons = {
     names: [".pnpmfile.cjs", "pnpm-lock.yaml", "pnpm-workspace.yaml"],
   },
   powershell: {
-    languages: ["bat", "powershell"],
-    extensions: ["bat", "cmd", "ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"],
+    languages: ["powershell"],
+    extensions: ["ps1", "psm1", "psd1", "ps1xml", "psc1", "pssc"],
   },
   prettier: {
     names: [
