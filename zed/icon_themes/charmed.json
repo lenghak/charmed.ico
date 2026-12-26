@@ -1295,6 +1295,10 @@
           "collapsed": "./icons/base/folders/html.svg",
           "expanded": "./icons/base/folders/htmlOpen.svg"
         },
+        "idris": {
+          "collapsed": "./icons/base/folders/idris.svg",
+          "expanded": "./icons/base/folders/idrisOpen.svg"
+        },
         "asset": {
           "collapsed": "./icons/base/folders/image.svg",
           "expanded": "./icons/base/folders/imageOpen.svg"
@@ -1451,6 +1455,10 @@
           "collapsed": "./icons/base/folders/input.svg",
           "expanded": "./icons/base/folders/inputOpen.svg"
         },
+        "j": {
+          "collapsed": "./icons/base/folders/j.svg",
+          "expanded": "./icons/base/folders/jOpen.svg"
+        },
         "java": {
           "collapsed": "./icons/base/folders/java.svg",
           "expanded": "./icons/base/folders/javaOpen.svg"
@@ -1474,6 +1482,10 @@
         "jest": {
           "collapsed": "./icons/base/folders/jest.svg",
           "expanded": "./icons/base/folders/jestOpen.svg"
+        },
+        "jq": {
+          "collapsed": "./icons/base/folders/jq.svg",
+          "expanded": "./icons/base/folders/jqOpen.svg"
         },
         "json": {
           "collapsed": "./icons/base/folders/json.svg",
@@ -4691,7 +4703,9 @@
         "i": "c",
         "icns": "image",
         "ico": "image",
+        "idr": "idris",
         "ii": "cpp",
+        "ijs": "j",
         "img": "image",
         "iml": "xml",
         "inc": "assembly",
@@ -4709,6 +4723,7 @@
         "jng": "image",
         "jpeg": "image",
         "jpg": "image",
+        "jq": "jq",
         "jrxml": "xml",
         "js": "javascript",
         "js.map": "javascript-config",
@@ -4735,6 +4750,7 @@
         "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
+        "lidr": "idris",
         "liquid": "liquid",
         "lisp": "commonlisp",
         "listener.ts": "nest-listener",
@@ -5886,6 +5902,12 @@
         "folder_html_open": {
           "path": "./icons/base/folders/htmlOpen.svg"
         },
+        "folder_idris": {
+          "path": "./icons/base/folders/idris.svg"
+        },
+        "folder_idris_open": {
+          "path": "./icons/base/folders/idrisOpen.svg"
+        },
         "folder_image": {
           "path": "./icons/base/folders/image.svg"
         },
@@ -5904,6 +5926,12 @@
         "folder_input_open": {
           "path": "./icons/base/folders/inputOpen.svg"
         },
+        "folder_j": {
+          "path": "./icons/base/folders/j.svg"
+        },
+        "folder_j_open": {
+          "path": "./icons/base/folders/jOpen.svg"
+        },
         "folder_java": {
           "path": "./icons/base/folders/java.svg"
         },
@@ -5921,6 +5949,12 @@
         },
         "folder_jest_open": {
           "path": "./icons/base/folders/jestOpen.svg"
+        },
+        "folder_jq": {
+          "path": "./icons/base/folders/jq.svg"
+        },
+        "folder_jq_open": {
+          "path": "./icons/base/folders/jqOpen.svg"
         },
         "folder_json": {
           "path": "./icons/base/folders/json.svg"
@@ -6699,11 +6733,17 @@
         "husky": {
           "path": "./icons/base/tools/husky.svg"
         },
+        "idris": {
+          "path": "./icons/base/languages/idris.svg"
+        },
         "image": {
           "path": "./icons/base/generic/image.svg"
         },
         "ini": {
           "path": "./icons/base/languages/ini.svg"
+        },
+        "j": {
+          "path": "./icons/base/languages/j.svg"
         },
         "java": {
           "path": "./icons/base/languages/java.svg"
@@ -6719,6 +6759,9 @@
         },
         "jest": {
           "path": "./icons/base/tools/jest.svg"
+        },
+        "jq": {
+          "path": "./icons/base/languages/jq.svg"
         },
         "json": {
           "path": "./icons/base/data/json.svg"
@@ -8563,6 +8606,10 @@
           "collapsed": "./icons/light/folders/html.svg",
           "expanded": "./icons/light/folders/htmlOpen.svg"
         },
+        "idris": {
+          "collapsed": "./icons/light/folders/idris.svg",
+          "expanded": "./icons/light/folders/idrisOpen.svg"
+        },
         "asset": {
           "collapsed": "./icons/light/folders/image.svg",
           "expanded": "./icons/light/folders/imageOpen.svg"
@@ -8719,6 +8766,10 @@
           "collapsed": "./icons/light/folders/input.svg",
           "expanded": "./icons/light/folders/inputOpen.svg"
         },
+        "j": {
+          "collapsed": "./icons/light/folders/j.svg",
+          "expanded": "./icons/light/folders/jOpen.svg"
+        },
         "java": {
           "collapsed": "./icons/light/folders/java.svg",
           "expanded": "./icons/light/folders/javaOpen.svg"
@@ -8742,6 +8793,10 @@
         "jest": {
           "collapsed": "./icons/light/folders/jest.svg",
           "expanded": "./icons/light/folders/jestOpen.svg"
+        },
+        "jq": {
+          "collapsed": "./icons/light/folders/jq.svg",
+          "expanded": "./icons/light/folders/jqOpen.svg"
         },
         "json": {
           "collapsed": "./icons/light/folders/json.svg",
@@ -11959,7 +12014,9 @@
         "i": "c",
         "icns": "image",
         "ico": "image",
+        "idr": "idris",
         "ii": "cpp",
+        "ijs": "j",
         "img": "image",
         "iml": "xml",
         "inc": "assembly",
@@ -11977,6 +12034,7 @@
         "jng": "image",
         "jpeg": "image",
         "jpg": "image",
+        "jq": "jq",
         "jrxml": "xml",
         "js": "javascript",
         "js.map": "javascript-config",
@@ -12003,6 +12061,7 @@
         "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
+        "lidr": "idris",
         "liquid": "liquid",
         "lisp": "commonlisp",
         "listener.ts": "nest-listener",
@@ -13154,6 +13213,12 @@
         "folder_html_open": {
           "path": "./icons/light/folders/htmlOpen.svg"
         },
+        "folder_idris": {
+          "path": "./icons/light/folders/idris.svg"
+        },
+        "folder_idris_open": {
+          "path": "./icons/light/folders/idrisOpen.svg"
+        },
         "folder_image": {
           "path": "./icons/light/folders/image.svg"
         },
@@ -13172,6 +13237,12 @@
         "folder_input_open": {
           "path": "./icons/light/folders/inputOpen.svg"
         },
+        "folder_j": {
+          "path": "./icons/light/folders/j.svg"
+        },
+        "folder_j_open": {
+          "path": "./icons/light/folders/jOpen.svg"
+        },
         "folder_java": {
           "path": "./icons/light/folders/java.svg"
         },
@@ -13189,6 +13260,12 @@
         },
         "folder_jest_open": {
           "path": "./icons/light/folders/jestOpen.svg"
+        },
+        "folder_jq": {
+          "path": "./icons/light/folders/jq.svg"
+        },
+        "folder_jq_open": {
+          "path": "./icons/light/folders/jqOpen.svg"
         },
         "folder_json": {
           "path": "./icons/light/folders/json.svg"
@@ -13967,11 +14044,17 @@
         "husky": {
           "path": "./icons/light/tools/husky.svg"
         },
+        "idris": {
+          "path": "./icons/light/languages/idris.svg"
+        },
         "image": {
           "path": "./icons/light/generic/image.svg"
         },
         "ini": {
           "path": "./icons/light/languages/ini.svg"
+        },
+        "j": {
+          "path": "./icons/light/languages/j.svg"
         },
         "java": {
           "path": "./icons/light/languages/java.svg"
@@ -13987,6 +14070,9 @@
         },
         "jest": {
           "path": "./icons/light/tools/jest.svg"
+        },
+        "jq": {
+          "path": "./icons/light/languages/jq.svg"
         },
         "json": {
           "path": "./icons/light/data/json.svg"
@@ -15831,6 +15917,10 @@
           "collapsed": "./icons/soft/folders/html.svg",
           "expanded": "./icons/soft/folders/htmlOpen.svg"
         },
+        "idris": {
+          "collapsed": "./icons/soft/folders/idris.svg",
+          "expanded": "./icons/soft/folders/idrisOpen.svg"
+        },
         "asset": {
           "collapsed": "./icons/soft/folders/image.svg",
           "expanded": "./icons/soft/folders/imageOpen.svg"
@@ -15987,6 +16077,10 @@
           "collapsed": "./icons/soft/folders/input.svg",
           "expanded": "./icons/soft/folders/inputOpen.svg"
         },
+        "j": {
+          "collapsed": "./icons/soft/folders/j.svg",
+          "expanded": "./icons/soft/folders/jOpen.svg"
+        },
         "java": {
           "collapsed": "./icons/soft/folders/java.svg",
           "expanded": "./icons/soft/folders/javaOpen.svg"
@@ -16010,6 +16104,10 @@
         "jest": {
           "collapsed": "./icons/soft/folders/jest.svg",
           "expanded": "./icons/soft/folders/jestOpen.svg"
+        },
+        "jq": {
+          "collapsed": "./icons/soft/folders/jq.svg",
+          "expanded": "./icons/soft/folders/jqOpen.svg"
         },
         "json": {
           "collapsed": "./icons/soft/folders/json.svg",
@@ -19227,7 +19325,9 @@
         "i": "c",
         "icns": "image",
         "ico": "image",
+        "idr": "idris",
         "ii": "cpp",
+        "ijs": "j",
         "img": "image",
         "iml": "xml",
         "inc": "assembly",
@@ -19245,6 +19345,7 @@
         "jng": "image",
         "jpeg": "image",
         "jpg": "image",
+        "jq": "jq",
         "jrxml": "xml",
         "js": "javascript",
         "js.map": "javascript-config",
@@ -19271,6 +19372,7 @@
         "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
+        "lidr": "idris",
         "liquid": "liquid",
         "lisp": "commonlisp",
         "listener.ts": "nest-listener",
@@ -20422,6 +20524,12 @@
         "folder_html_open": {
           "path": "./icons/soft/folders/htmlOpen.svg"
         },
+        "folder_idris": {
+          "path": "./icons/soft/folders/idris.svg"
+        },
+        "folder_idris_open": {
+          "path": "./icons/soft/folders/idrisOpen.svg"
+        },
         "folder_image": {
           "path": "./icons/soft/folders/image.svg"
         },
@@ -20440,6 +20548,12 @@
         "folder_input_open": {
           "path": "./icons/soft/folders/inputOpen.svg"
         },
+        "folder_j": {
+          "path": "./icons/soft/folders/j.svg"
+        },
+        "folder_j_open": {
+          "path": "./icons/soft/folders/jOpen.svg"
+        },
         "folder_java": {
           "path": "./icons/soft/folders/java.svg"
         },
@@ -20457,6 +20571,12 @@
         },
         "folder_jest_open": {
           "path": "./icons/soft/folders/jestOpen.svg"
+        },
+        "folder_jq": {
+          "path": "./icons/soft/folders/jq.svg"
+        },
+        "folder_jq_open": {
+          "path": "./icons/soft/folders/jqOpen.svg"
         },
         "folder_json": {
           "path": "./icons/soft/folders/json.svg"
@@ -21235,11 +21355,17 @@
         "husky": {
           "path": "./icons/soft/tools/husky.svg"
         },
+        "idris": {
+          "path": "./icons/soft/languages/idris.svg"
+        },
         "image": {
           "path": "./icons/soft/generic/image.svg"
         },
         "ini": {
           "path": "./icons/soft/languages/ini.svg"
+        },
+        "j": {
+          "path": "./icons/soft/languages/j.svg"
         },
         "java": {
           "path": "./icons/soft/languages/java.svg"
@@ -21255,6 +21381,9 @@
         },
         "jest": {
           "path": "./icons/soft/tools/jest.svg"
+        },
+        "jq": {
+          "path": "./icons/soft/languages/jq.svg"
         },
         "json": {
           "path": "./icons/soft/data/json.svg"
@@ -23099,6 +23228,10 @@
           "collapsed": "./icons/warm/folders/html.svg",
           "expanded": "./icons/warm/folders/htmlOpen.svg"
         },
+        "idris": {
+          "collapsed": "./icons/warm/folders/idris.svg",
+          "expanded": "./icons/warm/folders/idrisOpen.svg"
+        },
         "asset": {
           "collapsed": "./icons/warm/folders/image.svg",
           "expanded": "./icons/warm/folders/imageOpen.svg"
@@ -23255,6 +23388,10 @@
           "collapsed": "./icons/warm/folders/input.svg",
           "expanded": "./icons/warm/folders/inputOpen.svg"
         },
+        "j": {
+          "collapsed": "./icons/warm/folders/j.svg",
+          "expanded": "./icons/warm/folders/jOpen.svg"
+        },
         "java": {
           "collapsed": "./icons/warm/folders/java.svg",
           "expanded": "./icons/warm/folders/javaOpen.svg"
@@ -23278,6 +23415,10 @@
         "jest": {
           "collapsed": "./icons/warm/folders/jest.svg",
           "expanded": "./icons/warm/folders/jestOpen.svg"
+        },
+        "jq": {
+          "collapsed": "./icons/warm/folders/jq.svg",
+          "expanded": "./icons/warm/folders/jqOpen.svg"
         },
         "json": {
           "collapsed": "./icons/warm/folders/json.svg",
@@ -26495,7 +26636,9 @@
         "i": "c",
         "icns": "image",
         "ico": "image",
+        "idr": "idris",
         "ii": "cpp",
+        "ijs": "j",
         "img": "image",
         "iml": "xml",
         "inc": "assembly",
@@ -26513,6 +26656,7 @@
         "jng": "image",
         "jpeg": "image",
         "jpg": "image",
+        "jq": "jq",
         "jrxml": "xml",
         "js": "javascript",
         "js.map": "javascript-config",
@@ -26539,6 +26683,7 @@
         "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
+        "lidr": "idris",
         "liquid": "liquid",
         "lisp": "commonlisp",
         "listener.ts": "nest-listener",
@@ -27690,6 +27835,12 @@
         "folder_html_open": {
           "path": "./icons/warm/folders/htmlOpen.svg"
         },
+        "folder_idris": {
+          "path": "./icons/warm/folders/idris.svg"
+        },
+        "folder_idris_open": {
+          "path": "./icons/warm/folders/idrisOpen.svg"
+        },
         "folder_image": {
           "path": "./icons/warm/folders/image.svg"
         },
@@ -27708,6 +27859,12 @@
         "folder_input_open": {
           "path": "./icons/warm/folders/inputOpen.svg"
         },
+        "folder_j": {
+          "path": "./icons/warm/folders/j.svg"
+        },
+        "folder_j_open": {
+          "path": "./icons/warm/folders/jOpen.svg"
+        },
         "folder_java": {
           "path": "./icons/warm/folders/java.svg"
         },
@@ -27725,6 +27882,12 @@
         },
         "folder_jest_open": {
           "path": "./icons/warm/folders/jestOpen.svg"
+        },
+        "folder_jq": {
+          "path": "./icons/warm/folders/jq.svg"
+        },
+        "folder_jq_open": {
+          "path": "./icons/warm/folders/jqOpen.svg"
         },
         "folder_json": {
           "path": "./icons/warm/folders/json.svg"
@@ -28503,11 +28666,17 @@
         "husky": {
           "path": "./icons/warm/tools/husky.svg"
         },
+        "idris": {
+          "path": "./icons/warm/languages/idris.svg"
+        },
         "image": {
           "path": "./icons/warm/generic/image.svg"
         },
         "ini": {
           "path": "./icons/warm/languages/ini.svg"
+        },
+        "j": {
+          "path": "./icons/warm/languages/j.svg"
         },
         "java": {
           "path": "./icons/warm/languages/java.svg"
@@ -28523,6 +28692,9 @@
         },
         "jest": {
           "path": "./icons/warm/tools/jest.svg"
+        },
+        "jq": {
+          "path": "./icons/warm/languages/jq.svg"
         },
         "json": {
           "path": "./icons/warm/data/json.svg"

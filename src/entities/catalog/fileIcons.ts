@@ -1002,9 +1002,17 @@ export const fileIcons: FileIcons = {
       "icns",
     ],
   },
+  idris: {
+    languages: ["idris", "idris2"],
+    extensions: ["idr", "lidr"],
+  },
   ini: {
     languages: ["ini"],
     extensions: ["ini"],
+  },
+  j: {
+    languages: ["j"],
+    extensions: ["ijs"],
   },
   java: {
     languages: ["java"],
@@ -1047,6 +1055,10 @@ export const fileIcons: FileIcons = {
       ".jestrc.json",
       ".jestrc.js",
     ],
+  },
+  jq: {
+    languages: ["jq"],
+    extensions: ["jq"],
   },
   json: {
     languages: ["json", "jsonl", "jsonc", "hjson", "snippets"],
