@@ -8,6 +8,37 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 - - -
+## [v0.19.0](https://github.com/Lenghak/charmed.ico/compare/0cdf876f6c0496c3235791f88a57509fd8ffd3d9..v0.19.0) - 2026-12-26
+#### Features
+- add Batch, Cairo, and APL (Dyalog) language and folder icons (#212) - ([57d0d20](https://github.com/Lenghak/charmed.ico/commit/57d0d200c1c31b89f2d3607d24ef9506b66d35a8)) - [@Lenghak](https://github.com/Lenghak)
+- add 8th, ABAP, and Arturo language and folder icons (#211) - ([f53a0aa](https://github.com/Lenghak/charmed.ico/commit/f53a0aa152de34d07121d60153412e401e89bfef)) - [@Lenghak](https://github.com/Lenghak)
+- add Lean, Free Pascal, and CFML language and folder icons (#207) - ([f3d5b71](https://github.com/Lenghak/charmed.ico/commit/f3d5b71621695c725acc2e5ac09dfe1b086dbc04)) - [@Lenghak](https://github.com/Lenghak)
+- add Emacs Lisp, Ballerina, and ReasonML language and folder icons (#205) - ([3cfc1e5](https://github.com/Lenghak/charmed.ico/commit/3cfc1e5b76676d7129dee1faa2ebc741ed90c1aa)) - [@Lenghak](https://github.com/Lenghak)
+- add Common Lisp, Vimscript, and V language and folder icons (#204) - ([8ca4477](https://github.com/Lenghak/charmed.ico/commit/8ca4477e12071f015f4a136d1b5c717df039efcd)) - [@Lenghak](https://github.com/Lenghak)
+- add WebAssembly, COBOL, and Tcl language and folder icons (#202) - ([8247749](https://github.com/Lenghak/charmed.ico/commit/8247749580b262f79b4b39c02255114c98060219)) - [@Lenghak](https://github.com/Lenghak)
+- add MoonScript and Moonrepo icons (.moon) (#197) - ([4b25b92](https://github.com/Lenghak/charmed.ico/commit/4b25b924542c6d7a97ed119eb718ec689cd8e0cf)) - [@Lenghak](https://github.com/Lenghak)
+- add ReScript, Prolog, and Scheme language and folder icons (#194) - ([1014feb](https://github.com/Lenghak/charmed.ico/commit/1014febb7ac31380891f440f7640b94c5b8529c7)) - [@Lenghak](https://github.com/Lenghak)
+- add R, Racket, and Red language and folder icons (#193) - ([ac30f2e](https://github.com/Lenghak/charmed.ico/commit/ac30f2ed042af233a413af798e3effe2cacda244)) - [@Lenghak](https://github.com/Lenghak)
+- add Haskell, OCaml, and PureScript language and folder icons (#189) - ([9827db4](https://github.com/Lenghak/charmed.ico/commit/9827db40da6df59f16f407927589c6d0fa94aa53)) - [@Lenghak](https://github.com/Lenghak)
+#### Bug Fixes
+- reuse powershell icon for Batch files (#214) - ([b99a97b](https://github.com/Lenghak/charmed.ico/commit/b99a97b5c29fccb83afd6468ec4881b2b3ae35d5)) - [@Lenghak](https://github.com/Lenghak)
+- use command-prompt window for Batch icon (#213) - ([9d8847c](https://github.com/Lenghak/charmed.ico/commit/9d8847c779bfaaff59cb39a5f20a68b8221449fd)) - [@Lenghak](https://github.com/Lenghak)
+- use crisp geometric Lean stacked monogram icon (#210) - ([b772ef7](https://github.com/Lenghak/charmed.ico/commit/b772ef7454146bcc361f23eae272c8c61d3592c5)) - [@Lenghak](https://github.com/Lenghak)
+- use standalone Lean exists symbol icon (#209) - ([17c6a0d](https://github.com/Lenghak/charmed.ico/commit/17c6a0dc836bcf61e2e50d7faa0be6247d692506)) - [@Lenghak](https://github.com/Lenghak)
+- use official Lean stacked monogram icon (#208) - ([ed82dfb](https://github.com/Lenghak/charmed.ico/commit/ed82dfb3712a2d5b0c541ce8e908d3549c092b8c)) - [@Lenghak](https://github.com/Lenghak)
+- use filled disc for Emacs Lisp icon (#206) - ([93637d4](https://github.com/Lenghak/charmed.ico/commit/93637d4aa48f6fc477d90c1a7d7a5ccaf0ccdc5a)) - [@Lenghak](https://github.com/Lenghak)
+- refine COBOL and Tcl glyphs (#203) - ([650ba59](https://github.com/Lenghak/charmed.ico/commit/650ba59894624703d9fe2f0e522addd11c5180d7)) - [@Lenghak](https://github.com/Lenghak)
+- use Material Symbols crescent for MoonScript (#200) - ([530d3fa](https://github.com/Lenghak/charmed.ico/commit/530d3fa41c7a708bf14448cffee7d923f0e18b32)) - [@Lenghak](https://github.com/Lenghak)
+- reuse existing Lua moon glyph for MoonScript (#199) - ([4f49da8](https://github.com/Lenghak/charmed.ico/commit/4f49da8fe5e9476f6c878ad00b5afeb0a4946460)) - [@Lenghak](https://github.com/Lenghak)
+- use smooth crescent curve for MoonScript icon (#198) - ([31534ad](https://github.com/Lenghak/charmed.ico/commit/31534adea38cfc9f0b7a721d00641f9bc47f33d3)) - [@Lenghak](https://github.com/Lenghak)
+- restore Material Icon Theme lambda for Scheme (#196) - ([fecf109](https://github.com/Lenghak/charmed.ico/commit/fecf1099e95fbeddd15bc4d8f227ab2d588ad935)) - [@Lenghak](https://github.com/Lenghak)
+- replace Scheme lambda with parentheses glyph (#195) - ([403770f](https://github.com/Lenghak/charmed.ico/commit/403770f9b5e3ec1f4f1ffd6fd72022d670828796)) - [@Lenghak](https://github.com/Lenghak)
+- use Game Icons camel glyph for OCaml (#192) - ([e64253a](https://github.com/Lenghak/charmed.ico/commit/e64253a24ace01450547689a8e562189bbfb707a)) - [@Lenghak](https://github.com/Lenghak)
+- replace OCaml badge with standalone camel mascot (#191) - ([9a82a04](https://github.com/Lenghak/charmed.ico/commit/9a82a041e423ca2cfd2a07d7fc3fb6912739c09e)) - [@Lenghak](https://github.com/Lenghak)
+- replace Spring leaf with Phosphor leaf-fill glyph (#190) - ([db97f66](https://github.com/Lenghak/charmed.ico/commit/db97f666e2f5a1aa9076d1e0c4894201c74355b1)) - [@Lenghak](https://github.com/Lenghak)
+
+- - -
+
 ## [v0.18.0](https://github.com/Lenghak/charmed.ico/compare/40766430f8804d26fdf217ad4317c56b464b1819..v0.18.0) - 2026-12-21
 #### Features
 - add Delphi, Elm, and F# language and folder icons (#185) - ([ae570c9](https://github.com/Lenghak/charmed.ico/commit/ae570c93314338c7e69a0702af480e42b3d1519e)) - [@Lenghak](https://github.com/Lenghak)
