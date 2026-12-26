@@ -1039,6 +1039,10 @@
           "collapsed": "./icons/base/folders/error.svg",
           "expanded": "./icons/base/folders/errorOpen.svg"
         },
+        "euphoria": {
+          "collapsed": "./icons/base/folders/euphoria.svg",
+          "expanded": "./icons/base/folders/euphoriaOpen.svg"
+        },
         "event": {
           "collapsed": "./icons/base/folders/event.svg",
           "expanded": "./icons/base/folders/eventOpen.svg"
@@ -1066,6 +1070,10 @@
         "exercism": {
           "collapsed": "./icons/base/folders/exercism.svg",
           "expanded": "./icons/base/folders/exercismOpen.svg"
+        },
+        "factor": {
+          "collapsed": "./icons/base/folders/factor.svg",
+          "expanded": "./icons/base/folders/factorOpen.svg"
         },
         "fedora": {
           "collapsed": "./icons/base/folders/fedora.svg",
@@ -1166,6 +1174,10 @@
         "calculations": {
           "collapsed": "./icons/base/folders/function.svg",
           "expanded": "./icons/base/folders/functionOpen.svg"
+        },
+        "futhark": {
+          "collapsed": "./icons/base/folders/futhark.svg",
+          "expanded": "./icons/base/folders/futharkOpen.svg"
         },
         "game": {
           "collapsed": "./icons/base/folders/game.svg",
@@ -2966,6 +2978,8 @@
         ".eslintrc.yaml": "eslint",
         ".eslintrc.yml": "eslint",
         ".esmrc": "node",
+        ".factor-boot-rc": "factor",
+        ".factor-rc": "factor",
         ".firebaserc": "firebase",
         ".fvmrc": "flutter",
         ".gdignore": "godot-assets",
@@ -3723,6 +3737,8 @@
         ".eslintrc.yaml": "eslint",
         ".eslintrc.yml": "eslint",
         ".esmrc": "node",
+        ".factor-boot-rc": "factor",
+        ".factor-rc": "factor",
         ".firebaserc": "firebase",
         ".fvmrc": "flutter",
         ".gdignore": "godot-assets",
@@ -4561,6 +4577,7 @@
         "duckdb": "database",
         "dyalog": "apl",
         "dylib": "binary",
+        "e": "euphoria",
         "e2e-spec.cjs": "test-yellow",
         "e2e-spec.cts": "test-blue",
         "e2e-spec.js": "test-yellow",
@@ -4584,17 +4601,21 @@
         "es": "erlang",
         "escript": "erlang",
         "esx": "javascript",
+        "eu": "euphoria",
         "ex": "elixir",
         "exception.ts": "nest-exception",
         "exe": "binary",
         "exr": "image",
         "exs": "elixir",
+        "exu": "euphoria",
+        "exw": "euphoria",
         "f": "fortran-fixed",
         "f03": "fortran",
         "f08": "fortran",
         "f77": "fortran-fixed",
         "f90": "fortran",
         "f95": "fortran",
+        "factor": "factor",
         "factory.ts": "nest-factory",
         "fasl": "commonlisp",
         "filter.ts": "nest-filter",
@@ -4619,6 +4640,7 @@
         "fsscript": "fsharp",
         "fsx": "fsharp",
         "ftl": "text",
+        "fut": "futhark",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
         "gbr": "image",
@@ -5255,8 +5277,14 @@
         "eslint": {
           "path": "./icons/base/tools/eslint.svg"
         },
+        "euphoria": {
+          "path": "./icons/base/languages/euphoria.svg"
+        },
         "event": {
           "path": "./icons/base/generic/event.svg"
+        },
+        "factor": {
+          "path": "./icons/base/languages/factor.svg"
         },
         "firebase": {
           "path": "./icons/base/tools/firebase.svg"
@@ -5690,6 +5718,12 @@
         "folder_error_open": {
           "path": "./icons/base/folders/errorOpen.svg"
         },
+        "folder_euphoria": {
+          "path": "./icons/base/folders/euphoria.svg"
+        },
+        "folder_euphoria_open": {
+          "path": "./icons/base/folders/euphoriaOpen.svg"
+        },
         "folder_event": {
           "path": "./icons/base/folders/event.svg"
         },
@@ -5707,6 +5741,12 @@
         },
         "folder_exercism_open": {
           "path": "./icons/base/folders/exercismOpen.svg"
+        },
+        "folder_factor": {
+          "path": "./icons/base/folders/factor.svg"
+        },
+        "folder_factor_open": {
+          "path": "./icons/base/folders/factorOpen.svg"
         },
         "folder_fedora": {
           "path": "./icons/base/folders/fedora.svg"
@@ -5749,6 +5789,12 @@
         },
         "folder_function_open": {
           "path": "./icons/base/folders/functionOpen.svg"
+        },
+        "folder_futhark": {
+          "path": "./icons/base/folders/futhark.svg"
+        },
+        "folder_futhark_open": {
+          "path": "./icons/base/folders/futharkOpen.svg"
         },
         "folder_game": {
           "path": "./icons/base/folders/game.svg"
@@ -6601,6 +6647,9 @@
         },
         "fsharp": {
           "path": "./icons/base/languages/fsharp.svg"
+        },
+        "futhark": {
+          "path": "./icons/base/languages/futhark.svg"
         },
         "gatsby": {
           "path": "./icons/base/frameworks/gatsby.svg"
@@ -8258,6 +8307,10 @@
           "collapsed": "./icons/light/folders/error.svg",
           "expanded": "./icons/light/folders/errorOpen.svg"
         },
+        "euphoria": {
+          "collapsed": "./icons/light/folders/euphoria.svg",
+          "expanded": "./icons/light/folders/euphoriaOpen.svg"
+        },
         "event": {
           "collapsed": "./icons/light/folders/event.svg",
           "expanded": "./icons/light/folders/eventOpen.svg"
@@ -8285,6 +8338,10 @@
         "exercism": {
           "collapsed": "./icons/light/folders/exercism.svg",
           "expanded": "./icons/light/folders/exercismOpen.svg"
+        },
+        "factor": {
+          "collapsed": "./icons/light/folders/factor.svg",
+          "expanded": "./icons/light/folders/factorOpen.svg"
         },
         "fedora": {
           "collapsed": "./icons/light/folders/fedora.svg",
@@ -8385,6 +8442,10 @@
         "calculations": {
           "collapsed": "./icons/light/folders/function.svg",
           "expanded": "./icons/light/folders/functionOpen.svg"
+        },
+        "futhark": {
+          "collapsed": "./icons/light/folders/futhark.svg",
+          "expanded": "./icons/light/folders/futharkOpen.svg"
         },
         "game": {
           "collapsed": "./icons/light/folders/game.svg",
@@ -10185,6 +10246,8 @@
         ".eslintrc.yaml": "eslint",
         ".eslintrc.yml": "eslint",
         ".esmrc": "node",
+        ".factor-boot-rc": "factor",
+        ".factor-rc": "factor",
         ".firebaserc": "firebase",
         ".fvmrc": "flutter",
         ".gdignore": "godot-assets",
@@ -10942,6 +11005,8 @@
         ".eslintrc.yaml": "eslint",
         ".eslintrc.yml": "eslint",
         ".esmrc": "node",
+        ".factor-boot-rc": "factor",
+        ".factor-rc": "factor",
         ".firebaserc": "firebase",
         ".fvmrc": "flutter",
         ".gdignore": "godot-assets",
@@ -11780,6 +11845,7 @@
         "duckdb": "database",
         "dyalog": "apl",
         "dylib": "binary",
+        "e": "euphoria",
         "e2e-spec.cjs": "test-yellow",
         "e2e-spec.cts": "test-blue",
         "e2e-spec.js": "test-yellow",
@@ -11803,17 +11869,21 @@
         "es": "erlang",
         "escript": "erlang",
         "esx": "javascript",
+        "eu": "euphoria",
         "ex": "elixir",
         "exception.ts": "nest-exception",
         "exe": "binary",
         "exr": "image",
         "exs": "elixir",
+        "exu": "euphoria",
+        "exw": "euphoria",
         "f": "fortran-fixed",
         "f03": "fortran",
         "f08": "fortran",
         "f77": "fortran-fixed",
         "f90": "fortran",
         "f95": "fortran",
+        "factor": "factor",
         "factory.ts": "nest-factory",
         "fasl": "commonlisp",
         "filter.ts": "nest-filter",
@@ -11838,6 +11908,7 @@
         "fsscript": "fsharp",
         "fsx": "fsharp",
         "ftl": "text",
+        "fut": "futhark",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
         "gbr": "image",
@@ -12474,8 +12545,14 @@
         "eslint": {
           "path": "./icons/light/tools/eslint.svg"
         },
+        "euphoria": {
+          "path": "./icons/light/languages/euphoria.svg"
+        },
         "event": {
           "path": "./icons/light/generic/event.svg"
+        },
+        "factor": {
+          "path": "./icons/light/languages/factor.svg"
         },
         "firebase": {
           "path": "./icons/light/tools/firebase.svg"
@@ -12909,6 +12986,12 @@
         "folder_error_open": {
           "path": "./icons/light/folders/errorOpen.svg"
         },
+        "folder_euphoria": {
+          "path": "./icons/light/folders/euphoria.svg"
+        },
+        "folder_euphoria_open": {
+          "path": "./icons/light/folders/euphoriaOpen.svg"
+        },
         "folder_event": {
           "path": "./icons/light/folders/event.svg"
         },
@@ -12926,6 +13009,12 @@
         },
         "folder_exercism_open": {
           "path": "./icons/light/folders/exercismOpen.svg"
+        },
+        "folder_factor": {
+          "path": "./icons/light/folders/factor.svg"
+        },
+        "folder_factor_open": {
+          "path": "./icons/light/folders/factorOpen.svg"
         },
         "folder_fedora": {
           "path": "./icons/light/folders/fedora.svg"
@@ -12968,6 +13057,12 @@
         },
         "folder_function_open": {
           "path": "./icons/light/folders/functionOpen.svg"
+        },
+        "folder_futhark": {
+          "path": "./icons/light/folders/futhark.svg"
+        },
+        "folder_futhark_open": {
+          "path": "./icons/light/folders/futharkOpen.svg"
         },
         "folder_game": {
           "path": "./icons/light/folders/game.svg"
@@ -13820,6 +13915,9 @@
         },
         "fsharp": {
           "path": "./icons/light/languages/fsharp.svg"
+        },
+        "futhark": {
+          "path": "./icons/light/languages/futhark.svg"
         },
         "gatsby": {
           "path": "./icons/light/frameworks/gatsby.svg"
@@ -15477,6 +15575,10 @@
           "collapsed": "./icons/soft/folders/error.svg",
           "expanded": "./icons/soft/folders/errorOpen.svg"
         },
+        "euphoria": {
+          "collapsed": "./icons/soft/folders/euphoria.svg",
+          "expanded": "./icons/soft/folders/euphoriaOpen.svg"
+        },
         "event": {
           "collapsed": "./icons/soft/folders/event.svg",
           "expanded": "./icons/soft/folders/eventOpen.svg"
@@ -15504,6 +15606,10 @@
         "exercism": {
           "collapsed": "./icons/soft/folders/exercism.svg",
           "expanded": "./icons/soft/folders/exercismOpen.svg"
+        },
+        "factor": {
+          "collapsed": "./icons/soft/folders/factor.svg",
+          "expanded": "./icons/soft/folders/factorOpen.svg"
         },
         "fedora": {
           "collapsed": "./icons/soft/folders/fedora.svg",
@@ -15604,6 +15710,10 @@
         "calculations": {
           "collapsed": "./icons/soft/folders/function.svg",
           "expanded": "./icons/soft/folders/functionOpen.svg"
+        },
+        "futhark": {
+          "collapsed": "./icons/soft/folders/futhark.svg",
+          "expanded": "./icons/soft/folders/futharkOpen.svg"
         },
         "game": {
           "collapsed": "./icons/soft/folders/game.svg",
@@ -17404,6 +17514,8 @@
         ".eslintrc.yaml": "eslint",
         ".eslintrc.yml": "eslint",
         ".esmrc": "node",
+        ".factor-boot-rc": "factor",
+        ".factor-rc": "factor",
         ".firebaserc": "firebase",
         ".fvmrc": "flutter",
         ".gdignore": "godot-assets",
@@ -18161,6 +18273,8 @@
         ".eslintrc.yaml": "eslint",
         ".eslintrc.yml": "eslint",
         ".esmrc": "node",
+        ".factor-boot-rc": "factor",
+        ".factor-rc": "factor",
         ".firebaserc": "firebase",
         ".fvmrc": "flutter",
         ".gdignore": "godot-assets",
@@ -18999,6 +19113,7 @@
         "duckdb": "database",
         "dyalog": "apl",
         "dylib": "binary",
+        "e": "euphoria",
         "e2e-spec.cjs": "test-yellow",
         "e2e-spec.cts": "test-blue",
         "e2e-spec.js": "test-yellow",
@@ -19022,17 +19137,21 @@
         "es": "erlang",
         "escript": "erlang",
         "esx": "javascript",
+        "eu": "euphoria",
         "ex": "elixir",
         "exception.ts": "nest-exception",
         "exe": "binary",
         "exr": "image",
         "exs": "elixir",
+        "exu": "euphoria",
+        "exw": "euphoria",
         "f": "fortran-fixed",
         "f03": "fortran",
         "f08": "fortran",
         "f77": "fortran-fixed",
         "f90": "fortran",
         "f95": "fortran",
+        "factor": "factor",
         "factory.ts": "nest-factory",
         "fasl": "commonlisp",
         "filter.ts": "nest-filter",
@@ -19057,6 +19176,7 @@
         "fsscript": "fsharp",
         "fsx": "fsharp",
         "ftl": "text",
+        "fut": "futhark",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
         "gbr": "image",
@@ -19693,8 +19813,14 @@
         "eslint": {
           "path": "./icons/soft/tools/eslint.svg"
         },
+        "euphoria": {
+          "path": "./icons/soft/languages/euphoria.svg"
+        },
         "event": {
           "path": "./icons/soft/generic/event.svg"
+        },
+        "factor": {
+          "path": "./icons/soft/languages/factor.svg"
         },
         "firebase": {
           "path": "./icons/soft/tools/firebase.svg"
@@ -20128,6 +20254,12 @@
         "folder_error_open": {
           "path": "./icons/soft/folders/errorOpen.svg"
         },
+        "folder_euphoria": {
+          "path": "./icons/soft/folders/euphoria.svg"
+        },
+        "folder_euphoria_open": {
+          "path": "./icons/soft/folders/euphoriaOpen.svg"
+        },
         "folder_event": {
           "path": "./icons/soft/folders/event.svg"
         },
@@ -20145,6 +20277,12 @@
         },
         "folder_exercism_open": {
           "path": "./icons/soft/folders/exercismOpen.svg"
+        },
+        "folder_factor": {
+          "path": "./icons/soft/folders/factor.svg"
+        },
+        "folder_factor_open": {
+          "path": "./icons/soft/folders/factorOpen.svg"
         },
         "folder_fedora": {
           "path": "./icons/soft/folders/fedora.svg"
@@ -20187,6 +20325,12 @@
         },
         "folder_function_open": {
           "path": "./icons/soft/folders/functionOpen.svg"
+        },
+        "folder_futhark": {
+          "path": "./icons/soft/folders/futhark.svg"
+        },
+        "folder_futhark_open": {
+          "path": "./icons/soft/folders/futharkOpen.svg"
         },
         "folder_game": {
           "path": "./icons/soft/folders/game.svg"
@@ -21039,6 +21183,9 @@
         },
         "fsharp": {
           "path": "./icons/soft/languages/fsharp.svg"
+        },
+        "futhark": {
+          "path": "./icons/soft/languages/futhark.svg"
         },
         "gatsby": {
           "path": "./icons/soft/frameworks/gatsby.svg"
@@ -22696,6 +22843,10 @@
           "collapsed": "./icons/warm/folders/error.svg",
           "expanded": "./icons/warm/folders/errorOpen.svg"
         },
+        "euphoria": {
+          "collapsed": "./icons/warm/folders/euphoria.svg",
+          "expanded": "./icons/warm/folders/euphoriaOpen.svg"
+        },
         "event": {
           "collapsed": "./icons/warm/folders/event.svg",
           "expanded": "./icons/warm/folders/eventOpen.svg"
@@ -22723,6 +22874,10 @@
         "exercism": {
           "collapsed": "./icons/warm/folders/exercism.svg",
           "expanded": "./icons/warm/folders/exercismOpen.svg"
+        },
+        "factor": {
+          "collapsed": "./icons/warm/folders/factor.svg",
+          "expanded": "./icons/warm/folders/factorOpen.svg"
         },
         "fedora": {
           "collapsed": "./icons/warm/folders/fedora.svg",
@@ -22823,6 +22978,10 @@
         "calculations": {
           "collapsed": "./icons/warm/folders/function.svg",
           "expanded": "./icons/warm/folders/functionOpen.svg"
+        },
+        "futhark": {
+          "collapsed": "./icons/warm/folders/futhark.svg",
+          "expanded": "./icons/warm/folders/futharkOpen.svg"
         },
         "game": {
           "collapsed": "./icons/warm/folders/game.svg",
@@ -24623,6 +24782,8 @@
         ".eslintrc.yaml": "eslint",
         ".eslintrc.yml": "eslint",
         ".esmrc": "node",
+        ".factor-boot-rc": "factor",
+        ".factor-rc": "factor",
         ".firebaserc": "firebase",
         ".fvmrc": "flutter",
         ".gdignore": "godot-assets",
@@ -25380,6 +25541,8 @@
         ".eslintrc.yaml": "eslint",
         ".eslintrc.yml": "eslint",
         ".esmrc": "node",
+        ".factor-boot-rc": "factor",
+        ".factor-rc": "factor",
         ".firebaserc": "firebase",
         ".fvmrc": "flutter",
         ".gdignore": "godot-assets",
@@ -26218,6 +26381,7 @@
         "duckdb": "database",
         "dyalog": "apl",
         "dylib": "binary",
+        "e": "euphoria",
         "e2e-spec.cjs": "test-yellow",
         "e2e-spec.cts": "test-blue",
         "e2e-spec.js": "test-yellow",
@@ -26241,17 +26405,21 @@
         "es": "erlang",
         "escript": "erlang",
         "esx": "javascript",
+        "eu": "euphoria",
         "ex": "elixir",
         "exception.ts": "nest-exception",
         "exe": "binary",
         "exr": "image",
         "exs": "elixir",
+        "exu": "euphoria",
+        "exw": "euphoria",
         "f": "fortran-fixed",
         "f03": "fortran",
         "f08": "fortran",
         "f77": "fortran-fixed",
         "f90": "fortran",
         "f95": "fortran",
+        "factor": "factor",
         "factory.ts": "nest-factory",
         "fasl": "commonlisp",
         "filter.ts": "nest-filter",
@@ -26276,6 +26444,7 @@
         "fsscript": "fsharp",
         "fsx": "fsharp",
         "ftl": "text",
+        "fut": "futhark",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
         "gbr": "image",
@@ -26912,8 +27081,14 @@
         "eslint": {
           "path": "./icons/warm/tools/eslint.svg"
         },
+        "euphoria": {
+          "path": "./icons/warm/languages/euphoria.svg"
+        },
         "event": {
           "path": "./icons/warm/generic/event.svg"
+        },
+        "factor": {
+          "path": "./icons/warm/languages/factor.svg"
         },
         "firebase": {
           "path": "./icons/warm/tools/firebase.svg"
@@ -27347,6 +27522,12 @@
         "folder_error_open": {
           "path": "./icons/warm/folders/errorOpen.svg"
         },
+        "folder_euphoria": {
+          "path": "./icons/warm/folders/euphoria.svg"
+        },
+        "folder_euphoria_open": {
+          "path": "./icons/warm/folders/euphoriaOpen.svg"
+        },
         "folder_event": {
           "path": "./icons/warm/folders/event.svg"
         },
@@ -27364,6 +27545,12 @@
         },
         "folder_exercism_open": {
           "path": "./icons/warm/folders/exercismOpen.svg"
+        },
+        "folder_factor": {
+          "path": "./icons/warm/folders/factor.svg"
+        },
+        "folder_factor_open": {
+          "path": "./icons/warm/folders/factorOpen.svg"
         },
         "folder_fedora": {
           "path": "./icons/warm/folders/fedora.svg"
@@ -27406,6 +27593,12 @@
         },
         "folder_function_open": {
           "path": "./icons/warm/folders/functionOpen.svg"
+        },
+        "folder_futhark": {
+          "path": "./icons/warm/folders/futhark.svg"
+        },
+        "folder_futhark_open": {
+          "path": "./icons/warm/folders/futharkOpen.svg"
         },
         "folder_game": {
           "path": "./icons/warm/folders/game.svg"
@@ -28258,6 +28451,9 @@
         },
         "fsharp": {
           "path": "./icons/warm/languages/fsharp.svg"
+        },
+        "futhark": {
+          "path": "./icons/warm/languages/futhark.svg"
         },
         "gatsby": {
           "path": "./icons/warm/frameworks/gatsby.svg"
