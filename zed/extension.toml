@@ -1,6 +1,6 @@
 id = "charmed-ico"
 name = "Charmed"
-version = "0.18.0"
+version = "0.19.0"
 schema_version = 1
 authors = ["Lenghak"]
 description = "Charming pastel file & folder icons for Zed (Base, Light, Soft, Warm)"

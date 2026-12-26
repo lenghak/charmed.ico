@@ -797,8 +797,17 @@ export const fileIcons: FileIcons = {
       "eslint.config.mts",
     ],
   },
+  euphoria: {
+    languages: ["euphoria"],
+    extensions: ["e", "exw", "exu", "eu"],
+  },
   event: {
     extensions: ["zap", "blink"],
+  },
+  factor: {
+    languages: ["factor"],
+    extensions: ["factor"],
+    names: [".factor-boot-rc", ".factor-rc"],
   },
   firebase: {
     names: [".firebaserc"],
@@ -838,6 +847,10 @@ export const fileIcons: FileIcons = {
   },
   fresh: {
     names: ["fresh.config.ts", "fresh.gen.ts"],
+  },
+  futhark: {
+    languages: ["futhark"],
+    extensions: ["fut"],
   },
   gatsby: {
     names: ["gatsby-config.js", "gatsby-config.mjs", "gatsby-config.ts"],
