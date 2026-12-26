@@ -11,7 +11,6 @@ export const iconManifest: Record<string, string> = {
   arturo: "languages/arturo.svg",
   "astro-config": "frameworks/astro/config.svg",
   ballerina: "languages/ballerina.svg",
-  batch: "languages/batch.svg",
   bazel: "tools/bazel.svg",
   "bun-lock": "tools/bun/lock.svg",
   "c-header": "languages/c/header.svg",

@@ -4453,7 +4453,7 @@
         "axaml": "xml",
         "bal": "ballerina",
         "bash": "shell",
-        "bat": "batch",
+        "bat": "powershell",
         "bin": "binary",
         "binsource": "assembly",
         "blink": "event",
@@ -4485,7 +4485,7 @@
         "cljc": "clojure",
         "cljs": "clojure",
         "cmake": "cmake",
-        "cmd": "batch",
+        "cmd": "powershell",
         "cob": "cobol",
         "cobol": "cobol",
         "code-profile": "vscode",
@@ -5119,9 +5119,6 @@
         },
         "ballerina": {
           "path": "./icons/base/languages/ballerina.svg"
-        },
-        "batch": {
-          "path": "./icons/base/languages/batch.svg"
         },
         "bazel": {
           "path": "./icons/base/tools/bazel.svg"
@@ -11675,7 +11672,7 @@
         "axaml": "xml",
         "bal": "ballerina",
         "bash": "shell",
-        "bat": "batch",
+        "bat": "powershell",
         "bin": "binary",
         "binsource": "assembly",
         "blink": "event",
@@ -11707,7 +11704,7 @@
         "cljc": "clojure",
         "cljs": "clojure",
         "cmake": "cmake",
-        "cmd": "batch",
+        "cmd": "powershell",
         "cob": "cobol",
         "cobol": "cobol",
         "code-profile": "vscode",
@@ -12341,9 +12338,6 @@
         },
         "ballerina": {
           "path": "./icons/light/languages/ballerina.svg"
-        },
-        "batch": {
-          "path": "./icons/light/languages/batch.svg"
         },
         "bazel": {
           "path": "./icons/light/tools/bazel.svg"
@@ -18897,7 +18891,7 @@
         "axaml": "xml",
         "bal": "ballerina",
         "bash": "shell",
-        "bat": "batch",
+        "bat": "powershell",
         "bin": "binary",
         "binsource": "assembly",
         "blink": "event",
@@ -18929,7 +18923,7 @@
         "cljc": "clojure",
         "cljs": "clojure",
         "cmake": "cmake",
-        "cmd": "batch",
+        "cmd": "powershell",
         "cob": "cobol",
         "cobol": "cobol",
         "code-profile": "vscode",
@@ -19563,9 +19557,6 @@
         },
         "ballerina": {
           "path": "./icons/soft/languages/ballerina.svg"
-        },
-        "batch": {
-          "path": "./icons/soft/languages/batch.svg"
         },
         "bazel": {
           "path": "./icons/soft/tools/bazel.svg"
@@ -26119,7 +26110,7 @@
         "axaml": "xml",
         "bal": "ballerina",
         "bash": "shell",
-        "bat": "batch",
+        "bat": "powershell",
         "bin": "binary",
         "binsource": "assembly",
         "blink": "event",
@@ -26151,7 +26142,7 @@
         "cljc": "clojure",
         "cljs": "clojure",
         "cmake": "cmake",
-        "cmd": "batch",
+        "cmd": "powershell",
         "cob": "cobol",
         "cobol": "cobol",
         "code-profile": "vscode",
@@ -26785,9 +26776,6 @@
         },
         "ballerina": {
           "path": "./icons/warm/languages/ballerina.svg"
-        },
-        "batch": {
-          "path": "./icons/warm/languages/batch.svg"
         },
         "bazel": {
           "path": "./icons/warm/tools/bazel.svg"
