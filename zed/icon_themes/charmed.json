@@ -1575,6 +1575,10 @@
           "collapsed": "./icons/base/folders/lean.svg",
           "expanded": "./icons/base/folders/leanOpen.svg"
         },
+        "lfe": {
+          "collapsed": "./icons/base/folders/lfe.svg",
+          "expanded": "./icons/base/folders/lfeOpen.svg"
+        },
         "lib": {
           "collapsed": "./icons/base/folders/lib.svg",
           "expanded": "./icons/base/folders/libOpen.svg"
@@ -2019,6 +2023,14 @@
           "collapsed": "./icons/base/folders/perl.svg",
           "expanded": "./icons/base/folders/perlOpen.svg"
         },
+        "pharo-smalltalk": {
+          "collapsed": "./icons/base/folders/pharo.svg",
+          "expanded": "./icons/base/folders/pharoOpen.svg"
+        },
+        "pharo": {
+          "collapsed": "./icons/base/folders/pharo.svg",
+          "expanded": "./icons/base/folders/pharoOpen.svg"
+        },
         "php": {
           "collapsed": "./icons/base/folders/php.svg",
           "expanded": "./icons/base/folders/phpOpen.svg"
@@ -2078,6 +2090,10 @@
         "purescript": {
           "collapsed": "./icons/base/folders/purescript.svg",
           "expanded": "./icons/base/folders/purescriptOpen.svg"
+        },
+        "pyret": {
+          "collapsed": "./icons/base/folders/pyret.svg",
+          "expanded": "./icons/base/folders/pyretOpen.svg"
         },
         "python": {
           "collapsed": "./icons/base/folders/python.svg",
@@ -4466,6 +4482,7 @@
         "aql": "database",
         "argus": "assembly",
         "arj": "zip",
+        "arr": "pyret",
         "art": "arturo",
         "asc": "key",
         "asd": "commonlisp",
@@ -4747,6 +4764,7 @@
         "lean": "lean",
         "leex": "elixir",
         "less": "css",
+        "lfe": "lfe",
         "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
@@ -4978,6 +4996,7 @@
         "sqlite3": "database",
         "ss": "scheme",
         "sss": "pcss",
+        "st": "pharo",
         "stories.js": "storybook",
         "stories.jsx": "storybook",
         "stories.lua": "storybook",
@@ -6010,6 +6029,12 @@
         "folder_lean_open": {
           "path": "./icons/base/folders/leanOpen.svg"
         },
+        "folder_lfe": {
+          "path": "./icons/base/folders/lfe.svg"
+        },
+        "folder_lfe_open": {
+          "path": "./icons/base/folders/lfeOpen.svg"
+        },
         "folder_lib": {
           "path": "./icons/base/folders/lib.svg"
         },
@@ -6226,6 +6251,12 @@
         "folder_perl_open": {
           "path": "./icons/base/folders/perlOpen.svg"
         },
+        "folder_pharo": {
+          "path": "./icons/base/folders/pharo.svg"
+        },
+        "folder_pharo_open": {
+          "path": "./icons/base/folders/pharoOpen.svg"
+        },
         "folder_php": {
           "path": "./icons/base/folders/php.svg"
         },
@@ -6279,6 +6310,12 @@
         },
         "folder_purescript_open": {
           "path": "./icons/base/folders/purescriptOpen.svg"
+        },
+        "folder_pyret": {
+          "path": "./icons/base/folders/pyret.svg"
+        },
+        "folder_pyret_open": {
+          "path": "./icons/base/folders/pyretOpen.svg"
         },
         "folder_python": {
           "path": "./icons/base/folders/python.svg"
@@ -6793,6 +6830,9 @@
         "lest": {
           "path": "./icons/base/tools/lest.svg"
         },
+        "lfe": {
+          "path": "./icons/base/languages/lfe.svg"
+        },
         "license": {
           "path": "./icons/base/meta/license.svg"
         },
@@ -6985,6 +7025,9 @@
         "perl": {
           "path": "./icons/base/languages/perl.svg"
         },
+        "pharo": {
+          "path": "./icons/base/languages/pharo.svg"
+        },
         "php": {
           "path": "./icons/base/languages/php.svg"
         },
@@ -7017,6 +7060,9 @@
         },
         "purescript": {
           "path": "./icons/base/languages/purescript.svg"
+        },
+        "pyret": {
+          "path": "./icons/base/languages/pyret.svg"
         },
         "python": {
           "path": "./icons/base/languages/python.svg"
@@ -8886,6 +8932,10 @@
           "collapsed": "./icons/light/folders/lean.svg",
           "expanded": "./icons/light/folders/leanOpen.svg"
         },
+        "lfe": {
+          "collapsed": "./icons/light/folders/lfe.svg",
+          "expanded": "./icons/light/folders/lfeOpen.svg"
+        },
         "lib": {
           "collapsed": "./icons/light/folders/lib.svg",
           "expanded": "./icons/light/folders/libOpen.svg"
@@ -9330,6 +9380,14 @@
           "collapsed": "./icons/light/folders/perl.svg",
           "expanded": "./icons/light/folders/perlOpen.svg"
         },
+        "pharo-smalltalk": {
+          "collapsed": "./icons/light/folders/pharo.svg",
+          "expanded": "./icons/light/folders/pharoOpen.svg"
+        },
+        "pharo": {
+          "collapsed": "./icons/light/folders/pharo.svg",
+          "expanded": "./icons/light/folders/pharoOpen.svg"
+        },
         "php": {
           "collapsed": "./icons/light/folders/php.svg",
           "expanded": "./icons/light/folders/phpOpen.svg"
@@ -9389,6 +9447,10 @@
         "purescript": {
           "collapsed": "./icons/light/folders/purescript.svg",
           "expanded": "./icons/light/folders/purescriptOpen.svg"
+        },
+        "pyret": {
+          "collapsed": "./icons/light/folders/pyret.svg",
+          "expanded": "./icons/light/folders/pyretOpen.svg"
         },
         "python": {
           "collapsed": "./icons/light/folders/python.svg",
@@ -11777,6 +11839,7 @@
         "aql": "database",
         "argus": "assembly",
         "arj": "zip",
+        "arr": "pyret",
         "art": "arturo",
         "asc": "key",
         "asd": "commonlisp",
@@ -12058,6 +12121,7 @@
         "lean": "lean",
         "leex": "elixir",
         "less": "css",
+        "lfe": "lfe",
         "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
@@ -12289,6 +12353,7 @@
         "sqlite3": "database",
         "ss": "scheme",
         "sss": "pcss",
+        "st": "pharo",
         "stories.js": "storybook",
         "stories.jsx": "storybook",
         "stories.lua": "storybook",
@@ -13321,6 +13386,12 @@
         "folder_lean_open": {
           "path": "./icons/light/folders/leanOpen.svg"
         },
+        "folder_lfe": {
+          "path": "./icons/light/folders/lfe.svg"
+        },
+        "folder_lfe_open": {
+          "path": "./icons/light/folders/lfeOpen.svg"
+        },
         "folder_lib": {
           "path": "./icons/light/folders/lib.svg"
         },
@@ -13537,6 +13608,12 @@
         "folder_perl_open": {
           "path": "./icons/light/folders/perlOpen.svg"
         },
+        "folder_pharo": {
+          "path": "./icons/light/folders/pharo.svg"
+        },
+        "folder_pharo_open": {
+          "path": "./icons/light/folders/pharoOpen.svg"
+        },
         "folder_php": {
           "path": "./icons/light/folders/php.svg"
         },
@@ -13590,6 +13667,12 @@
         },
         "folder_purescript_open": {
           "path": "./icons/light/folders/purescriptOpen.svg"
+        },
+        "folder_pyret": {
+          "path": "./icons/light/folders/pyret.svg"
+        },
+        "folder_pyret_open": {
+          "path": "./icons/light/folders/pyretOpen.svg"
         },
         "folder_python": {
           "path": "./icons/light/folders/python.svg"
@@ -14104,6 +14187,9 @@
         "lest": {
           "path": "./icons/light/tools/lest.svg"
         },
+        "lfe": {
+          "path": "./icons/light/languages/lfe.svg"
+        },
         "license": {
           "path": "./icons/light/meta/license.svg"
         },
@@ -14296,6 +14382,9 @@
         "perl": {
           "path": "./icons/light/languages/perl.svg"
         },
+        "pharo": {
+          "path": "./icons/light/languages/pharo.svg"
+        },
         "php": {
           "path": "./icons/light/languages/php.svg"
         },
@@ -14328,6 +14417,9 @@
         },
         "purescript": {
           "path": "./icons/light/languages/purescript.svg"
+        },
+        "pyret": {
+          "path": "./icons/light/languages/pyret.svg"
         },
         "python": {
           "path": "./icons/light/languages/python.svg"
@@ -16197,6 +16289,10 @@
           "collapsed": "./icons/soft/folders/lean.svg",
           "expanded": "./icons/soft/folders/leanOpen.svg"
         },
+        "lfe": {
+          "collapsed": "./icons/soft/folders/lfe.svg",
+          "expanded": "./icons/soft/folders/lfeOpen.svg"
+        },
         "lib": {
           "collapsed": "./icons/soft/folders/lib.svg",
           "expanded": "./icons/soft/folders/libOpen.svg"
@@ -16641,6 +16737,14 @@
           "collapsed": "./icons/soft/folders/perl.svg",
           "expanded": "./icons/soft/folders/perlOpen.svg"
         },
+        "pharo-smalltalk": {
+          "collapsed": "./icons/soft/folders/pharo.svg",
+          "expanded": "./icons/soft/folders/pharoOpen.svg"
+        },
+        "pharo": {
+          "collapsed": "./icons/soft/folders/pharo.svg",
+          "expanded": "./icons/soft/folders/pharoOpen.svg"
+        },
         "php": {
           "collapsed": "./icons/soft/folders/php.svg",
           "expanded": "./icons/soft/folders/phpOpen.svg"
@@ -16700,6 +16804,10 @@
         "purescript": {
           "collapsed": "./icons/soft/folders/purescript.svg",
           "expanded": "./icons/soft/folders/purescriptOpen.svg"
+        },
+        "pyret": {
+          "collapsed": "./icons/soft/folders/pyret.svg",
+          "expanded": "./icons/soft/folders/pyretOpen.svg"
         },
         "python": {
           "collapsed": "./icons/soft/folders/python.svg",
@@ -19088,6 +19196,7 @@
         "aql": "database",
         "argus": "assembly",
         "arj": "zip",
+        "arr": "pyret",
         "art": "arturo",
         "asc": "key",
         "asd": "commonlisp",
@@ -19369,6 +19478,7 @@
         "lean": "lean",
         "leex": "elixir",
         "less": "css",
+        "lfe": "lfe",
         "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
@@ -19600,6 +19710,7 @@
         "sqlite3": "database",
         "ss": "scheme",
         "sss": "pcss",
+        "st": "pharo",
         "stories.js": "storybook",
         "stories.jsx": "storybook",
         "stories.lua": "storybook",
@@ -20632,6 +20743,12 @@
         "folder_lean_open": {
           "path": "./icons/soft/folders/leanOpen.svg"
         },
+        "folder_lfe": {
+          "path": "./icons/soft/folders/lfe.svg"
+        },
+        "folder_lfe_open": {
+          "path": "./icons/soft/folders/lfeOpen.svg"
+        },
         "folder_lib": {
           "path": "./icons/soft/folders/lib.svg"
         },
@@ -20848,6 +20965,12 @@
         "folder_perl_open": {
           "path": "./icons/soft/folders/perlOpen.svg"
         },
+        "folder_pharo": {
+          "path": "./icons/soft/folders/pharo.svg"
+        },
+        "folder_pharo_open": {
+          "path": "./icons/soft/folders/pharoOpen.svg"
+        },
         "folder_php": {
           "path": "./icons/soft/folders/php.svg"
         },
@@ -20901,6 +21024,12 @@
         },
         "folder_purescript_open": {
           "path": "./icons/soft/folders/purescriptOpen.svg"
+        },
+        "folder_pyret": {
+          "path": "./icons/soft/folders/pyret.svg"
+        },
+        "folder_pyret_open": {
+          "path": "./icons/soft/folders/pyretOpen.svg"
         },
         "folder_python": {
           "path": "./icons/soft/folders/python.svg"
@@ -21415,6 +21544,9 @@
         "lest": {
           "path": "./icons/soft/tools/lest.svg"
         },
+        "lfe": {
+          "path": "./icons/soft/languages/lfe.svg"
+        },
         "license": {
           "path": "./icons/soft/meta/license.svg"
         },
@@ -21607,6 +21739,9 @@
         "perl": {
           "path": "./icons/soft/languages/perl.svg"
         },
+        "pharo": {
+          "path": "./icons/soft/languages/pharo.svg"
+        },
         "php": {
           "path": "./icons/soft/languages/php.svg"
         },
@@ -21639,6 +21774,9 @@
         },
         "purescript": {
           "path": "./icons/soft/languages/purescript.svg"
+        },
+        "pyret": {
+          "path": "./icons/soft/languages/pyret.svg"
         },
         "python": {
           "path": "./icons/soft/languages/python.svg"
@@ -23508,6 +23646,10 @@
           "collapsed": "./icons/warm/folders/lean.svg",
           "expanded": "./icons/warm/folders/leanOpen.svg"
         },
+        "lfe": {
+          "collapsed": "./icons/warm/folders/lfe.svg",
+          "expanded": "./icons/warm/folders/lfeOpen.svg"
+        },
         "lib": {
           "collapsed": "./icons/warm/folders/lib.svg",
           "expanded": "./icons/warm/folders/libOpen.svg"
@@ -23952,6 +24094,14 @@
           "collapsed": "./icons/warm/folders/perl.svg",
           "expanded": "./icons/warm/folders/perlOpen.svg"
         },
+        "pharo-smalltalk": {
+          "collapsed": "./icons/warm/folders/pharo.svg",
+          "expanded": "./icons/warm/folders/pharoOpen.svg"
+        },
+        "pharo": {
+          "collapsed": "./icons/warm/folders/pharo.svg",
+          "expanded": "./icons/warm/folders/pharoOpen.svg"
+        },
         "php": {
           "collapsed": "./icons/warm/folders/php.svg",
           "expanded": "./icons/warm/folders/phpOpen.svg"
@@ -24011,6 +24161,10 @@
         "purescript": {
           "collapsed": "./icons/warm/folders/purescript.svg",
           "expanded": "./icons/warm/folders/purescriptOpen.svg"
+        },
+        "pyret": {
+          "collapsed": "./icons/warm/folders/pyret.svg",
+          "expanded": "./icons/warm/folders/pyretOpen.svg"
         },
         "python": {
           "collapsed": "./icons/warm/folders/python.svg",
@@ -26399,6 +26553,7 @@
         "aql": "database",
         "argus": "assembly",
         "arj": "zip",
+        "arr": "pyret",
         "art": "arturo",
         "asc": "key",
         "asd": "commonlisp",
@@ -26680,6 +26835,7 @@
         "lean": "lean",
         "leex": "elixir",
         "less": "css",
+        "lfe": "lfe",
         "lfm": "freepascal",
         "lhs": "haskell",
         "lib": "binary",
@@ -26911,6 +27067,7 @@
         "sqlite3": "database",
         "ss": "scheme",
         "sss": "pcss",
+        "st": "pharo",
         "stories.js": "storybook",
         "stories.jsx": "storybook",
         "stories.lua": "storybook",
@@ -27943,6 +28100,12 @@
         "folder_lean_open": {
           "path": "./icons/warm/folders/leanOpen.svg"
         },
+        "folder_lfe": {
+          "path": "./icons/warm/folders/lfe.svg"
+        },
+        "folder_lfe_open": {
+          "path": "./icons/warm/folders/lfeOpen.svg"
+        },
         "folder_lib": {
           "path": "./icons/warm/folders/lib.svg"
         },
@@ -28159,6 +28322,12 @@
         "folder_perl_open": {
           "path": "./icons/warm/folders/perlOpen.svg"
         },
+        "folder_pharo": {
+          "path": "./icons/warm/folders/pharo.svg"
+        },
+        "folder_pharo_open": {
+          "path": "./icons/warm/folders/pharoOpen.svg"
+        },
         "folder_php": {
           "path": "./icons/warm/folders/php.svg"
         },
@@ -28212,6 +28381,12 @@
         },
         "folder_purescript_open": {
           "path": "./icons/warm/folders/purescriptOpen.svg"
+        },
+        "folder_pyret": {
+          "path": "./icons/warm/folders/pyret.svg"
+        },
+        "folder_pyret_open": {
+          "path": "./icons/warm/folders/pyretOpen.svg"
         },
         "folder_python": {
           "path": "./icons/warm/folders/python.svg"
@@ -28726,6 +28901,9 @@
         "lest": {
           "path": "./icons/warm/tools/lest.svg"
         },
+        "lfe": {
+          "path": "./icons/warm/languages/lfe.svg"
+        },
         "license": {
           "path": "./icons/warm/meta/license.svg"
         },
@@ -28918,6 +29096,9 @@
         "perl": {
           "path": "./icons/warm/languages/perl.svg"
         },
+        "pharo": {
+          "path": "./icons/warm/languages/pharo.svg"
+        },
         "php": {
           "path": "./icons/warm/languages/php.svg"
         },
@@ -28950,6 +29131,9 @@
         },
         "purescript": {
           "path": "./icons/warm/languages/purescript.svg"
+        },
+        "pyret": {
+          "path": "./icons/warm/languages/pyret.svg"
         },
         "python": {
           "path": "./icons/warm/languages/python.svg"

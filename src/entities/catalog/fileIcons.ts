@@ -1122,6 +1122,10 @@ export const fileIcons: FileIcons = {
   lest: {
     names: ["lest.toml"],
   },
+  lfe: {
+    languages: ["lfe"],
+    extensions: ["lfe"],
+  },
   license: {
     extensions: ["cer", "cert", "crt", "pfx"],
     names: [
@@ -1315,6 +1319,10 @@ export const fileIcons: FileIcons = {
       "pm6",
     ],
   },
+  pharo: {
+    languages: ["pharo", "pharo-smalltalk"],
+    extensions: ["st"],
+  },
   php: {
     languages: ["php"],
     extensions: ["php", "phtml"],
@@ -1372,6 +1380,10 @@ export const fileIcons: FileIcons = {
   purescript: {
     languages: ["purescript"],
     extensions: ["purs"],
+  },
+  pyret: {
+    languages: ["pyret"],
+    extensions: ["arr"],
   },
   python: {
     languages: ["python"],
