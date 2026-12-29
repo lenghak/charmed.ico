@@ -1,0 +1,32 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<mask id="sather-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="16" height="16">
+<rect width="16" height="16" fill="white"/>
+<g transform="translate(6.4052 4.9552) scale(0.593103) translate(4.2240 0.4479) scale(0.037760)">
+<g transform="translate(100 0) scale(1.25 1) translate(-100 0)">
+<path d="M100 8 112 60 88 60Z" fill="black" stroke="black" stroke-width="80.3721" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 60h40l8 36H72Z M66 96h68v62H66z" fill="black" stroke="black" stroke-width="80.3721" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 150v-28a8 8 0 0 1 16 0v28Zm28 0v-28a8 8 0 0 1 16 0v28Z" fill="black" stroke="black" stroke-width="80.3721" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="58" y="158" width="84" height="14" rx="3" fill="black" stroke="black" stroke-width="80.3721" stroke-linejoin="round"/>
+<rect x="68" y="172" width="64" height="196" fill="black" stroke="black" stroke-width="80.3721" stroke-linejoin="round"/>
+<circle cx="100" cy="204" r="16" fill="black" stroke="black" stroke-width="80.3721"/>
+<path d="M82 246h4v96h-4zM98 246h4v96h-4zM114 246h4v96h-4z" fill="black" stroke="black" stroke-width="80.3721" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="52" y="368" width="96" height="24" rx="3" fill="black" stroke="black" stroke-width="80.3721" stroke-linejoin="round"/>
+</g>
+</g>
+</mask>
+</defs>
+<path opacity="0.8" d="M9 2.99998H11C12.4 2.99998 13.1 3.00006 13.6348 3.27245C14.1052 3.51213 14.4879 3.89481 14.7275 4.36522C14.9561 4.81387 14.9911 5.37886 14.9971 6.37596V13H5C3.60002 13 2.89999 12.9999 2.36523 12.7275C1.89483 12.4878 1.51214 12.1052 1.27246 11.6348C1.00008 11.1 1 10.3999 1 8.99998V4.20018C1 3.08007 0.999786 2.51961 1.21777 2.09178C1.40951 1.71553 1.71555 1.40949 2.0918 1.21776C2.51962 0.999771 3.08009 0.999985 4.2002 0.999985H7L9 2.99998Z" fill="#877a88" mask="url(#sather-cut)"/>
+<g transform="translate(6.4052 4.9552) scale(0.593103) translate(4.2240 0.4479) scale(0.037760)">
+<g transform="translate(100 0) scale(1.25 1) translate(-100 0)">
+<path d="M100 8 112 60 88 60Z" fill="#ffa647"/>
+<path d="M80 60h40l8 36H72Z M66 96h68v62H66z" fill="#687ced"/>
+<path d="M78 150v-28a8 8 0 0 1 16 0v28Zm28 0v-28a8 8 0 0 1 16 0v28Z" fill="white"/>
+<rect x="58" y="158" width="84" height="14" rx="3" fill="#ffa647"/>
+<rect x="68" y="172" width="64" height="196" fill="#687ced"/>
+<circle cx="100" cy="204" r="16" fill="white"/>
+<path d="M82 246h4v96h-4zM98 246h4v96h-4zM114 246h4v96h-4z" fill="white"/>
+<rect x="52" y="368" width="96" height="24" rx="3" fill="#687ced"/>
+</g>
+</g>
+</svg>

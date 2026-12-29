@@ -1,0 +1,14 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(4.2240 0.4479) scale(0.037760)">
+<g transform="translate(100 0) scale(1.25 1) translate(-100 0)">
+<path d="M100 8 112 60 88 60Z" fill="#FFAD4C"/>
+<path d="M80 60h40l8 36H72Z M66 96h68v62H66z" fill="#5D80FF"/>
+<path d="M78 150v-28a8 8 0 0 1 16 0v28Zm28 0v-28a8 8 0 0 1 16 0v28Z" fill="white"/>
+<rect x="58" y="158" width="84" height="14" rx="3" fill="#FFAD4C"/>
+<rect x="68" y="172" width="64" height="196" fill="#5D80FF"/>
+<circle cx="100" cy="204" r="16" fill="white"/>
+<path d="M82 246h4v96h-4zM98 246h4v96h-4zM114 246h4v96h-4z" fill="white"/>
+<rect x="52" y="368" width="96" height="24" rx="3" fill="#5D80FF"/>
+</g>
+</g>
+</svg>
