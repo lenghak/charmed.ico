@@ -2123,6 +2123,14 @@
           "collapsed": "./icons/base/folders/racket.svg",
           "expanded": "./icons/base/folders/racketOpen.svg"
         },
+        "raku": {
+          "collapsed": "./icons/base/folders/raku.svg",
+          "expanded": "./icons/base/folders/rakuOpen.svg"
+        },
+        "perl6": {
+          "collapsed": "./icons/base/folders/raku.svg",
+          "expanded": "./icons/base/folders/rakuOpen.svg"
+        },
         "raspberrypi": {
           "collapsed": "./icons/base/folders/raspberrypi.svg",
           "expanded": "./icons/base/folders/raspberrypiOpen.svg"
@@ -2207,6 +2215,10 @@
           "collapsed": "./icons/base/folders/roblox.svg",
           "expanded": "./icons/base/folders/robloxOpen.svg"
         },
+        "roc": {
+          "collapsed": "./icons/base/folders/roc.svg",
+          "expanded": "./icons/base/folders/rocOpen.svg"
+        },
         "rocky": {
           "collapsed": "./icons/base/folders/rocky.svg",
           "expanded": "./icons/base/folders/rockyOpen.svg"
@@ -2250,6 +2262,10 @@
         "rxjs": {
           "collapsed": "./icons/base/folders/rxjs.svg",
           "expanded": "./icons/base/folders/rxjsOpen.svg"
+        },
+        "sather": {
+          "collapsed": "./icons/base/folders/sather.svg",
+          "expanded": "./icons/base/folders/satherOpen.svg"
         },
         "scala": {
           "collapsed": "./icons/base/folders/scala.svg",
@@ -4839,7 +4855,7 @@
         "nimble": "nim",
         "nims": "nim",
         "nix": "nix",
-        "nqp": "perl",
+        "nqp": "raku",
         "nsi": "package-config",
         "ntf": "font",
         "o": "binary",
@@ -4854,7 +4870,7 @@
         "ora": "image",
         "otf": "font",
         "p": "freepascal",
-        "p6": "perl",
+        "p6": "raku",
         "paq8n": "zip",
         "paq8o": "zip",
         "pas": "delphi",
@@ -4879,12 +4895,12 @@
         "pkg": "zip",
         "pks": "database",
         "pl": "perl",
-        "pl6": "perl",
+        "pl6": "raku",
         "plist": "xml",
         "plpgsql": "database",
         "pls": "database",
         "pm": "perl",
-        "pm6": "perl",
+        "pm6": "raku",
         "png": "image",
         "pnm": "image",
         "pod": "perl",
@@ -4921,10 +4937,10 @@
         "pyo": "python",
         "qt": "video",
         "r": "r",
-        "raku": "perl",
-        "rakudoc": "perl",
-        "rakumod": "perl",
-        "rakutest": "perl",
+        "raku": "raku",
+        "rakudoc": "raku",
+        "rakumod": "raku",
+        "rakutest": "raku",
         "rar": "zip",
         "raw": "image",
         "rb": "ruby",
@@ -4954,12 +4970,14 @@
         "rm": "video",
         "rmd": "r",
         "rmvb": "video",
+        "roc": "roc",
         "ron": "rust",
         "rs": "rust",
         "rscript": "r",
         "rst": "markdown",
         "ruleset": "visual-studio",
         "s": "assembly",
+        "sa": "sather",
         "sai": "image",
         "sass": "scss",
         "sbt": "sbt",
@@ -6347,6 +6365,12 @@
         "folder_racket_open": {
           "path": "./icons/base/folders/racketOpen.svg"
         },
+        "folder_raku": {
+          "path": "./icons/base/folders/raku.svg"
+        },
+        "folder_raku_open": {
+          "path": "./icons/base/folders/rakuOpen.svg"
+        },
         "folder_raspberrypi": {
           "path": "./icons/base/folders/raspberrypi.svg"
         },
@@ -6395,6 +6419,12 @@
         "folder_roblox_open": {
           "path": "./icons/base/folders/robloxOpen.svg"
         },
+        "folder_roc": {
+          "path": "./icons/base/folders/roc.svg"
+        },
+        "folder_roc_open": {
+          "path": "./icons/base/folders/rocOpen.svg"
+        },
         "folder_rocky": {
           "path": "./icons/base/folders/rocky.svg"
         },
@@ -6424,6 +6454,12 @@
         },
         "folder_rxjs_open": {
           "path": "./icons/base/folders/rxjsOpen.svg"
+        },
+        "folder_sather": {
+          "path": "./icons/base/folders/sather.svg"
+        },
+        "folder_sather_open": {
+          "path": "./icons/base/folders/satherOpen.svg"
         },
         "folder_scala": {
           "path": "./icons/base/folders/scala.svg"
@@ -7076,6 +7112,9 @@
         "racket": {
           "path": "./icons/base/languages/racket.svg"
         },
+        "raku": {
+          "path": "./icons/base/languages/raku.svg"
+        },
         "react": {
           "path": "./icons/base/frameworks/react/react.svg"
         },
@@ -7109,6 +7148,9 @@
         "roblox-model": {
           "path": "./icons/base/platforms/roblox/model.svg"
         },
+        "roc": {
+          "path": "./icons/base/languages/roc.svg"
+        },
         "ruby": {
           "path": "./icons/base/languages/ruby.svg"
         },
@@ -7138,6 +7180,9 @@
         },
         "rxjs-subscription": {
           "path": "./icons/base/frameworks/rxjs/subscription.svg"
+        },
+        "sather": {
+          "path": "./icons/base/languages/sather.svg"
         },
         "sbt": {
           "path": "./icons/base/tools/sbt.svg"
@@ -9480,6 +9525,14 @@
           "collapsed": "./icons/light/folders/racket.svg",
           "expanded": "./icons/light/folders/racketOpen.svg"
         },
+        "raku": {
+          "collapsed": "./icons/light/folders/raku.svg",
+          "expanded": "./icons/light/folders/rakuOpen.svg"
+        },
+        "perl6": {
+          "collapsed": "./icons/light/folders/raku.svg",
+          "expanded": "./icons/light/folders/rakuOpen.svg"
+        },
         "raspberrypi": {
           "collapsed": "./icons/light/folders/raspberrypi.svg",
           "expanded": "./icons/light/folders/raspberrypiOpen.svg"
@@ -9564,6 +9617,10 @@
           "collapsed": "./icons/light/folders/roblox.svg",
           "expanded": "./icons/light/folders/robloxOpen.svg"
         },
+        "roc": {
+          "collapsed": "./icons/light/folders/roc.svg",
+          "expanded": "./icons/light/folders/rocOpen.svg"
+        },
         "rocky": {
           "collapsed": "./icons/light/folders/rocky.svg",
           "expanded": "./icons/light/folders/rockyOpen.svg"
@@ -9607,6 +9664,10 @@
         "rxjs": {
           "collapsed": "./icons/light/folders/rxjs.svg",
           "expanded": "./icons/light/folders/rxjsOpen.svg"
+        },
+        "sather": {
+          "collapsed": "./icons/light/folders/sather.svg",
+          "expanded": "./icons/light/folders/satherOpen.svg"
         },
         "scala": {
           "collapsed": "./icons/light/folders/scala.svg",
@@ -12196,7 +12257,7 @@
         "nimble": "nim",
         "nims": "nim",
         "nix": "nix",
-        "nqp": "perl",
+        "nqp": "raku",
         "nsi": "package-config",
         "ntf": "font",
         "o": "binary",
@@ -12211,7 +12272,7 @@
         "ora": "image",
         "otf": "font",
         "p": "freepascal",
-        "p6": "perl",
+        "p6": "raku",
         "paq8n": "zip",
         "paq8o": "zip",
         "pas": "delphi",
@@ -12236,12 +12297,12 @@
         "pkg": "zip",
         "pks": "database",
         "pl": "perl",
-        "pl6": "perl",
+        "pl6": "raku",
         "plist": "xml",
         "plpgsql": "database",
         "pls": "database",
         "pm": "perl",
-        "pm6": "perl",
+        "pm6": "raku",
         "png": "image",
         "pnm": "image",
         "pod": "perl",
@@ -12278,10 +12339,10 @@
         "pyo": "python",
         "qt": "video",
         "r": "r",
-        "raku": "perl",
-        "rakudoc": "perl",
-        "rakumod": "perl",
-        "rakutest": "perl",
+        "raku": "raku",
+        "rakudoc": "raku",
+        "rakumod": "raku",
+        "rakutest": "raku",
         "rar": "zip",
         "raw": "image",
         "rb": "ruby",
@@ -12311,12 +12372,14 @@
         "rm": "video",
         "rmd": "r",
         "rmvb": "video",
+        "roc": "roc",
         "ron": "rust",
         "rs": "rust",
         "rscript": "r",
         "rst": "markdown",
         "ruleset": "visual-studio",
         "s": "assembly",
+        "sa": "sather",
         "sai": "image",
         "sass": "scss",
         "sbt": "sbt",
@@ -13704,6 +13767,12 @@
         "folder_racket_open": {
           "path": "./icons/light/folders/racketOpen.svg"
         },
+        "folder_raku": {
+          "path": "./icons/light/folders/raku.svg"
+        },
+        "folder_raku_open": {
+          "path": "./icons/light/folders/rakuOpen.svg"
+        },
         "folder_raspberrypi": {
           "path": "./icons/light/folders/raspberrypi.svg"
         },
@@ -13752,6 +13821,12 @@
         "folder_roblox_open": {
           "path": "./icons/light/folders/robloxOpen.svg"
         },
+        "folder_roc": {
+          "path": "./icons/light/folders/roc.svg"
+        },
+        "folder_roc_open": {
+          "path": "./icons/light/folders/rocOpen.svg"
+        },
         "folder_rocky": {
           "path": "./icons/light/folders/rocky.svg"
         },
@@ -13781,6 +13856,12 @@
         },
         "folder_rxjs_open": {
           "path": "./icons/light/folders/rxjsOpen.svg"
+        },
+        "folder_sather": {
+          "path": "./icons/light/folders/sather.svg"
+        },
+        "folder_sather_open": {
+          "path": "./icons/light/folders/satherOpen.svg"
         },
         "folder_scala": {
           "path": "./icons/light/folders/scala.svg"
@@ -14433,6 +14514,9 @@
         "racket": {
           "path": "./icons/light/languages/racket.svg"
         },
+        "raku": {
+          "path": "./icons/light/languages/raku.svg"
+        },
         "react": {
           "path": "./icons/light/frameworks/react/react.svg"
         },
@@ -14466,6 +14550,9 @@
         "roblox-model": {
           "path": "./icons/light/platforms/roblox/model.svg"
         },
+        "roc": {
+          "path": "./icons/light/languages/roc.svg"
+        },
         "ruby": {
           "path": "./icons/light/languages/ruby.svg"
         },
@@ -14495,6 +14582,9 @@
         },
         "rxjs-subscription": {
           "path": "./icons/light/frameworks/rxjs/subscription.svg"
+        },
+        "sather": {
+          "path": "./icons/light/languages/sather.svg"
         },
         "sbt": {
           "path": "./icons/light/tools/sbt.svg"
@@ -16837,6 +16927,14 @@
           "collapsed": "./icons/soft/folders/racket.svg",
           "expanded": "./icons/soft/folders/racketOpen.svg"
         },
+        "raku": {
+          "collapsed": "./icons/soft/folders/raku.svg",
+          "expanded": "./icons/soft/folders/rakuOpen.svg"
+        },
+        "perl6": {
+          "collapsed": "./icons/soft/folders/raku.svg",
+          "expanded": "./icons/soft/folders/rakuOpen.svg"
+        },
         "raspberrypi": {
           "collapsed": "./icons/soft/folders/raspberrypi.svg",
           "expanded": "./icons/soft/folders/raspberrypiOpen.svg"
@@ -16921,6 +17019,10 @@
           "collapsed": "./icons/soft/folders/roblox.svg",
           "expanded": "./icons/soft/folders/robloxOpen.svg"
         },
+        "roc": {
+          "collapsed": "./icons/soft/folders/roc.svg",
+          "expanded": "./icons/soft/folders/rocOpen.svg"
+        },
         "rocky": {
           "collapsed": "./icons/soft/folders/rocky.svg",
           "expanded": "./icons/soft/folders/rockyOpen.svg"
@@ -16964,6 +17066,10 @@
         "rxjs": {
           "collapsed": "./icons/soft/folders/rxjs.svg",
           "expanded": "./icons/soft/folders/rxjsOpen.svg"
+        },
+        "sather": {
+          "collapsed": "./icons/soft/folders/sather.svg",
+          "expanded": "./icons/soft/folders/satherOpen.svg"
         },
         "scala": {
           "collapsed": "./icons/soft/folders/scala.svg",
@@ -19553,7 +19659,7 @@
         "nimble": "nim",
         "nims": "nim",
         "nix": "nix",
-        "nqp": "perl",
+        "nqp": "raku",
         "nsi": "package-config",
         "ntf": "font",
         "o": "binary",
@@ -19568,7 +19674,7 @@
         "ora": "image",
         "otf": "font",
         "p": "freepascal",
-        "p6": "perl",
+        "p6": "raku",
         "paq8n": "zip",
         "paq8o": "zip",
         "pas": "delphi",
@@ -19593,12 +19699,12 @@
         "pkg": "zip",
         "pks": "database",
         "pl": "perl",
-        "pl6": "perl",
+        "pl6": "raku",
         "plist": "xml",
         "plpgsql": "database",
         "pls": "database",
         "pm": "perl",
-        "pm6": "perl",
+        "pm6": "raku",
         "png": "image",
         "pnm": "image",
         "pod": "perl",
@@ -19635,10 +19741,10 @@
         "pyo": "python",
         "qt": "video",
         "r": "r",
-        "raku": "perl",
-        "rakudoc": "perl",
-        "rakumod": "perl",
-        "rakutest": "perl",
+        "raku": "raku",
+        "rakudoc": "raku",
+        "rakumod": "raku",
+        "rakutest": "raku",
         "rar": "zip",
         "raw": "image",
         "rb": "ruby",
@@ -19668,12 +19774,14 @@
         "rm": "video",
         "rmd": "r",
         "rmvb": "video",
+        "roc": "roc",
         "ron": "rust",
         "rs": "rust",
         "rscript": "r",
         "rst": "markdown",
         "ruleset": "visual-studio",
         "s": "assembly",
+        "sa": "sather",
         "sai": "image",
         "sass": "scss",
         "sbt": "sbt",
@@ -21061,6 +21169,12 @@
         "folder_racket_open": {
           "path": "./icons/soft/folders/racketOpen.svg"
         },
+        "folder_raku": {
+          "path": "./icons/soft/folders/raku.svg"
+        },
+        "folder_raku_open": {
+          "path": "./icons/soft/folders/rakuOpen.svg"
+        },
         "folder_raspberrypi": {
           "path": "./icons/soft/folders/raspberrypi.svg"
         },
@@ -21109,6 +21223,12 @@
         "folder_roblox_open": {
           "path": "./icons/soft/folders/robloxOpen.svg"
         },
+        "folder_roc": {
+          "path": "./icons/soft/folders/roc.svg"
+        },
+        "folder_roc_open": {
+          "path": "./icons/soft/folders/rocOpen.svg"
+        },
         "folder_rocky": {
           "path": "./icons/soft/folders/rocky.svg"
         },
@@ -21138,6 +21258,12 @@
         },
         "folder_rxjs_open": {
           "path": "./icons/soft/folders/rxjsOpen.svg"
+        },
+        "folder_sather": {
+          "path": "./icons/soft/folders/sather.svg"
+        },
+        "folder_sather_open": {
+          "path": "./icons/soft/folders/satherOpen.svg"
         },
         "folder_scala": {
           "path": "./icons/soft/folders/scala.svg"
@@ -21790,6 +21916,9 @@
         "racket": {
           "path": "./icons/soft/languages/racket.svg"
         },
+        "raku": {
+          "path": "./icons/soft/languages/raku.svg"
+        },
         "react": {
           "path": "./icons/soft/frameworks/react/react.svg"
         },
@@ -21823,6 +21952,9 @@
         "roblox-model": {
           "path": "./icons/soft/platforms/roblox/model.svg"
         },
+        "roc": {
+          "path": "./icons/soft/languages/roc.svg"
+        },
         "ruby": {
           "path": "./icons/soft/languages/ruby.svg"
         },
@@ -21852,6 +21984,9 @@
         },
         "rxjs-subscription": {
           "path": "./icons/soft/frameworks/rxjs/subscription.svg"
+        },
+        "sather": {
+          "path": "./icons/soft/languages/sather.svg"
         },
         "sbt": {
           "path": "./icons/soft/tools/sbt.svg"
@@ -24194,6 +24329,14 @@
           "collapsed": "./icons/warm/folders/racket.svg",
           "expanded": "./icons/warm/folders/racketOpen.svg"
         },
+        "raku": {
+          "collapsed": "./icons/warm/folders/raku.svg",
+          "expanded": "./icons/warm/folders/rakuOpen.svg"
+        },
+        "perl6": {
+          "collapsed": "./icons/warm/folders/raku.svg",
+          "expanded": "./icons/warm/folders/rakuOpen.svg"
+        },
         "raspberrypi": {
           "collapsed": "./icons/warm/folders/raspberrypi.svg",
           "expanded": "./icons/warm/folders/raspberrypiOpen.svg"
@@ -24278,6 +24421,10 @@
           "collapsed": "./icons/warm/folders/roblox.svg",
           "expanded": "./icons/warm/folders/robloxOpen.svg"
         },
+        "roc": {
+          "collapsed": "./icons/warm/folders/roc.svg",
+          "expanded": "./icons/warm/folders/rocOpen.svg"
+        },
         "rocky": {
           "collapsed": "./icons/warm/folders/rocky.svg",
           "expanded": "./icons/warm/folders/rockyOpen.svg"
@@ -24321,6 +24468,10 @@
         "rxjs": {
           "collapsed": "./icons/warm/folders/rxjs.svg",
           "expanded": "./icons/warm/folders/rxjsOpen.svg"
+        },
+        "sather": {
+          "collapsed": "./icons/warm/folders/sather.svg",
+          "expanded": "./icons/warm/folders/satherOpen.svg"
         },
         "scala": {
           "collapsed": "./icons/warm/folders/scala.svg",
@@ -26910,7 +27061,7 @@
         "nimble": "nim",
         "nims": "nim",
         "nix": "nix",
-        "nqp": "perl",
+        "nqp": "raku",
         "nsi": "package-config",
         "ntf": "font",
         "o": "binary",
@@ -26925,7 +27076,7 @@
         "ora": "image",
         "otf": "font",
         "p": "freepascal",
-        "p6": "perl",
+        "p6": "raku",
         "paq8n": "zip",
         "paq8o": "zip",
         "pas": "delphi",
@@ -26950,12 +27101,12 @@
         "pkg": "zip",
         "pks": "database",
         "pl": "perl",
-        "pl6": "perl",
+        "pl6": "raku",
         "plist": "xml",
         "plpgsql": "database",
         "pls": "database",
         "pm": "perl",
-        "pm6": "perl",
+        "pm6": "raku",
         "png": "image",
         "pnm": "image",
         "pod": "perl",
@@ -26992,10 +27143,10 @@
         "pyo": "python",
         "qt": "video",
         "r": "r",
-        "raku": "perl",
-        "rakudoc": "perl",
-        "rakumod": "perl",
-        "rakutest": "perl",
+        "raku": "raku",
+        "rakudoc": "raku",
+        "rakumod": "raku",
+        "rakutest": "raku",
         "rar": "zip",
         "raw": "image",
         "rb": "ruby",
@@ -27025,12 +27176,14 @@
         "rm": "video",
         "rmd": "r",
         "rmvb": "video",
+        "roc": "roc",
         "ron": "rust",
         "rs": "rust",
         "rscript": "r",
         "rst": "markdown",
         "ruleset": "visual-studio",
         "s": "assembly",
+        "sa": "sather",
         "sai": "image",
         "sass": "scss",
         "sbt": "sbt",
@@ -28418,6 +28571,12 @@
         "folder_racket_open": {
           "path": "./icons/warm/folders/racketOpen.svg"
         },
+        "folder_raku": {
+          "path": "./icons/warm/folders/raku.svg"
+        },
+        "folder_raku_open": {
+          "path": "./icons/warm/folders/rakuOpen.svg"
+        },
         "folder_raspberrypi": {
           "path": "./icons/warm/folders/raspberrypi.svg"
         },
@@ -28466,6 +28625,12 @@
         "folder_roblox_open": {
           "path": "./icons/warm/folders/robloxOpen.svg"
         },
+        "folder_roc": {
+          "path": "./icons/warm/folders/roc.svg"
+        },
+        "folder_roc_open": {
+          "path": "./icons/warm/folders/rocOpen.svg"
+        },
         "folder_rocky": {
           "path": "./icons/warm/folders/rocky.svg"
         },
@@ -28495,6 +28660,12 @@
         },
         "folder_rxjs_open": {
           "path": "./icons/warm/folders/rxjsOpen.svg"
+        },
+        "folder_sather": {
+          "path": "./icons/warm/folders/sather.svg"
+        },
+        "folder_sather_open": {
+          "path": "./icons/warm/folders/satherOpen.svg"
         },
         "folder_scala": {
           "path": "./icons/warm/folders/scala.svg"
@@ -29147,6 +29318,9 @@
         "racket": {
           "path": "./icons/warm/languages/racket.svg"
         },
+        "raku": {
+          "path": "./icons/warm/languages/raku.svg"
+        },
         "react": {
           "path": "./icons/warm/frameworks/react/react.svg"
         },
@@ -29180,6 +29354,9 @@
         "roblox-model": {
           "path": "./icons/warm/platforms/roblox/model.svg"
         },
+        "roc": {
+          "path": "./icons/warm/languages/roc.svg"
+        },
         "ruby": {
           "path": "./icons/warm/languages/ruby.svg"
         },
@@ -29209,6 +29386,9 @@
         },
         "rxjs-subscription": {
           "path": "./icons/warm/frameworks/rxjs/subscription.svg"
+        },
+        "sather": {
+          "path": "./icons/warm/languages/sather.svg"
         },
         "sbt": {
           "path": "./icons/warm/tools/sbt.svg"

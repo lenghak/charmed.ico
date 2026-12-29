@@ -1302,22 +1302,8 @@ export const fileIcons: FileIcons = {
     extensions: ["pdf"],
   },
   perl: {
-    languages: ["perl", "perl6", "raku"],
-    extensions: [
-      "pl",
-      "pm",
-      "pod",
-      "t",
-      "psgi",
-      "raku",
-      "rakumod",
-      "rakutest",
-      "rakudoc",
-      "nqp",
-      "p6",
-      "pl6",
-      "pm6",
-    ],
+    languages: ["perl"],
+    extensions: ["pl", "pm", "pod", "t", "psgi"],
   },
   pharo: {
     languages: ["pharo", "pharo-smalltalk"],
@@ -1404,6 +1390,10 @@ export const fileIcons: FileIcons = {
     languages: ["racket"],
     extensions: ["rkt", "rktl", "rktd", "scrbl"],
   },
+  raku: {
+    languages: ["perl6", "raku"],
+    extensions: ["raku", "rakumod", "rakutest", "rakudoc", "nqp", "p6", "pl6", "pm6"],
+  },
   react: {
     languages: ["javascriptreact"],
     extensions: ["jsx"],
@@ -1438,6 +1428,10 @@ export const fileIcons: FileIcons = {
   roblox: {
     extensions: ["rbxl", "rbxlx"],
   },
+  roc: {
+    languages: ["roc"],
+    extensions: ["roc"],
+  },
   ruby: {
     languages: ["ruby"],
     extensions: ["rb", "erb", "rbs"],
@@ -1446,6 +1440,10 @@ export const fileIcons: FileIcons = {
   rust: {
     languages: ["rust"],
     extensions: ["rs", "ron"],
+  },
+  sather: {
+    languages: ["sather"],
+    extensions: ["sa"],
   },
   sbt: {
     extensions: ["sbt"],
