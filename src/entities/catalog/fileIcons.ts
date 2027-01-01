@@ -297,14 +297,13 @@ export const fileIcons: FileIcons = {
     extensions: ["d.ts", "d.cts", "d.mts"],
   },
   "visual-studio": {
-    languages: ["testOutput", "vb"],
+    languages: ["testOutput"],
     extensions: [
       "csproj",
       "ruleset",
       "sln",
       "slnx",
       "suo",
-      "vb",
       "vbs",
       "vcxitems",
       "vcxitems.filters",
@@ -1646,6 +1645,14 @@ export const fileIcons: FileIcons = {
     languages: ["uiua"],
     extensions: ["ua"],
   },
+  unison: {
+    languages: ["unison"],
+    extensions: ["u"],
+  },
+  vbnet: {
+    languages: ["vbnet", "vb"],
+    extensions: ["vb"],
+  },
   video: {
     extensions: [
       "webm",
@@ -1735,6 +1742,10 @@ export const fileIcons: FileIcons = {
     languages: ["github-actions-workflow"],
     extensions: ["workflows/yml", "workflows/yaml"],
     names: ["dependabot.yml"],
+  },
+  wren: {
+    languages: ["wren"],
+    extensions: ["wren"],
   },
   xml: {
     languages: ["xml"],

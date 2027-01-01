@@ -503,6 +503,7 @@ export const folderIcons: FolderIcons = {
   ],
   windows: ["windows", "win", "win32", "win64"],
   workflow: ["workflow", "workflows", "github-actions-workflow"],
+  wren: ["wren"],
   xml: ["xml"],
   xubuntu: ["xubuntu"],
   yaml: ["yaml"],
