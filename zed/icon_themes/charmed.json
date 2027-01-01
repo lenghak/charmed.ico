@@ -2943,6 +2943,10 @@
           "collapsed": "./icons/base/folders/workflow.svg",
           "expanded": "./icons/base/folders/workflowOpen.svg"
         },
+        "wren": {
+          "collapsed": "./icons/base/folders/wren.svg",
+          "expanded": "./icons/base/folders/wrenOpen.svg"
+        },
         "xml": {
           "collapsed": "./icons/base/folders/xml.svg",
           "expanded": "./icons/base/folders/xmlOpen.svg"
@@ -5115,10 +5119,11 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "u": "unison",
         "ua": "uiua",
         "v": "vlang",
         "validator.ts": "nest-validator",
-        "vb": "visual-studio",
+        "vb": "vbnet",
         "vbs": "visual-studio",
         "vcxitems": "visual-studio",
         "vcxitems.filters": "visual-studio",
@@ -5143,6 +5148,7 @@
         "woff2": "font",
         "workflows/yaml": "workflow",
         "workflows/yml": "workflow",
+        "wren": "wren",
         "wv": "audio",
         "wxs": "package-config",
         "xaml": "xml",
@@ -6668,11 +6674,23 @@
         "folder_uiua_open": {
           "path": "./icons/base/folders/uiuaOpen.svg"
         },
+        "folder_unison": {
+          "path": "./icons/base/folders/unison.svg"
+        },
+        "folder_unison_open": {
+          "path": "./icons/base/folders/unisonOpen.svg"
+        },
         "folder_util": {
           "path": "./icons/base/folders/util.svg"
         },
         "folder_util_open": {
           "path": "./icons/base/folders/utilOpen.svg"
+        },
+        "folder_vbnet": {
+          "path": "./icons/base/folders/vbnet.svg"
+        },
+        "folder_vbnet_open": {
+          "path": "./icons/base/folders/vbnetOpen.svg"
         },
         "folder_video": {
           "path": "./icons/base/folders/video.svg"
@@ -6739,6 +6757,12 @@
         },
         "folder_workflow_open": {
           "path": "./icons/base/folders/workflowOpen.svg"
+        },
+        "folder_wren": {
+          "path": "./icons/base/folders/wren.svg"
+        },
+        "folder_wren_open": {
+          "path": "./icons/base/folders/wrenOpen.svg"
         },
         "folder_xml": {
           "path": "./icons/base/folders/xml.svg"
@@ -7394,6 +7418,12 @@
         "uiua": {
           "path": "./icons/base/languages/uiua.svg"
         },
+        "unison": {
+          "path": "./icons/base/languages/unison.svg"
+        },
+        "vbnet": {
+          "path": "./icons/base/languages/vbnet.svg"
+        },
         "video": {
           "path": "./icons/base/generic/video.svg"
         },
@@ -7429,6 +7459,9 @@
         },
         "workflow": {
           "path": "./icons/base/meta/workflow.svg"
+        },
+        "wren": {
+          "path": "./icons/base/languages/wren.svg"
         },
         "xml": {
           "path": "./icons/base/data/xml.svg"
@@ -10393,6 +10426,10 @@
           "collapsed": "./icons/light/folders/workflow.svg",
           "expanded": "./icons/light/folders/workflowOpen.svg"
         },
+        "wren": {
+          "collapsed": "./icons/light/folders/wren.svg",
+          "expanded": "./icons/light/folders/wrenOpen.svg"
+        },
         "xml": {
           "collapsed": "./icons/light/folders/xml.svg",
           "expanded": "./icons/light/folders/xmlOpen.svg"
@@ -12565,10 +12602,11 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "u": "unison",
         "ua": "uiua",
         "v": "vlang",
         "validator.ts": "nest-validator",
-        "vb": "visual-studio",
+        "vb": "vbnet",
         "vbs": "visual-studio",
         "vcxitems": "visual-studio",
         "vcxitems.filters": "visual-studio",
@@ -12593,6 +12631,7 @@
         "woff2": "font",
         "workflows/yaml": "workflow",
         "workflows/yml": "workflow",
+        "wren": "wren",
         "wv": "audio",
         "wxs": "package-config",
         "xaml": "xml",
@@ -14118,11 +14157,23 @@
         "folder_uiua_open": {
           "path": "./icons/light/folders/uiuaOpen.svg"
         },
+        "folder_unison": {
+          "path": "./icons/light/folders/unison.svg"
+        },
+        "folder_unison_open": {
+          "path": "./icons/light/folders/unisonOpen.svg"
+        },
         "folder_util": {
           "path": "./icons/light/folders/util.svg"
         },
         "folder_util_open": {
           "path": "./icons/light/folders/utilOpen.svg"
+        },
+        "folder_vbnet": {
+          "path": "./icons/light/folders/vbnet.svg"
+        },
+        "folder_vbnet_open": {
+          "path": "./icons/light/folders/vbnetOpen.svg"
         },
         "folder_video": {
           "path": "./icons/light/folders/video.svg"
@@ -14189,6 +14240,12 @@
         },
         "folder_workflow_open": {
           "path": "./icons/light/folders/workflowOpen.svg"
+        },
+        "folder_wren": {
+          "path": "./icons/light/folders/wren.svg"
+        },
+        "folder_wren_open": {
+          "path": "./icons/light/folders/wrenOpen.svg"
         },
         "folder_xml": {
           "path": "./icons/light/folders/xml.svg"
@@ -14844,6 +14901,12 @@
         "uiua": {
           "path": "./icons/light/languages/uiua.svg"
         },
+        "unison": {
+          "path": "./icons/light/languages/unison.svg"
+        },
+        "vbnet": {
+          "path": "./icons/light/languages/vbnet.svg"
+        },
         "video": {
           "path": "./icons/light/generic/video.svg"
         },
@@ -14879,6 +14942,9 @@
         },
         "workflow": {
           "path": "./icons/light/meta/workflow.svg"
+        },
+        "wren": {
+          "path": "./icons/light/languages/wren.svg"
         },
         "xml": {
           "path": "./icons/light/data/xml.svg"
@@ -17843,6 +17909,10 @@
           "collapsed": "./icons/soft/folders/workflow.svg",
           "expanded": "./icons/soft/folders/workflowOpen.svg"
         },
+        "wren": {
+          "collapsed": "./icons/soft/folders/wren.svg",
+          "expanded": "./icons/soft/folders/wrenOpen.svg"
+        },
         "xml": {
           "collapsed": "./icons/soft/folders/xml.svg",
           "expanded": "./icons/soft/folders/xmlOpen.svg"
@@ -20015,10 +20085,11 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "u": "unison",
         "ua": "uiua",
         "v": "vlang",
         "validator.ts": "nest-validator",
-        "vb": "visual-studio",
+        "vb": "vbnet",
         "vbs": "visual-studio",
         "vcxitems": "visual-studio",
         "vcxitems.filters": "visual-studio",
@@ -20043,6 +20114,7 @@
         "woff2": "font",
         "workflows/yaml": "workflow",
         "workflows/yml": "workflow",
+        "wren": "wren",
         "wv": "audio",
         "wxs": "package-config",
         "xaml": "xml",
@@ -21568,11 +21640,23 @@
         "folder_uiua_open": {
           "path": "./icons/soft/folders/uiuaOpen.svg"
         },
+        "folder_unison": {
+          "path": "./icons/soft/folders/unison.svg"
+        },
+        "folder_unison_open": {
+          "path": "./icons/soft/folders/unisonOpen.svg"
+        },
         "folder_util": {
           "path": "./icons/soft/folders/util.svg"
         },
         "folder_util_open": {
           "path": "./icons/soft/folders/utilOpen.svg"
+        },
+        "folder_vbnet": {
+          "path": "./icons/soft/folders/vbnet.svg"
+        },
+        "folder_vbnet_open": {
+          "path": "./icons/soft/folders/vbnetOpen.svg"
         },
         "folder_video": {
           "path": "./icons/soft/folders/video.svg"
@@ -21639,6 +21723,12 @@
         },
         "folder_workflow_open": {
           "path": "./icons/soft/folders/workflowOpen.svg"
+        },
+        "folder_wren": {
+          "path": "./icons/soft/folders/wren.svg"
+        },
+        "folder_wren_open": {
+          "path": "./icons/soft/folders/wrenOpen.svg"
         },
         "folder_xml": {
           "path": "./icons/soft/folders/xml.svg"
@@ -22294,6 +22384,12 @@
         "uiua": {
           "path": "./icons/soft/languages/uiua.svg"
         },
+        "unison": {
+          "path": "./icons/soft/languages/unison.svg"
+        },
+        "vbnet": {
+          "path": "./icons/soft/languages/vbnet.svg"
+        },
         "video": {
           "path": "./icons/soft/generic/video.svg"
         },
@@ -22329,6 +22425,9 @@
         },
         "workflow": {
           "path": "./icons/soft/meta/workflow.svg"
+        },
+        "wren": {
+          "path": "./icons/soft/languages/wren.svg"
         },
         "xml": {
           "path": "./icons/soft/data/xml.svg"
@@ -25293,6 +25392,10 @@
           "collapsed": "./icons/warm/folders/workflow.svg",
           "expanded": "./icons/warm/folders/workflowOpen.svg"
         },
+        "wren": {
+          "collapsed": "./icons/warm/folders/wren.svg",
+          "expanded": "./icons/warm/folders/wrenOpen.svg"
+        },
         "xml": {
           "collapsed": "./icons/warm/folders/xml.svg",
           "expanded": "./icons/warm/folders/xmlOpen.svg"
@@ -27465,10 +27568,11 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "u": "unison",
         "ua": "uiua",
         "v": "vlang",
         "validator.ts": "nest-validator",
-        "vb": "visual-studio",
+        "vb": "vbnet",
         "vbs": "visual-studio",
         "vcxitems": "visual-studio",
         "vcxitems.filters": "visual-studio",
@@ -27493,6 +27597,7 @@
         "woff2": "font",
         "workflows/yaml": "workflow",
         "workflows/yml": "workflow",
+        "wren": "wren",
         "wv": "audio",
         "wxs": "package-config",
         "xaml": "xml",
@@ -29018,11 +29123,23 @@
         "folder_uiua_open": {
           "path": "./icons/warm/folders/uiuaOpen.svg"
         },
+        "folder_unison": {
+          "path": "./icons/warm/folders/unison.svg"
+        },
+        "folder_unison_open": {
+          "path": "./icons/warm/folders/unisonOpen.svg"
+        },
         "folder_util": {
           "path": "./icons/warm/folders/util.svg"
         },
         "folder_util_open": {
           "path": "./icons/warm/folders/utilOpen.svg"
+        },
+        "folder_vbnet": {
+          "path": "./icons/warm/folders/vbnet.svg"
+        },
+        "folder_vbnet_open": {
+          "path": "./icons/warm/folders/vbnetOpen.svg"
         },
         "folder_video": {
           "path": "./icons/warm/folders/video.svg"
@@ -29089,6 +29206,12 @@
         },
         "folder_workflow_open": {
           "path": "./icons/warm/folders/workflowOpen.svg"
+        },
+        "folder_wren": {
+          "path": "./icons/warm/folders/wren.svg"
+        },
+        "folder_wren_open": {
+          "path": "./icons/warm/folders/wrenOpen.svg"
         },
         "folder_xml": {
           "path": "./icons/warm/folders/xml.svg"
@@ -29744,6 +29867,12 @@
         "uiua": {
           "path": "./icons/warm/languages/uiua.svg"
         },
+        "unison": {
+          "path": "./icons/warm/languages/unison.svg"
+        },
+        "vbnet": {
+          "path": "./icons/warm/languages/vbnet.svg"
+        },
         "video": {
           "path": "./icons/warm/generic/video.svg"
         },
@@ -29779,6 +29908,9 @@
         },
         "workflow": {
           "path": "./icons/warm/meta/workflow.svg"
+        },
+        "wren": {
+          "path": "./icons/warm/languages/wren.svg"
         },
         "xml": {
           "path": "./icons/warm/data/xml.svg"
