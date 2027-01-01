@@ -2355,6 +2355,18 @@
           "collapsed": "./icons/base/folders/slackware.svg",
           "expanded": "./icons/base/folders/slackwareOpen.svg"
         },
+        "sml": {
+          "collapsed": "./icons/base/folders/sml.svg",
+          "expanded": "./icons/base/folders/smlOpen.svg"
+        },
+        "snobol4": {
+          "collapsed": "./icons/base/folders/snobol4.svg",
+          "expanded": "./icons/base/folders/snobol4Open.svg"
+        },
+        "snobol": {
+          "collapsed": "./icons/base/folders/snobol4.svg",
+          "expanded": "./icons/base/folders/snobol4Open.svg"
+        },
         "solid": {
           "collapsed": "./icons/base/folders/solid.svg",
           "expanded": "./icons/base/folders/solidOpen.svg"
@@ -2638,6 +2650,10 @@
         "ubuntu-mate": {
           "collapsed": "./icons/base/folders/ubuntumate.svg",
           "expanded": "./icons/base/folders/ubuntumateOpen.svg"
+        },
+        "uiua": {
+          "collapsed": "./icons/base/folders/uiua.svg",
+          "expanded": "./icons/base/folders/uiuaOpen.svg"
         },
         "util": {
           "collapsed": "./icons/base/folders/util.svg",
@@ -4685,6 +4701,7 @@
         "fsscript": "fsharp",
         "fsx": "fsharp",
         "ftl": "text",
+        "fun": "sml",
         "fut": "futhark",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
@@ -4991,12 +5008,15 @@
         "service.ts": "nest-service",
         "settings": "config",
         "sh": "shell",
+        "sig": "sml",
         "sld": "scheme",
         "sln": "visual-studio",
         "sln.dotsettings": "config",
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
         "sls": "scheme",
+        "sml": "sml",
+        "sno": "snobol4",
         "so": "binary",
         "spec": "package-config",
         "spec-d.ts": "test-blue",
@@ -5095,6 +5115,7 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "ua": "uiua",
         "v": "vlang",
         "validator.ts": "nest-validator",
         "vb": "visual-studio",
@@ -6509,6 +6530,18 @@
         "folder_slackware_open": {
           "path": "./icons/base/folders/slackwareOpen.svg"
         },
+        "folder_sml": {
+          "path": "./icons/base/folders/sml.svg"
+        },
+        "folder_sml_open": {
+          "path": "./icons/base/folders/smlOpen.svg"
+        },
+        "folder_snobol4": {
+          "path": "./icons/base/folders/snobol4.svg"
+        },
+        "folder_snobol4_open": {
+          "path": "./icons/base/folders/snobol4Open.svg"
+        },
         "folder_solid": {
           "path": "./icons/base/folders/solid.svg"
         },
@@ -6628,6 +6661,12 @@
         },
         "folder_ubuntumate_open": {
           "path": "./icons/base/folders/ubuntumateOpen.svg"
+        },
+        "folder_uiua": {
+          "path": "./icons/base/folders/uiua.svg"
+        },
+        "folder_uiua_open": {
+          "path": "./icons/base/folders/uiuaOpen.svg"
         },
         "folder_util": {
           "path": "./icons/base/folders/util.svg"
@@ -7205,6 +7244,12 @@
         "shell": {
           "path": "./icons/base/languages/shell.svg"
         },
+        "sml": {
+          "path": "./icons/base/languages/sml.svg"
+        },
+        "snobol4": {
+          "path": "./icons/base/languages/snobol4.svg"
+        },
         "solid": {
           "path": "./icons/base/frameworks/solid.svg"
         },
@@ -7345,6 +7390,9 @@
         },
         "typescript-def": {
           "path": "./icons/base/languages/typescript/def.svg"
+        },
+        "uiua": {
+          "path": "./icons/base/languages/uiua.svg"
         },
         "video": {
           "path": "./icons/base/generic/video.svg"
@@ -9757,6 +9805,18 @@
           "collapsed": "./icons/light/folders/slackware.svg",
           "expanded": "./icons/light/folders/slackwareOpen.svg"
         },
+        "sml": {
+          "collapsed": "./icons/light/folders/sml.svg",
+          "expanded": "./icons/light/folders/smlOpen.svg"
+        },
+        "snobol4": {
+          "collapsed": "./icons/light/folders/snobol4.svg",
+          "expanded": "./icons/light/folders/snobol4Open.svg"
+        },
+        "snobol": {
+          "collapsed": "./icons/light/folders/snobol4.svg",
+          "expanded": "./icons/light/folders/snobol4Open.svg"
+        },
         "solid": {
           "collapsed": "./icons/light/folders/solid.svg",
           "expanded": "./icons/light/folders/solidOpen.svg"
@@ -10040,6 +10100,10 @@
         "ubuntu-mate": {
           "collapsed": "./icons/light/folders/ubuntumate.svg",
           "expanded": "./icons/light/folders/ubuntumateOpen.svg"
+        },
+        "uiua": {
+          "collapsed": "./icons/light/folders/uiua.svg",
+          "expanded": "./icons/light/folders/uiuaOpen.svg"
         },
         "util": {
           "collapsed": "./icons/light/folders/util.svg",
@@ -12087,6 +12151,7 @@
         "fsscript": "fsharp",
         "fsx": "fsharp",
         "ftl": "text",
+        "fun": "sml",
         "fut": "futhark",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
@@ -12393,12 +12458,15 @@
         "service.ts": "nest-service",
         "settings": "config",
         "sh": "shell",
+        "sig": "sml",
         "sld": "scheme",
         "sln": "visual-studio",
         "sln.dotsettings": "config",
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
         "sls": "scheme",
+        "sml": "sml",
+        "sno": "snobol4",
         "so": "binary",
         "spec": "package-config",
         "spec-d.ts": "test-blue",
@@ -12497,6 +12565,7 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "ua": "uiua",
         "v": "vlang",
         "validator.ts": "nest-validator",
         "vb": "visual-studio",
@@ -13911,6 +13980,18 @@
         "folder_slackware_open": {
           "path": "./icons/light/folders/slackwareOpen.svg"
         },
+        "folder_sml": {
+          "path": "./icons/light/folders/sml.svg"
+        },
+        "folder_sml_open": {
+          "path": "./icons/light/folders/smlOpen.svg"
+        },
+        "folder_snobol4": {
+          "path": "./icons/light/folders/snobol4.svg"
+        },
+        "folder_snobol4_open": {
+          "path": "./icons/light/folders/snobol4Open.svg"
+        },
         "folder_solid": {
           "path": "./icons/light/folders/solid.svg"
         },
@@ -14030,6 +14111,12 @@
         },
         "folder_ubuntumate_open": {
           "path": "./icons/light/folders/ubuntumateOpen.svg"
+        },
+        "folder_uiua": {
+          "path": "./icons/light/folders/uiua.svg"
+        },
+        "folder_uiua_open": {
+          "path": "./icons/light/folders/uiuaOpen.svg"
         },
         "folder_util": {
           "path": "./icons/light/folders/util.svg"
@@ -14607,6 +14694,12 @@
         "shell": {
           "path": "./icons/light/languages/shell.svg"
         },
+        "sml": {
+          "path": "./icons/light/languages/sml.svg"
+        },
+        "snobol4": {
+          "path": "./icons/light/languages/snobol4.svg"
+        },
         "solid": {
           "path": "./icons/light/frameworks/solid.svg"
         },
@@ -14747,6 +14840,9 @@
         },
         "typescript-def": {
           "path": "./icons/light/languages/typescript/def.svg"
+        },
+        "uiua": {
+          "path": "./icons/light/languages/uiua.svg"
         },
         "video": {
           "path": "./icons/light/generic/video.svg"
@@ -17159,6 +17255,18 @@
           "collapsed": "./icons/soft/folders/slackware.svg",
           "expanded": "./icons/soft/folders/slackwareOpen.svg"
         },
+        "sml": {
+          "collapsed": "./icons/soft/folders/sml.svg",
+          "expanded": "./icons/soft/folders/smlOpen.svg"
+        },
+        "snobol4": {
+          "collapsed": "./icons/soft/folders/snobol4.svg",
+          "expanded": "./icons/soft/folders/snobol4Open.svg"
+        },
+        "snobol": {
+          "collapsed": "./icons/soft/folders/snobol4.svg",
+          "expanded": "./icons/soft/folders/snobol4Open.svg"
+        },
         "solid": {
           "collapsed": "./icons/soft/folders/solid.svg",
           "expanded": "./icons/soft/folders/solidOpen.svg"
@@ -17442,6 +17550,10 @@
         "ubuntu-mate": {
           "collapsed": "./icons/soft/folders/ubuntumate.svg",
           "expanded": "./icons/soft/folders/ubuntumateOpen.svg"
+        },
+        "uiua": {
+          "collapsed": "./icons/soft/folders/uiua.svg",
+          "expanded": "./icons/soft/folders/uiuaOpen.svg"
         },
         "util": {
           "collapsed": "./icons/soft/folders/util.svg",
@@ -19489,6 +19601,7 @@
         "fsscript": "fsharp",
         "fsx": "fsharp",
         "ftl": "text",
+        "fun": "sml",
         "fut": "futhark",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
@@ -19795,12 +19908,15 @@
         "service.ts": "nest-service",
         "settings": "config",
         "sh": "shell",
+        "sig": "sml",
         "sld": "scheme",
         "sln": "visual-studio",
         "sln.dotsettings": "config",
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
         "sls": "scheme",
+        "sml": "sml",
+        "sno": "snobol4",
         "so": "binary",
         "spec": "package-config",
         "spec-d.ts": "test-blue",
@@ -19899,6 +20015,7 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "ua": "uiua",
         "v": "vlang",
         "validator.ts": "nest-validator",
         "vb": "visual-studio",
@@ -21313,6 +21430,18 @@
         "folder_slackware_open": {
           "path": "./icons/soft/folders/slackwareOpen.svg"
         },
+        "folder_sml": {
+          "path": "./icons/soft/folders/sml.svg"
+        },
+        "folder_sml_open": {
+          "path": "./icons/soft/folders/smlOpen.svg"
+        },
+        "folder_snobol4": {
+          "path": "./icons/soft/folders/snobol4.svg"
+        },
+        "folder_snobol4_open": {
+          "path": "./icons/soft/folders/snobol4Open.svg"
+        },
         "folder_solid": {
           "path": "./icons/soft/folders/solid.svg"
         },
@@ -21432,6 +21561,12 @@
         },
         "folder_ubuntumate_open": {
           "path": "./icons/soft/folders/ubuntumateOpen.svg"
+        },
+        "folder_uiua": {
+          "path": "./icons/soft/folders/uiua.svg"
+        },
+        "folder_uiua_open": {
+          "path": "./icons/soft/folders/uiuaOpen.svg"
         },
         "folder_util": {
           "path": "./icons/soft/folders/util.svg"
@@ -22009,6 +22144,12 @@
         "shell": {
           "path": "./icons/soft/languages/shell.svg"
         },
+        "sml": {
+          "path": "./icons/soft/languages/sml.svg"
+        },
+        "snobol4": {
+          "path": "./icons/soft/languages/snobol4.svg"
+        },
         "solid": {
           "path": "./icons/soft/frameworks/solid.svg"
         },
@@ -22149,6 +22290,9 @@
         },
         "typescript-def": {
           "path": "./icons/soft/languages/typescript/def.svg"
+        },
+        "uiua": {
+          "path": "./icons/soft/languages/uiua.svg"
         },
         "video": {
           "path": "./icons/soft/generic/video.svg"
@@ -24561,6 +24705,18 @@
           "collapsed": "./icons/warm/folders/slackware.svg",
           "expanded": "./icons/warm/folders/slackwareOpen.svg"
         },
+        "sml": {
+          "collapsed": "./icons/warm/folders/sml.svg",
+          "expanded": "./icons/warm/folders/smlOpen.svg"
+        },
+        "snobol4": {
+          "collapsed": "./icons/warm/folders/snobol4.svg",
+          "expanded": "./icons/warm/folders/snobol4Open.svg"
+        },
+        "snobol": {
+          "collapsed": "./icons/warm/folders/snobol4.svg",
+          "expanded": "./icons/warm/folders/snobol4Open.svg"
+        },
         "solid": {
           "collapsed": "./icons/warm/folders/solid.svg",
           "expanded": "./icons/warm/folders/solidOpen.svg"
@@ -24844,6 +25000,10 @@
         "ubuntu-mate": {
           "collapsed": "./icons/warm/folders/ubuntumate.svg",
           "expanded": "./icons/warm/folders/ubuntumateOpen.svg"
+        },
+        "uiua": {
+          "collapsed": "./icons/warm/folders/uiua.svg",
+          "expanded": "./icons/warm/folders/uiuaOpen.svg"
         },
         "util": {
           "collapsed": "./icons/warm/folders/util.svg",
@@ -26891,6 +27051,7 @@
         "fsscript": "fsharp",
         "fsx": "fsharp",
         "ftl": "text",
+        "fun": "sml",
         "fut": "futhark",
         "g.dart": "dart",
         "gateway.ts": "nest-gateway",
@@ -27197,12 +27358,15 @@
         "service.ts": "nest-service",
         "settings": "config",
         "sh": "shell",
+        "sig": "sml",
         "sld": "scheme",
         "sln": "visual-studio",
         "sln.dotsettings": "config",
         "sln.dotsettings.user": "config",
         "slnx": "visual-studio",
         "sls": "scheme",
+        "sml": "sml",
+        "sno": "snobol4",
         "so": "binary",
         "spec": "package-config",
         "spec-d.ts": "test-blue",
@@ -27301,6 +27465,7 @@
         "ttf": "font",
         "txt": "text",
         "type.ts": "nest-type",
+        "ua": "uiua",
         "v": "vlang",
         "validator.ts": "nest-validator",
         "vb": "visual-studio",
@@ -28715,6 +28880,18 @@
         "folder_slackware_open": {
           "path": "./icons/warm/folders/slackwareOpen.svg"
         },
+        "folder_sml": {
+          "path": "./icons/warm/folders/sml.svg"
+        },
+        "folder_sml_open": {
+          "path": "./icons/warm/folders/smlOpen.svg"
+        },
+        "folder_snobol4": {
+          "path": "./icons/warm/folders/snobol4.svg"
+        },
+        "folder_snobol4_open": {
+          "path": "./icons/warm/folders/snobol4Open.svg"
+        },
         "folder_solid": {
           "path": "./icons/warm/folders/solid.svg"
         },
@@ -28834,6 +29011,12 @@
         },
         "folder_ubuntumate_open": {
           "path": "./icons/warm/folders/ubuntumateOpen.svg"
+        },
+        "folder_uiua": {
+          "path": "./icons/warm/folders/uiua.svg"
+        },
+        "folder_uiua_open": {
+          "path": "./icons/warm/folders/uiuaOpen.svg"
         },
         "folder_util": {
           "path": "./icons/warm/folders/util.svg"
@@ -29411,6 +29594,12 @@
         "shell": {
           "path": "./icons/warm/languages/shell.svg"
         },
+        "sml": {
+          "path": "./icons/warm/languages/sml.svg"
+        },
+        "snobol4": {
+          "path": "./icons/warm/languages/snobol4.svg"
+        },
         "solid": {
           "path": "./icons/warm/frameworks/solid.svg"
         },
@@ -29551,6 +29740,9 @@
         },
         "typescript-def": {
           "path": "./icons/warm/languages/typescript/def.svg"
+        },
+        "uiua": {
+          "path": "./icons/warm/languages/uiua.svg"
         },
         "video": {
           "path": "./icons/warm/generic/video.svg"
