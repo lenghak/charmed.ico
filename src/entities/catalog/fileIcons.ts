@@ -1492,6 +1492,14 @@ export const fileIcons: FileIcons = {
       "AppRun",
     ],
   },
+  sml: {
+    languages: ["sml", "standard-ml"],
+    extensions: ["sml", "sig", "fun"],
+  },
+  snobol4: {
+    languages: ["snobol", "snobol4"],
+    extensions: ["sno"],
+  },
   spring: {
     languages: ["spring-boot-properties", "spring-boot-properties-yaml"],
     names: [
@@ -1633,6 +1641,10 @@ export const fileIcons: FileIcons = {
   typescript: {
     languages: ["typescript"],
     extensions: ["ts", "cts", "mts"],
+  },
+  uiua: {
+    languages: ["uiua"],
+    extensions: ["ua"],
   },
   video: {
     extensions: [
